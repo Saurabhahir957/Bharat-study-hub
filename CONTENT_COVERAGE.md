@@ -1,6 +1,6 @@
 # Content coverage · 2026-12-23
 
-The catalogue counts links, not every document a destination may contain. Reachable means the live check returned a nonempty HTTP 200 response. The other statuses need manual confirmation. No record implies comprehensive syllabus coverage, recognition today, or independent teacher approval.
+The catalogue counts links. It does not count every document a destination may contain. Reachable means the live check returned a nonempty HTTP 200 response. The other statuses need manual confirmation. No record implies comprehensive syllabus coverage, recognition today, or independent teacher approval.
 
 ## Inventory
 

@@ -1,0 +1,50 @@
+# Free-first deployment
+
+The built site is static. The private Cloud preview serves `dist` on port 3000 and restarts on workspace wake. No public site, paid domain, database, payment account or remote repository has been provisioned.
+
+## Build and verify
+
+Use Node 24, npm and Python 3 for the link checker. Use an HTTPS origin at the root of a host. Subdirectory deployment needs a base-path change. Start from the repository directory.
+
+```sh
+npm ci
+npm run test:data
+npm run coverage
+npm run build
+npm run test:seo
+npm start
+```
+
+The server binds to all interfaces on port 3000. Keep it behind the private Cloud preview or on a trusted development network. Use the static output and a managed HTTPS front end for a public release. The local server has no editorial routes.
+
+In a second shell, run `npm test`, `npm run test:sweep`, `node tests/exports.mjs` and `npm run capture`. Set CHROMIUM to an installed Chromium executable if it is not at `/usr/bin/chromium`. Set ARTIFACTS to a writable screenshot and log directory.
+
+## Public mode
+
+1. Review content rights, board scope, the policies and the editorial backlog. Provide a real operator feedback channel. No personal student information should be required.
+2. Pick a static host that supports clean directory URLs, a custom 404 page, HTTPS and security headers. Use only a free plan with no metered upgrades. The release can use a host-provided subdomain.
+3. Set `SITE_URL` to the actual HTTPS origin in the build environment. Set the build command to `npm ci && npm run build`, output directory to `dist` and Node version to 24. For a manual build use the following commands with the real origin already in the environment.
+
+```sh
+test -n "$SITE_URL" && npm run build
+grep 'Sitemap:' dist/robots.txt
+grep 'rel="canonical"' dist/index.html
+```
+
+4. Deploy only the generated `dist` folder. Hosts that support a Netlify-style `_headers` file can consume the generated rules. Otherwise copy the policies from `scripts/headers.mjs` to the host configuration. Set HTML, the service worker and manifest to revalidate. Cache hashed `assets/` for one year. Enable gzip or Brotli. Do not route missing pages to the homepage. Verify a nonexistent URL responds with 404 and the custom HTML.
+5. Test a fresh browser and an existing PWA installation. Save a chapter, go offline, open `/offline`, follow the lesson link and check the equation. Confirm exam and reader routes load no advertising. Verify official links manually from the intended region.
+6. Keep the last working build and its content commit. A rollback should redeploy that complete build. A new build changes the service-worker version.
+
+## Search Console
+
+The private build disables crawling and has an empty sitemap. The release build creates canonical URLs, an XML sitemap, structured data and English/Hindi alternates where available. Board pages with no directly checked resources, student state pages and search results are excluded. A single sitemap is sufficient at this size.
+
+After publishing, add the site as a URL-prefix property in [Google Search Console](https://search.google.com/search-console/about) using an authorized operator account. Verify ownership using the provider’s supported method. If using an HTML verification file, include the supplied file in `public/` and rebuild. Submit `sitemap.xml`. Check the homepage, one board, the Hindi page and a lesson with URL Inspection. Confirm Google sees the intended canonical and no accidental noindex. Indexing is not guaranteed.
+
+## Costs and optional integrations
+
+No paid component is required. Free plans can cap bandwidth, builds, number of files, custom domains, logs and uptime. Check current terms and disable metered overage before deploying. A custom domain, email delivery, a database or traffic exceeding free limits can cost money later. None is enabled.
+
+The sponsorship component returns nothing by default. It is limited to the ends of the homepage and library. Only after eligibility, privacy and editorial approval can a build supply both VITE_CONTEXTUAL_APPROVED and a public VITE_EDUCATIONAL_SPONSOR name. That renders labelled text only. No ad script, publisher ID, personalized ad slot or payment mechanism is integrated. A future AdSense integration requires separate review, provider consent controls and a CSP review.
+
+To use PostgreSQL later, see [DATABASE_SCHEMA.md](DATABASE_SCHEMA.md). For GitHub, use an approved empty repository and push the existing main branch only after the owner supplies the destination. Keep private reports, caches, build files and environment files out of version control.
