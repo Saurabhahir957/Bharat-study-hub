@@ -59,7 +59,7 @@ export function Reader({lesson:l}:{lesson:Lesson}){
  <button onClick={()=>save(l)}><WifiOff size={17}/>{saved?'Remove offline':'Save offline'}</button>
  <button onClick={download}><Download size={17}/>Notes</button>
  <button onClick={()=>print()}><Printer size={17}/>Print / PDF</button>
- <button aria-label="Smaller text" disabled={size<=16} onClick={()=>resize(size-2)}>A−</button><button aria-label="Larger text" disabled={size>=26} onClick={()=>resize(size+2)}>A+</button>
+ <button aria-label="A− Smaller text" disabled={size<=16} onClick={()=>resize(size-2)}>A−</button><button aria-label="A+ Larger text" disabled={size>=26} onClick={()=>resize(size+2)}>A+</button>
  <button onClick={()=>toggle(!focus)}>{focus?<Minimize size={16}/>:<Maximize size={16}/>}{focus?'Exit focus':'Focus'}</button></div>
  {message&&<small role="status">{message}</small>}
  <div lang={l.language==='Hindi'?'hi':'en'}><div className="objective">{l.objective}</div>

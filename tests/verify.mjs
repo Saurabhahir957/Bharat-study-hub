@@ -43,7 +43,7 @@ try{
  await click('Mathematics')
  await link('Real numbers and prime factors')
  await p.locator('.katex').first().waitFor()
- await click('Bookmark');await click('Larger text')
+ await click('Bookmark');await click('A+ Larger text')
  assert.equal(await p.locator('article').evaluate(e=>getComputedStyle(e).fontSize),'20px')
  await click('Focus');assert.equal(await p.locator('header').isVisible(),false)
  await p.keyboard.press('Escape')

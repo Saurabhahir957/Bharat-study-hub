@@ -38,7 +38,7 @@ export function Header({path}:{path:string}){
  {menu===key&&<div className="popover">{items.map(([label,url])=><a key={url} href={url}>{label}</a>)}</div>}</div>)}</nav>
  <div className="actions">
  {path!=='/'&&<a href="/search" className="round" aria-label="Search"><Search/></a>}
- <div className="menu"><button className="language" aria-label="Language and medium" onClick={()=>open(menu==='lang'?'':'lang')} aria-expanded={menu==='lang'}><Languages size={21}/><span>English</span><ChevronDown size={14}/></button>
+ <div className="menu"><button className="language" aria-label="English · Language and medium" onClick={()=>open(menu==='lang'?'':'lang')} aria-expanded={menu==='lang'}><Languages size={21}/><span>English</span><ChevronDown size={14}/></button>
  {menu==='lang'&&<div className="popover lang"><a href="/languages">Study language</a>{languages.map((l,i)=><a key={l} href={query('/search',{language:l})}>{native[i]} {i>0&&'· '+l}</a>)}</div>}</div>
  <button aria-label={dark?'Use light mode':'Use dark mode'} className="round theme" onClick={()=>{document.documentElement.classList.toggle('dark');mode(!dark);try{localStorage.setItem('bsh-theme',dark?'light':'dark')}catch{}}}>{dark?<Sun/>:<Moon/>}</button>
  <a href="/progress" className="btn my"><Bookmark size={18}/>My Study</a>

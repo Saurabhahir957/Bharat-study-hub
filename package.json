@@ -9,16 +9,17 @@
   "scripts": {
     "dev": "vite",
     "typecheck": "tsc --noEmit",
-    "build": "npm run typecheck && vite build && vite build --ssr src/prerender.tsx --outDir .build && node .build/prerender.js",
+    "build": "node scripts/admin.mjs validate && npm run typecheck && vite build && vite build --ssr src/prerender.tsx --outDir .build && node .build/prerender.js",
     "start": "node scripts/server.mjs",
     "audit:links": "python3 scripts/verify.py",
     "admin": "node scripts/admin.mjs",
     "test": "node tests/verify.mjs",
-    "coverage": "node scripts/coverage.mjs"
+    "coverage": "node scripts/coverage.mjs",
+    "test:data": "node scripts/admin.mjs validate && node tests/admin.mjs && node tests/database.mjs",
+    "capture": "node tests/capture.mjs"
   },
   "dependencies": {
     "@fontsource-variable/plus-jakarta-sans": "^5.3.1",
-    "fuse.js": "^7.5.0",
     "idb-keyval": "^6.3.0",
     "katex": "^0.19.1",
     "lucide-react": "^1.96.0",

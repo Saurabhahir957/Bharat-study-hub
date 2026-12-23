@@ -4,3 +4,4 @@
 3. Added 20 original lessons, 40 chapter questions, seven independent exam drills and replacement source links.
 4. Built typed public routes, reader, filters, exam runner, planner, study history and theme. npm run typecheck passed.
 5. Prerendered 125 routes and custom 404. Added preview headers and offline worker. Initial HTML traversal passed. Fixed mobile search copy, artwork spacing and font CSP in QA.
+6. Tested isolated CLI imports and updates, private report intake, backups, and a PostgreSQL-compatible migration with anonymous and authenticated role restrictions. Draft records are filtered at build time.

@@ -7,7 +7,7 @@ const root=resolve('dist')
 createServer((req,res)=>{
  for(const [k,v] of Object.entries(headers))res.setHeader(k,v)
  if(!['GET','HEAD'].includes(req.method)){res.writeHead(405);res.end();return}
- const path=new URL(req.url,'http://localhost').pathname
+ let path;try {path=new URL(req.url,'http://localhost').pathname} catch {res.writeHead(400);res.end();return}
  let file=resolve(root,'.'+path)
  if(!file.startsWith(root+'/')&&file!==root){res.writeHead(400);res.end();return}
  if(!extname(file))file+='/index.html'
