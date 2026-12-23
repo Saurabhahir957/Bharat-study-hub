@@ -178,14 +178,14 @@
   },
   {
     "id": "r8",
-    "title": "ICSE regulations and syllabuses",
-    "kind": "syllabus",
+    "title": "ICSE examination regulations",
+    "kind": "guides",
     "board": "CISCE",
     "grades": [
       10
     ],
     "publisher": "CISCE",
-    "url": "https://cisce.org/icse-regulations-and-syllabuses-2027/",
+    "url": "https://www.cisce.org/wp-content/uploads/2025/02/1.-Regulations.pdf",
     "year": "2027",
     "languages": [
       "English"
@@ -201,19 +201,19 @@
   },
   {
     "id": "r9",
-    "title": "ISC regulations and syllabuses",
+    "title": "ISC mathematics syllabus",
     "kind": "syllabus",
     "board": "CISCE",
     "grades": [
       12
     ],
     "publisher": "CISCE",
-    "url": "https://cisce.org/isc-regulations-and-syllabuses-2027/",
+    "url": "https://cisce.org/wp-content/uploads/2025/04/17.-ISC-Mathematics.pdf",
     "year": "2027",
     "languages": [
       "English"
     ],
-    "subject": "",
+    "subject": "Mathematics",
     "stream": "",
     "exam": "",
     "chapter": "",
@@ -773,13 +773,13 @@
   },
   {
     "id": "r34",
-    "title": "National Means-cum-Merit Scholarship scheme and test overview",
-    "kind": "guides",
+    "title": "NMMS previous papers · Kerala",
+    "kind": "papers",
     "board": "",
     "grades": [],
-    "publisher": "Ministry of Education",
-    "url": "https://www.education.gov.in/sites/upload_files/mhrd/files/upload_document/Scheme_NMMS_updated_12022019.pdf",
-    "year": "2019",
+    "publisher": "SCERT Kerala",
+    "url": "https://scert.kerala.gov.in/previous-question-papers/",
+    "year": "",
     "languages": [
       "English"
     ],
@@ -1463,6 +1463,29 @@
       "English"
     ],
     "subject": "Social Science",
+    "stream": "",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-23",
+    "review": "Official source identified",
+    "availability": "See link audit"
+  },
+  {
+    "id": "r64",
+    "title": "Database Design, 2nd edition · ePathshala",
+    "kind": "textbooks",
+    "board": "",
+    "grades": [
+      11
+    ],
+    "publisher": "BCcampus via NCERT",
+    "url": "https://epathshala.nic.in/QR/books/11InformaticsPractice/DatabaseDesign2ndEdition.pdf",
+    "year": "",
+    "languages": [
+      "English"
+    ],
+    "subject": "Informatics Practices",
     "stream": "",
     "exam": "",
     "chapter": "",

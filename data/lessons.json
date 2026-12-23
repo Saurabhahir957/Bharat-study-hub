@@ -1,0 +1,902 @@
+[
+  {
+    "id": "counting",
+    "grade": 1,
+    "subject": "Mathematics",
+    "title": "Counting and adding",
+    "language": "English",
+    "board": "",
+    "stream": "",
+    "year": "",
+    "source": "r1",
+    "objective": "Count two groups together",
+    "body": "**Addition** tells us how many things we have altogether. Point to each thing once. The last number you say gives the total.",
+    "formula": "3+2=5",
+    "example": "Place three buttons in a row. Put two more beside them. Start at three and count on two steps, four and five. We have five buttons.",
+    "task": "What happens if we put the group of two first?",
+    "solution": "We still count five. Moving objects does not add or take any away.",
+    "questions": [
+      {
+        "text": "How many is 4 plus 2?",
+        "choices": [
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "answer": 1,
+        "explanation": "Count on from four twice to get six."
+      },
+      {
+        "text": "Two birds are joined by one more. How many now?",
+        "choices": [
+          "2",
+          "1",
+          "3",
+          "4"
+        ],
+        "answer": 2,
+        "explanation": "Two and one make three."
+      }
+    ],
+    "review": "Original · educator review pending",
+    "verified": "2026-12-23",
+    "license": "Original study material",
+    "published": true
+  },
+  {
+    "id": "tens",
+    "grade": 2,
+    "subject": "Mathematics",
+    "title": "Tens and ones",
+    "language": "English",
+    "board": "",
+    "stream": "",
+    "year": "",
+    "source": "r1",
+    "objective": "Read a two-digit number using bundles",
+    "body": "A **ten** is a bundle of ten ones. The left digit of a two-digit number tells how many tens it has. The right digit counts loose ones.",
+    "formula": "42=4\\times10+2",
+    "example": "Tie 32 sticks into bundles of ten. You can make three bundles, with two sticks left over.",
+    "task": "Why is 24 different from 42?",
+    "solution": "24 has two tens and four ones. 42 has four tens and two ones. Swapping places changes what each digit means.",
+    "questions": [
+      {
+        "text": "How many tens are in 61?",
+        "choices": [
+          "1",
+          "60",
+          "6",
+          "16"
+        ],
+        "answer": 2,
+        "explanation": "The 6 is in the tens place."
+      },
+      {
+        "text": "Which number has seven tens and no loose ones?",
+        "choices": [
+          "7",
+          "70",
+          "17",
+          "77"
+        ],
+        "answer": 1,
+        "explanation": "Seven bundles of ten give 70."
+      }
+    ],
+    "review": "Original · educator review pending",
+    "verified": "2026-12-23",
+    "license": "Original study material",
+    "published": true
+  },
+  {
+    "id": "multiplication",
+    "grade": 3,
+    "subject": "Mathematics",
+    "title": "Equal groups",
+    "language": "English",
+    "board": "",
+    "stream": "",
+    "year": "",
+    "source": "r1",
+    "objective": "Write repeated addition as multiplication",
+    "body": "**Multiplication** helps count groups of the same size. Draw one row for each group. Put the same number of dots in each row.",
+    "formula": "4\\times3=3+3+3+3=12",
+    "example": "Four plates each have three idlis. Counting by threes gives 3, 6, 9 and 12. We need twelve idlis.",
+    "task": "Could we arrange the same idlis in three equal rows?",
+    "solution": "Yes. Rotate the drawing to see three rows of four dots. Both arrangements contain twelve.",
+    "questions": [
+      {
+        "text": "Five pairs of socks contain how many socks?",
+        "choices": [
+          "5",
+          "7",
+          "12",
+          "10"
+        ],
+        "answer": 3,
+        "explanation": "A pair contains two socks. Five groups of two make ten."
+      },
+      {
+        "text": "What is 3 + 3 + 3?",
+        "choices": [
+          "9",
+          "6",
+          "8",
+          "12"
+        ],
+        "answer": 0,
+        "explanation": "Three groups of three give nine."
+      }
+    ],
+    "review": "Original · educator review pending",
+    "verified": "2026-12-23",
+    "license": "Original study material",
+    "published": true
+  },
+  {
+    "id": "perimeter",
+    "grade": 4,
+    "subject": "Mathematics",
+    "title": "Perimeter of a rectangle",
+    "language": "English",
+    "board": "",
+    "stream": "",
+    "year": "",
+    "source": "r1",
+    "objective": "Measure the distance around a rectangle",
+    "body": "The **perimeter** is the length of the boundary of a flat shape. A rectangle has two equal lengths and two equal widths. Use the same unit for every side.",
+    "formula": "P=2(l+w)",
+    "example": "A garden is 6 m long and 4 m wide. Walk around its edges. The total distance is 6 + 4 + 6 + 4 = 20 m.",
+    "task": "How much longer is the boundary if we add 2 m to the length only?",
+    "solution": "Both long sides grow by 2 m. The perimeter increases by 4 m, to 24 m.",
+    "questions": [
+      {
+        "text": "What is the perimeter of a 3 cm by 5 cm card?",
+        "choices": [
+          "16 cm",
+          "8 cm",
+          "15 cm",
+          "30 cm"
+        ],
+        "answer": 0,
+        "explanation": "Add the four sides, 3 + 5 + 3 + 5."
+      },
+      {
+        "text": "A square has side 7 m. Find its perimeter.",
+        "choices": [
+          "14 m",
+          "49 m",
+          "21 m",
+          "28 m"
+        ],
+        "answer": 3,
+        "explanation": "A square has four equal sides. Four sevens make 28."
+      }
+    ],
+    "review": "Original · educator review pending",
+    "verified": "2026-12-23",
+    "license": "Original study material",
+    "published": true
+  },
+  {
+    "id": "fractions",
+    "grade": 5,
+    "subject": "Mathematics",
+    "title": "Equivalent fractions",
+    "language": "English",
+    "board": "",
+    "stream": "",
+    "year": "",
+    "source": "r1",
+    "objective": "Recognise equal shares drawn in different ways",
+    "body": "A **fraction** describes equal parts of a whole. The denominator counts the equal pieces in the whole. The numerator counts the pieces you select. Splitting every piece the same way keeps the selected share unchanged.",
+    "formula": "\\frac12=\\frac24=\\frac48",
+    "example": "Fold a paper strip into two equal parts. Shade one part. Fold it into four equal parts. Two of those four parts carry the shading.",
+    "task": "How could you show that three sixths is half?",
+    "solution": "Group the six equal pieces into two groups of three. Three pieces form one of those two equal groups.",
+    "questions": [
+      {
+        "text": "Which fraction equals one half?",
+        "choices": [
+          "2/3",
+          "5/10",
+          "1/4",
+          "3/4"
+        ],
+        "answer": 1,
+        "explanation": "Dividing both numbers in 5/10 by five gives 1/2."
+      },
+      {
+        "text": "Two thirds is how many sixths?",
+        "choices": [
+          "2",
+          "6",
+          "4",
+          "3"
+        ],
+        "answer": 2,
+        "explanation": "Split each third in two. The two selected thirds become four sixths."
+      }
+    ],
+    "review": "Original · educator review pending",
+    "verified": "2026-12-23",
+    "license": "Original study material",
+    "published": true
+  },
+  {
+    "id": "factors",
+    "grade": 6,
+    "subject": "Mathematics",
+    "title": "Factors and multiples",
+    "language": "English",
+    "board": "",
+    "stream": "",
+    "year": "",
+    "source": "r1",
+    "objective": "Distinguish factors from multiples",
+    "body": "A **factor** divides a whole number exactly. A multiple is the result of multiplying a number by a whole number. Look for factor pairs by arranging objects in rows.",
+    "formula": "18=1\\times18=2\\times9=3\\times6",
+    "example": "Eighteen students can stand in three equal rows of six. Both three and six are factors of eighteen. Eighteen is a multiple of each.",
+    "task": "Can 18 students form four equal rows?",
+    "solution": "No. Four groups of four use 16 students and leave two. Four does not divide 18 exactly.",
+    "questions": [
+      {
+        "text": "Which is a factor of 24?",
+        "choices": [
+          "5",
+          "9",
+          "8",
+          "7"
+        ],
+        "answer": 2,
+        "explanation": "24 divided by 8 is exactly 3."
+      },
+      {
+        "text": "Which is a multiple of 7?",
+        "choices": [
+          "36",
+          "42",
+          "27",
+          "31"
+        ],
+        "answer": 1,
+        "explanation": "Seven groups of six give 42."
+      }
+    ],
+    "review": "Original · educator review pending",
+    "verified": "2026-12-23",
+    "license": "Original study material",
+    "published": true
+  },
+  {
+    "id": "percentages",
+    "grade": 7,
+    "subject": "Mathematics",
+    "title": "Understanding percentages",
+    "language": "English",
+    "board": "",
+    "stream": "",
+    "year": "",
+    "source": "r1",
+    "objective": "Convert a proportion to a percentage",
+    "body": "A **percentage** compares a part with a whole measured in hundredths. Identify the whole before dividing. The same count can be a different percentage of a different whole.",
+    "formula": "p=\\frac{\\text{part}}{\\text{whole}}\\times100",
+    "example": "Six of 24 saplings have flowered. The fraction is 6/24, or one quarter. A quarter of 100 is 25, so 25% have flowered.",
+    "task": "If six of 30 flower next year, has the percentage changed?",
+    "solution": "Yes. The new whole is larger. Six out of thirty is one fifth or 20%.",
+    "questions": [
+      {
+        "text": "What is 30% of 90?",
+        "choices": [
+          "30",
+          "18",
+          "60",
+          "27"
+        ],
+        "answer": 3,
+        "explanation": "One tenth is 9. Three tenths give 27."
+      },
+      {
+        "text": "12 out of 48 is what percentage?",
+        "choices": [
+          "25%",
+          "12%",
+          "20%",
+          "48%"
+        ],
+        "answer": 0,
+        "explanation": "Divide both terms by 12 to get one quarter."
+      }
+    ],
+    "review": "Original · educator review pending",
+    "verified": "2026-12-23",
+    "license": "Original study material",
+    "published": true
+  },
+  {
+    "id": "equations",
+    "grade": 8,
+    "subject": "Mathematics",
+    "title": "Linear equations in one variable",
+    "language": "English",
+    "board": "",
+    "stream": "",
+    "year": "",
+    "source": "r1",
+    "objective": "Solve an equation and check the result",
+    "body": "An **equation** says two expressions have equal values. Imagine balanced scales. Adding or subtracting the same value on both sides preserves the balance. You may also divide both sides by the same nonzero number.",
+    "formula": "3x+5=20\\implies 3x=15\\implies x=5",
+    "example": "Three identical notebooks and a ₹5 pencil cost ₹20. Subtract ₹5 from the total, then divide ₹15 between three notebooks. Check that 3 × 5 + 5 is 20.",
+    "task": "Solve 4x − 3 = 13 and explain the order.",
+    "solution": "Add 3 to undo the subtraction. Divide 16 by 4 to undo the multiplication. Substituting 4 gives 16 − 3 = 13.",
+    "questions": [
+      {
+        "text": "Solve 2x + 6 = 20.",
+        "choices": [
+          "7",
+          "13",
+          "14",
+          "10"
+        ],
+        "answer": 0,
+        "explanation": "Subtract 6 then divide 14 by 2."
+      },
+      {
+        "text": "Which value satisfies 5x − 1 = 9?",
+        "choices": [
+          "1",
+          "3",
+          "5",
+          "2"
+        ],
+        "answer": 3,
+        "explanation": "Adding 1 gives 5x = 10."
+      }
+    ],
+    "review": "Original · educator review pending",
+    "verified": "2026-12-23",
+    "license": "Original study material",
+    "published": true
+  },
+  {
+    "id": "motion",
+    "grade": 9,
+    "subject": "Science",
+    "title": "Distance and displacement",
+    "language": "English",
+    "board": "CBSE",
+    "stream": "",
+    "year": "2026-27",
+    "source": "r36",
+    "objective": "Compare a route with its net change in position",
+    "body": "**Distance** measures the length of the path travelled. **Displacement** measures change in position and has a direction. Fix an origin and choose which direction is positive before subtracting positions.",
+    "formula": "\\Delta x=x_f-x_i",
+    "example": "A cyclist moves 80 m east then 30 m west. Take east as positive. The path totals 110 m but the cyclist ends 50 m east of the start.",
+    "task": "Explain why a runner can have nonzero average speed and zero average velocity.",
+    "solution": "A completed lap has positive length but finishes at its starting point. Dividing the path length by time gives positive speed. Dividing zero displacement by time gives zero average velocity.",
+    "questions": [
+      {
+        "text": "Walk 5 m north and 2 m south. What is the distance?",
+        "choices": [
+          "3 m",
+          "7 m",
+          "2 m",
+          "0 m"
+        ],
+        "answer": 1,
+        "explanation": "Distance adds both legs regardless of direction."
+      },
+      {
+        "text": "A train travels 120 km in 3 h. Its average speed is…",
+        "choices": [
+          "360 km/h",
+          "60 km/h",
+          "40 km/h",
+          "30 km/h"
+        ],
+        "answer": 2,
+        "explanation": "Divide distance by elapsed time."
+      }
+    ],
+    "review": "Original · educator review pending",
+    "verified": "2026-12-23",
+    "license": "Original study material",
+    "published": true
+  },
+  {
+    "id": "real-numbers",
+    "grade": 10,
+    "subject": "Mathematics",
+    "title": "Real numbers and prime factors",
+    "language": "English",
+    "board": "CBSE",
+    "stream": "",
+    "year": "2026-27",
+    "source": "r41",
+    "objective": "Use prime powers to find the HCF and LCM",
+    "body": "Every integer greater than one is prime or has a **unique prime factorisation**, apart from order. A common divisor can use only the powers shared by both numbers. A common multiple must include enough copies of every prime to be divisible by each number.",
+    "formula": "\\operatorname{HCF}(a,b)\\times\\operatorname{LCM}(a,b)=ab",
+    "example": "Consider 72 and 60. Write 72 as 2³ × 3² and 60 as 2² × 3 × 5. Take the smaller powers for the HCF, giving 2² × 3 = 12. Take the larger powers for the LCM, giving 2³ × 3² × 5 = 360. Check that 12 × 360 equals 72 × 60.",
+    "task": "A teacher has 72 pencils and 60 rulers. How many identical kits can she make using every item, and what does each kit hold?",
+    "solution": "The number of kits must divide both counts. The greatest common factor is 12, so the maximum is 12 kits. Dividing each count by 12 gives six pencils and five rulers per kit.",
+    "questions": [
+      {
+        "text": "Find the HCF of 36 and 48.",
+        "choices": [
+          "6",
+          "18",
+          "12",
+          "24"
+        ],
+        "answer": 2,
+        "explanation": "36 = 2² × 3² and 48 = 2⁴ × 3. Their shared powers give 2² × 3 = 12."
+      },
+      {
+        "text": "Two bells ring every 6 and 15 minutes. If they ring together now, when is their next joint ring?",
+        "choices": [
+          "21 minutes",
+          "30 minutes",
+          "15 minutes",
+          "90 minutes"
+        ],
+        "answer": 1,
+        "explanation": "The smallest common multiple contains 2, 3 and 5. Their product is 30."
+      }
+    ],
+    "review": "Original · educator review pending",
+    "verified": "2026-12-23",
+    "license": "Original study material",
+    "published": true
+  },
+  {
+    "id": "polynomials",
+    "grade": 10,
+    "subject": "Mathematics",
+    "title": "Zeroes of polynomials",
+    "language": "English",
+    "board": "CBSE",
+    "stream": "",
+    "year": "2026-27",
+    "source": "r41",
+    "objective": "Connect factors, zeroes and coefficients",
+    "body": "A **zero** of a polynomial is an input for which its value is zero. On the graph it is an x-coordinate where the curve meets the horizontal axis. A quadratic with leading coefficient a and roots α and β factors as a(x − α)(x − β). Expand and compare coefficients with ax² + bx + c, where a is nonzero.",
+    "formula": "\\alpha+\\beta=-\\frac ba,\\qquad\\alpha\\beta=\\frac ca",
+    "example": "Factor x² − 7x + 10. We need two numbers with sum 7 and product 10. They are 2 and 5. The factors are (x − 2) and (x − 5). Substitution of either root gives zero.",
+    "task": "Construct a monic quadratic with zeroes −1 and 4. Explain the sign of the constant term.",
+    "solution": "Multiply (x + 1)(x − 4) to get x² − 3x − 4. The constant term is negative because the roots have opposite signs.",
+    "questions": [
+      {
+        "text": "Find the sum of the zeroes of 2x² − 8x + 6.",
+        "choices": [
+          "8",
+          "−4",
+          "3",
+          "4"
+        ],
+        "answer": 3,
+        "explanation": "The sum is −b/a, or 8/2 = 4."
+      },
+      {
+        "text": "Which value is a zero of x² − 9?",
+        "choices": [
+          "3",
+          "9",
+          "0",
+          "−9"
+        ],
+        "answer": 0,
+        "explanation": "3² − 9 = 0. The other zero is −3."
+      }
+    ],
+    "review": "Original · educator review pending",
+    "verified": "2026-12-23",
+    "license": "Original study material",
+    "published": true
+  },
+  {
+    "id": "electricity",
+    "grade": 10,
+    "subject": "Science",
+    "title": "Electricity and Ohm’s law",
+    "language": "English",
+    "board": "CBSE",
+    "stream": "",
+    "year": "2026-27",
+    "source": "r42",
+    "objective": "Predict how resistance changes current",
+    "body": "**Electric current** is the rate at which charge passes a point. Potential difference measures energy transferred per unit charge. For an ohmic conductor at constant temperature, current is proportional to voltage. The ratio of voltage to current is the **resistance**, measured in ohms (Ω).",
+    "formula": "V=IR\\qquad P=VI",
+    "example": "A 6 Ω resistor has 12 V across it. Divide voltage by resistance to find the current, 12/6 = 2 A. The power is 12 × 2 = 24 W. That is 24 joules of energy transferred each second.",
+    "task": "Explain the shape of a voltage versus current graph for an ohmic resistor. What does a steeper line mean?",
+    "solution": "With current on the horizontal axis and voltage on the vertical axis the line passes through the origin. Its slope is resistance. A steeper line means more voltage is needed for the same current.",
+    "questions": [
+      {
+        "text": "What current flows through 4 Ω at 8 V?",
+        "choices": [
+          "2 A",
+          "4 A",
+          "32 A",
+          "0.5 A"
+        ],
+        "answer": 0,
+        "explanation": "I = V/R = 8/4 = 2 A."
+      },
+      {
+        "text": "At fixed voltage, doubling an ohmic resistance makes the current…",
+        "choices": [
+          "Twice as large",
+          "Unchanged",
+          "Zero",
+          "Half as large"
+        ],
+        "answer": 3,
+        "explanation": "I is inversely proportional to R at constant voltage."
+      }
+    ],
+    "review": "Original · educator review pending",
+    "verified": "2026-12-23",
+    "license": "Original study material",
+    "published": true
+  },
+  {
+    "id": "light",
+    "grade": 10,
+    "subject": "Science",
+    "title": "Light and reflection",
+    "language": "English",
+    "board": "CBSE",
+    "stream": "",
+    "year": "2026-27",
+    "source": "r42",
+    "objective": "Use the normal to draw a reflected ray",
+    "body": "A **normal** is an imaginary line perpendicular to a surface at the point of incidence. Measure both angles from this line. The incident ray, reflected ray and normal lie in the same plane.",
+    "formula": "\\theta_i=\\theta_r",
+    "example": "A light ray hits a mirror at 30° to the surface. That is 60° from the normal. The reflected ray is 60° from the normal on the other side.",
+    "task": "Why does a rough wall scatter light even though it obeys the law of reflection?",
+    "solution": "Tiny patches face different directions. Each patch has a different normal, so parallel rays leave in many directions.",
+    "questions": [
+      {
+        "text": "A ray meets the normal at 40°. What is the angle of reflection?",
+        "choices": [
+          "50°",
+          "40°",
+          "80°",
+          "90°"
+        ],
+        "answer": 1,
+        "explanation": "Angles measured from the normal are equal."
+      },
+      {
+        "text": "A ray hits a mirror perpendicularly. What is its angle of incidence?",
+        "choices": [
+          "45°",
+          "90°",
+          "0°",
+          "180°"
+        ],
+        "answer": 2,
+        "explanation": "The ray is along the normal."
+      }
+    ],
+    "review": "Original · educator review pending",
+    "verified": "2026-12-23",
+    "license": "Original study material",
+    "published": true
+  },
+  {
+    "id": "sets",
+    "grade": 11,
+    "subject": "Mathematics",
+    "title": "Sets and intersections",
+    "language": "English",
+    "board": "CBSE",
+    "stream": "Science",
+    "year": "2026-27",
+    "source": "r53",
+    "objective": "Count overlapping groups once",
+    "body": "A **set** is a well-defined collection of distinct objects. Its union with another set contains members of either. Their intersection contains the shared members. Adding the two sizes counts each shared member twice.",
+    "formula": "n(A\\cup B)=n(A)+n(B)-n(A\\cap B)",
+    "example": "14 students take music, 12 take art and 5 take both. Subtract the overlap once to get 14 + 12 − 5 = 21 students taking at least one.",
+    "task": "In a class of 30, how many take exactly one activity and how many take neither?",
+    "solution": "Of the 21 in the union, five take both, so 16 take exactly one. Nine are outside the union.",
+    "questions": [
+      {
+        "text": "Disjoint sets have 5 and 8 members. Find the size of the union.",
+        "choices": [
+          "3",
+          "40",
+          "13",
+          "8"
+        ],
+        "answer": 2,
+        "explanation": "Disjoint sets have no shared elements."
+      },
+      {
+        "text": "What is the intersection of {1,2} and {2,3}?",
+        "choices": [
+          "{1,3}",
+          "{2}",
+          "{1,2,3}",
+          "{}"
+        ],
+        "answer": 1,
+        "explanation": "Only 2 appears in both."
+      }
+    ],
+    "review": "Original · educator review pending",
+    "verified": "2026-12-23",
+    "license": "Original study material",
+    "published": true
+  },
+  {
+    "id": "kinematics",
+    "grade": 11,
+    "subject": "Physics",
+    "title": "Uniform acceleration",
+    "language": "English",
+    "board": "CBSE",
+    "stream": "Science",
+    "year": "2026-27",
+    "source": "r54",
+    "objective": "Read a velocity–time graph",
+    "body": "**Acceleration** measures change in velocity per unit time. For constant acceleration along a line the velocity–time graph is straight. The signed area under it gives displacement. Separate the area into a rectangle and a triangle.",
+    "formula": "v=u+at,\\quad s=ut+\\tfrac12at^2",
+    "example": "A cart starts at 2 m/s and accelerates at 3 m/s² for 4 s. Its final velocity is 14 m/s. Displacement is 2 × 4 + 0.5 × 3 × 16 = 32 m.",
+    "task": "Check using average velocity. Why does this work?",
+    "solution": "The average of the two velocities is 8 m/s. Multiply by 4 s to get 32 m. With constant acceleration the velocities vary linearly so the endpoint average equals the time average.",
+    "questions": [
+      {
+        "text": "Start at rest with acceleration 2 m/s². Speed after 5 seconds?",
+        "choices": [
+          "25 m/s",
+          "5 m/s",
+          "2 m/s",
+          "10 m/s"
+        ],
+        "answer": 3,
+        "explanation": "Use v = 0 + 2 × 5."
+      },
+      {
+        "text": "What does the slope of a velocity–time graph represent?",
+        "choices": [
+          "Acceleration",
+          "Distance",
+          "Force",
+          "Energy"
+        ],
+        "answer": 0,
+        "explanation": "Slope measures change in velocity per unit time."
+      }
+    ],
+    "review": "Original · educator review pending",
+    "verified": "2026-12-23",
+    "license": "Original study material",
+    "published": true
+  },
+  {
+    "id": "accounts",
+    "grade": 11,
+    "subject": "Accountancy",
+    "title": "The accounting equation",
+    "language": "English",
+    "board": "CBSE",
+    "stream": "Commerce",
+    "year": "2026-27",
+    "source": "r45",
+    "objective": "Track changes to a balance sheet",
+    "body": "An **asset** is a resource controlled by a business. A liability is an obligation. Equity is the residual interest after deducting liabilities. Every transaction preserves the accounting equation.",
+    "formula": "A=L+E",
+    "example": "A shop starts with ₹8,000 of the owner’s cash. It buys ₹2,000 of goods on credit. Assets now total ₹10,000. Liabilities are ₹2,000 and equity remains ₹8,000.",
+    "task": "The shop pays ₹500 to the supplier. Show both changes.",
+    "solution": "Cash falls by ₹500 and liabilities fall by ₹500. There are now ₹9,500 in assets, ₹1,500 in liabilities and ₹8,000 in equity.",
+    "questions": [
+      {
+        "text": "Assets total ₹9,000. Liabilities total ₹3,000. Find equity.",
+        "choices": [
+          "₹6,000",
+          "₹12,000",
+          "₹3,000",
+          "₹9,000"
+        ],
+        "answer": 0,
+        "explanation": "Subtract liabilities from assets."
+      },
+      {
+        "text": "Buying equipment with cash at cost changes total assets by…",
+        "choices": [
+          "The full price",
+          "Twice the price",
+          "Half the price",
+          "Zero"
+        ],
+        "answer": 3,
+        "explanation": "Cash falls by the value of the equipment gained."
+      }
+    ],
+    "review": "Original · educator review pending",
+    "verified": "2026-12-23",
+    "license": "Original study material",
+    "published": true
+  },
+  {
+    "id": "derivatives",
+    "grade": 12,
+    "subject": "Mathematics",
+    "title": "Derivatives and rates of change",
+    "language": "English",
+    "board": "CBSE",
+    "stream": "Science",
+    "year": "2026-27",
+    "source": "r53",
+    "objective": "Connect slope to an instantaneous rate",
+    "body": "A **derivative** tells us the local rate of change of a function. Start with the slope between nearby points. Let their horizontal separation approach zero. If the limit exists it gives the tangent slope.",
+    "formula": "f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}",
+    "example": "For f(x) = x², expand (x + h)² − x² to get 2xh + h². Divide by nonzero h to obtain 2x + h. Taking the limit gives 2x.",
+    "task": "Find the tangent to y = x² at x = 3 and explain the two values you need.",
+    "solution": "The point is (3,9) and the slope is 6. Use the point-slope equation y − 9 = 6(x − 3), giving y = 6x − 9.",
+    "questions": [
+      {
+        "text": "At x = 4, find the slope of y = x².",
+        "choices": [
+          "16",
+          "8",
+          "4",
+          "2"
+        ],
+        "answer": 1,
+        "explanation": "At 4 the derivative 2x is 8."
+      },
+      {
+        "text": "What is the derivative of a constant?",
+        "choices": [
+          "1",
+          "x",
+          "0",
+          "Undefined"
+        ],
+        "answer": 2,
+        "explanation": "A constant has zero change over every interval."
+      }
+    ],
+    "review": "Original · educator review pending",
+    "verified": "2026-12-23",
+    "license": "Original study material",
+    "published": true
+  },
+  {
+    "id": "capacitors",
+    "grade": 12,
+    "subject": "Physics",
+    "title": "Capacitance and energy",
+    "language": "English",
+    "board": "CBSE",
+    "stream": "Science",
+    "year": "2026-27",
+    "source": "r54",
+    "objective": "Relate voltage, charge and stored energy",
+    "body": "**Capacitance** measures how much charge a capacitor holds per volt. For a linear capacitor voltage rises proportionally as charge increases. The average voltage while charging from zero is half the final value.",
+    "formula": "Q=CV,\\qquad U=\\frac12CV^2",
+    "example": "A 4 μF capacitor is charged to 5 V. Charge magnitude is 20 μC. Stored energy is 0.5 × 4 × 25 = 50 μJ.",
+    "task": "If voltage doubles at fixed capacitance, what happens to charge and energy?",
+    "solution": "Charge doubles because it is proportional to voltage. Energy rises fourfold because it depends on voltage squared.",
+    "questions": [
+      {
+        "text": "What charge is stored at 3 V on a 2 μF capacitor?",
+        "choices": [
+          "1.5 μC",
+          "9 μC",
+          "6 μC",
+          "12 μC"
+        ],
+        "answer": 2,
+        "explanation": "Multiply capacitance by voltage."
+      },
+      {
+        "text": "What is the SI unit of capacitance?",
+        "choices": [
+          "Coulomb",
+          "Farad",
+          "Volt",
+          "Watt"
+        ],
+        "answer": 1,
+        "explanation": "One farad equals one coulomb per volt."
+      }
+    ],
+    "review": "Original · educator review pending",
+    "verified": "2026-12-23",
+    "license": "Original study material",
+    "published": true
+  },
+  {
+    "id": "population",
+    "grade": 12,
+    "subject": "Geography",
+    "title": "Population density",
+    "language": "English",
+    "board": "CBSE",
+    "stream": "Arts & Humanities",
+    "year": "2026-27",
+    "source": "r51",
+    "objective": "Interpret a regional average",
+    "body": "**Population density** describes the number of people per unit area. Arithmetic density spreads a population evenly in the calculation. Real settlements may cluster near water.",
+    "formula": "D=\\frac{P}{A}",
+    "example": "A district with 90,000 people occupies 300 km². Divide population by area to get 300 people per km².",
+    "task": "Can two regions with the same density have different settlement patterns?",
+    "solution": "Yes. One can contain a city surrounded by open land while the other contains villages spread across its area. A settlement map shows what an average hides.",
+    "questions": [
+      {
+        "text": "20,000 people live across 100 km². Find density per km².",
+        "choices": [
+          "20",
+          "2,000",
+          "100",
+          "200"
+        ],
+        "answer": 3,
+        "explanation": "20,000 divided by 100 gives 200."
+      },
+      {
+        "text": "At fixed population, doubling area makes density…",
+        "choices": [
+          "Half as large",
+          "Twice as large",
+          "Unchanged",
+          "Four times as large"
+        ],
+        "answer": 0,
+        "explanation": "Area is the denominator."
+      }
+    ],
+    "review": "Original · educator review pending",
+    "verified": "2026-12-23",
+    "license": "Original study material",
+    "published": true
+  },
+  {
+    "id": "bhinn",
+    "grade": 5,
+    "subject": "Mathematics",
+    "title": "समतुल्य भिन्न",
+    "language": "Hindi",
+    "board": "",
+    "stream": "",
+    "year": "",
+    "source": "r1",
+    "objective": "बराबर हिस्सों को अलग-अलग भिन्नों में लिखें",
+    "body": "किसी पूरी वस्तु को बराबर भागों में बाँटें। **हर** कुल बराबर भागों की संख्या बताता है। **अंश** चुने गए भागों की संख्या बताता है। हर भाग को दो बराबर हिस्सों में बाँटने पर चुनी हुई मात्रा वही रहती है।",
+    "formula": "\\frac12=\\frac24",
+    "example": "कागज़ को आधा मोड़ें और एक भाग में रंग भरें। कागज़ को फिर आधा मोड़कर खोलें। अब चार बराबर भाग हैं। इनमें दो रंगे हुए हैं।",
+    "task": "क्या चार बटे आठ भी आधे के बराबर है? कारण लिखें।",
+    "solution": "हाँ। आठ बराबर हिस्सों के दो समान समूह बनाने पर हर समूह में चार हिस्से होंगे। एक समूह पूरे का आधा है।",
+    "questions": [
+      {
+        "text": "कौन-सी भिन्न आधे के बराबर है?",
+        "choices": [
+          "३/६",
+          "२/३",
+          "१/४",
+          "३/४"
+        ],
+        "answer": 0,
+        "explanation": "छह बराबर हिस्सों में से तीन लेना आधा लेना है।"
+      },
+      {
+        "text": "एक चौथाई के बराबर कितने आठवें भाग हैं?",
+        "choices": [
+          "३",
+          "४",
+          "१",
+          "२"
+        ],
+        "answer": 3,
+        "explanation": "हर चौथाई भाग को दो बराबर हिस्सों में बाँटें।"
+      }
+    ],
+    "review": "Original · educator review pending",
+    "verified": "2026-12-23",
+    "license": "Original study material",
+    "published": true
+  }
+]

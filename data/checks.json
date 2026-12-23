@@ -1,7 +1,226 @@
 {
+  "https://apopenschool.ap.gov.in/": {
+    "status": "Robots check inconclusive",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://asseb.in/": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://bboseonline.bihar.gov.in/wp/BBOSE/BBOSEProfile.aspx": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://bieap.apcfss.in/": {
+    "status": "Robots check inconclusive",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://biharboardonline.bihar.gov.in/": {
+    "status": "Robots check inconclusive",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
   "https://books.ebalbharati.in/": {
     "http": 200,
     "status": "Reachable",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://bse.ap.gov.in/": {
+    "status": "Robots check inconclusive",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://bseh.org.in/home": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://bseh.org.in/model-paper-stepwise-marking-scheme-classwise-202627": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://bsem.nic.in/": {
+    "status": "Robots check inconclusive",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://bsmeb.org/": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://cbseacademic.nic.in/SQP_CLASSXii_2026-27.html": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://cbseacademic.nic.in/curriculum_2027.html": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://cbseacademic.nic.in/sqp_classx_2026-27.html": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/English_Communicative_SecP1_2026-27.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Hindi_A_SecP1_2026-27.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Hindi_B_SecP1_2026-27.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1IX_2026-27.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1X_2026-27.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/ScienceSt_SecP1_2026-27.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1_2026-27.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1IX_2026-27.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1X_2026-27.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Accountancy_SecP2_2026-27.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Biology_SecP2_2026-27.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/BusinessStudies_SecP2_2026-27.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Computer_Science_SecP2_2026-27.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Economics_SecP2_2026-27.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/English_core_SecP2_2026-27.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Geography_SecP2_2026-27.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/History_SecP2_2026-27.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Maths_SecP2_2026-27.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/PoliticalScience_SecP2_2026-27.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/MathsBasic-MS.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/MathsBasic-SQP.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/MathsStandard-MS.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/MathsStandard-SQP.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/Science-MS.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/Science-SQP.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/SocialScience-MS.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/SocialScience-SQP.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://cetcell.mahacet.org/wp-content/uploads/2026/11/Cet_2027_28.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://cgbse.nic.in/": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://chseodisha.nic.in/": {
+    "status": "Robots check inconclusive",
     "time": "2026-12-23T20:11:30+00:00"
   },
   "https://ciet.ncert.gov.in/pmevidyadthtvchannelslist": {
@@ -24,12 +243,109 @@
     "status": "Broken",
     "time": "2026-12-23T20:11:30+00:00"
   },
+  "https://cisce.org/wp-content/uploads/2025/04/17.-ISC-Mathematics.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-23T20:13:57+00:00"
+  },
+  "https://cohsem.nic.in/": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://cuet.nta.nic.in/cuetug-2026-syllabus/": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://dge.tn.gov.in/questionbank.html": {
+    "status": "Robots check inconclusive",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
   "https://diksha.gov.in/": {
     "status": "Robots check inconclusive",
     "time": "2026-12-23T20:11:30+00:00"
   },
+  "https://dsel.education.gov.in/scheme/nmmss": {
+    "http": 404,
+    "status": "Broken",
+    "time": "2026-12-23T20:13:57+00:00"
+  },
+  "https://education.kerala.gov.in/pareekshabhavan/": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://epathshala.nic.in/QR/books/11InformaticsPractice/DatabaseDesign2ndEdition.pdf": {
+    "status": "Robots check inconclusive",
+    "time": "2026-12-23T20:13:57+00:00"
+  },
+  "https://hpbose.org/": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://jac.jharkhand.gov.in/jac/": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://jac.jharkhand.gov.in/jac/modelqp.html": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://jeeadv.ac.in/archive.html": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://jeeadv.ac.in/syllabus.html": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://jeemain.nta.nic.in/document/syllabus-2026/": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://jkbose.nic.in/": {
+    "status": "Robots check inconclusive",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://kseab.karnataka.gov.in/english": {
+    "http": 307,
+    "status": "Redirect",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://mahahsscboard.in/": {
+    "http": 302,
+    "status": "Redirect",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://msbos.mh-ssc.ac.in/": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://nbsenl.edu.in/": {
+    "http": 503,
+    "status": "Pending",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
   "https://ncert.nic.in/textbook.php": {
     "status": "Robots check inconclusive",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://neet.nta.nic.in/document/syllabus-for-neet-ug-2026-examination/": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://osbme.odisha.gov.in/": {
+    "http": 200,
+    "status": "Reachable",
     "time": "2026-12-23T20:11:30+00:00"
   },
   "https://rajeduboard.rajasthan.gov.in/": {
@@ -50,12 +366,101 @@
     "status": "Reachable",
     "time": "2026-12-23T20:11:30+00:00"
   },
+  "https://samagra.kite.kerala.gov.in/files/samagra-resource/uploads2/tbookscmq/eng/10/10/English_1760768103979_777845660.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://samagra.kite.kerala.gov.in/files/samagra-resource/uploads2/tbookscmq/eng/10/27/Social%20Science%20-%20Part-2_1760768692804_485187545.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://sanskriteducation.uk.gov.in/": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://scert.kerala.gov.in/previous-question-papers/": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-23T20:15:45+00:00"
+  },
+  "https://sos.cg.nic.in/": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://tbse.tripura.gov.in/": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://tgbie.cgg.gov.in/": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://ubse.uk.gov.in/": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
   "https://upmsp.edu.in/": {
     "http": 200,
     "status": "Reachable",
     "time": "2026-12-23T20:11:30+00:00"
   },
   "https://upmsp.edu.in/Board_Syllabus.aspx": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://wbbme.org/": {
+    "status": "Robots check inconclusive",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://wbbprimaryeducation.org/": {
+    "status": "Robots check inconclusive",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://wbbse.wb.gov.in/": {
+    "status": "Robots check inconclusive",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://wbchse.wb.gov.in/": {
+    "status": "Robots check inconclusive",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://wbchse.wb.gov.in/student/curriculum-syllabus/": {
+    "status": "Robots check inconclusive",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://wbcros.ac.in/": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://www.bosse.ac.in/": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://www.bseodisha.ac.in/": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://www.bseodisha.ac.in/syllabus.html": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://www.bsetelangana.gov.in/": {
+    "status": "Robots check inconclusive",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://www.bssbpatna.ac/": {
     "http": 200,
     "status": "Reachable",
     "time": "2026-12-23T20:11:30+00:00"
@@ -70,9 +475,51 @@
     "status": "Reachable",
     "time": "2026-12-23T20:11:30+00:00"
   },
+  "https://www.cgbse.nic.in/Documents/2022/10th%20QB%20CGBSE.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://www.cisce.org/wp-content/uploads/2025/02/1.-Regulations.pdf": {
+    "http": 301,
+    "status": "Redirect",
+    "time": "2026-12-23T20:13:57+00:00"
+  },
+  "https://www.dge.tn.gov.in/": {
+    "status": "Robots check inconclusive",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://www.dhsekerala.gov.in/": {
+    "status": "Robots check inconclusive",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://www.education.gov.in/sites/upload_files/mhrd/files/upload_document/Scheme_NMMS_updated_12022019.pdf": {
+    "http": 404,
+    "status": "Broken",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://www.gbshse.in/": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://www.gseb.org/": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
   "https://www.hpbose.org/ModelQuesPpr.aspx": {
     "http": 200,
     "status": "Reachable",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://www.mbose.in/": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://www.mbse-govt.in/": {
+    "status": "Robots check inconclusive",
     "time": "2026-12-23T20:11:30+00:00"
   },
   "https://www.mpbse.nic.in/": {
@@ -84,6 +531,32 @@
     "time": "2026-12-23T20:11:30+00:00"
   },
   "https://www.mpbse.nic.in/ModelPaper/2026-27/10th%20Maths%20%28standard%29.PDF": {
+    "status": "Robots check inconclusive",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://www.mpsos.nic.in/": {
+    "status": "Robots check inconclusive",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://www.nios.ac.in/": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://www.pseb.ac.in/": {
+    "status": "Restricted",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://www.telanganaopenschool.org/": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://www.upsc.gov.in/uploads/2026/05/National-Defence-Academy-and-Naval-Academy-Examination-I-2026-Notice-E.pdf": {
+    "status": "Robots check inconclusive",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://www.upsc.gov.in/uploads/2026/05/QP-NDA-NA-I-26-MATHEMATICS-130426.pdf": {
     "status": "Robots check inconclusive",
     "time": "2026-12-23T20:11:30+00:00"
   }

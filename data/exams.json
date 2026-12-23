@@ -1,0 +1,355 @@
+[
+  {
+    "id": "jee-main",
+    "title": "JEE Main",
+    "track": "Engineering",
+    "guide": "Practise a mixed set, then group errors by formula, units and calculation. Rework any skipped problem without a timer the next day.",
+    "refs": [
+      "kinematics",
+      "derivatives",
+      "capacitors"
+    ],
+    "questions": [
+      {
+        "topic": "Calculus",
+        "text": "Differentiate x³ − 4x at x = 2.",
+        "choices": [
+          "12",
+          "8",
+          "4",
+          "6"
+        ],
+        "answer": 1,
+        "explanation": "The derivative is 3x² − 4. Substitute 2."
+      },
+      {
+        "topic": "Mechanics",
+        "text": "A 2 kg object has kinetic energy 16 J. Find its speed.",
+        "choices": [
+          "8 m/s",
+          "2 m/s",
+          "4 m/s",
+          "16 m/s"
+        ],
+        "answer": 2,
+        "explanation": "K = mv²/2, so the speed is the positive square root of 16."
+      },
+      {
+        "topic": "Chemistry",
+        "text": "How many moles are in 9 g of water at 18 g/mol?",
+        "choices": [
+          "2",
+          "1",
+          "9",
+          "0.5"
+        ],
+        "answer": 3,
+        "explanation": "Divide mass by molar mass."
+      }
+    ],
+    "minutes": 3,
+    "review": "Original · educator review pending"
+  },
+  {
+    "id": "jee-advanced",
+    "title": "JEE Advanced",
+    "track": "Engineering",
+    "guide": "Write the assumptions behind each step and try a second solution method. Compare with a past paper to study other question formats.",
+    "refs": [
+      "sets",
+      "capacitors",
+      "derivatives"
+    ],
+    "questions": [
+      {
+        "topic": "Algebra",
+        "text": "For positive x, find the minimum of 2x + 8/x.",
+        "choices": [
+          "4",
+          "6",
+          "8",
+          "10"
+        ],
+        "answer": 2,
+        "explanation": "AM–GM gives a lower bound of twice the square root of 16, attained at x = 2."
+      },
+      {
+        "topic": "Electrostatics",
+        "text": "Two identical capacitors are first in series and then in parallel across the same voltage. What is the ratio of parallel to series energy?",
+        "choices": [
+          "2",
+          "1",
+          "0.5",
+          "4"
+        ],
+        "answer": 3,
+        "explanation": "Equivalent capacitance changes from C/2 to 2C. Energy at fixed voltage follows capacitance."
+      },
+      {
+        "topic": "Calculus",
+        "text": "How many local extrema does f(x) = x³ − 3x have on the real line?",
+        "choices": [
+          "2",
+          "1",
+          "0",
+          "3"
+        ],
+        "answer": 0,
+        "explanation": "The derivative 3(x² − 1) changes sign at both −1 and 1."
+      }
+    ],
+    "minutes": 3,
+    "review": "Original · educator review pending"
+  },
+  {
+    "id": "neet",
+    "title": "NEET UG",
+    "track": "Medical",
+    "guide": "Draw biological structures from memory and label them. Follow each biology session with a short numerical set in physics or chemistry.",
+    "refs": [
+      "kinematics",
+      "capacitors"
+    ],
+    "questions": [
+      {
+        "topic": "Biology",
+        "text": "Which organelle is the main site of aerobic ATP production in animal cells?",
+        "choices": [
+          "Ribosome",
+          "Golgi apparatus",
+          "Lysosome",
+          "Mitochondrion"
+        ],
+        "answer": 3,
+        "explanation": "Oxidative phosphorylation takes place on the inner mitochondrial membrane."
+      },
+      {
+        "topic": "Genetics",
+        "text": "In Aa × Aa, what fraction of offspring are expected to be heterozygous?",
+        "choices": [
+          "1/2",
+          "1/4",
+          "3/4",
+          "1"
+        ],
+        "answer": 0,
+        "explanation": "The four equally likely combinations are AA, Aa, aA and aa."
+      },
+      {
+        "topic": "Physics",
+        "text": "A lens has focal length +0.25 m in air. Find its power.",
+        "choices": [
+          "−4 D",
+          "+4 D",
+          "+0.25 D",
+          "−0.25 D"
+        ],
+        "answer": 1,
+        "explanation": "Power in dioptres is the reciprocal of focal length in metres."
+      }
+    ],
+    "minutes": 3,
+    "review": "Original · educator review pending"
+  },
+  {
+    "id": "mht-cet",
+    "title": "MHT-CET",
+    "track": "Maharashtra CET",
+    "guide": "Check your subject group in the CET Cell document. Work in short timed sets and keep a page of recurring conversion errors.",
+    "refs": [
+      "kinematics",
+      "derivatives"
+    ],
+    "questions": [
+      {
+        "topic": "Trigonometry",
+        "text": "Find sin² 35° + cos² 35°.",
+        "choices": [
+          "1",
+          "0",
+          "2",
+          "0.5"
+        ],
+        "answer": 0,
+        "explanation": "The sum of squared sine and cosine is one for every angle."
+      },
+      {
+        "topic": "Physics",
+        "text": "A wave travels at 300 m/s with frequency 60 Hz. Find its wavelength.",
+        "choices": [
+          "0.2 m",
+          "5 m",
+          "50 m",
+          "18 m"
+        ],
+        "answer": 1,
+        "explanation": "Divide wave speed by frequency."
+      },
+      {
+        "topic": "Chemistry",
+        "text": "An ideal solution has hydrogen ion concentration 10⁻⁴ mol/L. Estimate pH.",
+        "choices": [
+          "10",
+          "−4",
+          "4",
+          "7"
+        ],
+        "answer": 2,
+        "explanation": "Take the negative base-ten logarithm of the concentration in mol/L."
+      }
+    ],
+    "minutes": 3,
+    "review": "Original · educator review pending"
+  },
+  {
+    "id": "cuet",
+    "title": "CUET UG",
+    "track": "University entrance",
+    "guide": "Choose the papers required by your intended course. For general aptitude, practise tables, short passages and percentage changes.",
+    "refs": [
+      "percentages",
+      "sets"
+    ],
+    "questions": [
+      {
+        "topic": "Quantitative aptitude",
+        "text": "After a 20% increase, a value is 144. Find its initial value.",
+        "choices": [
+          "124",
+          "120",
+          "115.2",
+          "100"
+        ],
+        "answer": 1,
+        "explanation": "Divide 144 by the growth factor 1.2."
+      },
+      {
+        "topic": "English",
+        "text": "Which word is closest in meaning to concise?",
+        "choices": [
+          "Costly",
+          "Confusing",
+          "Brief",
+          "Lengthy"
+        ],
+        "answer": 2,
+        "explanation": "Concise writing expresses its idea in few words."
+      },
+      {
+        "topic": "Reasoning",
+        "text": "All orchids are plants. Some plants are trees. Which statement must be true?",
+        "choices": [
+          "All plants are orchids",
+          "Some orchids are trees",
+          "No orchids are plants",
+          "Every orchid is a plant"
+        ],
+        "answer": 3,
+        "explanation": "Only the first conclusion follows without an extra assumption about the groups."
+      }
+    ],
+    "minutes": 3,
+    "review": "Original · educator review pending"
+  },
+  {
+    "id": "nda",
+    "title": "NDA",
+    "track": "Academic preparation",
+    "guide": "Alternate mathematics and general ability. In geometry, label the diagram before selecting a trigonometric ratio.",
+    "refs": [
+      "sets",
+      "derivatives",
+      "kinematics"
+    ],
+    "questions": [
+      {
+        "topic": "Mathematics",
+        "text": "Find the determinant of the matrix with rows (2, 3) and (1, 4).",
+        "choices": [
+          "11",
+          "8",
+          "5",
+          "2"
+        ],
+        "answer": 2,
+        "explanation": "Use ad − bc to obtain 8 − 3."
+      },
+      {
+        "topic": "Trigonometry",
+        "text": "A tower casts a 10 m shadow on level ground at a solar elevation of 45°. Find its height.",
+        "choices": [
+          "5 m",
+          "20 m",
+          "15 m",
+          "10 m"
+        ],
+        "answer": 3,
+        "explanation": "The height divided by the shadow equals tan 45°, which is 1."
+      },
+      {
+        "topic": "English",
+        "text": "Pick the correct verb. Each of the players ___ ready.",
+        "choices": [
+          "is",
+          "are",
+          "were",
+          "be"
+        ],
+        "answer": 0,
+        "explanation": "Each takes a singular verb in this sentence."
+      }
+    ],
+    "minutes": 3,
+    "review": "Original · educator review pending"
+  },
+  {
+    "id": "nmms",
+    "title": "NMMS scholarship",
+    "track": "School scholarship",
+    "guide": "Check the latest notice from your state. Keep separate practice sessions for mental ability patterns and school subjects.",
+    "refs": [
+      "percentages",
+      "equations"
+    ],
+    "questions": [
+      {
+        "topic": "Reasoning",
+        "text": "Continue the pattern of consecutive squares. 4, 9, 16, 25, …",
+        "choices": [
+          "30",
+          "35",
+          "49",
+          "36"
+        ],
+        "answer": 3,
+        "explanation": "The next square is 6 × 6."
+      },
+      {
+        "topic": "Arithmetic",
+        "text": "Four notebooks cost ₹60. What do seven cost at the same rate?",
+        "choices": [
+          "₹105",
+          "₹90",
+          "₹120",
+          "₹75"
+        ],
+        "answer": 0,
+        "explanation": "Each book costs ₹15. Multiply by seven."
+      },
+      {
+        "topic": "Science",
+        "text": "Which process changes water vapour into liquid water?",
+        "choices": [
+          "Evaporation",
+          "Condensation",
+          "Sublimation",
+          "Melting"
+        ],
+        "answer": 1,
+        "explanation": "As water vapour cools, it can form liquid droplets."
+      }
+    ],
+    "minutes": 3,
+    "review": "Original · educator review pending"
+  }
+]
