@@ -7,13 +7,13 @@ export function Rows({rows,q,suffix}:{rows:Result[],q?:string,suffix?:string}){
  return rows.length?<div className="rows">{rows.map(r=><ResultRow key={r.href} r={r} q={q} suffix={r.lesson?suffix:''}/>)}</div>:<Empty>No verified matches yet. Try a different filter or <a href="/library">browse all materials</a>.</Empty>
 }
 export function Select({title,value,values,onChange}:{title:string,value:string,values:string[],onChange:(x:string)=>void}){
- return <label className="field">{title}<select value={value} onChange={e=>onChange(e.target.value)}><option value="">All</option>{values.map(v=><option key={v}>{v}</option>)}</select></label>
+ return <label className="field">{title}<select aria-label={title} value={value} onChange={e=>onChange(e.target.value)}><option value="">All</option>{values.map(v=><option key={v}>{v}</option>)}</select></label>
 }
 export function Directory(){
  const [filter,set]=useState(''),[region,choose]=useState('')
  const filtered=boards.filter(b=>(!region||b.region===region)&&[b.name,b.id,b.region].join(' ').toLowerCase().includes(filter.toLowerCase()))
  return <><p>Find a national, state or open-school board. Directory entries include historical listings. Check the board’s latest notices for current recognition and sessions.</p>
- <div className="filters"><label className="field grow">Find a board<input type="search" placeholder="Name, abbreviation or state" value={filter} onChange={e=>set(e.target.value)}/></label><Select title="Region" values={uniq(boards.map(b=>b.region))} value={region} onChange={choose}/></div>
+ <div className="filters"><label className="field grow">Find a board<input type="search" placeholder="Name, abbreviation or state" maxLength={75} value={filter} onChange={e=>set(e.target.value)}/></label><Select title="Region" values={uniq(boards.map(b=>b.region))} value={region} onChange={choose}/></div>
  <div className="boardgrid">{filtered.map(b=><a href={boardPath(b.id)} key={b.id}><School/><span><strong>{b.id} · {b.region}</strong><small>{b.name}</small></span><ChevronRight size={18}/></a>)}</div>{!filtered.length&&<Empty>No matches. Clear the region or search by state.</Empty>}</>
 }
 export function LanguagesPage(){return <><p>Choose the language of your study materials. The menus stay in English. Publishers may offer different subjects for each medium.</p><div className="boardgrid">{languages.map((l,i)=><a href={query('/search',{language:l})} key={l}><span><strong>{native[i]}</strong><small>{l} · {schoolResults.filter(r=>r.languages.includes(l)).length||'No verified'} listings</small></span><ArrowRight size={18}/></a>)}</div></>}

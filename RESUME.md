@@ -3,3 +3,4 @@ From /workspace/bharat-study-hub run git status and read TASKS.md. Next, install
 Next, author study modules. Run npm run audit:links to resume source checks. A seven-day cache prevents repeat requests.
 Next, implement the reader, discovery and student tools using data/*.json.
 Next, build prerendering, offline worker, QA and deployment packaging.
+Start npm start after npm run build. Run npm test while serving on 3000. Next, finish database and local administration.

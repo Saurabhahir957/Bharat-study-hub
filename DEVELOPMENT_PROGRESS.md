@@ -3,3 +3,4 @@
 2. Installed React, Vite, Tailwind, local type and browser tools. Recorded Ministry directory evidence, curated subject links and exam destinations. Added robots-aware availability checks.
 3. Added 20 original lessons, 40 chapter questions, seven independent exam drills and replacement source links.
 4. Built typed public routes, reader, filters, exam runner, planner, study history and theme. npm run typecheck passed.
+5. Prerendered 125 routes and custom 404. Added preview headers and offline worker. Initial HTML traversal passed. Fixed mobile search copy, artwork spacing and font CSP in QA.

@@ -53,9 +53,11 @@ export function Tiles({items}:{items:Record<string,string>}){return <div classNa
 export function SearchBox({value='',onSearch}:{value?:string,onSearch?:(v:string)=>void}){
  const [v,set]=useState(value),[opened,show]=useState(false)
  useEffect(()=>set(value),[value])
+ const [compact,compress]=useState(false)
+ useEffect(()=>{const media=matchMedia('(max-width:960px)');const update=()=>compress(media.matches);update();media.addEventListener('change',update);return()=>media.removeEventListener('change',update)},[])
  const hits=opened&&v.trim()?search(v).slice(0,5):[]
  return <form className="searchbox" role="search" action="/search" onSubmit={e=>{show(false);if(onSearch){e.preventDefault();onSearch(v)}}} onBlur={e=>{if(!e.currentTarget.contains(e.relatedTarget))show(false)}} onKeyDown={e=>{if(e.key==='Escape')show(false);if(e.key==='ArrowDown'){e.preventDefault();let links=[...e.currentTarget.querySelectorAll('a')];links[links.indexOf(e.target as HTMLAnchorElement)+1]?.focus()}}}>
- <Search size={23}/><input aria-label="Search study materials" type="search" name="q" autoComplete="off" maxLength={100} placeholder="Search for a subject, chapter, exam or board" value={v} onFocus={()=>show(true)} onChange={e=>{set(e.target.value);show(true)}}/><button className="btn">Search</button>
+ <Search size={23}/><input aria-label="Search study materials" type="search" name="q" autoComplete="off" maxLength={100} placeholder={compact?'Search study materials':'Search for a subject, chapter, exam or board'} value={v} onFocus={()=>show(true)} onChange={e=>{set(e.target.value);show(true)}}/><button className="btn">Search</button>
  {hits.length>0&&<div className="popover suggest">{hits.map(h=><a key={h.href} href={h.href}>{h.title}<small>{pages[h.kind]}</small></a>)}</div>}</form>
 }
 export function HomePage(){
