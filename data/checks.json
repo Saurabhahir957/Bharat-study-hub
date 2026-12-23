@@ -1,0 +1,90 @@
+{
+  "https://books.ebalbharati.in/": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://ciet.ncert.gov.in/pmevidyadthtvchannelslist": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://cisce.org/": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://cisce.org/icse-regulations-and-syllabuses-2027/": {
+    "http": 404,
+    "status": "Broken",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://cisce.org/isc-regulations-and-syllabuses-2027/": {
+    "http": 404,
+    "status": "Broken",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://diksha.gov.in/": {
+    "status": "Robots check inconclusive",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://ncert.nic.in/textbook.php": {
+    "status": "Robots check inconclusive",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://rajeduboard.rajasthan.gov.in/": {
+    "status": "Robots check inconclusive",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://rajeduboard.rajasthan.gov.in/books/model.htm": {
+    "status": "Robots check inconclusive",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://rcbhopal.nios.ac.in/page/secondary-courses-material.html": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://rcdehradun.nios.ac.in/mathematics-311.html": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://upmsp.edu.in/": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://upmsp.edu.in/Board_Syllabus.aspx": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://www.cbse.gov.in/cbsenew/cbse.html": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://www.cbse.gov.in/cbsenew/question-paper.html": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://www.hpbose.org/ModelQuesPpr.aspx": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://www.mpbse.nic.in/": {
+    "status": "Robots check inconclusive",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://www.mpbse.nic.in/ModelPaper.html": {
+    "status": "Robots check inconclusive",
+    "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://www.mpbse.nic.in/ModelPaper/2026-27/10th%20Maths%20%28standard%29.PDF": {
+    "status": "Robots check inconclusive",
+    "time": "2026-12-23T20:11:30+00:00"
+  }
+}

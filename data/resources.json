@@ -1,0 +1,1474 @@
+[
+  {
+    "id": "r1",
+    "title": "NCERT textbooks",
+    "kind": "textbooks",
+    "board": "",
+    "grades": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "publisher": "NCERT",
+    "url": "https://ncert.nic.in/textbook.php",
+    "year": "",
+    "languages": [
+      "English",
+      "Hindi",
+      "Urdu"
+    ],
+    "subject": "",
+    "stream": "",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-23",
+    "review": "Official source identified",
+    "availability": "See link audit"
+  },
+  {
+    "id": "r2",
+    "title": "DIKSHA learning resources",
+    "kind": "videos",
+    "board": "",
+    "grades": [],
+    "publisher": "Ministry of Education",
+    "url": "https://diksha.gov.in/",
+    "year": "",
+    "languages": [],
+    "subject": "",
+    "stream": "",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-23",
+    "review": "Official source identified",
+    "availability": "See link audit"
+  },
+  {
+    "id": "r3",
+    "title": "PM eVIDYA channels and live lessons",
+    "kind": "videos",
+    "board": "",
+    "grades": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "publisher": "CIET, NCERT",
+    "url": "https://ciet.ncert.gov.in/pmevidyadthtvchannelslist",
+    "year": "",
+    "languages": [],
+    "subject": "",
+    "stream": "",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-23",
+    "review": "Official source identified",
+    "availability": "See link audit"
+  },
+  {
+    "id": "r4",
+    "title": "Secondary and senior secondary curriculum",
+    "kind": "syllabus",
+    "board": "CBSE",
+    "grades": [
+      9,
+      10,
+      11,
+      12
+    ],
+    "publisher": "CBSE Academic",
+    "url": "https://cbseacademic.nic.in/curriculum_2027.html",
+    "year": "2026-27",
+    "languages": [
+      "English"
+    ],
+    "subject": "",
+    "stream": "",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-23",
+    "review": "Official source identified",
+    "availability": "See link audit"
+  },
+  {
+    "id": "r5",
+    "title": "Previous years’ question papers",
+    "kind": "papers",
+    "board": "CBSE",
+    "grades": [
+      10,
+      12
+    ],
+    "publisher": "CBSE",
+    "url": "https://www.cbse.gov.in/cbsenew/question-paper.html",
+    "year": "",
+    "languages": [],
+    "subject": "",
+    "stream": "",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-23",
+    "review": "Official source identified",
+    "availability": "See link audit"
+  },
+  {
+    "id": "r6",
+    "title": "Class 10 sample papers and marking schemes",
+    "kind": "samples",
+    "board": "CBSE",
+    "grades": [
+      10
+    ],
+    "publisher": "CBSE Academic",
+    "url": "https://cbseacademic.nic.in/sqp_classx_2026-27.html",
+    "year": "2026-27",
+    "languages": [],
+    "subject": "",
+    "stream": "",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-23",
+    "review": "Official source identified",
+    "availability": "See link audit"
+  },
+  {
+    "id": "r7",
+    "title": "Class 12 sample papers and marking schemes",
+    "kind": "samples",
+    "board": "CBSE",
+    "grades": [
+      12
+    ],
+    "publisher": "CBSE Academic",
+    "url": "https://cbseacademic.nic.in/SQP_CLASSXii_2026-27.html",
+    "year": "2026-27",
+    "languages": [],
+    "subject": "",
+    "stream": "",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-23",
+    "review": "Official source identified",
+    "availability": "See link audit"
+  },
+  {
+    "id": "r8",
+    "title": "ICSE regulations and syllabuses",
+    "kind": "syllabus",
+    "board": "CISCE",
+    "grades": [
+      10
+    ],
+    "publisher": "CISCE",
+    "url": "https://cisce.org/icse-regulations-and-syllabuses-2027/",
+    "year": "2027",
+    "languages": [
+      "English"
+    ],
+    "subject": "",
+    "stream": "",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-23",
+    "review": "Official source identified",
+    "availability": "See link audit"
+  },
+  {
+    "id": "r9",
+    "title": "ISC regulations and syllabuses",
+    "kind": "syllabus",
+    "board": "CISCE",
+    "grades": [
+      12
+    ],
+    "publisher": "CISCE",
+    "url": "https://cisce.org/isc-regulations-and-syllabuses-2027/",
+    "year": "2027",
+    "languages": [
+      "English"
+    ],
+    "subject": "",
+    "stream": "",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-23",
+    "review": "Official source identified",
+    "availability": "See link audit"
+  },
+  {
+    "id": "r10",
+    "title": "Secondary course materials and curricula",
+    "kind": "textbooks",
+    "board": "NIOS",
+    "grades": [
+      10
+    ],
+    "publisher": "NIOS regional centre, Bhopal",
+    "url": "https://rcbhopal.nios.ac.in/page/secondary-courses-material.html",
+    "year": "",
+    "languages": [
+      "English",
+      "Hindi"
+    ],
+    "subject": "",
+    "stream": "",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-23",
+    "review": "Official source identified",
+    "availability": "See link audit"
+  },
+  {
+    "id": "r11",
+    "title": "Mathematics 311 study material",
+    "kind": "textbooks",
+    "board": "NIOS",
+    "grades": [
+      12
+    ],
+    "publisher": "NIOS regional centre, Dehradun",
+    "url": "https://rcdehradun.nios.ac.in/mathematics-311.html",
+    "year": "",
+    "languages": [
+      "English"
+    ],
+    "subject": "Mathematics",
+    "stream": "",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-23",
+    "review": "Official source identified",
+    "availability": "See link audit"
+  },
+  {
+    "id": "r12",
+    "title": "Balbharati e-book library · बालभारती",
+    "kind": "textbooks",
+    "board": "MSBSHSE",
+    "grades": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "publisher": "Balbharati",
+    "url": "https://books.ebalbharati.in/",
+    "year": "",
+    "languages": [
+      "Marathi",
+      "Hindi",
+      "English",
+      "Urdu",
+      "Gujarati",
+      "Kannada",
+      "Telugu",
+      "Tamil",
+      "Bengali",
+      "Sindhi"
+    ],
+    "subject": "",
+    "stream": "",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-23",
+    "review": "Official source identified",
+    "availability": "See link audit"
+  },
+  {
+    "id": "r13",
+    "title": "उत्तर प्रदेश बोर्ड पाठ्यक्रम",
+    "kind": "syllabus",
+    "board": "UPMSP",
+    "grades": [
+      9,
+      10,
+      11,
+      12
+    ],
+    "publisher": "UPMSP",
+    "url": "https://upmsp.edu.in/Board_Syllabus.aspx",
+    "year": "2026-27",
+    "languages": [
+      "Hindi"
+    ],
+    "subject": "",
+    "stream": "",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-23",
+    "review": "Official source identified",
+    "availability": "See link audit"
+  },
+  {
+    "id": "r14",
+    "title": "Model question papers",
+    "kind": "samples",
+    "board": "MPBSE",
+    "grades": [
+      10,
+      12
+    ],
+    "publisher": "MPBSE",
+    "url": "https://www.mpbse.nic.in/ModelPaper.html",
+    "year": "2026-27",
+    "languages": [],
+    "subject": "",
+    "stream": "",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-23",
+    "review": "Official source identified",
+    "availability": "See link audit"
+  },
+  {
+    "id": "r15",
+    "title": "Mathematics standard model paper",
+    "kind": "samples",
+    "board": "MPBSE",
+    "grades": [
+      10
+    ],
+    "publisher": "MPBSE",
+    "url": "https://www.mpbse.nic.in/ModelPaper/2026-27/10th%20Maths%20%28standard%29.PDF",
+    "year": "2026-27",
+    "languages": [
+      "Hindi"
+    ],
+    "subject": "Mathematics",
+    "stream": "",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-23",
+    "review": "Official source identified",
+    "availability": "See link audit"
+  },
+  {
+    "id": "r16",
+    "title": "Model question paper collection",
+    "kind": "samples",
+    "board": "RBSE",
+    "grades": [
+      10,
+      12
+    ],
+    "publisher": "Board of Secondary Education, Rajasthan",
+    "url": "https://rajeduboard.rajasthan.gov.in/books/model.htm",
+    "year": "",
+    "languages": [],
+    "subject": "",
+    "stream": "",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-23",
+    "review": "Official source identified",
+    "availability": "See link audit"
+  },
+  {
+    "id": "r17",
+    "title": "Model papers for school examinations",
+    "kind": "samples",
+    "board": "HPBOSE",
+    "grades": [
+      10,
+      12
+    ],
+    "publisher": "HPBOSE",
+    "url": "https://www.hpbose.org/ModelQuesPpr.aspx",
+    "year": "",
+    "languages": [],
+    "subject": "",
+    "stream": "",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-23",
+    "review": "Official source identified",
+    "availability": "See link audit"
+  },
+  {
+    "id": "r18",
+    "title": "Model question papers",
+    "kind": "samples",
+    "board": "JAC",
+    "grades": [
+      10,
+      12
+    ],
+    "publisher": "Jharkhand Academic Council",
+    "url": "https://jac.jharkhand.gov.in/jac/modelqp.html",
+    "year": "",
+    "languages": [],
+    "subject": "",
+    "stream": "",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-23",
+    "review": "Official source identified",
+    "availability": "See link audit"
+  },
+  {
+    "id": "r19",
+    "title": "Secondary syllabus",
+    "kind": "syllabus",
+    "board": "BSE-OD",
+    "grades": [
+      10
+    ],
+    "publisher": "BSE Odisha",
+    "url": "https://www.bseodisha.ac.in/syllabus.html",
+    "year": "",
+    "languages": [],
+    "subject": "",
+    "stream": "",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-23",
+    "review": "Official source identified",
+    "availability": "See link audit"
+  },
+  {
+    "id": "r20",
+    "title": "Model papers and stepwise marking schemes",
+    "kind": "samples",
+    "board": "BSEH",
+    "grades": [
+      10,
+      12
+    ],
+    "publisher": "Board of School Education Haryana",
+    "url": "https://bseh.org.in/model-paper-stepwise-marking-scheme-classwise-202627",
+    "year": "2026-27",
+    "languages": [],
+    "subject": "",
+    "stream": "",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-23",
+    "review": "Official source identified",
+    "availability": "See link audit"
+  },
+  {
+    "id": "r21",
+    "title": "SSLC and higher secondary question bank",
+    "kind": "papers",
+    "board": "TN",
+    "grades": [
+      10,
+      12
+    ],
+    "publisher": "Directorate of Government Examinations",
+    "url": "https://dge.tn.gov.in/questionbank.html",
+    "year": "",
+    "languages": [],
+    "subject": "",
+    "stream": "",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-23",
+    "review": "Official source identified",
+    "availability": "See link audit"
+  },
+  {
+    "id": "r22",
+    "title": "Higher secondary curriculum and syllabus",
+    "kind": "syllabus",
+    "board": "WBCHSE",
+    "grades": [
+      11,
+      12
+    ],
+    "publisher": "WBCHSE",
+    "url": "https://wbchse.wb.gov.in/student/curriculum-syllabus/",
+    "year": "",
+    "languages": [],
+    "subject": "",
+    "stream": "",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-23",
+    "review": "Official source identified",
+    "availability": "See link audit"
+  },
+  {
+    "id": "r23",
+    "title": "Social Science part 2",
+    "kind": "textbooks",
+    "board": "KBPE",
+    "grades": [
+      10
+    ],
+    "publisher": "SCERT Kerala · KITE",
+    "url": "https://samagra.kite.kerala.gov.in/files/samagra-resource/uploads2/tbookscmq/eng/10/27/Social%20Science%20-%20Part-2_1760768692804_485187545.pdf",
+    "year": "",
+    "languages": [
+      "English"
+    ],
+    "subject": "Social Science",
+    "stream": "",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-23",
+    "review": "Official source identified",
+    "availability": "See link audit"
+  },
+  {
+    "id": "r24",
+    "title": "English textbook",
+    "kind": "textbooks",
+    "board": "KBPE",
+    "grades": [
+      10
+    ],
+    "publisher": "SCERT Kerala · KITE",
+    "url": "https://samagra.kite.kerala.gov.in/files/samagra-resource/uploads2/tbookscmq/eng/10/10/English_1760768103979_777845660.pdf",
+    "year": "",
+    "languages": [
+      "English"
+    ],
+    "subject": "English",
+    "stream": "",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-23",
+    "review": "Official source identified",
+    "availability": "See link audit"
+  },
+  {
+    "id": "r25",
+    "title": "Class 10 question bank",
+    "kind": "papers",
+    "board": "CGBSE",
+    "grades": [
+      10
+    ],
+    "publisher": "CGBSE",
+    "url": "https://www.cgbse.nic.in/Documents/2022/10th%20QB%20CGBSE.pdf",
+    "year": "2022",
+    "languages": [
+      "Hindi"
+    ],
+    "subject": "",
+    "stream": "",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-23",
+    "review": "Official source identified",
+    "availability": "See link audit"
+  },
+  {
+    "id": "r26",
+    "title": "JEE Main syllabus",
+    "kind": "syllabus",
+    "board": "",
+    "grades": [],
+    "publisher": "NTA",
+    "url": "https://jeemain.nta.nic.in/document/syllabus-2026/",
+    "year": "2026",
+    "languages": [
+      "English"
+    ],
+    "subject": "",
+    "stream": "",
+    "exam": "jee-main",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-23",
+    "review": "Official source identified",
+    "availability": "See link audit"
+  },
+  {
+    "id": "r27",
+    "title": "JEE Advanced syllabus",
+    "kind": "syllabus",
+    "board": "",
+    "grades": [],
+    "publisher": "JEE Advanced",
+    "url": "https://jeeadv.ac.in/syllabus.html",
+    "year": "2027",
+    "languages": [
+      "English"
+    ],
+    "subject": "",
+    "stream": "",
+    "exam": "jee-advanced",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-23",
+    "review": "Official source identified",
+    "availability": "See link audit"
+  },
+  {
+    "id": "r28",
+    "title": "JEE Advanced past papers",
+    "kind": "papers",
+    "board": "",
+    "grades": [],
+    "publisher": "JEE Advanced",
+    "url": "https://jeeadv.ac.in/archive.html",
+    "year": "",
+    "languages": [],
+    "subject": "",
+    "stream": "",
+    "exam": "jee-advanced",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-23",
+    "review": "Official source identified",
+    "availability": "See link audit"
+  },
+  {
+    "id": "r29",
+    "title": "NEET UG syllabus",
+    "kind": "syllabus",
+    "board": "",
+    "grades": [],
+    "publisher": "NTA",
+    "url": "https://neet.nta.nic.in/document/syllabus-for-neet-ug-2026-examination/",
+    "year": "2026",
+    "languages": [
+      "English"
+    ],
+    "subject": "",
+    "stream": "",
+    "exam": "neet",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-23",
+    "review": "Official source identified",
+    "availability": "See link audit"
+  },
+  {
+    "id": "r30",
+    "title": "MHT-CET syllabus and marking scheme",
+    "kind": "syllabus",
+    "board": "",
+    "grades": [],
+    "publisher": "State CET Cell, Maharashtra",
+    "url": "https://cetcell.mahacet.org/wp-content/uploads/2026/11/Cet_2027_28.pdf",
+    "year": "2027-28",
+    "languages": [
+      "English"
+    ],
+    "subject": "",
+    "stream": "",
+    "exam": "mht-cet",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-23",
+    "review": "Official source identified",
+    "availability": "See link audit"
+  },
+  {
+    "id": "r31",
+    "title": "CUET UG syllabus",
+    "kind": "syllabus",
+    "board": "",
+    "grades": [],
+    "publisher": "NTA",
+    "url": "https://cuet.nta.nic.in/cuetug-2026-syllabus/",
+    "year": "2026",
+    "languages": [
+      "English"
+    ],
+    "subject": "",
+    "stream": "",
+    "exam": "cuet",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-23",
+    "review": "Official source identified",
+    "availability": "See link audit"
+  },
+  {
+    "id": "r32",
+    "title": "NDA and NA I notice · see Appendix I",
+    "kind": "syllabus",
+    "board": "",
+    "grades": [],
+    "publisher": "UPSC",
+    "url": "https://www.upsc.gov.in/uploads/2026/05/National-Defence-Academy-and-Naval-Academy-Examination-I-2026-Notice-E.pdf",
+    "year": "2026",
+    "languages": [
+      "English"
+    ],
+    "subject": "",
+    "stream": "",
+    "exam": "nda",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-23",
+    "review": "Official source identified",
+    "availability": "See link audit"
+  },
+  {
+    "id": "r33",
+    "title": "NDA and NA I mathematics paper",
+    "kind": "papers",
+    "board": "",
+    "grades": [],
+    "publisher": "UPSC",
+    "url": "https://www.upsc.gov.in/uploads/2026/05/QP-NDA-NA-I-26-MATHEMATICS-130426.pdf",
+    "year": "2026",
+    "languages": [
+      "English"
+    ],
+    "subject": "Mathematics",
+    "stream": "",
+    "exam": "nda",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-23",
+    "review": "Official source identified",
+    "availability": "See link audit"
+  },
+  {
+    "id": "r34",
+    "title": "National Means-cum-Merit Scholarship scheme and test overview",
+    "kind": "guides",
+    "board": "",
+    "grades": [],
+    "publisher": "Ministry of Education",
+    "url": "https://www.education.gov.in/sites/upload_files/mhrd/files/upload_document/Scheme_NMMS_updated_12022019.pdf",
+    "year": "2019",
+    "languages": [
+      "English"
+    ],
+    "subject": "",
+    "stream": "",
+    "exam": "nmms",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-23",
+    "review": "Official source identified",
+    "availability": "See link audit"
+  },
+  {
+    "id": "r35",
+    "title": "Mathematics syllabus",
+    "kind": "syllabus",
+    "board": "CBSE",
+    "grades": [
+      9
+    ],
+    "publisher": "CBSE Academic",
+    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1IX_2026-27.pdf",
+    "year": "2026-27",
+    "languages": [
+      "English"
+    ],
+    "subject": "Mathematics",
+    "stream": "",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-23",
+    "review": "Official source identified",
+    "availability": "See link audit"
+  },
+  {
+    "id": "r36",
+    "title": "Science syllabus",
+    "kind": "syllabus",
+    "board": "CBSE",
+    "grades": [
+      9
+    ],
+    "publisher": "CBSE Academic",
+    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/ScienceSt_SecP1_2026-27.pdf",
+    "year": "2026-27",
+    "languages": [
+      "English"
+    ],
+    "subject": "Science",
+    "stream": "",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-23",
+    "review": "Official source identified",
+    "availability": "See link audit"
+  },
+  {
+    "id": "r37",
+    "title": "Social Science syllabus",
+    "kind": "syllabus",
+    "board": "CBSE",
+    "grades": [
+      9
+    ],
+    "publisher": "CBSE Academic",
+    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1IX_2026-27.pdf",
+    "year": "2026-27",
+    "languages": [
+      "English"
+    ],
+    "subject": "Social Science",
+    "stream": "",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-23",
+    "review": "Official source identified",
+    "availability": "See link audit"
+  },
+  {
+    "id": "r38",
+    "title": "English Communicative syllabus",
+    "kind": "syllabus",
+    "board": "CBSE",
+    "grades": [
+      10
+    ],
+    "publisher": "CBSE Academic",
+    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/English_Communicative_SecP1_2026-27.pdf",
+    "year": "2026-27",
+    "languages": [
+      "English"
+    ],
+    "subject": "English Communicative",
+    "stream": "",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-23",
+    "review": "Official source identified",
+    "availability": "See link audit"
+  },
+  {
+    "id": "r39",
+    "title": "Hindi Course-A syllabus",
+    "kind": "syllabus",
+    "board": "CBSE",
+    "grades": [
+      10
+    ],
+    "publisher": "CBSE Academic",
+    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Hindi_A_SecP1_2026-27.pdf",
+    "year": "2026-27",
+    "languages": [
+      "Hindi"
+    ],
+    "subject": "Hindi Course-A",
+    "stream": "",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-23",
+    "review": "Official source identified",
+    "availability": "See link audit"
+  },
+  {
+    "id": "r40",
+    "title": "Hindi Course-B syllabus",
+    "kind": "syllabus",
+    "board": "CBSE",
+    "grades": [
+      10
+    ],
+    "publisher": "CBSE Academic",
+    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Hindi_B_SecP1_2026-27.pdf",
+    "year": "2026-27",
+    "languages": [
+      "Hindi"
+    ],
+    "subject": "Hindi Course-B",
+    "stream": "",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-23",
+    "review": "Official source identified",
+    "availability": "See link audit"
+  },
+  {
+    "id": "r41",
+    "title": "Mathematics syllabus",
+    "kind": "syllabus",
+    "board": "CBSE",
+    "grades": [
+      10
+    ],
+    "publisher": "CBSE Academic",
+    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1X_2026-27.pdf",
+    "year": "2026-27",
+    "languages": [
+      "English"
+    ],
+    "subject": "Mathematics",
+    "stream": "",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-23",
+    "review": "Official source identified",
+    "availability": "See link audit"
+  },
+  {
+    "id": "r42",
+    "title": "Science syllabus",
+    "kind": "syllabus",
+    "board": "CBSE",
+    "grades": [
+      10
+    ],
+    "publisher": "CBSE Academic",
+    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1_2026-27.pdf",
+    "year": "2026-27",
+    "languages": [
+      "English"
+    ],
+    "subject": "Science",
+    "stream": "",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-23",
+    "review": "Official source identified",
+    "availability": "See link audit"
+  },
+  {
+    "id": "r43",
+    "title": "Social Science syllabus",
+    "kind": "syllabus",
+    "board": "CBSE",
+    "grades": [
+      10
+    ],
+    "publisher": "CBSE Academic",
+    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1X_2026-27.pdf",
+    "year": "2026-27",
+    "languages": [
+      "English"
+    ],
+    "subject": "Social Science",
+    "stream": "",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-23",
+    "review": "Official source identified",
+    "availability": "See link audit"
+  },
+  {
+    "id": "r44",
+    "title": "English Core syllabus",
+    "kind": "syllabus",
+    "board": "CBSE",
+    "grades": [
+      11,
+      12
+    ],
+    "publisher": "CBSE Academic",
+    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/English_core_SecP2_2026-27.pdf",
+    "year": "2026-27",
+    "languages": [
+      "English"
+    ],
+    "subject": "English Core",
+    "stream": "",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-23",
+    "review": "Official source identified",
+    "availability": "See link audit"
+  },
+  {
+    "id": "r45",
+    "title": "Accountancy syllabus",
+    "kind": "syllabus",
+    "board": "CBSE",
+    "grades": [
+      11,
+      12
+    ],
+    "publisher": "CBSE Academic",
+    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Accountancy_SecP2_2026-27.pdf",
+    "year": "2026-27",
+    "languages": [
+      "English"
+    ],
+    "subject": "Accountancy",
+    "stream": "Commerce",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-23",
+    "review": "Official source identified",
+    "availability": "See link audit"
+  },
+  {
+    "id": "r46",
+    "title": "Biology syllabus",
+    "kind": "syllabus",
+    "board": "CBSE",
+    "grades": [
+      11,
+      12
+    ],
+    "publisher": "CBSE Academic",
+    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Biology_SecP2_2026-27.pdf",
+    "year": "2026-27",
+    "languages": [
+      "English"
+    ],
+    "subject": "Biology",
+    "stream": "Science",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-23",
+    "review": "Official source identified",
+    "availability": "See link audit"
+  },
+  {
+    "id": "r47",
+    "title": "Business Studies syllabus",
+    "kind": "syllabus",
+    "board": "CBSE",
+    "grades": [
+      11,
+      12
+    ],
+    "publisher": "CBSE Academic",
+    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/BusinessStudies_SecP2_2026-27.pdf",
+    "year": "2026-27",
+    "languages": [
+      "English"
+    ],
+    "subject": "Business Studies",
+    "stream": "Commerce",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-23",
+    "review": "Official source identified",
+    "availability": "See link audit"
+  },
+  {
+    "id": "r48",
+    "title": "Chemistry syllabus",
+    "kind": "syllabus",
+    "board": "CBSE",
+    "grades": [
+      11,
+      12
+    ],
+    "publisher": "CBSE Academic",
+    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf",
+    "year": "2026-27",
+    "languages": [
+      "English"
+    ],
+    "subject": "Chemistry",
+    "stream": "Science",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-23",
+    "review": "Official source identified",
+    "availability": "See link audit"
+  },
+  {
+    "id": "r49",
+    "title": "Computer Science syllabus",
+    "kind": "syllabus",
+    "board": "CBSE",
+    "grades": [
+      11,
+      12
+    ],
+    "publisher": "CBSE Academic",
+    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Computer_Science_SecP2_2026-27.pdf",
+    "year": "2026-27",
+    "languages": [
+      "English"
+    ],
+    "subject": "Computer Science",
+    "stream": "Science",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-23",
+    "review": "Official source identified",
+    "availability": "See link audit"
+  },
+  {
+    "id": "r50",
+    "title": "Economics syllabus",
+    "kind": "syllabus",
+    "board": "CBSE",
+    "grades": [
+      11,
+      12
+    ],
+    "publisher": "CBSE Academic",
+    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Economics_SecP2_2026-27.pdf",
+    "year": "2026-27",
+    "languages": [
+      "English"
+    ],
+    "subject": "Economics",
+    "stream": "Commerce",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-23",
+    "review": "Official source identified",
+    "availability": "See link audit"
+  },
+  {
+    "id": "r51",
+    "title": "Geography syllabus",
+    "kind": "syllabus",
+    "board": "CBSE",
+    "grades": [
+      11,
+      12
+    ],
+    "publisher": "CBSE Academic",
+    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Geography_SecP2_2026-27.pdf",
+    "year": "2026-27",
+    "languages": [
+      "English"
+    ],
+    "subject": "Geography",
+    "stream": "Arts & Humanities",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-23",
+    "review": "Official source identified",
+    "availability": "See link audit"
+  },
+  {
+    "id": "r52",
+    "title": "History syllabus",
+    "kind": "syllabus",
+    "board": "CBSE",
+    "grades": [
+      11,
+      12
+    ],
+    "publisher": "CBSE Academic",
+    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/History_SecP2_2026-27.pdf",
+    "year": "2026-27",
+    "languages": [
+      "English"
+    ],
+    "subject": "History",
+    "stream": "Arts & Humanities",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-23",
+    "review": "Official source identified",
+    "availability": "See link audit"
+  },
+  {
+    "id": "r53",
+    "title": "Mathematics syllabus",
+    "kind": "syllabus",
+    "board": "CBSE",
+    "grades": [
+      11,
+      12
+    ],
+    "publisher": "CBSE Academic",
+    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Maths_SecP2_2026-27.pdf",
+    "year": "2026-27",
+    "languages": [
+      "English"
+    ],
+    "subject": "Mathematics",
+    "stream": "Science",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-23",
+    "review": "Official source identified",
+    "availability": "See link audit"
+  },
+  {
+    "id": "r54",
+    "title": "Physics syllabus",
+    "kind": "syllabus",
+    "board": "CBSE",
+    "grades": [
+      11,
+      12
+    ],
+    "publisher": "CBSE Academic",
+    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf",
+    "year": "2026-27",
+    "languages": [
+      "English"
+    ],
+    "subject": "Physics",
+    "stream": "Science",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-23",
+    "review": "Official source identified",
+    "availability": "See link audit"
+  },
+  {
+    "id": "r55",
+    "title": "Political Science syllabus",
+    "kind": "syllabus",
+    "board": "CBSE",
+    "grades": [
+      11,
+      12
+    ],
+    "publisher": "CBSE Academic",
+    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/PoliticalScience_SecP2_2026-27.pdf",
+    "year": "2026-27",
+    "languages": [
+      "English"
+    ],
+    "subject": "Political Science",
+    "stream": "Arts & Humanities",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-23",
+    "review": "Official source identified",
+    "availability": "See link audit"
+  },
+  {
+    "id": "r56",
+    "title": "Science sample paper",
+    "kind": "samples",
+    "board": "CBSE",
+    "grades": [
+      10
+    ],
+    "publisher": "CBSE Academic",
+    "url": "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/Science-SQP.pdf",
+    "year": "2026-27",
+    "languages": [
+      "English"
+    ],
+    "subject": "Science",
+    "stream": "",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-23",
+    "review": "Official source identified",
+    "availability": "See link audit"
+  },
+  {
+    "id": "r57",
+    "title": "Science marking scheme",
+    "kind": "samples",
+    "board": "CBSE",
+    "grades": [
+      10
+    ],
+    "publisher": "CBSE Academic",
+    "url": "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/Science-MS.pdf",
+    "year": "2026-27",
+    "languages": [
+      "English"
+    ],
+    "subject": "Science",
+    "stream": "",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-23",
+    "review": "Official source identified",
+    "availability": "See link audit"
+  },
+  {
+    "id": "r58",
+    "title": "Mathematics (Basic) sample paper",
+    "kind": "samples",
+    "board": "CBSE",
+    "grades": [
+      10
+    ],
+    "publisher": "CBSE Academic",
+    "url": "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/MathsBasic-SQP.pdf",
+    "year": "2026-27",
+    "languages": [
+      "English"
+    ],
+    "subject": "Mathematics",
+    "stream": "",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-23",
+    "review": "Official source identified",
+    "availability": "See link audit"
+  },
+  {
+    "id": "r59",
+    "title": "Mathematics (Basic) marking scheme",
+    "kind": "samples",
+    "board": "CBSE",
+    "grades": [
+      10
+    ],
+    "publisher": "CBSE Academic",
+    "url": "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/MathsBasic-MS.pdf",
+    "year": "2026-27",
+    "languages": [
+      "English"
+    ],
+    "subject": "Mathematics",
+    "stream": "",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-23",
+    "review": "Official source identified",
+    "availability": "See link audit"
+  },
+  {
+    "id": "r60",
+    "title": "Mathematics (Standard) sample paper",
+    "kind": "samples",
+    "board": "CBSE",
+    "grades": [
+      10
+    ],
+    "publisher": "CBSE Academic",
+    "url": "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/MathsStandard-SQP.pdf",
+    "year": "2026-27",
+    "languages": [
+      "English"
+    ],
+    "subject": "Mathematics",
+    "stream": "",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-23",
+    "review": "Official source identified",
+    "availability": "See link audit"
+  },
+  {
+    "id": "r61",
+    "title": "Mathematics (Standard) marking scheme",
+    "kind": "samples",
+    "board": "CBSE",
+    "grades": [
+      10
+    ],
+    "publisher": "CBSE Academic",
+    "url": "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/MathsStandard-MS.pdf",
+    "year": "2026-27",
+    "languages": [
+      "English"
+    ],
+    "subject": "Mathematics",
+    "stream": "",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-23",
+    "review": "Official source identified",
+    "availability": "See link audit"
+  },
+  {
+    "id": "r62",
+    "title": "Social Science sample paper",
+    "kind": "samples",
+    "board": "CBSE",
+    "grades": [
+      10
+    ],
+    "publisher": "CBSE Academic",
+    "url": "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/SocialScience-SQP.pdf",
+    "year": "2026-27",
+    "languages": [
+      "English"
+    ],
+    "subject": "Social Science",
+    "stream": "",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-23",
+    "review": "Official source identified",
+    "availability": "See link audit"
+  },
+  {
+    "id": "r63",
+    "title": "Social Science marking scheme",
+    "kind": "samples",
+    "board": "CBSE",
+    "grades": [
+      10
+    ],
+    "publisher": "CBSE Academic",
+    "url": "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/SocialScience-MS.pdf",
+    "year": "2026-27",
+    "languages": [
+      "English"
+    ],
+    "subject": "Social Science",
+    "stream": "",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-23",
+    "review": "Official source identified",
+    "availability": "See link audit"
+  }
+]

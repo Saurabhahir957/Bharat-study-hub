@@ -1,0 +1,645 @@
+[
+  {
+    "id": "CBSE",
+    "region": "National",
+    "name": "Central Board of Secondary Education",
+    "url": "https://www.cbse.gov.in/cbsenew/cbse.html",
+    "grades": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "evidence": "https://www.education.gov.in/sites/upload_files/mhrd/files/List_School_Boards.pdf",
+    "reviewed": "2026-12-23",
+    "review": "Directory checked · full class and session scope pending"
+  },
+  {
+    "id": "CISCE",
+    "region": "National",
+    "name": "Council for the Indian School Certificate Examinations · ICSE & ISC",
+    "url": "https://cisce.org/",
+    "grades": [
+      10,
+      12
+    ],
+    "evidence": "https://www.education.gov.in/sites/upload_files/mhrd/files/List_School_Boards.pdf",
+    "reviewed": "2026-12-23",
+    "review": "Directory checked · full class and session scope pending"
+  },
+  {
+    "id": "NIOS",
+    "region": "National",
+    "name": "National Institute of Open Schooling",
+    "url": "https://www.nios.ac.in/",
+    "grades": [
+      10,
+      12
+    ],
+    "evidence": "https://www.education.gov.in/sites/upload_files/mhrd/files/List_School_Boards.pdf",
+    "reviewed": "2026-12-23",
+    "review": "Directory checked · full class and session scope pending"
+  },
+  {
+    "id": "MSBSHSE",
+    "region": "Maharashtra",
+    "name": "Maharashtra State Board of Secondary and Higher Secondary Education",
+    "url": "https://mahahsscboard.in/",
+    "grades": [
+      10,
+      12
+    ],
+    "evidence": "https://www.education.gov.in/sites/upload_files/mhrd/files/List_School_Boards.pdf",
+    "reviewed": "2026-12-23",
+    "review": "Directory checked · full class and session scope pending"
+  },
+  {
+    "id": "UPMSP",
+    "region": "Uttar Pradesh",
+    "name": "Uttar Pradesh Madhyamik Shiksha Parishad",
+    "url": "https://upmsp.edu.in/",
+    "grades": [
+      9,
+      10,
+      11,
+      12
+    ],
+    "evidence": "https://www.education.gov.in/sites/upload_files/mhrd/files/List_School_Boards.pdf",
+    "reviewed": "2026-12-23",
+    "review": "Directory checked · full class and session scope pending"
+  },
+  {
+    "id": "BSEB",
+    "region": "Bihar",
+    "name": "Bihar School Examination Board",
+    "url": "https://biharboardonline.bihar.gov.in/",
+    "grades": [
+      10,
+      12
+    ],
+    "evidence": "https://www.education.gov.in/sites/upload_files/mhrd/files/List_School_Boards.pdf",
+    "reviewed": "2026-12-23",
+    "review": "Directory checked · full class and session scope pending"
+  },
+  {
+    "id": "RBSE",
+    "region": "Rajasthan",
+    "name": "Board of Secondary Education, Rajasthan",
+    "url": "https://rajeduboard.rajasthan.gov.in/",
+    "grades": [
+      10,
+      12
+    ],
+    "evidence": "https://www.education.gov.in/sites/upload_files/mhrd/files/List_School_Boards.pdf",
+    "reviewed": "2026-12-23",
+    "review": "Directory checked · full class and session scope pending"
+  },
+  {
+    "id": "MPBSE",
+    "region": "Madhya Pradesh",
+    "name": "Board of Secondary Education, Madhya Pradesh",
+    "url": "https://www.mpbse.nic.in/",
+    "grades": [
+      10,
+      12
+    ],
+    "evidence": "https://www.education.gov.in/sites/upload_files/mhrd/files/List_School_Boards.pdf",
+    "reviewed": "2026-12-23",
+    "review": "Directory checked · full class and session scope pending"
+  },
+  {
+    "id": "GSEB",
+    "region": "Gujarat",
+    "name": "Gujarat Secondary and Higher Secondary Education Board",
+    "url": "https://www.gseb.org/",
+    "grades": [
+      10,
+      12
+    ],
+    "evidence": "https://www.education.gov.in/sites/upload_files/mhrd/files/List_School_Boards.pdf",
+    "reviewed": "2026-12-23",
+    "review": "Directory checked · full class and session scope pending"
+  },
+  {
+    "id": "KSEAB",
+    "region": "Karnataka",
+    "name": "Karnataka School Examination and Assessment Board",
+    "url": "https://kseab.karnataka.gov.in/english",
+    "grades": [
+      10,
+      12
+    ],
+    "evidence": "https://www.education.gov.in/sites/upload_files/mhrd/files/List_School_Boards.pdf",
+    "reviewed": "2026-12-23",
+    "review": "Directory checked · full class and session scope pending"
+  },
+  {
+    "id": "TN",
+    "region": "Tamil Nadu",
+    "name": "State Common Board of School Education · Directorate of Government Examinations",
+    "url": "https://www.dge.tn.gov.in/",
+    "grades": [
+      10,
+      12
+    ],
+    "evidence": "https://www.education.gov.in/sites/upload_files/mhrd/files/List_School_Boards.pdf",
+    "reviewed": "2026-12-23",
+    "review": "Directory checked · full class and session scope pending"
+  },
+  {
+    "id": "KBPE",
+    "region": "Kerala",
+    "name": "Board of Public Examination · Kerala Pareeksha Bhavan",
+    "url": "https://education.kerala.gov.in/pareekshabhavan/",
+    "grades": [
+      10
+    ],
+    "evidence": "https://www.education.gov.in/sites/upload_files/mhrd/files/List_School_Boards.pdf",
+    "reviewed": "2026-12-23",
+    "review": "Directory checked · full class and session scope pending"
+  },
+  {
+    "id": "DHSE",
+    "region": "Kerala",
+    "name": "Board of Higher Secondary Education",
+    "url": "https://www.dhsekerala.gov.in/",
+    "grades": [
+      11,
+      12
+    ],
+    "evidence": "https://www.education.gov.in/sites/upload_files/mhrd/files/List_School_Boards.pdf",
+    "reviewed": "2026-12-23",
+    "review": "Directory checked · full class and session scope pending"
+  },
+  {
+    "id": "BSE-TG",
+    "region": "Telangana",
+    "name": "Board of Secondary Education, Telangana",
+    "url": "https://www.bsetelangana.gov.in/",
+    "grades": [
+      10
+    ],
+    "evidence": "https://www.education.gov.in/sites/upload_files/mhrd/files/List_School_Boards.pdf",
+    "reviewed": "2026-12-23",
+    "review": "Directory checked · full class and session scope pending"
+  },
+  {
+    "id": "TGBIE",
+    "region": "Telangana",
+    "name": "Telangana Board of Intermediate Education",
+    "url": "https://tgbie.cgg.gov.in/",
+    "grades": [
+      11,
+      12
+    ],
+    "evidence": "https://www.telangana.gov.in/state-web-directory/",
+    "reviewed": "2026-12-23",
+    "review": "Directory checked · full class and session scope pending"
+  },
+  {
+    "id": "BSEAP",
+    "region": "Andhra Pradesh",
+    "name": "Board of Secondary Education, Andhra Pradesh",
+    "url": "https://bse.ap.gov.in/",
+    "grades": [
+      10
+    ],
+    "evidence": "https://www.education.gov.in/sites/upload_files/mhrd/files/List_School_Boards.pdf",
+    "reviewed": "2026-12-23",
+    "review": "Directory checked · full class and session scope pending"
+  },
+  {
+    "id": "BIEAP",
+    "region": "Andhra Pradesh",
+    "name": "Board of Intermediate Education, Andhra Pradesh",
+    "url": "https://bieap.apcfss.in/",
+    "grades": [
+      11,
+      12
+    ],
+    "evidence": "https://www.education.gov.in/sites/upload_files/mhrd/files/List_School_Boards.pdf",
+    "reviewed": "2026-12-23",
+    "review": "Directory checked · full class and session scope pending"
+  },
+  {
+    "id": "WBBSE",
+    "region": "West Bengal",
+    "name": "West Bengal Board of Secondary Education",
+    "url": "https://wbbse.wb.gov.in/",
+    "grades": [
+      10
+    ],
+    "evidence": "https://www.education.gov.in/sites/upload_files/mhrd/files/List_School_Boards.pdf",
+    "reviewed": "2026-12-23",
+    "review": "Directory checked · full class and session scope pending"
+  },
+  {
+    "id": "WBCHSE",
+    "region": "West Bengal",
+    "name": "West Bengal Council of Higher Secondary Education",
+    "url": "https://wbchse.wb.gov.in/",
+    "grades": [
+      11,
+      12
+    ],
+    "evidence": "https://www.education.gov.in/sites/upload_files/mhrd/files/List_School_Boards.pdf",
+    "reviewed": "2026-12-23",
+    "review": "Directory checked · full class and session scope pending"
+  },
+  {
+    "id": "BSE-OD",
+    "region": "Odisha",
+    "name": "Board of Secondary Education, Odisha",
+    "url": "https://www.bseodisha.ac.in/",
+    "grades": [
+      10
+    ],
+    "evidence": "https://www.education.gov.in/sites/upload_files/mhrd/files/List_School_Boards.pdf",
+    "reviewed": "2026-12-23",
+    "review": "Directory checked · full class and session scope pending"
+  },
+  {
+    "id": "CHSE",
+    "region": "Odisha",
+    "name": "Council of Higher Secondary Education, Odisha",
+    "url": "https://chseodisha.nic.in/",
+    "grades": [
+      11,
+      12
+    ],
+    "evidence": "https://www.education.gov.in/sites/upload_files/mhrd/files/List_School_Boards.pdf",
+    "reviewed": "2026-12-23",
+    "review": "Directory checked · full class and session scope pending"
+  },
+  {
+    "id": "PSEB",
+    "region": "Punjab",
+    "name": "Punjab School Education Board",
+    "url": "https://www.pseb.ac.in/",
+    "grades": [
+      10,
+      12
+    ],
+    "evidence": "https://www.education.gov.in/sites/upload_files/mhrd/files/List_School_Boards.pdf",
+    "reviewed": "2026-12-23",
+    "review": "Directory checked · full class and session scope pending"
+  },
+  {
+    "id": "BSEH",
+    "region": "Haryana",
+    "name": "Board of School Education Haryana",
+    "url": "https://bseh.org.in/home",
+    "grades": [
+      10,
+      12
+    ],
+    "evidence": "https://www.education.gov.in/sites/upload_files/mhrd/files/List_School_Boards.pdf",
+    "reviewed": "2026-12-23",
+    "review": "Directory checked · full class and session scope pending"
+  },
+  {
+    "id": "HPBOSE",
+    "region": "Himachal Pradesh",
+    "name": "Himachal Pradesh Board of School Education",
+    "url": "https://hpbose.org/",
+    "grades": [
+      10,
+      12
+    ],
+    "evidence": "https://www.education.gov.in/sites/upload_files/mhrd/files/List_School_Boards.pdf",
+    "reviewed": "2026-12-23",
+    "review": "Directory checked · full class and session scope pending"
+  },
+  {
+    "id": "UBSE",
+    "region": "Uttarakhand",
+    "name": "Uttarakhand Board of School Education",
+    "url": "https://ubse.uk.gov.in/",
+    "grades": [
+      10,
+      12
+    ],
+    "evidence": "https://www.education.gov.in/sites/upload_files/mhrd/files/List_School_Boards.pdf",
+    "reviewed": "2026-12-23",
+    "review": "Directory checked · full class and session scope pending"
+  },
+  {
+    "id": "JAC",
+    "region": "Jharkhand",
+    "name": "Jharkhand Academic Council",
+    "url": "https://jac.jharkhand.gov.in/jac/",
+    "grades": [
+      10,
+      12
+    ],
+    "evidence": "https://www.education.gov.in/sites/upload_files/mhrd/files/List_School_Boards.pdf",
+    "reviewed": "2026-12-23",
+    "review": "Directory checked · full class and session scope pending"
+  },
+  {
+    "id": "CGBSE",
+    "region": "Chhattisgarh",
+    "name": "Chhattisgarh Madhyamik Shiksha Mandal",
+    "url": "https://cgbse.nic.in/",
+    "grades": [
+      10,
+      12
+    ],
+    "evidence": "https://www.education.gov.in/sites/upload_files/mhrd/files/List_School_Boards.pdf",
+    "reviewed": "2026-12-23",
+    "review": "Directory checked · full class and session scope pending"
+  },
+  {
+    "id": "ASSEB",
+    "region": "Assam",
+    "name": "Assam State School Education Board · Divisions I & II",
+    "url": "https://asseb.in/",
+    "grades": [
+      10,
+      12
+    ],
+    "evidence": "https://asseb.in/",
+    "reviewed": "2026-12-23",
+    "review": "Directory checked · full class and session scope pending"
+  },
+  {
+    "id": "GBSHSE",
+    "region": "Goa",
+    "name": "Goa Board of Secondary and Higher Secondary Education",
+    "url": "https://www.gbshse.in/",
+    "grades": [
+      10,
+      12
+    ],
+    "evidence": "https://www.education.gov.in/sites/upload_files/mhrd/files/List_School_Boards.pdf",
+    "reviewed": "2026-12-23",
+    "review": "Directory checked · full class and session scope pending"
+  },
+  {
+    "id": "JKBOSE",
+    "region": "Jammu and Kashmir",
+    "name": "Jammu and Kashmir Board of School Education",
+    "url": "https://jkbose.nic.in/",
+    "grades": [
+      10,
+      12
+    ],
+    "evidence": "https://www.education.gov.in/sites/upload_files/mhrd/files/List_School_Boards.pdf",
+    "reviewed": "2026-12-23",
+    "review": "Directory checked · full class and session scope pending"
+  },
+  {
+    "id": "TBSE",
+    "region": "Tripura",
+    "name": "Tripura Board of Secondary Education",
+    "url": "https://tbse.tripura.gov.in/",
+    "grades": [
+      10,
+      12
+    ],
+    "evidence": "https://www.education.gov.in/sites/upload_files/mhrd/files/List_School_Boards.pdf",
+    "reviewed": "2026-12-23",
+    "review": "Directory checked · full class and session scope pending"
+  },
+  {
+    "id": "BOSEM",
+    "region": "Manipur",
+    "name": "Board of Secondary Education, Manipur",
+    "url": "https://bsem.nic.in/",
+    "grades": [
+      10
+    ],
+    "evidence": "https://www.education.gov.in/sites/upload_files/mhrd/files/List_School_Boards.pdf",
+    "reviewed": "2026-12-23",
+    "review": "Directory checked · full class and session scope pending"
+  },
+  {
+    "id": "COHSEM",
+    "region": "Manipur",
+    "name": "Council of Higher Secondary Education, Manipur",
+    "url": "https://cohsem.nic.in/",
+    "grades": [
+      11,
+      12
+    ],
+    "evidence": "https://www.education.gov.in/sites/upload_files/mhrd/files/List_School_Boards.pdf",
+    "reviewed": "2026-12-23",
+    "review": "Directory checked · full class and session scope pending"
+  },
+  {
+    "id": "MBOSE",
+    "region": "Meghalaya",
+    "name": "Meghalaya Board of School Education",
+    "url": "https://www.mbose.in/",
+    "grades": [
+      10,
+      12
+    ],
+    "evidence": "https://www.education.gov.in/sites/upload_files/mhrd/files/List_School_Boards.pdf",
+    "reviewed": "2026-12-23",
+    "review": "Directory checked · full class and session scope pending"
+  },
+  {
+    "id": "MBSE",
+    "region": "Mizoram",
+    "name": "Mizoram Board of School Education",
+    "url": "https://www.mbse-govt.in/",
+    "grades": [
+      10,
+      12
+    ],
+    "evidence": "https://www.education.gov.in/sites/upload_files/mhrd/files/List_School_Boards.pdf",
+    "reviewed": "2026-12-23",
+    "review": "Directory checked · full class and session scope pending"
+  },
+  {
+    "id": "NBSE",
+    "region": "Nagaland",
+    "name": "Nagaland Board of School Education",
+    "url": "https://nbsenl.edu.in/",
+    "grades": [
+      10,
+      12
+    ],
+    "evidence": "https://www.education.gov.in/sites/upload_files/mhrd/files/List_School_Boards.pdf",
+    "reviewed": "2026-12-23",
+    "review": "Directory checked · full class and session scope pending"
+  },
+  {
+    "id": "APOSS",
+    "region": "Andhra Pradesh",
+    "name": "Andhra Pradesh Open School Society",
+    "url": "https://apopenschool.ap.gov.in/",
+    "grades": [
+      10,
+      12
+    ],
+    "evidence": "https://www.education.gov.in/sites/upload_files/mhrd/files/List_School_Boards.pdf",
+    "reviewed": "2026-12-23",
+    "review": "Directory checked · full class and session scope pending"
+  },
+  {
+    "id": "BBOSE",
+    "region": "Bihar",
+    "name": "Bihar Board of Open Schooling and Examination",
+    "url": "https://bboseonline.bihar.gov.in/wp/BBOSE/BBOSEProfile.aspx",
+    "grades": [
+      10,
+      12
+    ],
+    "evidence": "https://www.education.gov.in/sites/upload_files/mhrd/files/List_School_Boards.pdf",
+    "reviewed": "2026-12-23",
+    "review": "Directory checked · full class and session scope pending"
+  },
+  {
+    "id": "CGSOS",
+    "region": "Chhattisgarh",
+    "name": "Chhattisgarh State Open School",
+    "url": "https://sos.cg.nic.in/",
+    "grades": [
+      10,
+      12
+    ],
+    "evidence": "https://www.education.gov.in/sites/upload_files/mhrd/files/List_School_Boards.pdf",
+    "reviewed": "2026-12-23",
+    "review": "Directory checked · full class and session scope pending"
+  },
+  {
+    "id": "MPSOS",
+    "region": "Madhya Pradesh",
+    "name": "Madhya Pradesh State Open School Education Board",
+    "url": "https://www.mpsos.nic.in/",
+    "grades": [
+      10,
+      12
+    ],
+    "evidence": "https://www.education.gov.in/sites/upload_files/mhrd/files/List_School_Boards.pdf",
+    "reviewed": "2026-12-23",
+    "review": "Directory checked · full class and session scope pending"
+  },
+  {
+    "id": "BOSSE",
+    "region": "Sikkim",
+    "name": "Board of Open Schooling and Skill Education",
+    "url": "https://www.bosse.ac.in/",
+    "grades": [
+      10,
+      12
+    ],
+    "evidence": "https://www.education.gov.in/sites/upload_files/mhrd/files/List_School_Boards.pdf",
+    "reviewed": "2026-12-23",
+    "review": "Directory checked · full class and session scope pending"
+  },
+  {
+    "id": "TOSS",
+    "region": "Telangana",
+    "name": "Telangana Open School Society",
+    "url": "https://www.telanganaopenschool.org/",
+    "grades": [
+      10,
+      12
+    ],
+    "evidence": "https://www.education.gov.in/sites/upload_files/mhrd/files/List_School_Boards.pdf",
+    "reviewed": "2026-12-23",
+    "review": "Directory checked · full class and session scope pending"
+  },
+  {
+    "id": "WBCROS",
+    "region": "West Bengal",
+    "name": "West Bengal Council of Rabindra Open Schooling",
+    "url": "https://wbcros.ac.in/",
+    "grades": [
+      10,
+      12
+    ],
+    "evidence": "https://www.education.gov.in/sites/upload_files/mhrd/files/List_School_Boards.pdf",
+    "reviewed": "2026-12-23",
+    "review": "Directory checked · full class and session scope pending"
+  },
+  {
+    "id": "WBBPE",
+    "region": "West Bengal",
+    "name": "West Bengal Board of Primary Education",
+    "url": "https://wbbprimaryeducation.org/",
+    "grades": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "evidence": "https://www.education.gov.in/sites/upload_files/mhrd/files/List_School_Boards.pdf",
+    "reviewed": "2026-12-23",
+    "review": "Directory checked · full class and session scope pending"
+  },
+  {
+    "id": "WBBME",
+    "region": "West Bengal",
+    "name": "West Bengal Board of Madrasah Education",
+    "url": "https://wbbme.org/",
+    "grades": [
+      10,
+      12
+    ],
+    "evidence": "https://www.education.gov.in/sites/upload_files/mhrd/files/List_School_Boards.pdf",
+    "reviewed": "2026-12-23",
+    "review": "Directory checked · full class and session scope pending"
+  },
+  {
+    "id": "MSBOS",
+    "region": "Maharashtra",
+    "name": "Maharashtra State Board of Open Schooling",
+    "url": "https://msbos.mh-ssc.ac.in/",
+    "grades": [],
+    "evidence": "https://www.education.gov.in/sites/upload_files/mhrd/files/List_School_Boards.pdf",
+    "reviewed": "2026-12-23",
+    "review": "Directory checked · full class and session scope pending"
+  },
+  {
+    "id": "BSMEB",
+    "region": "Bihar",
+    "name": "Bihar State Madrasa Education Board",
+    "url": "https://bsmeb.org/",
+    "grades": [],
+    "evidence": "https://www.education.gov.in/sites/upload_files/mhrd/files/List_School_Boards.pdf",
+    "reviewed": "2026-12-23",
+    "review": "Directory checked · full class and session scope pending"
+  },
+  {
+    "id": "BSSB",
+    "region": "Bihar",
+    "name": "Bihar Sanskrit Shiksha Board",
+    "url": "https://www.bssbpatna.ac/",
+    "grades": [],
+    "evidence": "https://www.education.gov.in/sites/upload_files/mhrd/files/List_School_Boards.pdf",
+    "reviewed": "2026-12-23",
+    "review": "Directory checked · full class and session scope pending"
+  },
+  {
+    "id": "USEB",
+    "region": "Uttarakhand",
+    "name": "Uttarakhand Sanskrit Education Board",
+    "url": "https://sanskriteducation.uk.gov.in/",
+    "grades": [],
+    "evidence": "https://www.education.gov.in/sites/upload_files/mhrd/files/List_School_Boards.pdf",
+    "reviewed": "2026-12-23",
+    "review": "Directory checked · full class and session scope pending"
+  },
+  {
+    "id": "OSBME",
+    "region": "Odisha",
+    "name": "Odisha State Board of Madrasa Education",
+    "url": "https://osbme.odisha.gov.in/",
+    "grades": [],
+    "evidence": "https://www.education.gov.in/sites/upload_files/mhrd/files/List_School_Boards.pdf",
+    "reviewed": "2026-12-23",
+    "review": "Directory checked · full class and session scope pending"
+  }
+]
