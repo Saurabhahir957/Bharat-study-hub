@@ -3,7 +3,7 @@
 - [x] Establish React + TypeScript build, responsive design system and routes
 - [-] Research board registry, school sources and entrance exams
 - [-] Author original lessons, exercises and diagrams
-- [-] Build search, study tools and offline reading
+- [x] Build search, study tools and offline reading
 - [x] Add ingestion pipeline, local administration and Postgres migrations
 - [-] Secure, prerender, test and package the site
 - [ ] Document measured coverage, deployment, limitations and next steps

@@ -13,6 +13,10 @@
     "status": "Reachable",
     "time": "2026-12-23T20:11:30+00:00"
   },
+  "https://bie.ap.gov.in/papers": {
+    "status": "Robots check inconclusive",
+    "time": "2026-12-23T20:30:27+00:00"
+  },
   "https://bieap.apcfss.in/": {
     "status": "Robots check inconclusive",
     "time": "2026-12-23T20:11:30+00:00"
@@ -253,6 +257,11 @@
     "status": "Reachable",
     "time": "2026-12-23T20:11:30+00:00"
   },
+  "https://cohsem.nic.in/question.html": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-23T20:30:27+00:00"
+  },
   "https://cuet.nta.nic.in/cuetug-2026-syllabus/": {
     "http": 200,
     "status": "Reachable",
@@ -334,6 +343,11 @@
     "status": "Pending",
     "time": "2026-12-23T20:11:30+00:00"
   },
+  "https://nbsenl.edu.in/cms/document/58/syllabi": {
+    "http": 503,
+    "status": "Pending",
+    "time": "2026-12-23T20:30:27+00:00"
+  },
   "https://ncert.nic.in/textbook.php": {
     "status": "Robots check inconclusive",
     "time": "2026-12-23T20:11:30+00:00"
@@ -381,10 +395,19 @@
     "status": "Reachable",
     "time": "2026-12-23T20:11:30+00:00"
   },
+  "https://scert.bihar.gov.in/public/uploads/eresources/Math-10th.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-23T20:30:27+00:00"
+  },
   "https://scert.kerala.gov.in/previous-question-papers/": {
     "http": 200,
     "status": "Reachable",
     "time": "2026-12-23T20:15:45+00:00"
+  },
+  "https://scert.telangana.gov.in/pdf/publication/ebooks/10%20mathematics%20em%202024-25.pdf": {
+    "status": "Robots check inconclusive",
+    "time": "2026-12-23T20:30:27+00:00"
   },
   "https://sos.cg.nic.in/": {
     "http": 200,
@@ -396,6 +419,11 @@
     "status": "Reachable",
     "time": "2026-12-23T20:11:30+00:00"
   },
+  "https://tbse.tripura.gov.in/sites/default/files/English_0.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-23T20:30:27+00:00"
+  },
   "https://tgbie.cgg.gov.in/": {
     "http": 200,
     "status": "Reachable",
@@ -405,6 +433,11 @@
     "http": 200,
     "status": "Reachable",
     "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://ubse.uk.gov.in/document-category/high-school-sample-question-papers/": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-23T20:30:27+00:00"
   },
   "https://upmsp.edu.in/": {
     "http": 200,
@@ -445,6 +478,14 @@
     "http": 200,
     "status": "Reachable",
     "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://www.bse.ap.gov.in/MQP_26/General%20Science%20Paper%20II%20%28TM%29%20Model%20Paper%201.pdf": {
+    "status": "Robots check inconclusive",
+    "time": "2026-12-23T20:30:27+00:00"
+  },
+  "https://www.bsem.nic.in/downloads/qDesignRevCurriculum.pdf": {
+    "status": "Robots check inconclusive",
+    "time": "2026-12-23T20:30:27+00:00"
   },
   "https://www.bseodisha.ac.in/": {
     "http": 200,
@@ -503,6 +544,11 @@
     "status": "Reachable",
     "time": "2026-12-23T20:11:30+00:00"
   },
+  "https://www.gbshse.in/Admin_website_api/Files/study_material/63030-mathematics-grade-10---basic-%28l-2%29-regular-%28l-1%29-2025---2026.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-23T20:30:27+00:00"
+  },
   "https://www.gseb.org/": {
     "http": 200,
     "status": "Reachable",
@@ -517,6 +563,11 @@
     "http": 200,
     "status": "Reachable",
     "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://www.mbose.in/sample-question-paper": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-23T20:30:27+00:00"
   },
   "https://www.mbse-govt.in/": {
     "status": "Robots check inconclusive",
@@ -546,6 +597,11 @@
   "https://www.pseb.ac.in/": {
     "status": "Restricted",
     "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://www.sebaonline.org/textbooks/newbooks/SAMPLE_QUESTIONS_ENGLISH.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-23T20:30:27+00:00"
   },
   "https://www.telanganaopenschool.org/": {
     "http": 200,

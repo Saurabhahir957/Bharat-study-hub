@@ -7,7 +7,7 @@ export function Rows({rows,q,suffix}:{rows:Result[],q?:string,suffix?:string}){
  return rows.length?<div className="rows">{rows.map(r=><ResultRow key={r.href} r={r} q={q} suffix={r.lesson?suffix:''}/>)}</div>:<Empty>No verified matches yet. Try a different filter or <a href="/library">browse all materials</a>.</Empty>
 }
 export function Select({title,value,values,onChange}:{title:string,value:string,values:string[],onChange:(x:string)=>void}){
- return <label className="field">{title}<select aria-label={title} value={value} onChange={e=>onChange(e.target.value)}><option value="">All</option>{values.map(v=><option key={v}>{v}</option>)}</select></label>
+ return <label className="field">{title}<select aria-label={title} value={value} onChange={e=>onChange(e.target.value)}><option value="">All</option>{values.map(v=><option key={v} value={v}>{title==='Resource type'?pages[v]:title==='Exam'?exams.find(e=>e.id===v)?.title:v}</option>)}</select></label>
 }
 export function Directory(){
  const [filter,set]=useState(''),[region,choose]=useState('')
@@ -35,8 +35,8 @@ export function Materials({kind,grade}:{kind:string,grade?:number}){
  const [filters,change]=useState<Record<string,string>>({})
  useEffect(()=>change(Object.fromEntries(params)),[params])
  const set=(key:string,v:string)=>{let f={...filters,[key]:v};if(key==='board'||key==='stream'){delete f.subject;if(key==='board')delete f.stream}change(f);history.replaceState({},'',query(location.pathname,f))}
- const q=filters.q||'', mode=kind==='search',special=['revision','formulas','worksheets','diagrams'].includes(kind)
- let base=mode?results:schoolResults.filter(r=>grade?r.grades.includes(grade)&&!r.exam:special?r.lesson&&(kind!=='diagrams'||isLab(r.lesson)):kind==='library'||r.kind===kind)
+ const q=filters.q||'', mode=kind==='search',special=['revision','formulas','worksheets','diagrams','important','practicepapers','practicals'].includes(kind)
+ let base=mode?results:schoolResults.filter(r=>grade?r.grades.includes(grade)&&!r.exam:special?r.lesson&&(kind!=='diagrams'||isLab(r.lesson))&&(kind!=='practicals'||['electricity','light','metals','acids'].includes(r.lesson.id)):kind==='library'||r.kind===kind)
  let filtered=search(q,base).filter(r=>(!filters.language||r.languages.includes(filters.language))&&(!filters.grade||r.grades.includes(+filters.grade))&&['board','year','subject','stream','kind','exam'].every(k=>!filters[k]||r[k as keyof Result]===filters[k]))
  const options=(key:keyof Result)=>uniq(base.filter(r=>key!=='subject'||(!filters.board||filters.board===r.board)&&(!filters.stream||filters.stream===r.stream)).map(r=>String(r[key])))
  function select(key:string,label:string,values:string[]){return (values.length>0||filters[key])&&<Select key={key} title={label} values={values} value={filters[key]||''} onChange={v=>set(key,v)}/>}
@@ -44,6 +44,7 @@ export function Materials({kind,grade}:{kind:string,grade?:number}){
  const boardIds=grade?boards.filter(b=>b.grades.includes(grade)||base.some(r=>r.board===b.id)).map(b=>b.id):options('board')
  return <>{kind==='library'&&<Tiles items={libraries}/>}
  {(mode||grade)&&<SearchBox value={q} onSearch={v=>set('q',v)}/>}
+ {kind==='practicepapers'&&<p>Original mini papers by chapter. Select your class and subject to print just those sections.</p>}
  <div className="filters">{select('board','Board',boardIds)}
  {!grade&&select('grade','Class',grades.map(String))}
  {select('language','Medium',languages)}
@@ -56,8 +57,10 @@ export function Materials({kind,grade}:{kind:string,grade?:number}){
  {grade&&subjectList.length>0&&<div className="chips">{['',...subjectList].map(v=><button key={v} aria-pressed={v===(filters.subject||'')} onClick={()=>set('subject',v)}>{v||'All subjects'}</button>)}</div>}
  {grade&&filters.board&&<p className="muted">Showing only resources tagged for {filters.board}. <button className="inline-link" onClick={()=>set('board','')}>Include independent materials</button></p>}
  <p role="status" className="muted">{filtered.length} {filtered.length===1?'result':'results'} {q?'for “'+q+'”':''}</p>
- {special&&filtered.length>0&&kind!=='diagrams'?<div className="sheets"><button className="btn print-hide" onClick={()=>print()}>Print or save PDF</button>{filtered.map(({lesson:l})=>l&&<section key={l.id}><a href={'/learn/'+l.id}>Class {l.grade} · {l.title}</a>
- {kind==='worksheets'?<><p>{l.task}</p><ol>{l.questions.map(q=><li key={q.text}>{q.text} — {q.choices.join(' / ')}</li>)}</ol><details><summary>Answer key</summary>{l.solution} {l.questions.map(q=>q.choices[q.answer]).join(', ')}</details></>:<>{kind==='revision'&&<p>{l.body.replaceAll('**','')}</p>}<MathLine tex={l.formula}/></>}</section>)}</div>:<Rows rows={filtered} q={q} suffix={kind==='diagrams'?'#diagram':''}/>}</>
+ {grade&&filtered.some(r=>r.lesson)&&<div className="study-links">{['formulas','worksheets','practicepapers','revision'].map(k=><a className="inline-link" key={k} href={query('/'+k,{...filters,kind:'',grade})}>{libraries[k]}</a>)}</div>}
+ {kind==='practicals'&&<p>Use these observation guides for school lab revision. Follow your teacher’s safety instructions in the lab.</p>}
+ {special&&filtered.length>0&&kind!=='diagrams'&&kind!=='practicals'?<div className="sheets"><button className="btn print-hide" onClick={()=>print()}>Print or save PDF</button>{filtered.map(({lesson:l})=>l&&<section key={l.id}><a href={'/learn/'+l.id}>Class {l.grade} · {l.title}</a>
+ {kind==='practicepapers'?<><b className="block mt-3">Section A · Choose one answer for each question</b>{l.questions.map((q,i)=><div key={q.text}><p>{i+1}. {q.text}</p>{q.choices.map((c,j)=><div key={c}>{'ABCD'[j]}. {c}</div>)}</div>)}<b className="block mt-3">Section B · Explain your reasoning</b><p>{l.task}</p><details><summary>Check your paper</summary>{l.questions.map(q=><p key={q.text}>{q.choices[q.answer]} · {q.explanation}</p>)}<p>{l.solution}</p></details></>:kind==='important'?<><p>{l.task}</p><details><summary>Show solution</summary><p>{l.solution}</p></details></>:kind==='worksheets'?<><p>{l.task}</p><ol>{l.questions.map(q=><li key={q.text}>{q.text} — {q.choices.join(' / ')}</li>)}</ol><details><summary>Answer key</summary>{l.solution} {l.questions.map(q=>q.choices[q.answer]).join(', ')}</details></>:<>{kind==='revision'&&<p>{l.body.replaceAll('**','')}</p>}<MathLine tex={l.formula}/></>}</section>)}</div>:<Rows rows={filtered} q={q} suffix={kind==='diagrams'?'#diagram':''}/>}</>
 }
 export function Exams(){return <div className="boardgrid">{exams.map(e=><a key={e.id} href={'/exams/'+e.id}><span><strong>{e.title}</strong><small>{e.track}</small></span><ArrowRight/></a>)}</div>}
 export function ExamPage({exam:e}:{exam:typeof exams[number]}){

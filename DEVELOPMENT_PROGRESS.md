@@ -5,3 +5,4 @@
 4. Built typed public routes, reader, filters, exam runner, planner, study history and theme. npm run typecheck passed.
 5. Prerendered 125 routes and custom 404. Added preview headers and offline worker. Initial HTML traversal passed. Fixed mobile search copy, artwork spacing and font CSP in QA.
 6. Tested isolated CLI imports and updates, private report intake, backups, and a PostgreSQL-compatible migration with anonymous and authenticated role restrictions. Draft records are filtered at build time.
+7. Added 12 state resource records, eight CBSE Class 10 modules, printable practice sheets, lab guidance and coverage generation. Production metadata and the interactive suite passed. Viewport checks identified tight spacing at 881–1100 px.

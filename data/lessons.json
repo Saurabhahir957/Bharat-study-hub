@@ -898,5 +898,365 @@
     "verified": "2026-12-23",
     "license": "Original study material",
     "published": true
+  },
+  {
+    "id": "quadratics",
+    "grade": 10,
+    "subject": "Mathematics",
+    "title": "Quadratic equations",
+    "language": "English",
+    "board": "CBSE",
+    "stream": "",
+    "year": "2026-27",
+    "source": "r41",
+    "objective": "Solve a quadratic by factoring and interpret its roots",
+    "body": "A **quadratic equation** can be written as ax² + bx + c = 0 with a nonzero. If you can rewrite the left side as a product of two linear factors, at least one factor must be zero. Otherwise use the quadratic formula. The discriminant b² − 4ac tells you how many distinct real roots to expect.",
+    "formula": "x=\\frac{-b\\pm\\sqrt{b^2-4ac}}{2a}",
+    "example": "A rectangle has area 40 cm² and its length exceeds its width by 3 cm. Call the width x. Then x(x + 3) = 40. Rearranging gives x² + 3x − 40 = 0. The factorisation (x + 8)(x − 5) = 0 gives −8 and 5. A physical width must be positive, so the dimensions are 5 cm and 8 cm.",
+    "task": "Solve x² − 6x + 9 = 0. How does the discriminant explain this result?",
+    "solution": "The left side is (x − 3)². There is one distinct root, 3, repeated twice. The discriminant is 36 − 36 = 0, so both signs in the formula give the same result.",
+    "questions": [
+      {
+        "text": "Find the roots of x² − 5x + 6 = 0.",
+        "choices": [
+          "−2 and −3",
+          "2 and 3",
+          "1 and 6",
+          "0 and 5"
+        ],
+        "answer": 1,
+        "explanation": "Multiply (x − 2)(x − 3) to recover the original polynomial."
+      },
+      {
+        "text": "How many real roots does x² + 4 = 0 have?",
+        "choices": [
+          "One",
+          "Two",
+          "Four",
+          "None"
+        ],
+        "answer": 3,
+        "explanation": "The square of a real number cannot be negative."
+      }
+    ],
+    "review": "Original · educator review pending",
+    "verified": "2026-12-23",
+    "license": "Original study material",
+    "published": true
+  },
+  {
+    "id": "sequences",
+    "grade": 10,
+    "subject": "Mathematics",
+    "title": "Arithmetic progressions",
+    "language": "English",
+    "board": "CBSE",
+    "stream": "",
+    "year": "2026-27",
+    "source": "r41",
+    "objective": "Use a constant difference to predict a term and a sum",
+    "body": "An **arithmetic progression** is a sequence in which the difference between consecutive terms is constant. Starting at a, take n − 1 equal steps of size d to reach the nth term. Pairing first and last terms gives the same sum as pairing second and second-last terms.",
+    "formula": "a_n=a+(n-1)d,\\quad S_n=\\frac n2(a+a_n)",
+    "example": "A hall has 12 seats in its first row and two more in each successive row. Row 8 has 12 + 7 × 2 = 26 seats. Eight rows have 8 × (12 + 26)/2 = 152 seats.",
+    "task": "An athlete adds 100 m to a 500 m run each day. On which day does the run reach 1,400 m? Find the total over those days.",
+    "solution": "There are (1400 − 500)/100 = 9 increments, so the target comes on day 10. The sum is 10 × (500 + 1400)/2 = 9,500 m.",
+    "questions": [
+      {
+        "text": "Find the tenth term of 3, 7, 11, …",
+        "choices": [
+          "43",
+          "40",
+          "39",
+          "36"
+        ],
+        "answer": 2,
+        "explanation": "Start at 3 and take nine steps of 4."
+      },
+      {
+        "text": "Find the common difference of 7, 4, 1, −2.",
+        "choices": [
+          "−3",
+          "3",
+          "4",
+          "−4"
+        ],
+        "answer": 0,
+        "explanation": "Subtract the earlier term from the later term, 4 − 7 = −3."
+      }
+    ],
+    "review": "Original · educator review pending",
+    "verified": "2026-12-23",
+    "license": "Original study material",
+    "published": true
+  },
+  {
+    "id": "triangles",
+    "grade": 10,
+    "subject": "Mathematics",
+    "title": "Similar triangles",
+    "language": "English",
+    "board": "CBSE",
+    "stream": "",
+    "year": "2026-27",
+    "source": "r41",
+    "objective": "Match sides in triangles of the same shape",
+    "body": "Two triangles are **similar** when corresponding angles match and corresponding lengths share a scale factor. Two equal angle pairs suffice because triangle angles add to 180°. The order of letters in a similarity statement records the matching vertices.",
+    "formula": "\\triangle ABC\\sim\\triangle PQR\\implies\\frac{AB}{PQ}=\\frac{BC}{QR}=\\frac{AC}{PR}",
+    "example": "A vertical metre stick casts a 0.8 m shadow on level ground. A nearby tree casts a 4 m shadow at the same time. The sunlight angle is shared and both objects are upright. The shadow is five times longer, so the tree is 5 m tall.",
+    "task": "A triangle with sides 3, 4 and 5 cm is enlarged until the shortest side is 9 cm. Find the other sides and justify the result.",
+    "solution": "The scale factor is 9/3 = 3. Multiply the matching sides by 3 to obtain 12 and 15 cm. The side ratios are still 3 to 4 to 5.",
+    "questions": [
+      {
+        "text": "An enlargement doubles all side lengths. How does the perimeter change?",
+        "choices": [
+          "It quadruples",
+          "It stays fixed",
+          "It halves",
+          "It doubles"
+        ],
+        "answer": 3,
+        "explanation": "Perimeter is a sum of lengths, each doubled."
+      },
+      {
+        "text": "Two triangles each have angles 45° and 75°. What is the remaining angle?",
+        "choices": [
+          "30°",
+          "60°",
+          "90°",
+          "120°"
+        ],
+        "answer": 1,
+        "explanation": "Subtract 120° from 180°."
+      }
+    ],
+    "review": "Original · educator review pending",
+    "verified": "2026-12-23",
+    "license": "Original study material",
+    "published": true
+  },
+  {
+    "id": "trigonometry",
+    "grade": 10,
+    "subject": "Mathematics",
+    "title": "Trigonometric ratios",
+    "language": "English",
+    "board": "CBSE",
+    "stream": "",
+    "year": "2026-27",
+    "source": "r41",
+    "objective": "Choose a ratio from the known sides of a right triangle",
+    "body": "The **hypotenuse** is the side opposite the right angle. Choose one acute angle as the reference. The opposite leg lies across from it, and the adjacent leg touches it. Similarity explains why triangles with the same acute angle have equal corresponding side ratios.",
+    "formula": "\\sin\\theta=\\frac{\\text{opposite}}{\\text{hypotenuse}},\\quad\\tan\\theta=\\frac{\\text{opposite}}{\\text{adjacent}}",
+    "example": "A ramp rises 3 m over a horizontal run of 4 m. The sloping length is 5 m by Pythagoras. Relative to the horizontal, sine is 3/5 and tangent is 3/4.",
+    "task": "Find cosine and tangent of an acute angle whose sine is 5/13. Explain how you recovered the missing side.",
+    "solution": "Use a right triangle with opposite side 5 and hypotenuse 13. The adjacent side is √(169 − 25) = 12. Thus cosine is 12/13 and tangent is 5/12.",
+    "questions": [
+      {
+        "text": "Find the tangent of 45°.",
+        "choices": [
+          "1",
+          "0",
+          "2",
+          "1/2"
+        ],
+        "answer": 0,
+        "explanation": "The legs of a right isosceles triangle are equal."
+      },
+      {
+        "text": "What is the sine of 30°?",
+        "choices": [
+          "1",
+          "0",
+          "1/2",
+          "√3"
+        ],
+        "answer": 2,
+        "explanation": "Cut an equilateral triangle into two right triangles. The short leg is half the original side."
+      }
+    ],
+    "review": "Original · educator review pending",
+    "verified": "2026-12-23",
+    "license": "Original study material",
+    "published": true
+  },
+  {
+    "id": "respiration",
+    "grade": 10,
+    "subject": "Science",
+    "title": "Life processes and respiration",
+    "language": "English",
+    "board": "CBSE",
+    "stream": "",
+    "year": "2026-27",
+    "source": "r42",
+    "objective": "Trace the path from breathing to energy transfer in cells",
+    "body": "**Breathing** moves air in and out of the lungs. **Cellular respiration** is a series of chemical changes that transfer energy from nutrients to usable forms including ATP. In aerobic respiration, oxygen helps cells release energy from glucose. The equation summarises the overall change.",
+    "formula": "\\mathrm{C_6H_{12}O_6+6O_2\\rightarrow6CO_2+6H_2O}",
+    "example": "After climbing stairs your breathing rate rises. Contracting muscles need ATP more quickly. Blood carries oxygen from the lungs to active tissues and carries carbon dioxide back. Thin air sac walls and a large surface area support this exchange.",
+    "task": "Explain how a plant can release oxygen during the day and still carry out respiration.",
+    "solution": "Respiration uses oxygen in living plant cells day and night. In bright light, photosynthesis can produce oxygen faster than respiration consumes it. Excess oxygen then diffuses out.",
+    "questions": [
+      {
+        "text": "Where does gas exchange take place in human lungs?",
+        "choices": [
+          "Trachea",
+          "Alveoli",
+          "Diaphragm",
+          "Nasal cavity"
+        ],
+        "answer": 1,
+        "explanation": "The alveoli are tiny sacs surrounded by capillaries."
+      },
+      {
+        "text": "Which gas is used in aerobic respiration?",
+        "choices": [
+          "Nitrogen",
+          "Carbon dioxide",
+          "Helium",
+          "Oxygen"
+        ],
+        "answer": 3,
+        "explanation": "Oxygen is a reactant in the overall process."
+      }
+    ],
+    "review": "Original · educator review pending",
+    "verified": "2026-12-23",
+    "license": "Original study material",
+    "published": true
+  },
+  {
+    "id": "reactions",
+    "grade": 10,
+    "subject": "Science",
+    "title": "Balancing chemical equations",
+    "language": "English",
+    "board": "CBSE",
+    "stream": "",
+    "year": "2026-27",
+    "source": "r42",
+    "objective": "Conserve atoms while balancing an equation",
+    "body": "A **balanced chemical equation** has equal counts of each type of atom on both sides. Change coefficients in front of complete formulas. A subscript belongs to the formula itself, so changing it can identify a different substance.",
+    "formula": "2\\mathrm{Mg}+\\mathrm{O_2}\\rightarrow2\\mathrm{MgO}",
+    "example": "In the magnesium oxide equation there are two oxygen atoms on the left. Put a 2 before MgO, then put a 2 before Mg to match the magnesium count. Both sides now have two magnesium atoms and two oxygen atoms.",
+    "task": "Balance Al + O₂ → Al₂O₃ and explain why six oxygen atoms help.",
+    "solution": "The smallest positive multiple of both 2 and 3 is 6. Use three O₂ and two Al₂O₃. The oxide contains four aluminium atoms, giving 4Al + 3O₂ → 2Al₂O₃.",
+    "questions": [
+      {
+        "text": "How many oxygen atoms does 3CO₂ represent?",
+        "choices": [
+          "2",
+          "3",
+          "6",
+          "5"
+        ],
+        "answer": 2,
+        "explanation": "Each of three molecules has two oxygen atoms."
+      },
+      {
+        "text": "What may change while balancing an equation?",
+        "choices": [
+          "Coefficients",
+          "Element symbols",
+          "Chemical subscripts",
+          "Identities of products"
+        ],
+        "answer": 0,
+        "explanation": "Coefficients change the number of units represented."
+      }
+    ],
+    "review": "Original · educator review pending",
+    "verified": "2026-12-23",
+    "license": "Original study material",
+    "published": true
+  },
+  {
+    "id": "acids",
+    "grade": 10,
+    "subject": "Science",
+    "title": "Acids, bases and pH",
+    "language": "English",
+    "board": "CBSE",
+    "stream": "",
+    "year": "2026-27",
+    "source": "r42",
+    "objective": "Interpret pH and explain neutralisation",
+    "body": "In water an **acid** increases the concentration of hydrogen ions, present as hydrated ions. A base can increase hydroxide ion concentration. At 25°C neutral water has pH 7. Lower values are acidic and higher values basic. A one-unit decrease corresponds to about ten times the hydrogen ion concentration in dilute solutions.",
+    "formula": "\\mathrm{H^+ + OH^- \\rightarrow H_2O}",
+    "example": "Two dilute samples have pH 4 and pH 6. The two-unit gap represents a factor of 10 × 10. The sample at pH 4 has about 100 times the hydrogen ion concentration of the other sample.",
+    "task": "Why can adding a suitable base to an acidic solution raise its pH? What would a universal indicator show?",
+    "solution": "Hydroxide ions combine with hydrogen ions to form water, lowering the effective hydrogen ion concentration. The indicator colour shifts towards the neutral range. Excess base may take it beyond that range.",
+    "questions": [
+      {
+        "text": "Which pH is basic at 25°C?",
+        "choices": [
+          "7",
+          "3",
+          "1",
+          "9"
+        ],
+        "answer": 3,
+        "explanation": "A pH above 7 is basic at this temperature."
+      },
+      {
+        "text": "A change from pH 5 to 4 represents roughly what change in hydrogen ion concentration?",
+        "choices": [
+          "Tenfold decrease",
+          "Tenfold increase",
+          "No change",
+          "Twofold increase"
+        ],
+        "answer": 1,
+        "explanation": "The pH scale is logarithmic."
+      }
+    ],
+    "review": "Original · educator review pending",
+    "verified": "2026-12-23",
+    "license": "Original study material",
+    "published": true
+  },
+  {
+    "id": "metals",
+    "grade": 10,
+    "subject": "Science",
+    "title": "Metals and displacement",
+    "language": "English",
+    "board": "CBSE",
+    "stream": "",
+    "year": "2026-27",
+    "source": "r42",
+    "objective": "Use observations to compare metal reactivity",
+    "body": "A **displacement reaction** occurs when a more reactive metal replaces a less reactive metal in an appropriate salt solution. Read the equation in terms of atoms and ions. The more reactive metal loses electrons and the less reactive metal ions gain them.",
+    "formula": "\\mathrm{Fe+CuSO_4\\rightarrow FeSO_4+Cu}",
+    "example": "In a teacher demonstration an iron strip in blue copper sulfate solution develops a reddish brown coating of copper. Iron atoms enter the solution as iron(II) ions. The colour becomes paler as copper ions are removed.",
+    "task": "Would a copper strip displace iron from iron(II) sulfate under the same conditions? Explain with the reactivity series.",
+    "solution": "Copper is below iron in the reactivity series, so copper does not readily supply electrons to iron(II) ions in this solution. No iron deposit is expected.",
+    "questions": [
+      {
+        "text": "In the example, what forms the coating on iron?",
+        "choices": [
+          "Copper",
+          "Iron sulfate",
+          "Sulfur",
+          "Oxygen"
+        ],
+        "answer": 0,
+        "explanation": "Copper ions gain electrons and form copper metal."
+      },
+      {
+        "text": "Which species loses electrons in the example?",
+        "choices": [
+          "Copper ions",
+          "Sulfate ions",
+          "Iron atoms",
+          "Copper atoms"
+        ],
+        "answer": 2,
+        "explanation": "An iron atom loses two electrons to become an iron(II) ion."
+      }
+    ],
+    "review": "Original · educator review pending",
+    "verified": "2026-12-23",
+    "license": "Original study material",
+    "published": true
   }
 ]

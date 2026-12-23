@@ -24,7 +24,7 @@ export function useSaved(){
  useEffect(()=>{keys().then(all=>change(all.map(String).filter(k=>k.startsWith('lesson:')).map(k=>k.slice(7)))).catch(()=>notify('Offline storage is unavailable.'))},[])
  async function save(l:Lesson){try{
  const key='lesson:'+l.id
- if(await get(key)){await del(key);change(ids.filter(i=>i!==l.id));return}
+ if(await get(key)){await del(key);navigator.serviceWorker?.controller?.postMessage('remove:/learn/'+l.id);change(ids.filter(i=>i!==l.id));notify('Removed from offline library.');return}
  if(!navigator.serviceWorker?.controller)throw Error()
  const reg=await navigator.serviceWorker.ready
  const channel=new MessageChannel()
@@ -45,7 +45,7 @@ export function Reader({lesson:l}:{lesson:Lesson}){
  window.addEventListener('scroll',onScroll,{passive:true});window.addEventListener('keydown',escape)
  return ()=>{window.removeEventListener('scroll',onScroll);window.removeEventListener('keydown',escape)}
  },[l.id])
- const siblings=lessons.filter(row=>row.grade===l.grade&&row.subject===l.subject&&row.language===l.language)
+ const siblings=lessons.filter(row=>row.grade===l.grade&&row.subject===l.subject&&row.language===l.language&&row.board===l.board)
  const index=siblings.indexOf(l),prev=siblings[index-1],next=siblings[index+1]
  const marked=marks.includes(l.id),complete=done.includes(l.id),saved=ids.includes(l.id)
  const sectionNames=['Concept','Worked example',...(isLab(l)?['Diagram']:[]),'Practice','Quick revision','Source']
@@ -66,10 +66,12 @@ export function Reader({lesson:l}:{lesson:Lesson}){
  <h2 id="concept">Concept</h2><Markdown text={l.body}/><MathLine tex={l.formula}/>
  <h2 id="worked">Worked example</h2><p>{l.example}</p>
  {isLab(l)&&<Diagram id={l.id}/>}
+ {['light','acids','metals'].includes(l.id)&&<details><summary>Lab theory and observations</summary><p>{l.id==='light'?'For a plane mirror, record pairs of angles measured from the normal with a protractor. Plot the angle of reflection against the angle of incidence. A slope near one supports the law of reflection. Check whether you traced the normal at 90° to the mirror.':l.id==='acids'?'In a supervised indicator demonstration, compare each colour with the supplied pH chart. Record observations before drawing a conclusion. Using different indicators for different samples makes colour comparisons unreliable.':'Compare the original colour of the solution with its colour after the teacher demonstration. Record both the colour and any deposit. A colour change alone cannot identify a metal. Use the identity of the original salt and the reactivity series.'}</p></details>}
  <h2 id="practice">Practice</h2><p>{l.task}</p>
  <details><summary>Show worked solution</summary><p>{l.solution}</p></details>
  <a className="inline-link print-hide" href={'/practice?lesson='+l.id}>Practise MCQs <ArrowRight size={18}/></a>
  <h2 id="quick">Quick revision</h2><p>{excerpt(l)} {l.questions[0].explanation}</p></div>
+ {siblings.length>1&&<details className="print-hide"><summary>More chapters in {l.subject}</summary>{siblings.filter(s=>s.id!==l.id).map(s=><p key={s.id}><a className="inline-link" href={'/learn/'+s.id}>{s.title}</a></p>)}</details>}
  <h2 id="source">Source</h2><p className="muted">{l.review}. {l.board?'Official syllabus reference':'Suggested textbook library for further reading'}.</p>
  {original&&<ResultRow r={original}/>}
  <div className="section-head print-hide"><CheckButton yes={complete} set={()=>finish(complete?done.filter(v=>v!==l.id):[...done,l.id])} label="Mark complete" done="Completed"/><a className="inline-link" href={'/report?lesson='+l.id}>Report a correction</a></div>

@@ -84,7 +84,7 @@ try{
  await p.clock.install();await click('Start mock test');await see('3:00');await p.clock.fastForward(181000);await see('Score · 0 / 3')
  await p.clock.resume().catch(()=>{})
  await go('/flashcards');await p.locator('.flash').click()
- await see('Count on from four');await click('Next');await see('2 / 40')
+ await see('Count on from four');await click('Next');await see('2 / '+JSON.parse(fs.readFileSync('data/lessons.json')).filter(l=>l.published!==false).flatMap(l=>l.questions).length)
  await go('/planner')
  await p.getByLabel('Study task').fill('Check polynomial roots')
  await p.getByLabel('Date and time').fill('2027-02-01T13:00')

@@ -16,7 +16,9 @@
     "test": "node tests/verify.mjs",
     "coverage": "node scripts/coverage.mjs",
     "test:data": "node scripts/admin.mjs validate && node tests/admin.mjs && node tests/database.mjs",
-    "capture": "node tests/capture.mjs"
+    "capture": "node tests/capture.mjs",
+    "test:seo": "node tests/public-seo.mjs",
+    "test:sweep": "node tests/sweep.mjs"
   },
   "dependencies": {
     "@fontsource-variable/plus-jakarta-sans": "^5.3.1",

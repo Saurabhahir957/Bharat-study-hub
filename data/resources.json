@@ -1493,5 +1493,277 @@
     "verified": "2026-12-23",
     "review": "Official source identified",
     "availability": "See link audit"
+  },
+  {
+    "id": "r65",
+    "title": "Mathematics model paper",
+    "kind": "samples",
+    "board": "GBSHSE",
+    "grades": [
+      10
+    ],
+    "publisher": "GBSHSE",
+    "url": "https://www.gbshse.in/Admin_website_api/Files/study_material/63030-mathematics-grade-10---basic-%28l-2%29-regular-%28l-1%29-2025---2026.pdf",
+    "year": "2025-26",
+    "languages": [
+      "English"
+    ],
+    "subject": "Mathematics",
+    "stream": "",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-23",
+    "review": "Official source identified",
+    "availability": "See link audit"
+  },
+  {
+    "id": "r66",
+    "title": "English sample questions",
+    "kind": "samples",
+    "board": "ASSEB",
+    "grades": [
+      10
+    ],
+    "publisher": "ASSEB",
+    "url": "https://www.sebaonline.org/textbooks/newbooks/SAMPLE_QUESTIONS_ENGLISH.pdf",
+    "year": "",
+    "languages": [
+      "English"
+    ],
+    "subject": "English",
+    "stream": "",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-23",
+    "review": "Official source identified",
+    "availability": "See link audit"
+  },
+  {
+    "id": "r67",
+    "title": "HSLC question paper blueprint",
+    "kind": "guides",
+    "board": "NBSE",
+    "grades": [
+      10
+    ],
+    "publisher": "NBSE",
+    "url": "https://nbsenl.edu.in/cms/document/58/syllabi",
+    "year": "2027",
+    "languages": [
+      "English"
+    ],
+    "subject": "",
+    "stream": "",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-23",
+    "review": "Official source identified",
+    "availability": "See link audit"
+  },
+  {
+    "id": "r68",
+    "title": "English syllabus and examination pattern",
+    "kind": "syllabus",
+    "board": "TBSE",
+    "grades": [
+      10
+    ],
+    "publisher": "TBSE",
+    "url": "https://tbse.tripura.gov.in/sites/default/files/English_0.pdf",
+    "year": "",
+    "languages": [
+      "English"
+    ],
+    "subject": "English",
+    "stream": "",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-23",
+    "review": "Official source identified",
+    "availability": "See link audit"
+  },
+  {
+    "id": "r69",
+    "title": "High school sample question papers",
+    "kind": "samples",
+    "board": "UBSE",
+    "grades": [
+      10
+    ],
+    "publisher": "UBSE",
+    "url": "https://ubse.uk.gov.in/document-category/high-school-sample-question-papers/",
+    "year": "",
+    "languages": [],
+    "subject": "",
+    "stream": "",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-23",
+    "review": "Official source identified",
+    "availability": "See link audit"
+  },
+  {
+    "id": "r70",
+    "title": "Sample papers and corrections",
+    "kind": "samples",
+    "board": "MBOSE",
+    "grades": [
+      6,
+      7,
+      8,
+      10
+    ],
+    "publisher": "MBOSE",
+    "url": "https://www.mbose.in/sample-question-paper",
+    "year": "",
+    "languages": [],
+    "subject": "",
+    "stream": "",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-23",
+    "review": "Official source identified",
+    "availability": "See link audit"
+  },
+  {
+    "id": "r71",
+    "title": "Higher secondary question paper design",
+    "kind": "guides",
+    "board": "COHSEM",
+    "grades": [
+      11,
+      12
+    ],
+    "publisher": "COHSEM",
+    "url": "https://cohsem.nic.in/question.html",
+    "year": "",
+    "languages": [],
+    "subject": "",
+    "stream": "",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-23",
+    "review": "Official source identified",
+    "availability": "See link audit"
+  },
+  {
+    "id": "r72",
+    "title": "Class 10 question paper design",
+    "kind": "guides",
+    "board": "BOSEM",
+    "grades": [
+      10
+    ],
+    "publisher": "BOSEM",
+    "url": "https://www.bsem.nic.in/downloads/qDesignRevCurriculum.pdf",
+    "year": "",
+    "languages": [],
+    "subject": "",
+    "stream": "",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-23",
+    "review": "Official source identified",
+    "availability": "See link audit"
+  },
+  {
+    "id": "r73",
+    "title": "गणित · Bilingual mathematics textbook",
+    "kind": "textbooks",
+    "board": "BSEB",
+    "grades": [
+      10
+    ],
+    "publisher": "Bihar State Textbook Publishing Corporation",
+    "url": "https://scert.bihar.gov.in/public/uploads/eresources/Math-10th.pdf",
+    "year": "",
+    "languages": [
+      "Hindi",
+      "English"
+    ],
+    "subject": "Mathematics",
+    "stream": "",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-23",
+    "review": "Official source identified",
+    "availability": "See link audit"
+  },
+  {
+    "id": "r74",
+    "title": "Intermediate examination papers",
+    "kind": "papers",
+    "board": "BIEAP",
+    "grades": [
+      11,
+      12
+    ],
+    "publisher": "BIEAP",
+    "url": "https://bie.ap.gov.in/papers",
+    "year": "",
+    "languages": [],
+    "subject": "",
+    "stream": "",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-23",
+    "review": "Official source identified",
+    "availability": "See link audit"
+  },
+  {
+    "id": "r75",
+    "title": "SSC general science paper II · Model 1",
+    "kind": "samples",
+    "board": "BSEAP",
+    "grades": [
+      10
+    ],
+    "publisher": "BSEAP",
+    "url": "https://www.bse.ap.gov.in/MQP_26/General%20Science%20Paper%20II%20%28TM%29%20Model%20Paper%201.pdf",
+    "year": "2025-26",
+    "languages": [
+      "Telugu"
+    ],
+    "subject": "Science",
+    "stream": "",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-23",
+    "review": "Official source identified",
+    "availability": "See link audit"
+  },
+  {
+    "id": "r76",
+    "title": "Mathematics textbook · English medium",
+    "kind": "textbooks",
+    "board": "BSE-TG",
+    "grades": [
+      10
+    ],
+    "publisher": "SCERT Telangana",
+    "url": "https://scert.telangana.gov.in/pdf/publication/ebooks/10%20mathematics%20em%202024-25.pdf",
+    "year": "2024-25",
+    "languages": [
+      "English"
+    ],
+    "subject": "Mathematics",
+    "stream": "",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-23",
+    "review": "Official source identified",
+    "availability": "See link audit"
   }
 ]

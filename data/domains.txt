@@ -1,6 +1,7 @@
 apopenschool.ap.gov.in
 asseb.in
 bboseonline.bihar.gov.in
+bie.ap.gov.in
 bieap.apcfss.in
 biharboardonline.bihar.gov.in
 books.ebalbharati.in
@@ -18,7 +19,9 @@ cohsem.nic.in
 cuet.nta.nic.in
 dge.tn.gov.in
 diksha.gov.in
+dsel.education.gov.in
 education.kerala.gov.in
+epathshala.nic.in
 hpbose.org
 jac.jharkhand.gov.in
 jeeadv.ac.in
@@ -36,6 +39,9 @@ rcbhopal.nios.ac.in
 rcdehradun.nios.ac.in
 samagra.kite.kerala.gov.in
 sanskriteducation.uk.gov.in
+scert.bihar.gov.in
+scert.kerala.gov.in
+scert.telangana.gov.in
 sos.cg.nic.in
 tbse.tripura.gov.in
 tgbie.cgg.gov.in
@@ -47,11 +53,14 @@ wbbse.wb.gov.in
 wbchse.wb.gov.in
 wbcros.ac.in
 www.bosse.ac.in
+www.bse.ap.gov.in
+www.bsem.nic.in
 www.bseodisha.ac.in
 www.bsetelangana.gov.in
 www.bssbpatna.ac
 www.cbse.gov.in
 www.cgbse.nic.in
+www.cisce.org
 www.dge.tn.gov.in
 www.dhsekerala.gov.in
 www.education.gov.in
@@ -64,9 +73,6 @@ www.mpbse.nic.in
 www.mpsos.nic.in
 www.nios.ac.in
 www.pseb.ac.in
+www.sebaonline.org
 www.telanganaopenschool.org
 www.upsc.gov.in
-www.cisce.org
-dsel.education.gov.in
-epathshala.nic.in
-scert.kerala.gov.in

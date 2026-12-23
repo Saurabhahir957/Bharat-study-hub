@@ -65,7 +65,7 @@ export function HomePage(){
  <div className="intro"><h1>One Nation. All Boards.<br/><span>Free <span className="under">Education.<svg aria-hidden="true" viewBox="0 0 255 15"><path d="M3 12Q110 -4 252 10Q133 5 3 15Z" fill="#ffb324"/></svg></span></span></h1>
  <p>Free study materials for Classes 1–12, school boards and competitive exams across India.</p>
  <SearchBox/><div className="popular"><b>Popular</b>{[['Class 10 Maths','/class/10?subject=Mathematics'],['NCERT Books','/textbooks?q=NCERT'],['JEE Main','/exams/jee-main']].map(([t,h])=><a key={h} href={h}>{t}</a>)}</div></div>
- <div className="art"><img src="/students.webp" width="1280" height="853" fetchPriority="high" alt="Two students reading and taking notes together"/></div></div></div>
+ <div className="art"><img src="/students.webp" srcSet="/students-small.webp 720w, /students.webp 1280w" sizes="(max-width:740px) 82vw, (max-width:1300px) 46vw, 610px" width="1280" height="853" fetchPriority="high" alt="Two students reading and taking notes together"/></div></div></div>
  <div className="wrap home"><Section title="Browse by class" href="/boards" label="View all boards"><div className="stages">
  {stages.map((s,i)=><a className={'stage '+colorNames[i]} href={'/classes?stage='+s.id} key={s.id}><span className="stage-art" style={{backgroundPosition:(i%2)*100+'% '+Math.floor(i/2)*100+'%'}}/><span className="stage-copy"><strong>{s.title}</strong><span>Classes {s.from}–{s.to}</span><ArrowRight size={21}/></span></a>)}
  </div></Section>

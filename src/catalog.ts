@@ -15,7 +15,7 @@ export const stages = [
  {title:'Middle School',id:'middle',from:6,to:8},
  {title:'Secondary',id:'secondary',from:9,to:10},
  {title:'Senior Secondary',id:'senior',from:11,to:12}]
-export const libraries:Record<string,string>={notes:'Study notes',textbooks:'Textbooks',papers:'Question papers',samples:'Sample papers',syllabus:'Syllabus',formulas:'Formula sheets',videos:'Video lessons',guides:'Exam guides',revision:'Quick revision',worksheets:'Worksheets',diagrams:'Interactive diagrams'}
+export const libraries:Record<string,string>={notes:'Study notes',textbooks:'Textbooks',papers:'Question papers',samples:'Sample papers',syllabus:'Syllabus',formulas:'Formula sheets',videos:'Video lessons',guides:'Exam guides',revision:'Quick revision',worksheets:'Worksheets',practicepapers:'Practice papers',important:'Important questions',practicals:'Lab theory',diagrams:'Interactive diagrams'}
 export const tools:Record<string,string>={practice:'MCQ practice',mock:'Mock tests',flashcards:'Flashcards',planner:'Study planner',bookmarks:'Bookmarks',recent:'Recent studies',offline:'Offline library',progress:'My study'}
 export const info:Record<string,string>={about:'About us',contact:'Contact & feedback',report:'Report incorrect content',privacy:'Privacy policy',terms:'Terms of use',copyright:'Copyright policy',disclaimer:'Disclaimer',accessibility:'Accessibility',sitemap:'Sitemap'}
 export const pages:Record<string,string>={boards:'All boards',classes:'Browse by class',library:'Study materials',exams:'Competitive exams',tools:'Study tools',search:'Search',languages:'Language & medium',...libraries,...tools,...info}
@@ -50,11 +50,12 @@ export const schoolResults:Result[]=[
 export const results:Result[]=[...schoolResults,
  ...exams.map(e=>({...blank,href:'/exams/'+e.id,title:e.title,exam:e.id,kind:'exams',extra:e.track})),
  ...boards.map(b=>({...blank,board:b.id,grades:b.grades,href:boardPath(b.id),title:b.id+' · '+b.name,kind:'boards',extra:b.region})),
+ ...Object.entries(libraries).map(([k,title])=>({...blank,title,href:'/'+k,kind:'library'})),
  ...Object.entries(tools).map(([k,title])=>({...blank,title,href:'/'+k,kind:'tools'})),
  ...grades.map(g=>({...blank,grades:[g],href:'/class/'+g,title:'Class '+g,kind:'classes'}))]
 export const uniq=(xs:string[])=>[...new Set(xs.filter(Boolean))].sort()
 export function searchText(r:Result){return [r.title,r.board,r.subject,r.extra,pages[r.kind],r.year,...r.languages,...r.grades.map(g=>'class '+g),r.exam,r.stream,...r.languages.map(l=>native[languages.indexOf(l)])].join(' ').toLocaleLowerCase().normalize('NFC')}
-const words=results.map(searchText)
+const words=new Map(results.map(r=>[r,searchText(r)]))
 function close(a:string,b:string){
  if(Math.abs(a.length-b.length)>1)return false
  if(a.length>b.length)return close(b,a)
@@ -64,7 +65,7 @@ function close(a:string,b:string){
 export function search(q:string,list=results){
  const terms=q.trim().toLocaleLowerCase().normalize('NFC').split(/\s+/).slice(0,10)
  if(!terms[0])return list
- return list.map(r=>{const hay=words[results.indexOf(r)]||searchText(r),title=r.title.toLowerCase()
+ return list.map(r=>{const hay=words.get(r)||searchText(r),title=r.title.toLowerCase()
  const score=terms.map(t=>{if(/^\d{1,2}$/.test(t))return r.grades.includes(+t)?3:0
  if(title.includes(t))return title===t?12:6
  if(hay.includes(t))return 3
