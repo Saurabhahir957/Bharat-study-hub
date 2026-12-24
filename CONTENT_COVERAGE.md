@@ -10,9 +10,9 @@ The catalogue counts links. It does not count every document a destination may c
 
 - 57 original lessons with one worked example, a written exercise and a formula or equation each. 128 original chapter MCQs also power the flashcards. 7 exam guides include 84 additional MCQs. Timed practice reuses these banks.
 
-- 34 lessons reference board-specific resources. The rest are standalone revision. Educator sign-off remains pending for all.
+- 34 lessons reference board-specific resources. Another 14 follow the chapter order of NCERT Class X Mathematics and 9 cover general revision. Educator sign-off remains pending for all.
 
-- 1272 references transcribed from official CBSE indexes. Individual availability is tracked separately.
+- 1272 references transcribed from official CBSE indexes include 137 curriculum references, 570 sample papers and 565 marking schemes. Individual availability is tracked separately.
 
 - 668 indexed contents entries across 61 books including 56 Balbharati editions, 4 NCERT indexes and a Tamil Nadu textbook. Entries include literary units and parallel media. Session applicability is unconfirmed.
 

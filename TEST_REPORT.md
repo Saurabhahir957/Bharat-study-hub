@@ -1,47 +1,43 @@
-# Test report · 23 December 2026
+# Phase 2 verification · 24 December 2026
 
-Tested locally with Node 24.22.3 and Playwright driving the installed headless Chromium. The working directory was /workspace/bharat-study-hub. The companion QA archive contains browser logs, the dependency audit, the final Lighthouse JSON, sample print outputs and screenshots. The preview uses the production bundle with indexing disabled.
+Checks ran against the local production build. The QA archive contains machine output, screenshots, two example print exports and the Lighthouse reports. See [RESUME.md](RESUME.md) for commands and [KNOWN_LIMITATIONS.md](KNOWN_LIMITATIONS.md) for the scope of this release.
 
-| Check | Observed result |
-| --- | --- |
-| npm run build | Passed catalogue validation, TypeScript and both Vite builds. 136 routes plus a custom 404 |
-| npm test | Passed all 136 HTML checks, unique titles, required metadata, CSP, 4,474 internal anchor occurrences, restricted paths and unsupported POST |
-| npm run test:sweep | Loaded all 136 pages in Chromium with rotating widths and checked for a single H1, body overflow, console exceptions and lesson math. No failures |
-| Student flows | Passed CBSE → Class 10 → Mathematics → Real numbers, focus, bigger text, saved bookmarks and completion after reload |
-| Search | Passed autocomplete, misspelling, Hindi matching, empty state, reset, stream selection and textbook destination |
-| Offline | Saved a lesson through IndexedDB and the service worker, disabled network, opened the library and verified lesson text and KaTeX |
-| Learning tools | Verified diagram value update, 1/2 scoring, correct answer text, single-question retry, JEE Main auto-submit at simulated expiry, flashcards, planner add/reload/check/delete and persistent theme |
-| node tests/exports.mjs | Downloaded and read the original Markdown notes. Printed a lesson and a six-section filtered Class 10 science practice paper to PDF. Verified custom 404 and absence of active sponsorship |
-| Feedback | Verified JSON download with no transmission |
-| Accessibility | axe-core WCAG 2.0/2.1 A and AA tag subset across seven viewport/page combinations reported zero violations. Skip link and Escape were exercised. No console errors on the final standard flows |
-| npm run test:data | Passed CLI validation, duplicate rejection, import, editing, publish/unpublish, private report handling and backup in a temporary copy |
-| PostgreSQL | Applied the migration to PGlite. Checked uniqueness, class bounds, publication constraints and denied private reads/writes under anon and authenticated roles |
-| npm run test:seo | Disposable release-mode render generated 96 indexable URLs. Verified canonical metadata, Hindi/English alternatives, crawl settings and exclusions |
-| npm audit | Zero known findings across all severity levels for the installed dependency lock |
-| External availability | 60 of 76 resources returned HTTP 200, 14 robots checks inconclusive, one redirect and one pending. See SOURCES.md for the separate board portal audit |
+## Build, data and editorial controls
 
-## Rendering
-
-Screenshot review checked the original study illustration, class-stage artwork, labels, reading order, theme colors, content fit, compact navigation and equation rendering. The home layout places search before class selection. The narrow layout keeps controls above the illustration. Independent mobile and tablet captures show the student art and class cards clear of the search box. The initial mobile prompt clipped, the senior-class label touched its artwork, an embedded font conflicted with CSP, and medium-width artwork crossed the search bounds. These were repaired. The final width sweep returned no overlap or overflow errors.
-
-| Screenshot | Viewport | View |
+| Check | Result | Evidence |
 | --- | --- | --- |
-| desktop.png | 1440 × 960 | Light home |
-| laptop.png | 1280 × 860 | Home and school stages |
-| tablet.png | 768 × 1024 | Two-column class grid |
-| mobile.png | 375 × 812 | Compact home and bottom navigation |
-| classes.png | 390 × 850 | CBSE Class 10 filters |
-| reader.png | 1280 × 940 | Electricity reader and rendered equation |
-| dark.png | 1024 × 900 | Dark home |
+| `npm run test:data` | Passed catalogue validation, CLI import and update, duplicate checks, review history, private reports and backups. Both SQL migrations passed in PGlite including role, write and publication restrictions. Staff authentication used a local identity fixture. | test-data.log |
+| `npm run test:editor` | Passed loopback editor authentication, bad origin rejection, invalid uploads, chapter relationship checks, CSV draft creation and backup. | editor.log |
+| `npm run coverage` | Regenerated coverage and publisher lists from local data. The 1,460 source records include two broken links excluded from publication. | coverage.log and CONTENT_COVERAGE.md |
+| `npm run build` | Passed validation, TypeScript, client and server bundles, static generation of 167 routes plus custom 404. | build.log |
+| `npm run test:seo` | Passed isolated public-origin fixture with 69 indexable routes, canonical and language metadata, and sitemap exclusions. Indexing remains off in the delivered build. | seo.log |
+| `node tests/inventory.mjs` | Checked 309 deployment files, 14 referenced index files, all 1,458 visible listings in search, exclusions, board isolation, one full lesson per reader, 14 ordered NCERT maths chapters, 668 contents entries and 212 distinct question texts with answers and explanations. | inventory.log |
+| `npm audit --audit-level=moderate` | Reported zero known vulnerabilities at check time. | audit.log |
 
-Widths checked programmatically on the homepage were 320, 360, 375, 390, 430, 600, 740, 741, 768, 880, 881, 970, 1024, 1041, 1100, 1190, 1191, 1280, 1440 and 1600 CSS pixels. The tests use reduced motion. Static review covered App, ui, Discover, Reader, MathLine, Tools, Sponsorship and the shared stylesheet. The route switch and catalogue are separate from the reader and local tools. The shared stylesheet owns the color and spacing system. Formula code is loaded on demand. The current search module still ships the full catalogue to every page. Splitting it is a scale-up task.
+## Browser and export tests
 
-## Mobile Lighthouse
+- **Chromium regression suite** · `npm test` passed for 167 rendered pages and 5,749 internal link occurrences. Checked titles, response headers, forbidden paths and error responses. Exercised board to reader navigation, Unicode and fuzzy search, medium and stream controls, equations, focus, bookmarking, diagram interaction, IndexedDB and offline lesson retrieval, scoring, timed submission, retry, flashcards, planner, theme and feedback export. The suite recorded zero browser errors.
+- **Accessibility** · axe reported zero findings across 11 page and viewport combinations using WCAG 2.0 and 2.1 A and AA tags. This sample does not establish full conformance. Manual keyboard, screen reader and physical-device coverage remains incomplete.
+- **Cross-browser feature tests** · `npm run test:phase2` passed in Chromium 156.0.8078.79, Firefox 162.0.1 and WebKit 27.2 at 390 × 870. These flows included search suggestions, NCERT progress, paper filtering, distinct flashcards by edition, Maharashtra chapters, CBSE session selection, calculators, element lookup, scoring with deductions, flags, refresh recovery, seven-day planning, Hindi and Marathi controls and a separately selected English study medium.
+- **Route sweep** · `npm run test:sweep` passed on Chromium. All 167 routes loaded at 320 px and were resized to 768, 1,440 and 1,920 px. Checked horizontal overflow, a single main heading, image alternatives, basic control labelling, mathematical rendering on lessons, browser errors and failed requests. Additional homepage geometry checks at 21 widths from 320 to 1,920 px found no tested overlaps or overflow.
+- **Exports** · `node tests/exports.mjs` passed the Markdown content check, absence of sponsor placements in the reader, print layout, six-section science practice set and missing page response. The archive includes electricity.pdf and practice.pdf.
+- **Visual review** · `npm run capture` produced 14 PNGs. Reviewed representative desktop, tablet and phone layouts including the NCERT course, the Maharashtra selector, reader and calculators. Earlier review led to separate Maharashtra grade shortcuts and removal of duplicate controls. The final screenshots include light and dark modes.
 
-Lighthouse 13.9.1 against the local production homepage reported performance **99**, accessibility **100**, best practices **100** and SEO **66**. The private robots configuration prevented the crawlability check from passing. There is no measured public-host SEO score. First contentful paint was 1.2 s, largest contentful paint 2.1 s, cumulative layout shift 0 and total blocking time 30 ms. The earlier mobile run scored 91 for performance before image and cache changes. These are individual synthetic runs, not traffic measurements.
+Initial runs exposed an accessible name mismatch and timing-sensitive navigation on a busy test host. Fixes preserved the visible class text, waited for content, math fonts and search filters, and allowed a longer readiness timeout. The final results above come from reruns. The full route sweep and axe checks ran in Chromium only.
 
-The final main JavaScript asset is about 113 kB gzipped per Vite. The preview server itself serves uncompressed files. Use host compression in production.
+## Lighthouse mobile measurements
 
-## Limits
+Each row is a single Lighthouse 13.9.1 mobile run on localhost after the automated browser suites finished. LCP measures largest contentful paint. TBT measures total blocking time. Scores are out of 100.
 
-There was no physical device, Safari, Firefox, human screen-reader, live database, live search indexing, formal accessibility certification or external load test. Automated tests validate implementation behavior. They cannot certify teaching accuracy or current board recognition.
+| Page | Performance | Accessibility | Best practices | SEO | LCP | TBT |
+| --- | --- | --- | --- | --- | --- | --- |
+| Home | 53 | 100 | 100 | 66 | 4.09 s | 4.91 s |
+| Maharashtra board | 53 | 100 | 100 | 66 | 3.92 s | 4.14 s |
+| Gravitation reader | 69 | 100 | 100 | 66 | 1.53 s | 4.39 s |
+| JEE Main guide | 69 | 100 | 100 | 66 | 1.53 s | 4.57 s |
+
+The noindex directive in the private build failed the crawlability audit as intended. Public SEO still needs measurement at the final origin. Blocking times are high. Lighthouse warned about a slower than expected CPU on the board, reader and exam runs. Prioritize profiling script execution and hydration and testing on low-end physical devices. These measurements provide lab data only. The archive includes the raw reports in lh-home.json, lh-board.json, lh-reader.json and lh-exam.json.
+
+## Verification limits
+
+The local checks did not certify board recognition, publisher rights or the accuracy of answers. Of 1,458 searchable external listings, 396 directly returned successful responses, 997 had no direct check, 62 had inconclusive robots checks, two remained pending and one redirected. Two broken references were excluded from search. No live Supabase instance was connected. No paid service, public site or advertising was activated.

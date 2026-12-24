@@ -37,6 +37,8 @@ function uniqSubjects() {
   return new Set(sources.map((r) => r.subject).filter(Boolean)).size
 }
 const date = new Date().toISOString().slice(0, 10)
+const cbseIndex = sources.filter((r) => r.review.startsWith('Official index'))
+const ncertMaths = lessons.filter((l) => l.source === 'ref-38' && !l.board)
 const coverage = [
   '# Content coverage · ' + date,
   'The catalogue counts links. It does not count every document a destination may contain. Reachable means the live check returned a nonempty HTTP 200 response. The other statuses need manual confirmation. No record implies comprehensive syllabus coverage, recognition today, or independent teacher approval.',
@@ -60,10 +62,20 @@ const coverage = [
     ' additional MCQs. Timed practice reuses these banks.',
   '- ' +
     lessons.filter((l) => l.board).length +
-    ' lessons reference board-specific resources. The rest are standalone revision. Educator sign-off remains pending for all.',
+    ' lessons reference board-specific resources. Another ' +
+    ncertMaths.length +
+    ' follow the chapter order of NCERT Class X Mathematics and ' +
+    (lessons.filter((l) => !l.board).length - ncertMaths.length) +
+    ' cover general revision. Educator sign-off remains pending for all.',
   '- ' +
-    sources.filter((r) => r.review.startsWith('Official index')).length +
-    ' references transcribed from official CBSE indexes. Individual availability is tracked separately.',
+    cbseIndex.length +
+    ' references transcribed from official CBSE indexes include ' +
+    cbseIndex.filter((r) => r.kind === 'syllabus').length +
+    ' curriculum references, ' +
+    cbseIndex.filter((r) => r.title.endsWith('sample paper')).length +
+    ' sample papers and ' +
+    cbseIndex.filter((r) => r.title.endsWith('marking scheme')).length +
+    ' marking schemes. Individual availability is tracked separately.',
   '- ' +
     Object.values(read('chapters')).flat().length +
     ' indexed contents entries across ' +

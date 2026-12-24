@@ -115,6 +115,8 @@ try {
   await page.locator('html[lang="hi"]').waitFor()
   await see('निःशुल्क')
   await go('/search?language=English')
+  // The search route applies URL facets after rendering the language-specific UI.
+  await page.waitForFunction(()=>document.querySelector('select[aria-label="माध्यम"]')?.value==='English')
   assert.equal(await page.getByLabel('माध्यम', { exact: true }).inputValue(), 'English')
   await click('हिन्दी · भाषा और माध्यम')
   await click('मराठी')

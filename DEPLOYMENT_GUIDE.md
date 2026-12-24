@@ -2,6 +2,12 @@
 
 The built site is static. The private Cloud preview serves `dist` on port 3000 and restarts on workspace wake. No public site, paid domain, database, payment account or remote repository has been provisioned.
 
+## What to deploy
+
+The supplied Phase 2 production ZIP contains the files from inside dist. Unzip at the root of an HTTPS static host. It is built in private mode with indexing disabled. For an indexable release rebuild from source with the final HTTPS origin. The source ZIP expands into bharat-study-hub. QA artifacts and the Git bundle stay outside the deployed directory.
+
+Preserve the catalog directory, all versioned files ending in .json.txt, the service worker, font assets and _headers. Enable Brotli or gzip for text, JS, CSS, HTML and JSON. Set immutable caching for fingerprinted assets and catalogue shards only. Revalidate HTML, sw.js and the manifest. Serve each directory's index.html and return 404.html with HTTP 404 for unknown paths. A catch-all redirect to the homepage will break address handling.
+
 ## Build and verify
 
 Use Node 24, npm and Python 3 for the link checker. Use an HTTPS origin at the root of a host. Subdirectory deployment needs a base-path change. Start from the repository directory.
@@ -17,7 +23,7 @@ npm start
 
 The server binds to all interfaces on port 3000. Keep it behind the private Cloud preview or on a trusted development network. Use the static output and a managed HTTPS front end for a public release. The local server has no editorial routes.
 
-In a second shell, run `npm test`, `npm run test:sweep`, `node tests/exports.mjs` and `npm run capture`. Set CHROMIUM to an installed Chromium executable if it is not at `/usr/bin/chromium`. Set ARTIFACTS to a writable screenshot and log directory.
+In a second shell, run `npm run test:editor`, `npm run test:phase2`, `npm test`, `npm run test:sweep`, `node tests/exports.mjs` and `npm run capture`. Set CHROMIUM to an installed Chromium executable if it is not at `/usr/bin/chromium`. Set ARTIFACTS to a writable screenshot and log directory.
 
 ## Public mode
 
@@ -35,9 +41,13 @@ grep 'rel="canonical"' dist/index.html
 5. Test a fresh browser and an existing PWA installation. Save a chapter, go offline, open `/offline`, follow the lesson link and check the equation. Confirm exam and reader routes load no advertising. Verify official links manually from the intended region.
 6. Keep the last working build and its content commit. A rollback should redeploy that complete build. A new build changes the service-worker version.
 
+## Free static hosting example
+
+A Cloudflare Pages project can serve the root of dist with a provider-assigned subdomain. Use a free static project with no paid add-ons, functions, usage-based upgrades or external storage. For a connected Git build, use the root containing package.json, set NODE_VERSION to 24, run the build command above and publish dist. For direct upload use a local build and upload only the extracted output. Verify quota terms at deployment time. Review the real HTTP responses for the 404 status, CSP, caching and redirects. Keep the editor bound to the operator's loopback device. No account or host project was created in this workspace.
+
 ## Search Console
 
-The private build disables crawling and has an empty sitemap. The release build creates canonical URLs, an XML sitemap, structured data and English/Hindi alternates where available. Board pages with no directly checked resources, student state pages and search results are excluded. A single sitemap is sufficient at this size.
+The private build disables crawling and has an empty sitemap. The release fixture generated 69 eligible routes at the current snapshot. Reader routes require explicit educator approval in the review field. The standalone NCERT course and original exercise sheets stay excluded pending review. The release build creates canonical URLs, an XML sitemap, structured data and English/Hindi alternates where available. Board pages with no directly checked resources, student state pages and search results are excluded. A single sitemap is sufficient at this size.
 
 After publishing, add the site as a URL-prefix property in [Google Search Console](https://search.google.com/search-console/about) using an authorized operator account. Verify ownership using the provider’s supported method. If using an HTML verification file, include the supplied file in `public/` and rebuild. Submit `sitemap.xml`. Check the homepage, one board, the Hindi page and a lesson with URL Inspection. Confirm Google sees the intended canonical and no accidental noindex. Indexing is not guaranteed.
 
