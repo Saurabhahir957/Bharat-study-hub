@@ -18,3 +18,7 @@ The catalogue is now split into versioned indexes. Lessons and offline navigatio
 ## Student tools and language controls
 
 Expanded the seven exam drills to 12 questions each. Added subject selection, answer recovery, navigation flags and marking rules. The existing Chromium regression suite passed after restoring the class shortcuts above the new shelf. Added Hindi and Marathi interface choices, a graphing calculator, unit conversion, marks and percentage calculations, a periodic table and weekly planning. New feature tests include cross-browser execution.
+
+## Private editorial workflow
+
+The editor runs on loopback with a random credential per process, a same-origin API, bounded requests and private quarantine. Tested isolated CSV draft creation, bad credentials and origin rejection, chapter validation and private backups. PGlite passed public access and optional editor/reviewer role tests with a local identity fixture. Chromium, WebKit and Firefox passed the new student workflow tests after fixing subject labelling, waiting for math fonts, and replacing the cross-document browser transition with a reduced-motion-aware CSS effect.

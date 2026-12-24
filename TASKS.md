@@ -3,7 +3,8 @@
 
 - [x] Inspect current project, run board research, extend publisher metadata and book contents.
 - [x] Split client data, implement chapter discovery, expand notes, tests and languages.
-- [ ] Student calculators, local editor and verified release evidence.
+- [x] Student calculators and local editor.
+- [ ] Final release evidence and packaging.
 
 
 ## Completed for the local release

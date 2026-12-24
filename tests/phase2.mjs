@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict'
 import {chromium,firefox,webkit} from 'playwright'
 const driver=({chromium,firefox,webkit})[process.env.ENGINE||'chromium']
-const browser=await driver.launch(driver===chromium?{executablePath:process.env.CHROMIUM||'/usr/bin/chromium',args:['--no-sandbox']}: {})
+const browser=await driver.launch(driver===chromium?{executablePath:process.env.CHROMIUM||'/usr/bin/chromium',args:['--no-sandbox']}: driver===webkit?{executablePath:process.env.WEBKIT||webkit.executablePath()}: {})
 const page=await browser.newPage({viewport:{width:390,height:870}})
 const errors=[]
 page.on('pageerror',e=>errors.push(e.message))
@@ -24,6 +24,7 @@ try{
  await page.locator('.unit a').filter({hasText:'Arithmetic Progression'}).first().click()
  await page.waitForURL('**/learn/mh-progression')
  await page.locator('.katex').first().waitFor()
+ await page.evaluate(()=>document.fonts.ready)
  await go('/boards/cbse')
  await page.getByLabel("Year",{exact:true}).selectOption("2024-25")
  await page.getByLabel('Find a chapter or paper').fill('chemistry')

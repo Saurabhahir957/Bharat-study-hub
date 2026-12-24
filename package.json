@@ -18,7 +18,10 @@
     "test:data": "node scripts/admin.mjs validate && node tests/admin.mjs && node tests/database.mjs",
     "capture": "node tests/capture.mjs",
     "test:seo": "node tests/public-seo.mjs",
-    "test:sweep": "node tests/sweep.mjs"
+    "test:sweep": "node tests/sweep.mjs",
+    "editor": "node scripts/editor.mjs",
+    "test:phase2": "node tests/phase2.mjs",
+    "test:editor": "node tests/editor.mjs"
   },
   "dependencies": {
     "@fontsource-variable/plus-jakarta-sans": "^5.3.1",

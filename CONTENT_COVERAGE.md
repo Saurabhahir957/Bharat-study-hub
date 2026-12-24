@@ -6,7 +6,7 @@ The catalogue counts links. It does not count every document a destination may c
 
 - 50 board directory entries. Portal checks include 28 Reachable, 2 Redirect, 18 Robots check inconclusive, 1 Restricted, 1 Pending.
 
-- 1452 publisher resource listings across 43 specific boards plus general and competitive resources. Checks include 30 Robots check inconclusive, 268 Reachable, 1 Redirect, 1152 Not checked, 1 Pending.
+- 1452 publisher resource listings across 43 specific boards plus general and competitive resources. Checks include 57 Robots check inconclusive, 330 Reachable, 1 Redirect, 1062 Not checked, 2 Pending.
 
 - 43 original lessons with one worked example, a written exercise and a formula or equation each. 86 original chapter MCQs also power the flashcards. 7 exam guides include 84 additional MCQs. Timed practice reuses these banks.
 
@@ -24,7 +24,7 @@ Grade shortcuts are provisional. The grade, stream and language of an individual
 
 | Board | Area | Class shortcuts | Resource links | HTTP 200 | Original lessons | Listed media |
 | --- | --- | --- | --- | --- | --- | --- |
-| CBSE | National | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12 | 1305 | 153 | 19 | English, Hindi |
+| CBSE | National | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12 | 1305 | 215 | 19 | English, Hindi |
 | CISCE | National | 10, 12 | 3 | 2 | 0 | English |
 | NIOS | National | 10, 12 | 4 | 3 | 0 | English, Hindi |
 | MSBSHSE | Maharashtra | 9, 10, 11, 12 | 59 | 59 | 15 | Marathi, Hindi, English, Urdu, Gujarati, Kannada, Telugu, Tamil, Bengali, Sindhi |
@@ -864,56 +864,56 @@ An absent cell means unknown or collection-wide. References are link-only. The s
 | cb-570 | CBSE | 12 | 2025-26 | Urdu Core | — | — | samples | Not checked |
 | cb-571 | CBSE | 12 | 2025-26 | Urdu Elective | — | — | samples | Not checked |
 | cb-572 | CBSE | 12 | 2025-26 | Urdu Elective | — | — | samples | Not checked |
-| cb-573 | CBSE | 10 | 2025-26 | Science | — | — | samples | Not checked |
-| cb-574 | CBSE | 10 | 2025-26 | Science | Hindi | — | samples | Not checked |
-| cb-575 | CBSE | 10 | 2025-26 | Science | — | — | samples | Not checked |
-| cb-576 | CBSE | 10 | 2025-26 | Science | Hindi | — | samples | Not checked |
-| cb-577 | CBSE | 10 | 2025-26 | Elements of Book Keeping and Accountancy | — | — | samples | Not checked |
-| cb-578 | CBSE | 10 | 2025-26 | Elements of Book Keeping and Accountancy | — | — | samples | Not checked |
-| cb-579 | CBSE | 10 | 2025-26 | Elements of Business | — | — | samples | Not checked |
-| cb-580 | CBSE | 10 | 2025-26 | Elements of Business | — | — | samples | Not checked |
-| cb-581 | CBSE | 10 | 2025-26 | English (Language & Literature) | — | — | samples | Not checked |
-| cb-582 | CBSE | 10 | 2025-26 | English (Language & Literature) | — | — | samples | Not checked |
-| cb-583 | CBSE | 10 | 2025-26 | English (Communicative) | — | — | samples | Not checked |
-| cb-584 | CBSE | 10 | 2025-26 | English (Communicative) | — | — | samples | Not checked |
-| cb-585 | CBSE | 10 | 2025-26 | Hindi A | — | — | samples | Not checked |
-| cb-586 | CBSE | 10 | 2025-26 | Hindi A | — | — | samples | Not checked |
-| cb-587 | CBSE | 10 | 2025-26 | Hindi B | — | — | samples | Not checked |
-| cb-588 | CBSE | 10 | 2025-26 | Hindi B | — | — | samples | Not checked |
-| cb-589 | CBSE | 10 | 2025-26 | Home Science | — | — | samples | Not checked |
-| cb-590 | CBSE | 10 | 2025-26 | Home Science | Hindi | — | samples | Not checked |
-| cb-591 | CBSE | 10 | 2025-26 | Home Science | — | — | samples | Not checked |
-| cb-592 | CBSE | 10 | 2025-26 | Home Science | Hindi | — | samples | Not checked |
-| cb-593 | CBSE | 10 | 2025-26 | Computer Application | — | — | samples | Not checked |
-| cb-594 | CBSE | 10 | 2025-26 | Computer Application | — | — | samples | Not checked |
-| cb-595 | CBSE | 10 | 2025-26 | Mathematics (Basic) | — | — | samples | Not checked |
-| cb-596 | CBSE | 10 | 2025-26 | Mathematics (Basic) | Hindi | — | samples | Not checked |
-| cb-597 | CBSE | 10 | 2025-26 | Mathematics (Basic) | — | — | samples | Not checked |
-| cb-598 | CBSE | 10 | 2025-26 | Mathematics (Standard) | — | — | samples | Not checked |
-| cb-599 | CBSE | 10 | 2025-26 | Mathematics (Standard) | Hindi | — | samples | Not checked |
-| cb-600 | CBSE | 10 | 2025-26 | Mathematics (Standard) | — | — | samples | Not checked |
+| cb-573 | CBSE | 10 | 2025-26 | Science | — | — | samples | Reachable |
+| cb-574 | CBSE | 10 | 2025-26 | Science | Hindi | — | samples | Reachable |
+| cb-575 | CBSE | 10 | 2025-26 | Science | — | — | samples | Reachable |
+| cb-576 | CBSE | 10 | 2025-26 | Science | Hindi | — | samples | Reachable |
+| cb-577 | CBSE | 10 | 2025-26 | Elements of Book Keeping and Accountancy | — | — | samples | Robots check inconclusive |
+| cb-578 | CBSE | 10 | 2025-26 | Elements of Book Keeping and Accountancy | — | — | samples | Robots check inconclusive |
+| cb-579 | CBSE | 10 | 2025-26 | Elements of Business | — | — | samples | Robots check inconclusive |
+| cb-580 | CBSE | 10 | 2025-26 | Elements of Business | — | — | samples | Robots check inconclusive |
+| cb-581 | CBSE | 10 | 2025-26 | English (Language & Literature) | — | — | samples | Robots check inconclusive |
+| cb-582 | CBSE | 10 | 2025-26 | English (Language & Literature) | — | — | samples | Robots check inconclusive |
+| cb-583 | CBSE | 10 | 2025-26 | English (Communicative) | — | — | samples | Robots check inconclusive |
+| cb-584 | CBSE | 10 | 2025-26 | English (Communicative) | — | — | samples | Robots check inconclusive |
+| cb-585 | CBSE | 10 | 2025-26 | Hindi A | — | — | samples | Robots check inconclusive |
+| cb-586 | CBSE | 10 | 2025-26 | Hindi A | — | — | samples | Robots check inconclusive |
+| cb-587 | CBSE | 10 | 2025-26 | Hindi B | — | — | samples | Robots check inconclusive |
+| cb-588 | CBSE | 10 | 2025-26 | Hindi B | — | — | samples | Robots check inconclusive |
+| cb-589 | CBSE | 10 | 2025-26 | Home Science | — | — | samples | Reachable |
+| cb-590 | CBSE | 10 | 2025-26 | Home Science | Hindi | — | samples | Reachable |
+| cb-591 | CBSE | 10 | 2025-26 | Home Science | — | — | samples | Reachable |
+| cb-592 | CBSE | 10 | 2025-26 | Home Science | Hindi | — | samples | Reachable |
+| cb-593 | CBSE | 10 | 2025-26 | Computer Application | — | — | samples | Robots check inconclusive |
+| cb-594 | CBSE | 10 | 2025-26 | Computer Application | — | — | samples | Robots check inconclusive |
+| cb-595 | CBSE | 10 | 2025-26 | Mathematics (Basic) | — | — | samples | Reachable |
+| cb-596 | CBSE | 10 | 2025-26 | Mathematics (Basic) | Hindi | — | samples | Reachable |
+| cb-597 | CBSE | 10 | 2025-26 | Mathematics (Basic) | — | — | samples | Reachable |
+| cb-598 | CBSE | 10 | 2025-26 | Mathematics (Standard) | — | — | samples | Reachable |
+| cb-599 | CBSE | 10 | 2025-26 | Mathematics (Standard) | Hindi | — | samples | Reachable |
+| cb-600 | CBSE | 10 | 2025-26 | Mathematics (Standard) | — | — | samples | Reachable |
 | cb-601 | CBSE | 10 | 2025-26 | Social Science | — | — | samples | Reachable |
 | cb-602 | CBSE | 10 | 2025-26 | Social Science | Hindi | — | samples | Reachable |
 | cb-603 | CBSE | 10 | 2025-26 | Social Science | — | — | samples | Reachable |
 | cb-604 | CBSE | 10 | 2025-26 | Social Science | Hindi | — | samples | Reachable |
-| cb-605 | CBSE | 10 | 2025-26 | NCC | — | — | samples | Not checked |
-| cb-606 | CBSE | 10 | 2025-26 | NCC | — | — | samples | Not checked |
-| cb-607 | CBSE | 10 | 2025-26 | Hindustani Music (Melodic) | — | — | samples | Not checked |
-| cb-608 | CBSE | 10 | 2025-26 | Hindustani Music (Melodic) | — | — | samples | Not checked |
-| cb-609 | CBSE | 10 | 2025-26 | Hindustani Music (Percussion) | — | — | samples | Not checked |
-| cb-610 | CBSE | 10 | 2025-26 | Hindustani Music (Percussion) | — | — | samples | Not checked |
-| cb-611 | CBSE | 10 | 2025-26 | Hindustani Music (Vocal) | — | — | samples | Not checked |
-| cb-612 | CBSE | 10 | 2025-26 | Hindustani Music (Vocal) | — | — | samples | Not checked |
+| cb-605 | CBSE | 10 | 2025-26 | NCC | — | — | samples | Reachable |
+| cb-606 | CBSE | 10 | 2025-26 | NCC | — | — | samples | Reachable |
+| cb-607 | CBSE | 10 | 2025-26 | Hindustani Music (Melodic) | — | — | samples | Robots check inconclusive |
+| cb-608 | CBSE | 10 | 2025-26 | Hindustani Music (Melodic) | — | — | samples | Robots check inconclusive |
+| cb-609 | CBSE | 10 | 2025-26 | Hindustani Music (Percussion) | — | — | samples | Reachable |
+| cb-610 | CBSE | 10 | 2025-26 | Hindustani Music (Percussion) | — | — | samples | Pending |
+| cb-611 | CBSE | 10 | 2025-26 | Hindustani Music (Vocal) | — | — | samples | Reachable |
+| cb-612 | CBSE | 10 | 2025-26 | Hindustani Music (Vocal) | — | — | samples | Reachable |
 | cb-613 | CBSE | 10 | 2025-26 | Carnatic Music-Melodic Instruments | — | — | samples | Not checked |
 | cb-614 | CBSE | 10 | 2025-26 | Carnatic Music-Melodic Instruments | — | — | samples | Not checked |
-| cb-615 | CBSE | 10 | 2025-26 | Carnatic Music-Percussion Instruments | — | — | samples | Not checked |
+| cb-615 | CBSE | 10 | 2025-26 | Carnatic Music-Percussion Instruments | — | — | samples | Robots check inconclusive |
 | cb-616 | CBSE | 10 | 2025-26 | Carnatic Music-Percussion Instruments | — | — | samples | Not checked |
-| cb-617 | CBSE | 10 | 2025-26 | Carnatic Music-Vocal | — | — | samples | Not checked |
-| cb-618 | CBSE | 10 | 2025-26 | Carnatic Music-Vocal | — | — | samples | Not checked |
-| cb-619 | CBSE | 10 | 2025-26 | Painting | — | — | samples | Not checked |
-| cb-620 | CBSE | 10 | 2025-26 | Painting | Hindi | — | samples | Not checked |
-| cb-621 | CBSE | 10 | 2025-26 | Painting | — | — | samples | Not checked |
-| cb-622 | CBSE | 10 | 2025-26 | Painting | Hindi | — | samples | Not checked |
+| cb-617 | CBSE | 10 | 2025-26 | Carnatic Music-Vocal | — | — | samples | Robots check inconclusive |
+| cb-618 | CBSE | 10 | 2025-26 | Carnatic Music-Vocal | — | — | samples | Robots check inconclusive |
+| cb-619 | CBSE | 10 | 2025-26 | Painting | — | — | samples | Reachable |
+| cb-620 | CBSE | 10 | 2025-26 | Painting | Hindi | — | samples | Reachable |
+| cb-621 | CBSE | 10 | 2025-26 | Painting | — | — | samples | Reachable |
+| cb-622 | CBSE | 10 | 2025-26 | Painting | Hindi | — | samples | Reachable |
 | cb-623 | CBSE | 10 | 2025-26 | Arabic | — | — | samples | Not checked |
 | cb-624 | CBSE | 10 | 2025-26 | Arabic | — | — | samples | Not checked |
 | cb-625 | CBSE | 10 | 2025-26 | Bengali | — | — | samples | Not checked |
@@ -928,54 +928,54 @@ An absent cell means unknown or collection-wide. References are link-only. The s
 | cb-634 | CBSE | 10 | 2025-26 | Bhutia | — | — | samples | Not checked |
 | cb-635 | CBSE | 10 | 2025-26 | Bodo | — | — | samples | Not checked |
 | cb-636 | CBSE | 10 | 2025-26 | Bodo | — | — | samples | Not checked |
-| cb-637 | CBSE | 10 | 2025-26 | French | — | — | samples | Not checked |
-| cb-638 | CBSE | 10 | 2025-26 | French | — | — | samples | Not checked |
-| cb-639 | CBSE | 10 | 2025-26 | German | — | — | samples | Not checked |
-| cb-640 | CBSE | 10 | 2025-26 | German | — | — | samples | Not checked |
-| cb-641 | CBSE | 10 | 2025-26 | Gujarati | — | — | samples | Not checked |
-| cb-642 | CBSE | 10 | 2025-26 | Gujarati | — | — | samples | Not checked |
-| cb-643 | CBSE | 10 | 2025-26 | Gurung | — | — | samples | Not checked |
-| cb-644 | CBSE | 10 | 2025-26 | Gurung | — | — | samples | Not checked |
-| cb-645 | CBSE | 10 | 2025-26 | Japanese | — | — | samples | Not checked |
-| cb-646 | CBSE | 10 | 2025-26 | Japanese | — | — | samples | Not checked |
-| cb-647 | CBSE | 10 | 2025-26 | Kannada | — | — | samples | Not checked |
-| cb-648 | CBSE | 10 | 2025-26 | Kannada | — | — | samples | Not checked |
-| cb-649 | CBSE | 10 | 2025-26 | Kashmiri | — | — | samples | Not checked |
-| cb-650 | CBSE | 10 | 2025-26 | Kashmiri | — | — | samples | Not checked |
-| cb-651 | CBSE | 10 | 2025-26 | Kokborok | — | — | samples | Not checked |
-| cb-652 | CBSE | 10 | 2025-26 | Kokborok | — | — | samples | Not checked |
-| cb-653 | CBSE | 10 | 2025-26 | Lepcha | — | — | samples | Not checked |
-| cb-654 | CBSE | 10 | 2025-26 | Lepcha | — | — | samples | Not checked |
-| cb-655 | CBSE | 10 | 2025-26 | Limboo | — | — | samples | Not checked |
-| cb-656 | CBSE | 10 | 2025-26 | Limboo | — | — | samples | Not checked |
-| cb-657 | CBSE | 10 | 2025-26 | Malayalam | — | — | samples | Not checked |
-| cb-658 | CBSE | 10 | 2025-26 | Malayalam | — | — | samples | Not checked |
-| cb-659 | CBSE | 10 | 2025-26 | Manipuri | — | — | samples | Not checked |
-| cb-660 | CBSE | 10 | 2025-26 | Manipuri | — | — | samples | Not checked |
-| cb-661 | CBSE | 10 | 2025-26 | Mizo | — | — | samples | Not checked |
-| cb-662 | CBSE | 10 | 2025-26 | Mizo | — | — | samples | Not checked |
-| cb-663 | CBSE | 10 | 2025-26 | Marathi | — | — | samples | Not checked |
-| cb-664 | CBSE | 10 | 2025-26 | Marathi | — | — | samples | Not checked |
-| cb-665 | CBSE | 10 | 2025-26 | Nepali | — | — | samples | Not checked |
-| cb-666 | CBSE | 10 | 2025-26 | Nepali | — | — | samples | Not checked |
-| cb-667 | CBSE | 10 | 2025-26 | Odia | — | — | samples | Not checked |
-| cb-668 | CBSE | 10 | 2025-26 | Odia | — | — | samples | Not checked |
-| cb-669 | CBSE | 10 | 2025-26 | Persian | — | — | samples | Not checked |
-| cb-670 | CBSE | 10 | 2025-26 | Persian | — | — | samples | Not checked |
-| cb-671 | CBSE | 10 | 2025-26 | Punjabi | — | — | samples | Not checked |
-| cb-672 | CBSE | 10 | 2025-26 | Punjabi | — | — | samples | Not checked |
-| cb-673 | CBSE | 10 | 2025-26 | Rai | — | — | samples | Not checked |
-| cb-674 | CBSE | 10 | 2025-26 | Rai | — | — | samples | Not checked |
-| cb-675 | CBSE | 10 | 2025-26 | Russian | — | — | samples | Not checked |
-| cb-676 | CBSE | 10 | 2025-26 | Russian | — | — | samples | Not checked |
-| cb-677 | CBSE | 10 | 2025-26 | Sanskrit | — | — | samples | Not checked |
-| cb-678 | CBSE | 10 | 2025-26 | Sanskrit | — | — | samples | Not checked |
-| cb-679 | CBSE | 10 | 2025-26 | Sanskrit Communicative | — | — | samples | Not checked |
-| cb-680 | CBSE | 10 | 2025-26 | Sanskrit Communicative | — | — | samples | Not checked |
-| cb-681 | CBSE | 10 | 2025-26 | Sherpa | — | — | samples | Not checked |
-| cb-682 | CBSE | 10 | 2025-26 | Sherpa | — | — | samples | Not checked |
+| cb-637 | CBSE | 10 | 2025-26 | French | — | — | samples | Robots check inconclusive |
+| cb-638 | CBSE | 10 | 2025-26 | French | — | — | samples | Robots check inconclusive |
+| cb-639 | CBSE | 10 | 2025-26 | German | — | — | samples | Robots check inconclusive |
+| cb-640 | CBSE | 10 | 2025-26 | German | — | — | samples | Robots check inconclusive |
+| cb-641 | CBSE | 10 | 2025-26 | Gujarati | — | — | samples | Robots check inconclusive |
+| cb-642 | CBSE | 10 | 2025-26 | Gujarati | — | — | samples | Robots check inconclusive |
+| cb-643 | CBSE | 10 | 2025-26 | Gurung | — | — | samples | Robots check inconclusive |
+| cb-644 | CBSE | 10 | 2025-26 | Gurung | — | — | samples | Robots check inconclusive |
+| cb-645 | CBSE | 10 | 2025-26 | Japanese | — | — | samples | Reachable |
+| cb-646 | CBSE | 10 | 2025-26 | Japanese | — | — | samples | Reachable |
+| cb-647 | CBSE | 10 | 2025-26 | Kannada | — | — | samples | Reachable |
+| cb-648 | CBSE | 10 | 2025-26 | Kannada | — | — | samples | Reachable |
+| cb-649 | CBSE | 10 | 2025-26 | Kashmiri | — | — | samples | Reachable |
+| cb-650 | CBSE | 10 | 2025-26 | Kashmiri | — | — | samples | Reachable |
+| cb-651 | CBSE | 10 | 2025-26 | Kokborok | — | — | samples | Reachable |
+| cb-652 | CBSE | 10 | 2025-26 | Kokborok | — | — | samples | Reachable |
+| cb-653 | CBSE | 10 | 2025-26 | Lepcha | — | — | samples | Reachable |
+| cb-654 | CBSE | 10 | 2025-26 | Lepcha | — | — | samples | Reachable |
+| cb-655 | CBSE | 10 | 2025-26 | Limboo | — | — | samples | Reachable |
+| cb-656 | CBSE | 10 | 2025-26 | Limboo | — | — | samples | Reachable |
+| cb-657 | CBSE | 10 | 2025-26 | Malayalam | — | — | samples | Reachable |
+| cb-658 | CBSE | 10 | 2025-26 | Malayalam | — | — | samples | Reachable |
+| cb-659 | CBSE | 10 | 2025-26 | Manipuri | — | — | samples | Reachable |
+| cb-660 | CBSE | 10 | 2025-26 | Manipuri | — | — | samples | Reachable |
+| cb-661 | CBSE | 10 | 2025-26 | Mizo | — | — | samples | Reachable |
+| cb-662 | CBSE | 10 | 2025-26 | Mizo | — | — | samples | Reachable |
+| cb-663 | CBSE | 10 | 2025-26 | Marathi | — | — | samples | Reachable |
+| cb-664 | CBSE | 10 | 2025-26 | Marathi | — | — | samples | Reachable |
+| cb-665 | CBSE | 10 | 2025-26 | Nepali | — | — | samples | Reachable |
+| cb-666 | CBSE | 10 | 2025-26 | Nepali | — | — | samples | Reachable |
+| cb-667 | CBSE | 10 | 2025-26 | Odia | — | — | samples | Reachable |
+| cb-668 | CBSE | 10 | 2025-26 | Odia | — | — | samples | Reachable |
+| cb-669 | CBSE | 10 | 2025-26 | Persian | — | — | samples | Reachable |
+| cb-670 | CBSE | 10 | 2025-26 | Persian | — | — | samples | Reachable |
+| cb-671 | CBSE | 10 | 2025-26 | Punjabi | — | — | samples | Reachable |
+| cb-672 | CBSE | 10 | 2025-26 | Punjabi | — | — | samples | Reachable |
+| cb-673 | CBSE | 10 | 2025-26 | Rai | — | — | samples | Reachable |
+| cb-674 | CBSE | 10 | 2025-26 | Rai | — | — | samples | Reachable |
+| cb-675 | CBSE | 10 | 2025-26 | Russian | — | — | samples | Reachable |
+| cb-676 | CBSE | 10 | 2025-26 | Russian | — | — | samples | Reachable |
+| cb-677 | CBSE | 10 | 2025-26 | Sanskrit | — | — | samples | Reachable |
+| cb-678 | CBSE | 10 | 2025-26 | Sanskrit | — | — | samples | Reachable |
+| cb-679 | CBSE | 10 | 2025-26 | Sanskrit Communicative | — | — | samples | Reachable |
+| cb-680 | CBSE | 10 | 2025-26 | Sanskrit Communicative | — | — | samples | Reachable |
+| cb-681 | CBSE | 10 | 2025-26 | Sherpa | — | — | samples | Reachable |
+| cb-682 | CBSE | 10 | 2025-26 | Sherpa | — | — | samples | Reachable |
 | cb-683 | CBSE | 10 | 2025-26 | Sindhi | — | — | samples | Reachable |
-| cb-684 | CBSE | 10 | 2025-26 | Sindhi | — | — | samples | Not checked |
+| cb-684 | CBSE | 10 | 2025-26 | Sindhi | — | — | samples | Reachable |
 | cb-685 | CBSE | 10 | 2025-26 | Spanish | — | — | samples | Reachable |
 | cb-686 | CBSE | 10 | 2025-26 | Spanish | — | — | samples | Reachable |
 | cb-687 | CBSE | 10 | 2025-26 | Tamil | — | — | samples | Reachable |
