@@ -8,10 +8,32 @@
     "status": "Reachable",
     "time": "2026-12-23T20:11:30+00:00"
   },
+  "https://banglarshiksha.gov.in/readwrite/online_classroom/Bengali%20Class%20IX%202nd%20Language.pdf": {
+    "status": "Robots check inconclusive",
+    "time": "2026-12-24T04:04:47+00:00"
+  },
+  "https://banglarshiksha.gov.in/readwrite/online_classroom/Bengali%20Class%20X%202nd%20Language.pdf": {
+    "status": "Robots check inconclusive",
+    "time": "2026-12-24T04:04:47+00:00"
+  },
+  "https://banglarshiksha.gov.in/readwrite/online_classroom/Class%20X_English_2nd%20Section.pdf": {
+    "status": "Robots check inconclusive",
+    "time": "2026-12-24T04:04:47+00:00"
+  },
   "https://bboseonline.bihar.gov.in/wp/BBOSE/BBOSEProfile.aspx": {
     "http": 200,
     "status": "Reachable",
     "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://bboseonline.bihar.gov.in/wp/BBOSE/webpage_pdf/XIISyllabus.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T04:04:47+00:00"
+  },
+  "https://bboseonline.bihar.gov.in/wp/BBOSE/webpage_pdf/XthSyllabus.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T04:04:47+00:00"
   },
   "https://bie.ap.gov.in/papers": {
     "status": "Robots check inconclusive",
@@ -110,6 +132,11 @@
     "status": "Reachable",
     "time": "2026-12-24T03:59:14+00:00"
   },
+  "https://books.ebalbharati.in/pdfs/1103020009.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T04:04:47+00:00"
+  },
   "https://books.ebalbharati.in/pdfs/1103020029.pdf": {
     "http": 200,
     "status": "Reachable",
@@ -204,6 +231,11 @@
     "http": 200,
     "status": "Reachable",
     "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://books.ebalbharati.in/pdfs/1203010504.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T04:04:47+00:00"
   },
   "https://books.ebalbharati.in/pdfs/1203020009.pdf": {
     "http": 200,
@@ -322,6 +354,11 @@
     "http": 200,
     "status": "Reachable",
     "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://bsmeb.org/syllabus": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T04:04:47+00:00"
   },
   "https://cbseacademic.nic.in/SQP_CLASSXii_2026-27.html": {
     "http": 200,
@@ -783,6 +820,25 @@
     "status": "Reachable",
     "time": "2026-12-24T03:59:14+00:00"
   },
+  "https://cdn.nios.ac.in/cms/documents/2026/Oct/18/1792322980_Academic_Prospectus_2026-27.pdf": {
+    "status": "Robots check inconclusive",
+    "time": "2026-12-24T04:04:47+00:00"
+  },
+  "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2026/02/202602081576322299.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T04:04:47+00:00"
+  },
+  "https://cdnbbsr.s3waas.gov.in/s3d1a21da7bca4abff8b0b61b87597de73/uploads/2026/01/202601031633478370.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T04:04:47+00:00"
+  },
+  "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260401618815229.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T04:04:47+00:00"
+  },
   "https://cetcell.mahacet.org/wp-content/uploads/2026/11/Cet_2027_28.pdf": {
     "http": 200,
     "status": "Reachable",
@@ -796,6 +852,10 @@
   "https://chseodisha.nic.in/": {
     "status": "Robots check inconclusive",
     "time": "2026-12-24T03:56:17+00:00"
+  },
+  "https://chseodisha.nic.in/wp-content/uploads/2024/11/Notification-for-rationalised-syllabus.pdf": {
+    "status": "Robots check inconclusive",
+    "time": "2026-12-24T04:04:47+00:00"
   },
   "https://ciet.ncert.gov.in/pmevidyadthtvchannelslist": {
     "http": 200,
@@ -816,6 +876,11 @@
     "http": 404,
     "status": "Broken",
     "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://cisce.org/wp-content/uploads/2025/03/10.-Physics.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T04:04:47+00:00"
   },
   "https://cisce.org/wp-content/uploads/2025/04/17.-ISC-Mathematics.pdf": {
     "http": 200,
@@ -844,6 +909,11 @@
   "https://diksha.gov.in/": {
     "status": "Robots check inconclusive",
     "time": "2026-12-24T03:56:17+00:00"
+  },
+  "https://download.ssapunjab.org/sub/instructions/2024/January/MathSimplifiedMaterial10th03_01_2024.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T04:04:47+00:00"
   },
   "https://dsel.education.gov.in/scheme/nmmss": {
     "http": 404,
@@ -879,6 +949,11 @@
     "status": "Reachable",
     "time": "2026-12-23T20:11:30+00:00"
   },
+  "https://jeeadv.ac.in/documents/IBEnglish_2026_1.pdf": {
+    "http": 404,
+    "status": "Broken",
+    "time": "2026-12-24T04:04:47+00:00"
+  },
   "https://jeeadv.ac.in/syllabus.html": {
     "http": 200,
     "status": "Reachable",
@@ -903,10 +978,23 @@
     "status": "Redirect",
     "time": "2026-12-24T03:56:17+00:00"
   },
+  "https://mpbse.nic.in/ModelPaper/2026-27/12th%20Maths.pdf": {
+    "status": "Robots check inconclusive",
+    "time": "2026-12-24T04:04:47+00:00"
+  },
+  "https://mpsos.nic.in/Blue%20Print%20%26%20Old%20Question%20Paper.htm": {
+    "status": "Robots check inconclusive",
+    "time": "2026-12-24T04:04:47+00:00"
+  },
   "https://msbos.mh-ssc.ac.in/": {
     "http": 200,
     "status": "Reachable",
     "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://msbos.mh-ssc.ac.in/Design/GR/%E0%A4%98%E0%A4%A1%E0%A5%80_%E0%A4%AA%E0%A5%81%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A4%BF%E0%A4%95%E0%A4%BE.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T04:04:47+00:00"
   },
   "https://nbsenl.edu.in/": {
     "http": 503,
@@ -931,13 +1019,30 @@
     "status": "Reachable",
     "time": "2026-12-23T20:11:30+00:00"
   },
+  "https://osbme.odisha.gov.in/api/Resources/Owner/653a386bab21bd937cdd45b8/Notice/397203ca70de4afaa26bad98f1f186e3.pdf": {
+    "http": 503,
+    "status": "Pending",
+    "time": "2026-12-24T04:04:47+00:00"
+  },
   "https://rajeduboard.rajasthan.gov.in/": {
     "status": "Robots check inconclusive",
     "time": "2026-12-24T03:56:17+00:00"
   },
+  "https://rajeduboard.rajasthan.gov.in/anudeshika-etc/anudeshika-syllabus.htm": {
+    "status": "Robots check inconclusive",
+    "time": "2026-12-24T04:04:47+00:00"
+  },
   "https://rajeduboard.rajasthan.gov.in/books/model.htm": {
     "status": "Robots check inconclusive",
     "time": "2026-12-24T03:56:17+00:00"
+  },
+  "https://rajeduboard.rajasthan.gov.in/books/model26.htm": {
+    "status": "Robots check inconclusive",
+    "time": "2026-12-24T04:04:47+00:00"
+  },
+  "https://rajeduboard.rajasthan.gov.in/bserbestcopies/yearselection.htm": {
+    "status": "Robots check inconclusive",
+    "time": "2026-12-24T04:04:47+00:00"
   },
   "https://rcbhopal.nios.ac.in/page/secondary-courses-material.html": {
     "http": 200,
@@ -948,6 +1053,11 @@
     "http": 200,
     "status": "Reachable",
     "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://rcpune.nios.ac.in/senior-secondary-courses-material.html": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T04:04:47+00:00"
   },
   "https://samagra.kite.kerala.gov.in/files/samagra-resource/uploads2/tbookscmq/eng/10/10/English_1760768103979_777845660.pdf": {
     "http": 200,
@@ -964,15 +1074,44 @@
     "status": "Reachable",
     "time": "2026-12-23T20:11:30+00:00"
   },
+  "https://sanskriteducation.uk.gov.in/syllabus/": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T04:04:47+00:00"
+  },
+  "https://scert.bihar.gov.in/public/uploads/circular/Panorma_English_Reader_II_Class_X%2810%29.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T04:04:47+00:00"
+  },
+  "https://scert.bihar.gov.in/public/uploads/eresources/Civics_Class-_9_%28Binder%29.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T04:04:47+00:00"
+  },
   "https://scert.bihar.gov.in/public/uploads/eresources/Math-10th.pdf": {
     "http": 200,
     "status": "Reachable",
     "time": "2026-12-23T20:30:27+00:00"
   },
+  "https://scert.bihar.gov.in/textbooks": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T04:04:47+00:00"
+  },
   "https://scert.kerala.gov.in/previous-question-papers/": {
     "http": 200,
     "status": "Reachable",
     "time": "2026-12-23T20:15:45+00:00"
+  },
+  "https://scert.kerala.gov.in/wp-content/uploads/2021/02/hss.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T04:04:47+00:00"
+  },
+  "https://scert.mizoram.gov.in/post/textbooks": {
+    "status": "Robots check inconclusive",
+    "time": "2026-12-24T04:04:47+00:00"
   },
   "https://scert.telangana.gov.in/pdf/publication/ebooks/10%20mathematics%20em%202024-25.pdf": {
     "status": "Robots check inconclusive",
@@ -983,6 +1122,11 @@
     "status": "Reachable",
     "time": "2026-12-23T20:11:30+00:00"
   },
+  "https://ssapunjab.org/edusat/studymaterial.html": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T04:04:47+00:00"
+  },
   "https://tbse.tripura.gov.in/": {
     "http": 200,
     "status": "Reachable",
@@ -992,6 +1136,21 @@
     "http": 200,
     "status": "Reachable",
     "time": "2026-12-23T20:30:27+00:00"
+  },
+  "https://telanganaopenschool.org/Inter_Model_QP_Blueprint.aspx": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T04:04:47+00:00"
+  },
+  "https://telanganaopenschool.org/Intertextbooks.aspx": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T04:04:47+00:00"
+  },
+  "https://telanganaopenschool.org/SSCTextBooks.aspx": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T04:04:47+00:00"
   },
   "https://tgbie.cgg.gov.in/": {
     "http": 200,
@@ -1013,14 +1172,32 @@
     "status": "Reachable",
     "time": "2026-12-23T20:11:30+00:00"
   },
+  "https://upmsp.edu.in/Board_ModelPaper.aspx": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T04:04:47+00:00"
+  },
   "https://upmsp.edu.in/Board_Syllabus.aspx": {
     "http": 200,
     "status": "Reachable",
     "time": "2026-12-23T20:11:30+00:00"
   },
+  "https://upmsp.edu.in/Downloads/ModelPaper/class10/928-Math.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T04:04:47+00:00"
+  },
+  "https://upsc.gov.in/uploads/2026/06/Notif-NDA-II-2026-Engl-200526.pdf": {
+    "status": "Robots check inconclusive",
+    "time": "2026-12-24T04:04:47+00:00"
+  },
   "https://wbbme.org/": {
     "status": "Robots check inconclusive",
     "time": "2026-12-24T03:56:17+00:00"
+  },
+  "https://wbbme.org/text-books/": {
+    "status": "Robots check inconclusive",
+    "time": "2026-12-24T04:04:47+00:00"
   },
   "https://wbbprimaryeducation.org/": {
     "status": "Robots check inconclusive",
@@ -1043,10 +1220,30 @@
     "status": "Reachable",
     "time": "2026-12-23T20:11:30+00:00"
   },
+  "https://wbcros.ac.in/madhyamik-secondary-9/": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T04:04:47+00:00"
+  },
+  "https://wbcros.ac.in/question-papers/": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T04:04:47+00:00"
+  },
+  "https://wbcros.ac.in/ucha-madhyamik-higher-secondary/": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T04:04:47+00:00"
+  },
   "https://www.bosse.ac.in/": {
     "http": 200,
     "status": "Reachable",
     "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://www.bosse.ac.in/online-course-material/": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T04:04:47+00:00"
   },
   "https://www.bse.ap.gov.in/MQP_26/General%20Science%20Paper%20II%20%28TM%29%20Model%20Paper%201.pdf": {
     "status": "Robots check inconclusive",
@@ -1070,10 +1267,25 @@
     "status": "Robots check inconclusive",
     "time": "2026-12-24T03:56:17+00:00"
   },
+  "https://www.bsmeb.org/books/class-10": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T04:04:47+00:00"
+  },
+  "https://www.bsmeb.org/books/class-12": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T04:04:47+00:00"
+  },
   "https://www.bssbpatna.ac/": {
     "http": 200,
     "status": "Reachable",
     "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://www.bssbpatna.ac/courses/": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T04:04:47+00:00"
   },
   "https://www.cbse.gov.in/cbsenew/cbse.html": {
     "http": 200,
@@ -1128,6 +1340,16 @@
     "status": "Reachable",
     "time": "2026-12-23T20:11:30+00:00"
   },
+  "https://www.mahahsscboard.in/en/questionPaper": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T04:04:47+00:00"
+  },
+  "https://www.mahahsscboard.in/hscsyllabus.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T04:04:47+00:00"
+  },
   "https://www.mbose.in/": {
     "http": 200,
     "status": "Reachable",
@@ -1158,6 +1380,14 @@
     "status": "Robots check inconclusive",
     "time": "2026-12-24T03:56:17+00:00"
   },
+  "https://www.ncert.nic.in/textbook/pdf/jemh1ps.pdf": {
+    "status": "Robots check inconclusive",
+    "time": "2026-12-24T04:04:47+00:00"
+  },
+  "https://www.ncert.nic.in/textbook/pdf/jesc111.pdf": {
+    "status": "Robots check inconclusive",
+    "time": "2026-12-24T04:04:47+00:00"
+  },
   "https://www.nios.ac.in/": {
     "http": 200,
     "status": "Reachable",
@@ -1176,6 +1406,16 @@
     "http": 200,
     "status": "Reachable",
     "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://www.upmsp.edu.in/Downloads/ModelPaper/class10/931-Science.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T04:04:47+00:00"
+  },
+  "https://www.upmsp.edu.in/Downloads/Syllabus/Class10/931-Science-Class-10.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T04:04:47+00:00"
   },
   "https://www.upsc.gov.in/uploads/2026/05/National-Defence-Academy-and-Naval-Academy-Examination-I-2026-Notice-E.pdf": {
     "status": "Robots check inconclusive",

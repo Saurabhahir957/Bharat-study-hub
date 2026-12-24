@@ -1,5 +1,6 @@
 apopenschool.ap.gov.in
 asseb.in
+banglarshiksha.gov.in
 bboseonline.bihar.gov.in
 bie.ap.gov.in
 bieap.apcfss.in
@@ -21,6 +22,7 @@ cohsem.nic.in
 cuet.nta.nic.in
 dge.tn.gov.in
 diksha.gov.in
+download.ssapunjab.org
 dsel.education.gov.in
 education.kerala.gov.in
 epathshala.nic.in
@@ -49,11 +51,13 @@ scert.kerala.gov.in
 scert.mizoram.gov.in
 scert.telangana.gov.in
 sos.cg.nic.in
+ssapunjab.org
 tbse.tripura.gov.in
 telanganaopenschool.org
 tgbie.cgg.gov.in
 ubse.uk.gov.in
 upmsp.edu.in
+upsc.gov.in
 wbbme.org
 wbbprimaryeducation.org
 wbbse.wb.gov.in

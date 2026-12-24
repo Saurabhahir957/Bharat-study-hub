@@ -2,13 +2,20 @@ import boardRows from '../data/boards.json'
 import lessonRows from '../data/lessons.json'
 import sourceRows from '../data/resources.json'
 import examRows from '../data/exams.json'
-import checks from '../data/checks.json'
+import rawChapters from '../data/chapters.json'
+import rawChecks from '../data/checks.json'
+export type Units=Record<string,{no:string,title:string}[]>
+export type ClientData={lessons:typeof lessonRows, resources:typeof sourceRows, checks:Record<string,{status:string}>, chapters:Units}
+declare global { var studyData:ClientData|undefined }
+const local=globalThis.studyData
+const checks=local?.checks??rawChecks
+export const chapters:Units=local?.chapters??rawChapters
 export const status = (url: string) =>
   (checks as Record<string, { status: string }>)[url]?.status || 'Pending'
 export const boards = boardRows.filter(active),
-  lessons = lessonRows.filter(active),
+  lessons = (local?.lessons??lessonRows).filter(active),
   exams = examRows.filter(active)
-export const sources = sourceRows.filter(active).filter((r) => status(r.url) !== 'Broken')
+export const sources = (local?.resources??sourceRows).filter(active).filter((r) => status(r.url) !== 'Broken')
 function active(r: object) {
   return !('published' in r) || r.published !== false
 }
@@ -166,7 +173,7 @@ export const schoolResults: Result[] = [
     ].join(' '),
     lesson: l,
   })),
-  ...sources.map((r) => ({ ...r, href: r.url, extra: r.publisher + ' ' + r.chapter, resource: r })),
+  ...sources.map((r) => ({ ...r, href: r.url, extra: [r.publisher, r.chapter, ...(chapters[r.id]||[]).map(x=>x.title)].join(' '), resource: r })),
 ]
 export const results: Result[] = [
   ...schoolResults,

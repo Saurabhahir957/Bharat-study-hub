@@ -3,6 +3,7 @@ import { createReadStream, statSync } from 'node:fs'
 import { extname, resolve } from 'node:path'
 import { headers } from './headers.mjs'
 const types = {
+  '.json': 'application/json; charset=utf-8',
   '.html': 'text/html; charset=utf-8',
   '.js': 'text/javascript',
   '.css': 'text/css',

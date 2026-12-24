@@ -6,7 +6,7 @@ The catalogue counts links. It does not count every document a destination may c
 
 - 50 board directory entries. Portal checks include 28 Reachable, 2 Redirect, 18 Robots check inconclusive, 1 Restricted, 1 Pending.
 
-- 1446 publisher resource listings across 41 specific boards plus general and competitive resources. Checks include 15 Robots check inconclusive, 174 Reachable, 1 Redirect, 1256 Not checked.
+- 1454 publisher resource listings across 43 specific boards plus general and competitive resources. Checks include 30 Robots check inconclusive, 208 Reachable, 1 Redirect, 1212 Not checked, 1 Pending, 2 Broken.
 
 - 28 original lessons with one worked example, a written exercise and a formula or equation each. 56 original chapter MCQs also power the flashcards. 7 exam guides include 21 additional MCQs. Timed practice reuses these banks.
 
@@ -23,27 +23,27 @@ Grade shortcuts are provisional. The grade, stream and language of an individual
 | Board | Area | Class shortcuts | Resource links | HTTP 200 | Original lessons | Listed media |
 | --- | --- | --- | --- | --- | --- | --- |
 | CBSE | National | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12 | 1305 | 93 | 19 | English, Hindi |
-| CISCE | National | 10, 12 | 3 | 1 | 0 | English |
-| NIOS | National | 10, 12 | 4 | 2 | 0 | English, Hindi |
-| MSBSHSE | Maharashtra | 9, 10, 11, 12 | 59 | 55 | 0 | Marathi, Hindi, English, Urdu, Gujarati, Kannada, Telugu, Tamil, Bengali, Sindhi |
-| UPMSP | Uttar Pradesh | 9, 10, 11, 12 | 5 | 1 | 0 | Hindi |
-| BSEB | Bihar | 10, 12 | 4 | 1 | 0 | Hindi, English |
+| CISCE | National | 10, 12 | 3 | 2 | 0 | English |
+| NIOS | National | 10, 12 | 4 | 3 | 0 | English, Hindi |
+| MSBSHSE | Maharashtra | 9, 10, 11, 12 | 59 | 59 | 0 | Marathi, Hindi, English, Urdu, Gujarati, Kannada, Telugu, Tamil, Bengali, Sindhi |
+| UPMSP | Uttar Pradesh | 9, 10, 11, 12 | 5 | 5 | 0 | Hindi |
+| BSEB | Bihar | 10, 12 | 4 | 4 | 0 | Hindi, English |
 | RBSE | Rajasthan | 10, 12 | 4 | 0 | 0 | Hindi |
 | MPBSE | Madhya Pradesh | 10, 12 | 3 | 0 | 0 | Hindi, English |
 | GSEB | Gujarat | 10, 12 | 0 | 0 | 0 | — |
 | KSEAB | Karnataka | 10, 12 | 0 | 0 | 0 | — |
 | TN | Tamil Nadu | 10, 12 | 1 | 0 | 0 | — |
 | KBPE | Kerala | 10 | 2 | 2 | 0 | English |
-| DHSE | Kerala | 11, 12 | 1 | 0 | 0 | — |
+| DHSE | Kerala | 11, 12 | 1 | 1 | 0 | — |
 | BSE-TG | Telangana | 10 | 1 | 0 | 0 | English |
 | TGBIE | Telangana | 11, 12 | 0 | 0 | 0 | — |
 | BSEAP | Andhra Pradesh | 10 | 1 | 0 | 0 | Telugu |
 | BIEAP | Andhra Pradesh | 11, 12 | 1 | 0 | 0 | — |
-| WBBSE | West Bengal | 10 | 0 | 0 | 0 | — |
+| WBBSE | West Bengal | 10 | 3 | 0 | 0 | Bengali, English |
 | WBCHSE | West Bengal | 11, 12 | 1 | 0 | 0 | — |
 | BSE-OD | Odisha | 10 | 1 | 1 | 0 | — |
 | CHSE | Odisha | 11, 12 | 1 | 0 | 0 | English |
-| PSEB | Punjab | 10, 12 | 0 | 0 | 0 | — |
+| PSEB | Punjab | 10, 12 | 2 | 2 | 0 | — |
 | BSEH | Haryana | 10, 12 | 1 | 1 | 0 | — |
 | HPBOSE | Himachal Pradesh | 10, 12 | 1 | 1 | 0 | — |
 | UBSE | Uttarakhand | 10, 12 | 1 | 1 | 0 | — |
@@ -59,18 +59,18 @@ Grade shortcuts are provisional. The grade, stream and language of an individual
 | MBSE | Mizoram | 10, 12 | 1 | 0 | 0 | — |
 | NBSE | Nagaland | 10, 12 | 1 | 0 | 0 | English |
 | APOSS | Andhra Pradesh | 10, 12 | 0 | 0 | 0 | — |
-| BBOSE | Bihar | 10, 12 | 2 | 0 | 0 | Hindi |
+| BBOSE | Bihar | 10, 12 | 2 | 2 | 0 | Hindi |
 | CGSOS | Chhattisgarh | 10, 12 | 0 | 0 | 0 | — |
 | MPSOS | Madhya Pradesh | 10, 12 | 1 | 0 | 0 | — |
-| BOSSE | Sikkim | 10, 12 | 1 | 0 | 0 | — |
-| TOSS | Telangana | 10, 12 | 3 | 0 | 0 | — |
-| WBCROS | West Bengal | 10, 12 | 3 | 0 | 0 | — |
+| BOSSE | Sikkim | 10, 12 | 1 | 1 | 0 | — |
+| TOSS | Telangana | 10, 12 | 3 | 3 | 0 | — |
+| WBCROS | West Bengal | 10, 12 | 3 | 3 | 0 | — |
 | WBBPE | West Bengal | 1, 2, 3, 4 | 0 | 0 | 0 | — |
 | WBBME | West Bengal | 10, 12 | 1 | 0 | 0 | — |
-| MSBOS | Maharashtra | — | 1 | 0 | 0 | Marathi |
-| BSMEB | Bihar | — | 3 | 0 | 0 | — |
-| BSSB | Bihar | — | 1 | 0 | 0 | — |
-| USEB | Uttarakhand | — | 1 | 0 | 0 | — |
+| MSBOS | Maharashtra | — | 1 | 1 | 0 | Marathi |
+| BSMEB | Bihar | — | 3 | 3 | 0 | — |
+| BSSB | Bihar | — | 1 | 1 | 0 | — |
+| USEB | Uttarakhand | — | 1 | 1 | 0 | — |
 | OSBME | Odisha | — | 1 | 0 | 0 | English |
 
 ## Class and subject coverage
@@ -112,11 +112,11 @@ Publisher filters indicate possible media in a collection, not availability of e
 
 | Medium | Publisher listings | Original lessons |
 | --- | --- | --- |
-| English | 111 | 27 |
+| English | 115 | 27 |
 | Hindi | 75 | 1 |
 | Marathi | 7 | 0 |
 | Gujarati | 1 | 0 |
-| Bengali | 1 | 0 |
+| Bengali | 3 | 0 |
 | Tamil | 1 | 0 |
 | Telugu | 2 | 0 |
 | Kannada | 1 | 0 |
@@ -133,11 +133,11 @@ Publisher filters indicate possible media in a collection, not availability of e
 | --- | --- | --- | --- |
 | JEE Main | 3 | 3 | r26, ref-41 |
 | JEE Advanced | 3 | 3 | r27, r28, ref-40 |
-| NEET UG | 3 | 3 | r29 |
+| NEET UG | 3 | 3 | r29, ed-6 |
 | MHT-CET | 3 | 3 | r30 |
 | CUET UG | 3 | 3 | r31, ref-42 |
-| NDA | 3 | 3 | r32, r33 |
-| NMMS scholarship | 3 | 3 | r34 |
+| NDA | 3 | 3 | r32, r33, ed-7 |
+| NMMS scholarship | 3 | 3 | r34, ed-8 |
 
 ## Resource-level mapping
 
@@ -1547,47 +1547,55 @@ An absent cell means unknown or collection-wide. References are link-only. The s
 | cb-1270 | CBSE | 10 | 2023-24 | Urdu A | — | — | samples | Not checked |
 | cb-1271 | CBSE | 10 | 2023-24 | Urdu B | — | — | samples | Not checked |
 | cb-1272 | CBSE | 10 | 2023-24 | Urdu B | — | — | samples | Not checked |
-| ref-1 | MSBSHSE | 10, 12 | — | — | — | — | samples | Not checked |
-| ref-2 | MSBSHSE | 11, 12 | — | — | English | — | syllabus | Not checked |
-| ref-3 | UPMSP | 10 | 2026-27 | Mathematics | Hindi | — | samples | Not checked |
-| ref-4 | UPMSP | 10 | 2026-27 | Science | Hindi | — | samples | Not checked |
-| ref-5 | UPMSP | 10 | 2026-27 | Science | Hindi | — | syllabus | Not checked |
-| ref-6 | UPMSP | 9, 10, 11, 12 | — | — | — | — | samples | Not checked |
-| ref-7 | BSEB | 10 | — | English | English | — | textbooks | Not checked |
-| ref-8 | BSEB | — | — | — | — | — | textbooks | Not checked |
-| ref-9 | BSEB | 9 | — | Civics | English, Hindi | — | textbooks | Not checked |
-| ref-10 | CISCE | 10 | — | Physics | English | — | syllabus | Not checked |
-| ref-11 | NIOS | 12 | — | — | — | — | textbooks | Not checked |
-| ref-12 | NIOS | 10, 12 | 2026-27 | — | English, Hindi | — | guides | Not checked |
-| ref-13 | RBSE | 10, 12 | 2026 | — | — | — | samples | Not checked |
-| ref-14 | RBSE | 10, 12 | — | — | — | — | guides | Not checked |
-| ref-15 | RBSE | — | — | — | Hindi | — | syllabus | Not checked |
-| ref-16 | MPBSE | 12 | 2026-27 | Mathematics | English, Hindi | — | samples | Not checked |
-| ref-17 | CHSE | 11, 12 | — | — | English | — | syllabus | Not checked |
-| ref-18 | BBOSE | 10 | — | — | Hindi | — | syllabus | Not checked |
-| ref-19 | BBOSE | 12 | — | — | Hindi | — | syllabus | Not checked |
-| ref-20 | MPSOS | — | — | — | — | — | papers | Not checked |
-| ref-21 | BOSSE | — | — | — | — | — | textbooks | Not checked |
-| ref-22 | TOSS | 10 | — | — | — | — | textbooks | Not checked |
-| ref-23 | TOSS | 12 | — | — | — | — | samples | Not checked |
-| ref-24 | TOSS | 12 | 2023-24 | — | — | — | textbooks | Not checked |
-| ref-25 | WBCROS | — | — | — | — | — | papers | Not checked |
-| ref-26 | WBCROS | 12 | — | — | — | — | syllabus | Not checked |
-| ref-27 | WBCROS | 10 | — | — | — | — | syllabus | Not checked |
-| ref-28 | WBBME | — | — | — | — | — | textbooks | Not checked |
-| ref-29 | MSBOS | — | — | — | Marathi | — | guides | Not checked |
-| ref-30 | BSMEB | — | — | — | — | — | syllabus | Not checked |
-| ref-31 | BSMEB | 12 | — | — | — | — | textbooks | Not checked |
-| ref-32 | BSMEB | 10 | — | — | — | — | textbooks | Not checked |
-| ref-33 | BSSB | — | — | — | — | — | guides | Not checked |
-| ref-34 | USEB | 6, 7, 8, 9, 10, 11, 12 | — | — | — | — | syllabus | Not checked |
-| ref-35 | DHSE | 12 | 2021 | — | — | — | papers | Not checked |
-| ref-36 | MBSE | — | — | — | — | — | textbooks | Not checked |
-| ref-37 | OSBME | — | 2025-26 | — | English | — | syllabus | Not checked |
-| ref-38 | General | 10 | — | Mathematics | English | — | textbooks | Not checked |
-| ref-39 | General | 10 | — | Science | English | — | textbooks | Not checked |
-| ref-40 | jee-advanced | — | 2026 | — | English | — | guides | Not checked |
-| ref-41 | jee-main | — | 2026 | — | English | — | papers | Not checked |
-| ref-42 | cuet | — | 2026 | — | English | — | guides | Not checked |
-| mh-1103020009 | MSBSHSE | 11 | — | History | English | Arts & Humanities | textbooks | Not checked |
-| mh-1203010504 | MSBSHSE | 12 | — | Sociology | English | Arts & Humanities | textbooks | Not checked |
+| ref-1 | MSBSHSE | 10, 12 | — | — | — | — | samples | Reachable |
+| ref-2 | MSBSHSE | 11, 12 | — | — | English | — | syllabus | Reachable |
+| ref-3 | UPMSP | 10 | 2026-27 | Mathematics | Hindi | — | samples | Reachable |
+| ref-4 | UPMSP | 10 | 2026-27 | Science | Hindi | — | samples | Reachable |
+| ref-5 | UPMSP | 10 | 2026-27 | Science | Hindi | — | syllabus | Reachable |
+| ref-6 | UPMSP | 9, 10, 11, 12 | — | — | — | — | samples | Reachable |
+| ref-7 | BSEB | 10 | — | English | English | — | textbooks | Reachable |
+| ref-8 | BSEB | — | — | — | — | — | textbooks | Reachable |
+| ref-9 | BSEB | 9 | — | Civics | English, Hindi | — | textbooks | Reachable |
+| ref-10 | CISCE | 10 | — | Physics | English | — | syllabus | Reachable |
+| ref-11 | NIOS | 12 | — | — | — | — | textbooks | Reachable |
+| ref-12 | NIOS | 10, 12 | 2026-27 | — | English, Hindi | — | guides | Robots check inconclusive |
+| ref-13 | RBSE | 10, 12 | 2026 | — | — | — | samples | Robots check inconclusive |
+| ref-14 | RBSE | 10, 12 | — | — | — | — | guides | Robots check inconclusive |
+| ref-15 | RBSE | — | — | — | Hindi | — | syllabus | Robots check inconclusive |
+| ref-16 | MPBSE | 12 | 2026-27 | Mathematics | English, Hindi | — | samples | Robots check inconclusive |
+| ref-17 | CHSE | 11, 12 | — | — | English | — | syllabus | Robots check inconclusive |
+| ref-18 | BBOSE | 10 | — | — | Hindi | — | syllabus | Reachable |
+| ref-19 | BBOSE | 12 | — | — | Hindi | — | syllabus | Reachable |
+| ref-20 | MPSOS | — | — | — | — | — | papers | Robots check inconclusive |
+| ref-21 | BOSSE | — | — | — | — | — | textbooks | Reachable |
+| ref-22 | TOSS | 10 | — | — | — | — | textbooks | Reachable |
+| ref-23 | TOSS | 12 | — | — | — | — | samples | Reachable |
+| ref-24 | TOSS | 12 | 2023-24 | — | — | — | textbooks | Reachable |
+| ref-25 | WBCROS | — | — | — | — | — | papers | Reachable |
+| ref-26 | WBCROS | 12 | — | — | — | — | syllabus | Reachable |
+| ref-27 | WBCROS | 10 | — | — | — | — | syllabus | Reachable |
+| ref-28 | WBBME | — | — | — | — | — | textbooks | Robots check inconclusive |
+| ref-29 | MSBOS | — | — | — | Marathi | — | guides | Reachable |
+| ref-30 | BSMEB | — | — | — | — | — | syllabus | Reachable |
+| ref-31 | BSMEB | 12 | — | — | — | — | textbooks | Reachable |
+| ref-32 | BSMEB | 10 | — | — | — | — | textbooks | Reachable |
+| ref-33 | BSSB | — | — | — | — | — | guides | Reachable |
+| ref-34 | USEB | 6, 7, 8, 9, 10, 11, 12 | — | — | — | — | syllabus | Reachable |
+| ref-35 | DHSE | 12 | 2021 | — | — | — | papers | Reachable |
+| ref-36 | MBSE | — | — | — | — | — | textbooks | Robots check inconclusive |
+| ref-37 | OSBME | — | 2025-26 | — | English | — | syllabus | Pending |
+| ref-38 | General | 10 | — | Mathematics | English | — | textbooks | Robots check inconclusive |
+| ref-39 | General | 10 | — | Science | English | — | textbooks | Robots check inconclusive |
+| ref-40 | jee-advanced | — | 2026 | — | English | — | guides | Broken |
+| ref-41 | jee-main | — | 2026 | — | English | — | papers | Reachable |
+| ref-42 | cuet | — | 2026 | — | English | — | guides | Reachable |
+| mh-1103020009 | MSBSHSE | 11 | — | History | English | Arts & Humanities | textbooks | Reachable |
+| mh-1203010504 | MSBSHSE | 12 | — | Sociology | English | Arts & Humanities | textbooks | Reachable |
+| ed-1 | WBBSE | 10 | — | Bengali | Bengali | — | samples | Robots check inconclusive |
+| ed-2 | WBBSE | 10 | — | English | English | — | samples | Robots check inconclusive |
+| ed-3 | WBBSE | 9 | — | Bengali | Bengali | — | samples | Robots check inconclusive |
+| ed-4 | PSEB | 8, 9, 10, 11, 12 | 2018 | — | — | — | guides | Reachable |
+| ed-5 | PSEB | 10 | 2023-24 | Mathematics | — | — | samples | Reachable |
+| ed-6 | neet | — | 2026 | — | English | — | guides | Reachable |
+| ed-7 | nda | — | 2026 | — | English | — | guides | Robots check inconclusive |
+| ed-8 | nmms | 8 | 2019 | — | English | — | guides | Broken |

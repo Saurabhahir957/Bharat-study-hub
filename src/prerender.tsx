@@ -1,7 +1,8 @@
 import { renderToString } from 'react-dom/server'
 import { readFileSync, writeFileSync, readdirSync, mkdirSync } from 'node:fs'
 import { App } from './App'
-import { routeTitles, lessons, boards, sources, boardPath, status } from './catalog'
+import { createHash } from 'node:crypto'
+import { chapters, routeTitles, lessons, boards, sources, boardPath, status } from './catalog'
 const read = (file: string) => readFileSync(file, 'utf8')
 const template = read('dist/index.html')
 const site = process.env.SITE_URL ? new URL(process.env.SITE_URL).origin : ''
@@ -10,6 +11,44 @@ const escape = (s: string) =>
   s.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('"', '&quot;')
 const urls: string[] = []
 const routes = Object.keys(routeTitles)
+// Versioned, shared indexes. Reader and offline pages are self-contained.
+mkdirSync('dist/catalog',{recursive:true})
+const groups = new Map<string,number[]>()
+sources.forEach((r,i)=>{
+ const k=r.board==='CBSE'?[r.board,r.kind,r.year,r.grades.join('-')].join('-'):r.board||'national'
+ if(!groups.has(k))groups.set(k,[])
+ groups.get(k)!.push(i)
+})
+const indexes=[...groups].map(([key,indices])=>{
+ const json=JSON.stringify(indices.map(i=>[i,sources[i],status(sources[i].url)]))
+ const file='/catalog/'+key+'-'+createHash('sha256').update(json).digest('hex').slice(0,12)+'.json.txt'
+ writeFileSync('dist'+file,json)
+ return {file,indices}
+})
+function bootData(path:string){
+ const [,kind,id]=path.split('/')
+ const lesson=lessons.find(l=>kind==='learn'&&l.id===id)
+ const keep=(r:typeof sources[number])=>['library','search','languages'].includes(kind)||kind===r.kind||
+  (kind==='class'&&r.grades.includes(+id)&&!r.exam)||
+  (kind==='boards'&&r.board.toLowerCase()===id)||
+  (kind==='exams'&&r.exam===id)
+ const files:string[]=[]
+ const resources=sources.filter(r=>r.id===lesson?.source)
+ const contents:typeof chapters={}
+ for(const {file,indices} of indexes){
+   const matching=indices.filter(i=>keep(sources[i]))
+   if(!matching.length)continue
+   if(matching.length===indices.length)files.push(file)
+   else resources.push(...matching.map(i=>sources[i]))
+   for(const i of matching){const key=sources[i].id;if(chapters[key])contents[key]=chapters[key]}
+ }
+ // For mixed indexes, preserve the same source order as server markup.
+ const checks=Object.fromEntries([...boards,...resources].map(r=>[r.url,{status:status(r.url)}]))
+ const rows=lessons.map(l=>l===lesson||['revision','worksheets','important','practicepapers'].includes(kind)?l:
+   {...l,body:['search','class','library','notes','formulas'].includes(kind)?l.body:'',task:'',example:'',solution:'',
+    questions:['practice','mock','flashcards'].includes(kind)?l.questions:[]})
+ return '<script type="application/json" id="study-data">'+JSON.stringify({files,lessons:rows,checks,chapters:contents,resources:resources.map(r=>[sources.indexOf(r),r,status(r.url)])}).replaceAll('<','\\u003c')+'</script>'
+}
 for (const path of [...routes, '/404']) {
   const title =
     path === '/'
@@ -29,7 +68,7 @@ for (const path of [...routes, '/404']) {
       '/report',
       '/contact',
     ].includes(path) &&
-    (!b || sources.some((s) => s.board === b.id && status(s.url) === 'Reachable'))
+    (!l || !l.review.includes('pending')) && (!b || sources.some((s) => s.board === b.id && status(s.url) === 'Reachable'))
   const desc = l
     ? l.objective + ' · ' + l.subject + ' practice and worked examples.'
     : path === '/'
@@ -64,7 +103,7 @@ for (const path of [...routes, '/404']) {
     '@type': l ? 'LearningResource' : path === '/' ? 'WebSite' : 'WebPage',
     name: title,
     description: desc,
-    inLanguage: l?.language === 'Hindi' ? 'hi' : 'en',
+    inLanguage: l?.language === 'Hindi' ? 'hi' : l?.language==='Marathi'?'mr':'en',
     isAccessibleForFree: true,
     educationalLevel: l ? 'Class ' + l.grade : undefined,
     url: site ? site + path : undefined,
@@ -94,7 +133,7 @@ for (const path of [...routes, '/404']) {
     )
     .replace(
       '<div id="root"></div>',
-      () => '<div id="root" data-path="' + path + '">' + markup + '</div>',
+      () => bootData(path) + '<div id="root" data-path="' + path + '">' + markup + '</div>',
     )
   if (path !== '/404') mkdirSync('dist' + path, { recursive: true })
   writeFileSync(path === '/404' ? 'dist/404.html' : 'dist' + path + '/index.html', html)

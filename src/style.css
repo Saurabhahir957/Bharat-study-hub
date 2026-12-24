@@ -1440,3 +1440,13 @@ summary {
     border-radius: 0;
   }
 }
+
+.shelf { margin:24px 0;background:var(--subtle);border:1px solid var(--line);padding:clamp(14px,2.5vw,32px);border-radius:20px }
+.shelf .section-head{margin-top:0}
+.shelf .filters{margin:18px 0}
+.units{background:var(--tint);padding:12px 20px;margin:-12px 0 20px;border-radius:0 0 12px 12px}
+.units summary{color:var(--action);font-weight:700}
+.unit{display:flex;gap:18px;padding:10px 0;border-top:1px solid var(--line)}
+.unit b{min-width:40px}
+.row,.unit,.panel,.chips,.boardgrid {overflow-wrap:anywhere}
+.field select{max-width:100%}

@@ -30880,5 +30880,185 @@
     "verified": "2026-12-24",
     "review": "Publisher contents inspected · edition applicability pending",
     "availability": "See link audit"
+  },
+  {
+    "id": "ed-1",
+    "title": "Bengali second language · model tasks",
+    "kind": "samples",
+    "board": "WBBSE",
+    "grades": [
+      10
+    ],
+    "publisher": "School Education Department, West Bengal",
+    "url": "https://banglarshiksha.gov.in/readwrite/online_classroom/Bengali%20Class%20X%202nd%20Language.pdf",
+    "year": "",
+    "languages": [
+      "Bengali"
+    ],
+    "subject": "Bengali",
+    "stream": "",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-24",
+    "review": "Official source identified",
+    "availability": "See link audit"
+  },
+  {
+    "id": "ed-2",
+    "title": "English · model activity tasks",
+    "kind": "samples",
+    "board": "WBBSE",
+    "grades": [
+      10
+    ],
+    "publisher": "School Education Department, West Bengal",
+    "url": "https://banglarshiksha.gov.in/readwrite/online_classroom/Class%20X_English_2nd%20Section.pdf",
+    "year": "",
+    "languages": [
+      "English"
+    ],
+    "subject": "English",
+    "stream": "",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-24",
+    "review": "Official source identified",
+    "availability": "See link audit"
+  },
+  {
+    "id": "ed-3",
+    "title": "Bengali second language · model tasks",
+    "kind": "samples",
+    "board": "WBBSE",
+    "grades": [
+      9
+    ],
+    "publisher": "School Education Department, West Bengal",
+    "url": "https://banglarshiksha.gov.in/readwrite/online_classroom/Bengali%20Class%20IX%202nd%20Language.pdf",
+    "year": "",
+    "languages": [
+      "Bengali"
+    ],
+    "subject": "Bengali",
+    "stream": "",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-24",
+    "review": "Official source identified",
+    "availability": "See link audit"
+  },
+  {
+    "id": "ed-4",
+    "title": "EDUSAT study materials archive",
+    "kind": "guides",
+    "board": "PSEB",
+    "grades": [
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "publisher": "School Education Department, Punjab",
+    "url": "https://ssapunjab.org/edusat/studymaterial.html",
+    "year": "2018",
+    "languages": [],
+    "subject": "",
+    "stream": "",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-24",
+    "review": "Official source identified",
+    "availability": "See link audit"
+  },
+  {
+    "id": "ed-5",
+    "title": "Mathematics practice worksheet",
+    "kind": "samples",
+    "board": "PSEB",
+    "grades": [
+      10
+    ],
+    "publisher": "School Education Department, Punjab",
+    "url": "https://download.ssapunjab.org/sub/instructions/2024/January/MathSimplifiedMaterial10th03_01_2024.pdf",
+    "year": "2023-24",
+    "languages": [],
+    "subject": "Mathematics",
+    "stream": "",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-24",
+    "review": "Official source identified",
+    "availability": "See link audit"
+  },
+  {
+    "id": "ed-6",
+    "title": "NEET UG information bulletin",
+    "kind": "guides",
+    "board": "",
+    "grades": [],
+    "publisher": "NTA",
+    "url": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2026/02/202602081576322299.pdf",
+    "year": "2026",
+    "languages": [
+      "English"
+    ],
+    "subject": "",
+    "stream": "",
+    "exam": "neet",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-24",
+    "review": "Official source identified",
+    "availability": "See link audit"
+  },
+  {
+    "id": "ed-7",
+    "title": "NDA II examination notice",
+    "kind": "guides",
+    "board": "",
+    "grades": [],
+    "publisher": "UPSC",
+    "url": "https://upsc.gov.in/uploads/2026/06/Notif-NDA-II-2026-Engl-200526.pdf",
+    "year": "2026",
+    "languages": [
+      "English"
+    ],
+    "subject": "",
+    "stream": "",
+    "exam": "nda",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-24",
+    "review": "Official source identified",
+    "availability": "See link audit"
+  },
+  {
+    "id": "ed-8",
+    "title": "NMMS scholarship guidelines · historical reference",
+    "kind": "guides",
+    "board": "",
+    "grades": [
+      8
+    ],
+    "publisher": "Ministry of Education",
+    "url": "https://www.education.gov.in/sites/upload_files/mhrd/files/upload_document/Scheme_NMMS_updated_12022019.pdf",
+    "year": "2019",
+    "languages": [
+      "English"
+    ],
+    "subject": "",
+    "stream": "",
+    "exam": "nmms",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-24",
+    "review": "Official source identified",
+    "availability": "See link audit"
   }
 ]
