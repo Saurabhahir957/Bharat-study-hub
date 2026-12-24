@@ -14,3 +14,7 @@
 Reviewed official search results board by board and rechecked pending endpoints within policy. Imported unique document references from CBSE Academic curriculum and four sample-paper sessions. Recorded Balbharati book and unit metadata for Classes 9–12 and expanded regional coverage. Direct link monitoring is bounded per host and resumable. Source identification, HTTP reachability, current applicability and teacher verification remain distinct.
 
 The catalogue is now split into versioned indexes. Lessons and offline navigation keep their own route data. Added 15 Maharashtra lessons with two questions apiece. Every book in the Maharashtra contents register returned a PDF during the bounded check. Two other indexed URLs returned errors and are hidden. Portal eligibility and sessions still need review.
+
+## Student tools and language controls
+
+Expanded the seven exam drills to 12 questions each. Added subject selection, answer recovery, navigation flags and marking rules. The existing Chromium regression suite passed after restoring the class shortcuts above the new shelf. Added Hindi and Marathi interface choices, a graphing calculator, unit conversion, marks and percentage calculations, a periodic table and weekly planning. New feature tests include cross-browser execution.

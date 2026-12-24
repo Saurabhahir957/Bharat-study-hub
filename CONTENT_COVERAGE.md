@@ -8,13 +8,15 @@ The catalogue counts links. It does not count every document a destination may c
 
 - 1452 publisher resource listings across 43 specific boards plus general and competitive resources. Checks include 30 Robots check inconclusive, 268 Reachable, 1 Redirect, 1152 Not checked, 1 Pending.
 
-- 43 original lessons with one worked example, a written exercise and a formula or equation each. 86 original chapter MCQs also power the flashcards. 7 exam guides include 21 additional MCQs. Timed practice reuses these banks.
+- 43 original lessons with one worked example, a written exercise and a formula or equation each. 86 original chapter MCQs also power the flashcards. 7 exam guides include 84 additional MCQs. Timed practice reuses these banks.
 
 - 34 lessons reference board-specific resources. The rest are standalone revision. Educator sign-off remains pending for all.
 
 - 1272 references transcribed from official CBSE indexes. Individual availability is tracked separately.
 
 - 613 indexed contents entries across 56 Balbharati editions. Entries include literary units and parallel media. Session applicability is unconfirmed.
+
+- 2 additional broken references suppressed. 158 distinct tagged subject labels including spelling and course variants. 43 printable mini papers reuse the chapter exercises.
 
 ## Board coverage
 
@@ -146,13 +148,13 @@ Publisher filters indicate possible media in a collection, not availability of e
 
 | Track | Original questions | Minutes | Official references |
 | --- | --- | --- | --- |
-| JEE Main | 3 | 3 | r26, ref-41 |
-| JEE Advanced | 3 | 3 | r27, r28 |
-| NEET UG | 3 | 3 | r29, ed-6 |
-| MHT-CET | 3 | 3 | r30 |
-| CUET UG | 3 | 3 | r31, ref-42 |
-| NDA | 3 | 3 | r32, r33, ed-7 |
-| NMMS scholarship | 3 | 3 | r34 |
+| JEE Main | 12 | 18 | r26, ref-41 |
+| JEE Advanced | 12 | 24 | r27, r28 |
+| NEET UG | 12 | 12 | r29, ed-6 |
+| MHT-CET | 12 | 12 | r30 |
+| CUET UG | 12 | 12 | r31, ref-42 |
+| NDA | 12 | 12 | r32, r33, ed-7 |
+| NMMS scholarship | 12 | 12 | r34 |
 
 ## Resource-level mapping
 

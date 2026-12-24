@@ -1,3 +1,4 @@
+import {tr,locale,locales,setLocale} from './i18n'
 import { useState, useEffect, useRef, type ReactNode } from 'react'
 import {
   ArrowRight,
@@ -155,14 +156,14 @@ export function Header({ path }: { path: string }) {
   return (
     <>
       <a className="skip" href="#main">
-        Skip to content
+        {tr("Skip to content")}
       </a>
       <header ref={ref}>
         <div className="wrap head">
           <Logo />
           <nav aria-label="Main" className={mobile ? 'mainnav shown' : 'mainnav'}>
             <a className={path === '/' ? 'active' : ''} href="/">
-              Home
+              {tr("Home")}
             </a>
             {Object.entries(menus).map(([key, items]) => (
               <div className="menu" key={key}>
@@ -171,14 +172,14 @@ export function Header({ path }: { path: string }) {
                   onClick={() => open(menu === key ? '' : key)}
                   aria-expanded={menu === key}
                 >
-                  {key}
+                  {tr(key)}
                   <ChevronDown size={15} />
                 </button>
                 {menu === key && (
                   <div className="popover">
                     {items.map(([label, url]) => (
                       <a key={url} href={url}>
-                        {label}
+                        {tr(label)}
                       </a>
                     ))}
                   </div>
@@ -188,24 +189,24 @@ export function Header({ path }: { path: string }) {
           </nav>
           <div className="actions">
             {path !== '/' && (
-              <a href="/search" className="round" aria-label="Search">
+              <a href="/search" className="round" aria-label={tr("Search")}>
                 <Search />
               </a>
             )}
             <div className="menu">
               <button
                 className="language"
-                aria-label="English · Language and medium"
+                aria-label={locales[locale]+' · '+tr('Language & medium')}
                 onClick={() => open(menu === 'lang' ? '' : 'lang')}
                 aria-expanded={menu === 'lang'}
               >
                 <Languages size={21} />
-                <span>English</span>
+                <span>{locales[locale]}</span>
                 <ChevronDown size={14} />
               </button>
               {menu === 'lang' && (
                 <div className="popover lang">
-                  <a href="/languages">Study language</a>
+                  <strong>{tr('Interface language')}</strong>{locales.map((l,i)=><button key={l} aria-pressed={locale===i} onClick={()=>setLocale(i)}>{l}{locale===i?' ✓':''}</button>)}<hr/><a href="/languages">{tr("Study language")}</a>
                   {languages.map((l, i) => (
                     <a key={l} href={query('/search', { language: l })}>
                       {native[i]} {i > 0 && '· ' + l}
@@ -215,7 +216,7 @@ export function Header({ path }: { path: string }) {
               )}
             </div>
             <button
-              aria-label={dark ? 'Use light mode' : 'Use dark mode'}
+              aria-label={dark ? tr("Use light mode") : tr("Use dark mode")}
               className="round theme"
               onClick={() => {
                 document.documentElement.classList.toggle('dark')
@@ -229,7 +230,7 @@ export function Header({ path }: { path: string }) {
             </button>
             <a href="/progress" className="btn my">
               <Bookmark size={18} />
-              My Study
+              {tr("My Study")}
             </a>
             <button
               className="round hamburger"
@@ -254,7 +255,7 @@ export function Header({ path }: { path: string }) {
           return (
             <a key={String(url)} href={String(url)} className={path === url ? 'active' : ''}>
               <Icon size={20} />
-              {String(label)}
+              {tr(String(label))}
             </a>
           )
         })}
@@ -269,7 +270,7 @@ export function Footer() {
         <div>
           <Logo />
           <p>One Nation. All Boards. Free Education.</p>
-          <p>Independent learning resources for students in India.</p>
+          <p>{tr("Independent learning resources for students in India.")}</p>
         </div>
         {[
           [
@@ -289,10 +290,10 @@ export function Footer() {
           ),
         ].map((items, i) => (
           <div key={i}>
-            <b>{['Explore', 'Get in touch', 'Policies & help'][i]}</b>
+            <b>{tr(['Explore', 'Get in touch', 'Policies & help'][i])}</b>
             {items.map(([name, href]) => (
               <a href={href} key={href}>
-                {name}
+                {tr(name)}
               </a>
             ))}
           </div>
@@ -304,15 +305,15 @@ export function Footer() {
 export function Breadcrumb({ title, parent }: { title: string; parent?: [string, string] }) {
   return (
     <nav className="crumb" aria-label="Breadcrumb">
-      <a href="/">Home</a>
+      <a href="/">{tr("Home")}</a>
       <ChevronRight />
       {parent && (
         <>
-          <a href={parent[1]}>{parent[0]}</a>
+          <a href={parent[1]}>{tr(parent[0])}</a>
           <ChevronRight />
         </>
       )}
-      <span aria-current="page">{title}</span>
+      <span aria-current="page">{tr(title)}</span>
     </nav>
   )
 }
@@ -330,10 +331,10 @@ export function Section({
   return (
     <section className="section">
       <div className="section-head">
-        <h2>{title}</h2>
+        <h2>{tr(title)}</h2>
         {href && (
           <a className="inline-link" href={href}>
-            {label || 'View all'} <ArrowRight size={17} />
+            {tr(label || tr("View all"))} <ArrowRight size={17} />
           </a>
         )}
       </div>
@@ -351,7 +352,7 @@ export function Tiles({ items }: { items: Record<string, string> }) {
             <span className="ico">
               <Icon />
             </span>
-            {label}
+            {tr(label)}
             <ChevronRight size={17} />
           </a>
         )
@@ -398,12 +399,12 @@ export function SearchBox({ value = '', onSearch }: { value?: string; onSearch?:
     >
       <Search size={23} />
       <input
-        aria-label="Search study materials"
+        aria-label={tr("Search study materials")}
         type="search"
         name="q"
         autoComplete="off"
         maxLength={100}
-        placeholder={compact ? 'Search study materials' : 'Search for a subject, chapter, exam or board'}
+        placeholder={compact ? tr("Search study materials") : tr("Search for a subject, chapter, exam or board")}
         value={v}
         onFocus={() => show(true)}
         onChange={(e) => {
@@ -411,13 +412,13 @@ export function SearchBox({ value = '', onSearch }: { value?: string; onSearch?:
           show(true)
         }}
       />
-      <button className="btn">Search</button>
+      <button className="btn">{tr("Search")}</button>
       {hits.length > 0 && (
         <div className="popover suggest">
           {hits.map((h) => (
             <a key={h.href} href={h.href}>
               {h.title}
-              <small>{pages[h.kind]}</small>
+              <small>{tr(pages[h.kind])}</small>
             </a>
           ))}
         </div>
@@ -432,12 +433,12 @@ export function HomePage() {
         <div className="wrap hero-inner">
           <div className="intro">
             <h1>
-              One Nation. All Boards.
+              {tr("One Nation. All Boards.")}
               <br />
               <span>
-                Free{' '}
+                {tr("Free")}{' '}
                 <span className="under">
-                  Education.
+                  {tr("Education.")}
                   <svg aria-hidden="true" viewBox="0 0 255 15">
                     <path d="M3 12Q110 -4 252 10Q133 5 3 15Z" fill="#ffb324" />
                   </svg>
@@ -445,18 +446,18 @@ export function HomePage() {
               </span>
             </h1>
             <p>
-              Free study materials for Classes 1–12, school boards and competitive exams across India.
+              {tr("Free study materials for Classes 1–12, school boards and competitive exams across India.")}
             </p>
             <SearchBox />
             <div className="popular">
-              <b>Quick links</b>
+              <b>{tr("Quick links")}</b>
               {[
                 ['Class 10 Maths', '/class/10?subject=Mathematics'],
                 ['NCERT Books', '/textbooks?q=NCERT'],
                 ['JEE Main', '/exams/jee-main'],
               ].map(([t, h]) => (
                 <a key={h} href={h}>
-                  {t}
+                  {tr(t)}
                 </a>
               ))}
             </div>
@@ -484,9 +485,9 @@ export function HomePage() {
                   style={{ backgroundPosition: (i % 2) * 100 + '% ' + Math.floor(i / 2) * 100 + '%' }}
                 />
                 <span className="stage-copy">
-                  <strong>{s.title}</strong>
+                  <strong>{tr(s.title)}</strong>
                   <span>
-                    Classes {s.from}–{s.to}
+                    {tr("Classes")} {s.from}–{s.to}
                   </span>
                   <ArrowRight size={21} />
                 </span>
@@ -543,7 +544,7 @@ export function CheckButton({
   return (
     <button className="btn" onClick={set} aria-pressed={yes}>
       {yes && <Check size={17} />}
-      {yes ? done : label}
+      {tr(yes ? done : label)}
     </button>
   )
 }
@@ -578,7 +579,7 @@ export function ResultRow({ r, q = '', suffix = '' }: { r: Result; q?: string; s
         {r.resource && (
           <small>
             Official {libraries[r.kind]?.toLowerCase()} · Link only · {r.resource.verified} ·{' '}
-            {status(r.href) === 'Reachable' ? 'Link checked' : 'Availability unconfirmed'}
+            {status(r.href) === 'Reachable' ? tr("Link checked") : tr("Availability unconfirmed")}
           </small>
         )}
         {r.lesson && (

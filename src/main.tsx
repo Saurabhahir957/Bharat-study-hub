@@ -1,3 +1,4 @@
+import {codes,locale} from './i18n'
 import { hydrateRoot, createRoot } from 'react-dom/client'
 import type {ClientData} from './catalog'
 import '@fontsource-variable/plus-jakarta-sans'
@@ -22,7 +23,8 @@ async function boot(){
  }
  const {App}=await import('./App')
  const page = <App path={path} />
-if (root.hasChildNodes() && root.dataset.path === path) hydrateRoot(root, page)
+document.documentElement.lang=codes[locale]
+if (!locale && root.hasChildNodes() && root.dataset.path === path) hydrateRoot(root, page)
 else createRoot(root).render(page)
 document.documentElement.dataset.ready='true'
 }

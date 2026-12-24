@@ -45,9 +45,117 @@
         ],
         "answer": 3,
         "explanation": "Divide mass by molar mass."
+      },
+      {
+        "topic": "Algebra",
+        "text": "If the roots of x² − 7x + 10 are a and b, find a² + b².",
+        "choices": [
+          "39",
+          "29",
+          "49",
+          "9"
+        ],
+        "answer": 1,
+        "explanation": "Use (a + b)² − 2ab = 49 − 20."
+      },
+      {
+        "topic": "Calculus",
+        "text": "Evaluate the integral of 3x² from −1 to 2.",
+        "choices": [
+          "9",
+          "7",
+          "8",
+          "3"
+        ],
+        "answer": 0,
+        "explanation": "The antiderivative is x³. Subtract −1 from 8."
+      },
+      {
+        "topic": "Vectors",
+        "text": "Find k if (2, −1, 3) is perpendicular to (k, 4, 2).",
+        "choices": [
+          "1",
+          "−5",
+          "5",
+          "−1"
+        ],
+        "answer": 3,
+        "explanation": "Their dot product 2k − 4 + 6 must vanish."
+      },
+      {
+        "topic": "Mechanics",
+        "text": "A 1 kg ball arrives at a wall at 5 m/s and rebounds normally at 3 m/s. What is the impulse magnitude?",
+        "choices": [
+          "2 N s",
+          "15 N s",
+          "8 N s",
+          "4 N s"
+        ],
+        "answer": 2,
+        "explanation": "Opposite velocity signs give a momentum change of −3 − 5 in SI units."
+      },
+      {
+        "topic": "Electricity",
+        "text": "Two resistors of 3 Ω and 6 Ω are in parallel across 12 V. Find total current.",
+        "choices": [
+          "4 A",
+          "6 A",
+          "2 A",
+          "1.33 A"
+        ],
+        "answer": 1,
+        "explanation": "Branch currents are 4 A and 2 A. Add them."
+      },
+      {
+        "topic": "Optics",
+        "text": "Light enters glass of index 1.5 from air at 30° to the normal. Approximate sin r.",
+        "choices": [
+          "1/3",
+          "3/4",
+          "1/2",
+          "2/3"
+        ],
+        "answer": 0,
+        "explanation": "Snell’s law gives sin r = sin 30° divided by 1.5."
+      },
+      {
+        "topic": "Chemistry",
+        "text": "For n = 3, how many orbitals are available in the complete shell?",
+        "choices": [
+          "3",
+          "18",
+          "6",
+          "9"
+        ],
+        "answer": 3,
+        "explanation": "The s, p and d subshells contribute 1 + 3 + 5 orbitals."
+      },
+      {
+        "topic": "Chemistry",
+        "text": "For ideal gases at fixed volume, heating from 300 K to 450 K changes the pressure by what factor?",
+        "choices": [
+          "0.67",
+          "2.25",
+          "1.5",
+          "3"
+        ],
+        "answer": 2,
+        "explanation": "With fixed amount and volume, pressure is proportional to absolute temperature."
+      },
+      {
+        "topic": "Chemistry",
+        "text": "What is the oxidation number of sulphur in SO₄²⁻?",
+        "choices": [
+          "+4",
+          "+6",
+          "−2",
+          "+8"
+        ],
+        "answer": 1,
+        "explanation": "Four oxygens contribute −8. The sum must be −2."
       }
     ],
-    "minutes": 3,
+    "minutes": 18,
     "review": "Original · educator review pending"
   },
   {
@@ -96,9 +204,117 @@
         ],
         "answer": 0,
         "explanation": "The derivative 3(x² − 1) changes sign at both −1 and 1."
+      },
+      {
+        "topic": "Calculus",
+        "text": "For positive a, when does x³ − 3x + a have a repeated real root?",
+        "choices": [
+          "a = 1",
+          "a = 3",
+          "a = 2",
+          "a = 4"
+        ],
+        "answer": 2,
+        "explanation": "The derivative vanishes at ±1. Evaluating the cubic at these gives a − 2 and a + 2."
+      },
+      {
+        "topic": "Algebra",
+        "text": "For x and y real with x² + y² = 5, find the maximum of 2x + y.",
+        "choices": [
+          "√5",
+          "5",
+          "10",
+          "4"
+        ],
+        "answer": 1,
+        "explanation": "Cauchy gives an upper bound √5 × √5. The point (2,1) attains it."
+      },
+      {
+        "topic": "Calculus",
+        "text": "For f continuous on [0,1] with f(x) + f(1 − x) = 6, find its integral on that interval.",
+        "choices": [
+          "3",
+          "6",
+          "0",
+          "1"
+        ],
+        "answer": 0,
+        "explanation": "Substitution u = 1 − x shows the two integrals are equal. Their sum is 6."
+      },
+      {
+        "topic": "Mechanics",
+        "text": "A solid sphere rolls without slipping from rest down a drop h. With I = 2mR²/5, find v² at the bottom.",
+        "choices": [
+          "2gh",
+          "5gh/7",
+          "4gh/3",
+          "10gh/7"
+        ],
+        "answer": 3,
+        "explanation": "Energy gives mgh = mv²/2 + mv²/5. Solve for v²."
+      },
+      {
+        "topic": "Electricity",
+        "text": "A disconnected ideal capacitor has initial energy U. A dielectric of relative permittivity 3 fills its gap. Find the new energy.",
+        "choices": [
+          "3U",
+          "U/9",
+          "U/3",
+          "U"
+        ],
+        "answer": 2,
+        "explanation": "Charge remains fixed and capacitance triples. Use Q²/(2C)."
+      },
+      {
+        "topic": "Mechanics",
+        "text": "A mass oscillates with amplitude A. At what positive displacement are kinetic and potential energies equal?",
+        "choices": [
+          "A/2",
+          "A/√2",
+          "A/4",
+          "A√2"
+        ],
+        "answer": 1,
+        "explanation": "Set kx²/2 equal to half the total energy kA²/2."
+      },
+      {
+        "topic": "Chemistry",
+        "text": "Equal moles of two ideal gases mix at fixed temperature in a vessel. One has four times the molar mass. Find the heavier to lighter rms speed ratio.",
+        "choices": [
+          "1/2",
+          "2",
+          "1/4",
+          "1"
+        ],
+        "answer": 0,
+        "explanation": "At the same temperature rms speed varies inversely with the square root of molar mass."
+      },
+      {
+        "topic": "Chemistry",
+        "text": "For A ⇌ 2B, initially 1 mol A dissociates by 50%. What is the equilibrium mole fraction of B?",
+        "choices": [
+          "1/2",
+          "1/3",
+          "3/4",
+          "2/3"
+        ],
+        "answer": 3,
+        "explanation": "There are 0.5 mol of A and 1 mol of B, giving a total of 1.5 mol."
+      },
+      {
+        "topic": "Chemistry",
+        "text": "A first-order reaction has 12.5% of its initial reactant left after 24 minutes. What is its half-life?",
+        "choices": [
+          "6 min",
+          "12 min",
+          "8 min",
+          "3 min"
+        ],
+        "answer": 2,
+        "explanation": "One eighth remains after three half-lives, so divide 24 by 3."
       }
     ],
-    "minutes": 3,
+    "minutes": 24,
     "review": "Original · educator review pending"
   },
   {
@@ -146,9 +362,117 @@
         ],
         "answer": 1,
         "explanation": "Power in dioptres is the reciprocal of focal length in metres."
+      },
+      {
+        "topic": "Botany",
+        "text": "Which cells regulate the aperture of a leaf stoma?",
+        "choices": [
+          "Companion cells",
+          "Root hairs",
+          "Vessel elements",
+          "Guard cells"
+        ],
+        "answer": 3,
+        "explanation": "Changes in guard cell turgor alter the opening."
+      },
+      {
+        "topic": "Physiology",
+        "text": "Which vessel returns oxygenated blood from the lungs to the heart?",
+        "choices": [
+          "Pulmonary artery",
+          "Vena cava",
+          "Pulmonary vein",
+          "Aorta"
+        ],
+        "answer": 2,
+        "explanation": "Pulmonary veins return blood to the left atrium."
+      },
+      {
+        "topic": "Ecology",
+        "text": "If producers store 20,000 kJ, estimate energy available at the secondary consumer level using a 10% transfer per level.",
+        "choices": [
+          "2,000 kJ",
+          "200 kJ",
+          "20 kJ",
+          "10,000 kJ"
+        ],
+        "answer": 1,
+        "explanation": "Two transfers multiply the starting value by 0.1 twice."
+      },
+      {
+        "topic": "Botany",
+        "text": "Which plant tissue primarily transports sucrose from a mature leaf?",
+        "choices": [
+          "Phloem",
+          "Xylem",
+          "Cork",
+          "Epidermis"
+        ],
+        "answer": 0,
+        "explanation": "Sugars move from sources to sinks through phloem."
+      },
+      {
+        "topic": "Physiology",
+        "text": "Where does most nutrient absorption occur in humans?",
+        "choices": [
+          "Oesophagus",
+          "Stomach",
+          "Large intestine",
+          "Small intestine"
+        ],
+        "answer": 3,
+        "explanation": "Villi and microvilli greatly increase the absorptive surface."
+      },
+      {
+        "topic": "Mechanics",
+        "text": "A body falls from rest for 2 s. Ignore drag and take g = 10 m/s². Find its displacement magnitude.",
+        "choices": [
+          "10 m",
+          "40 m",
+          "20 m",
+          "5 m"
+        ],
+        "answer": 2,
+        "explanation": "Use gt²/2, giving 10 × 4/2."
+      },
+      {
+        "topic": "Electricity",
+        "text": "A 60 W lamp runs at 120 V. What current does it draw?",
+        "choices": [
+          "2 A",
+          "0.5 A",
+          "60 A",
+          "0.25 A"
+        ],
+        "answer": 1,
+        "explanation": "Divide power by voltage."
+      },
+      {
+        "topic": "Chemistry",
+        "text": "A solution contains 0.2 mol solute in 500 mL final volume. Find molarity.",
+        "choices": [
+          "0.4 M",
+          "0.1 M",
+          "2.5 M",
+          "0.04 M"
+        ],
+        "answer": 0,
+        "explanation": "Convert 500 mL to 0.5 L and divide moles by litres."
+      },
+      {
+        "topic": "Chemistry",
+        "text": "Which species has the same electron count as neon?",
+        "choices": [
+          "Na",
+          "Mg⁺",
+          "F",
+          "Na⁺"
+        ],
+        "answer": 3,
+        "explanation": "Sodium has atomic number 11 and loses one electron to form Na⁺."
       }
     ],
-    "minutes": 3,
+    "minutes": 12,
     "review": "Original · educator review pending"
   },
   {
@@ -196,9 +520,117 @@
         ],
         "answer": 2,
         "explanation": "Take the negative base-ten logarithm of the concentration in mol/L."
+      },
+      {
+        "topic": "Algebra",
+        "text": "For a 2 × 2 matrix A with determinant 3, find det(2A).",
+        "choices": [
+          "12",
+          "6",
+          "3",
+          "9"
+        ],
+        "answer": 0,
+        "explanation": "Each of two rows gains a factor of 2, multiplying the determinant by 4."
+      },
+      {
+        "topic": "Calculus",
+        "text": "Find the derivative of sin(3x) at x = 0 in radians.",
+        "choices": [
+          "1",
+          "0",
+          "−3",
+          "3"
+        ],
+        "answer": 3,
+        "explanation": "The chain rule gives 3 cos(3x)."
+      },
+      {
+        "topic": "Trigonometry",
+        "text": "Find the least positive period of cos(4x).",
+        "choices": [
+          "π",
+          "2π",
+          "π/2",
+          "π/4"
+        ],
+        "answer": 2,
+        "explanation": "An argument change of 2π requires x to change by π/2."
+      },
+      {
+        "topic": "Waves",
+        "text": "A string of length 0.8 m fixed at both ends vibrates in its fundamental mode. Find the wavelength.",
+        "choices": [
+          "0.8 m",
+          "1.6 m",
+          "0.4 m",
+          "3.2 m"
+        ],
+        "answer": 1,
+        "explanation": "The distance between the end nodes is half a wavelength."
+      },
+      {
+        "topic": "Mechanics",
+        "text": "A wheel spins at 120 revolutions per minute. Find its angular speed.",
+        "choices": [
+          "4π rad/s",
+          "2π rad/s",
+          "120π rad/s",
+          "π rad/s"
+        ],
+        "answer": 0,
+        "explanation": "Two revolutions per second correspond to 4π radians per second."
+      },
+      {
+        "topic": "Electricity",
+        "text": "A 4 μF capacitor is charged to 5 V. What charge is stored on the positive plate?",
+        "choices": [
+          "1.25 μC",
+          "9 μC",
+          "0.8 μC",
+          "20 μC"
+        ],
+        "answer": 3,
+        "explanation": "Charge is capacitance times voltage."
+      },
+      {
+        "topic": "Chemistry",
+        "text": "A cubic cell has atoms only at its eight corners. How many atoms belong to one cell?",
+        "choices": [
+          "4",
+          "8",
+          "1",
+          "2"
+        ],
+        "answer": 2,
+        "explanation": "Each corner contributes one eighth."
+      },
+      {
+        "topic": "Chemistry",
+        "text": "Which unit suits a first-order rate constant when time is in seconds?",
+        "choices": [
+          "mol/L",
+          "s⁻¹",
+          "L mol⁻¹ s⁻¹",
+          "mol L⁻¹ s⁻¹"
+        ],
+        "answer": 1,
+        "explanation": "The rate law cancels the concentration unit for first order."
+      },
+      {
+        "topic": "Chemistry",
+        "text": "Which geometry does an isolated methane molecule have?",
+        "choices": [
+          "Tetrahedral",
+          "Square planar",
+          "Linear",
+          "Trigonal planar"
+        ],
+        "answer": 0,
+        "explanation": "Four bonding pairs around carbon occupy tetrahedral directions."
       }
     ],
-    "minutes": 3,
+    "minutes": 12,
     "review": "Original · educator review pending"
   },
   {
@@ -246,9 +678,117 @@
         ],
         "answer": 3,
         "explanation": "Only the first conclusion follows without an extra assumption about the groups."
+      },
+      {
+        "topic": "Arithmetic",
+        "text": "Five numbers have mean 16. After removing 24, what is the mean?",
+        "choices": [
+          "12",
+          "14",
+          "15",
+          "20"
+        ],
+        "answer": 1,
+        "explanation": "The sum drops from 80 to 56. Divide by four."
+      },
+      {
+        "topic": "Arithmetic",
+        "text": "The ratio of walking to cycling time is 2 to 5. A trip takes 56 minutes. Find cycling time.",
+        "choices": [
+          "40 min",
+          "16 min",
+          "28 min",
+          "35 min"
+        ],
+        "answer": 0,
+        "explanation": "Seven shares give eight minutes each. Five shares make forty."
+      },
+      {
+        "topic": "Reasoning",
+        "text": "Complete the pattern 2, 6, 12, 20, 30, …",
+        "choices": [
+          "40",
+          "36",
+          "44",
+          "42"
+        ],
+        "answer": 3,
+        "explanation": "Successive differences increase by two, so add twelve."
+      },
+      {
+        "topic": "Reasoning",
+        "text": "A walker moves 6 m east then 8 m north. Find the shortest distance back.",
+        "choices": [
+          "14 m",
+          "2 m",
+          "10 m",
+          "12 m"
+        ],
+        "answer": 2,
+        "explanation": "The displacement magnitude is the hypotenuse of a 6–8–10 triangle."
+      },
+      {
+        "topic": "English",
+        "text": "Select the correct word. Neither answer ___ correct.",
+        "choices": [
+          "are",
+          "is",
+          "were",
+          "have been"
+        ],
+        "answer": 1,
+        "explanation": "Neither before a singular noun takes a singular verb."
+      },
+      {
+        "topic": "English",
+        "text": "Which word is an antonym of abundant?",
+        "choices": [
+          "Scarce",
+          "Ample",
+          "Plentiful",
+          "Numerous"
+        ],
+        "answer": 0,
+        "explanation": "Scarce means in short supply."
+      },
+      {
+        "topic": "English",
+        "text": "Choose the passive form of “The team completed the survey.”",
+        "choices": [
+          "The team was completing the survey.",
+          "The survey completes the team.",
+          "The team has completed the survey.",
+          "The survey was completed by the team."
+        ],
+        "answer": 3,
+        "explanation": "The object becomes the subject and the simple past is preserved."
+      },
+      {
+        "topic": "Data interpretation",
+        "text": "Library loans rose from 80 to 100, then fell to 90. What was the overall percentage rise?",
+        "choices": [
+          "10%",
+          "25%",
+          "12.5%",
+          "11.1%"
+        ],
+        "answer": 2,
+        "explanation": "The net gain is 10 relative to the original 80."
+      },
+      {
+        "topic": "Data interpretation",
+        "text": "Find the median of 11, 4, 19, 7, 9.",
+        "choices": [
+          "7",
+          "9",
+          "11",
+          "10"
+        ],
+        "answer": 1,
+        "explanation": "Sort the five numbers and read the third."
       }
     ],
-    "minutes": 3,
+    "minutes": 12,
     "review": "Original · educator review pending"
   },
   {
@@ -297,9 +837,117 @@
         ],
         "answer": 0,
         "explanation": "Each takes a singular verb in this sentence."
+      },
+      {
+        "topic": "Algebra",
+        "text": "If log₂ x = 5, find x.",
+        "choices": [
+          "10",
+          "25",
+          "32",
+          "64"
+        ],
+        "answer": 2,
+        "explanation": "Rewrite in exponential form as 2⁵."
+      },
+      {
+        "topic": "Geometry",
+        "text": "Find the distance between (−1,2) and (2,6).",
+        "choices": [
+          "7",
+          "5",
+          "4",
+          "√13"
+        ],
+        "answer": 1,
+        "explanation": "The changes are 3 and 4. Apply the distance formula."
+      },
+      {
+        "topic": "Trigonometry",
+        "text": "If tan θ = 3/4 for an acute angle, find sin θ.",
+        "choices": [
+          "3/5",
+          "4/5",
+          "4/3",
+          "5/3"
+        ],
+        "answer": 0,
+        "explanation": "Use a right triangle with hypotenuse 5."
+      },
+      {
+        "topic": "Calculus",
+        "text": "Find the slope of y = 2x² − x at x = 3.",
+        "choices": [
+          "12",
+          "5",
+          "17",
+          "11"
+        ],
+        "answer": 3,
+        "explanation": "The derivative is 4x − 1."
+      },
+      {
+        "topic": "English",
+        "text": "Choose the correct preposition. She is proficient ___ algebra.",
+        "choices": [
+          "to",
+          "with respect",
+          "in",
+          "from"
+        ],
+        "answer": 2,
+        "explanation": "The usual pairing is proficient in a subject."
+      },
+      {
+        "topic": "English",
+        "text": "Which sentence is in the simple past?",
+        "choices": [
+          "I write a report.",
+          "I wrote a report.",
+          "I am writing a report.",
+          "I have written a report."
+        ],
+        "answer": 1,
+        "explanation": "Wrote is the simple past of write."
+      },
+      {
+        "topic": "Geography",
+        "text": "Which latitude divides Earth into northern and southern hemispheres?",
+        "choices": [
+          "Equator",
+          "Tropic of Cancer",
+          "Arctic Circle",
+          "Prime Meridian"
+        ],
+        "answer": 0,
+        "explanation": "The equator has latitude zero."
+      },
+      {
+        "topic": "Physics",
+        "text": "How far does sound travel in 0.5 s at 340 m/s?",
+        "choices": [
+          "680 m",
+          "340 m",
+          "85 m",
+          "170 m"
+        ],
+        "answer": 3,
+        "explanation": "Multiply the speed by elapsed time."
+      },
+      {
+        "topic": "Civics",
+        "text": "Which part of the Indian Constitution contains Fundamental Rights?",
+        "choices": [
+          "Part I",
+          "Part IV",
+          "Part III",
+          "Part IX"
+        ],
+        "answer": 2,
+        "explanation": "Articles 12 to 35 are grouped in Part III."
       }
     ],
-    "minutes": 3,
+    "minutes": 12,
     "review": "Original · educator review pending"
   },
   {
@@ -347,9 +995,117 @@
         ],
         "answer": 1,
         "explanation": "As water vapour cools, it can form liquid droplets."
+      },
+      {
+        "topic": "Reasoning",
+        "text": "Continue the pattern A, C, F, J, … with increasing jumps.",
+        "choices": [
+          "K",
+          "M",
+          "P",
+          "O"
+        ],
+        "answer": 3,
+        "explanation": "The letter jumps are 2, 3, 4 and then 5."
+      },
+      {
+        "topic": "Reasoning",
+        "text": "If today is Tuesday, what day will it be in 17 days?",
+        "choices": [
+          "Thursday",
+          "Sunday",
+          "Friday",
+          "Saturday"
+        ],
+        "answer": 2,
+        "explanation": "Two full weeks leave three days after Tuesday."
+      },
+      {
+        "topic": "Reasoning",
+        "text": "Which does not share the same geometric dimension?",
+        "choices": [
+          "Square",
+          "Cube",
+          "Triangle",
+          "Circle"
+        ],
+        "answer": 1,
+        "explanation": "The cube is three-dimensional. The others are plane figures."
+      },
+      {
+        "topic": "Reasoning",
+        "text": "Six children stand in line. Asha is second from the left. What is her position from the right?",
+        "choices": [
+          "Fifth",
+          "Fourth",
+          "Third",
+          "Second"
+        ],
+        "answer": 0,
+        "explanation": "Count 6 − 2 + 1, including her own place."
+      },
+      {
+        "topic": "Arithmetic",
+        "text": "A water tank is three fifths full. Its capacity is 250 L. Find the amount of water.",
+        "choices": [
+          "100 L",
+          "125 L",
+          "200 L",
+          "150 L"
+        ],
+        "answer": 3,
+        "explanation": "One fifth is 50 L, so three fifths is 150 L."
+      },
+      {
+        "topic": "Geometry",
+        "text": "A rectangle has area 54 cm² and width 6 cm. Find its perimeter.",
+        "choices": [
+          "15 cm",
+          "24 cm",
+          "30 cm",
+          "36 cm"
+        ],
+        "answer": 2,
+        "explanation": "The length is 9 cm. Double the sum of 9 and 6."
+      },
+      {
+        "topic": "Science",
+        "text": "Which material is normally a good electrical conductor?",
+        "choices": [
+          "Dry wood",
+          "Copper",
+          "Rubber",
+          "Glass"
+        ],
+        "answer": 1,
+        "explanation": "Copper has mobile electrons that carry charge."
+      },
+      {
+        "topic": "Science",
+        "text": "What force opposes sliding between two dry surfaces?",
+        "choices": [
+          "Friction",
+          "Buoyancy",
+          "Gravity alone",
+          "Magnetic force"
+        ],
+        "answer": 0,
+        "explanation": "Sliding friction acts against relative motion at the contact."
+      },
+      {
+        "topic": "Geography",
+        "text": "Which instrument measures rainfall?",
+        "choices": [
+          "Barometer",
+          "Thermometer",
+          "Compass",
+          "Rain gauge"
+        ],
+        "answer": 3,
+        "explanation": "A rain gauge collects precipitation to measure its depth."
       }
     ],
-    "minutes": 3,
+    "minutes": 12,
     "review": "Original · educator review pending"
   }
 ]

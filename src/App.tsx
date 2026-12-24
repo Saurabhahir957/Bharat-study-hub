@@ -1,3 +1,5 @@
+import {tr} from './i18n'
+import { Calculators } from './Calculators'
 import { Sponsorship } from './Sponsorship'
 import { useEffect, useState } from 'react'
 import {
@@ -83,7 +85,7 @@ function Feedback({ report }: { report: boolean }) {
       </p>
       {params.get('lesson') && <b>Lesson · {params.get('lesson')}</b>}
       <label className="field">
-        {report ? 'What needs correcting?' : 'Your feedback'}
+        {report ? tr("What needs correcting?") : tr("Your feedback")}
         <textarea
           required
           maxLength={1800}
@@ -96,14 +98,14 @@ function Feedback({ report }: { report: boolean }) {
         />
       </label>
       <p className="muted">Leave out names, contact details and other personal information.</p>
-      <button className="btn">Download report</button>
+      <button className="btn">{tr("Download report")}</button>
       {saved && <p role="status">Download requested. Nothing was sent online.</p>}
     </form>
   )
 }
 export function App({ path }: { path: string }) {
   const [, kind, id] = path.split('/'),
-    title = titleFor(path)
+    title = tr(titleFor(path))
   const [failed, warn] = useState(false)
   useEffect(() => {
     window.addEventListener('storage-failed', () => warn(true), { once: true })
@@ -129,9 +131,9 @@ export function App({ path }: { path: string }) {
     if (!Object.hasOwn(routeTitles, path))
       return (
         <>
-          <p>This address is unavailable. Search for a chapter or start again from home.</p>
+          <p>{tr("This address is unavailable. Search for a chapter or start again from home.")}</p>
           <a className="btn" href="/">
-            Back to home
+            {tr("Back to home")}
           </a>
         </>
       )
@@ -144,6 +146,7 @@ export function App({ path }: { path: string }) {
     if (kind === 'tools') return <Tiles items={tools} />
     if (kind === 'mock' || kind === 'practice') return <Quiz timed={kind === 'mock'} />
     if (kind === 'flashcards') return <Flashcards />
+    if (kind === 'calculators') return <Calculators/>
     if (kind === 'planner') return <Planner />
     if (tools[kind]) return <Personal kind={kind} />
     if (kind === 'sitemap')
@@ -164,7 +167,7 @@ export function App({ path }: { path: string }) {
             <p key={p}>{p}</p>
           ))}
           <a className="inline-link" href="/report">
-            Report incorrect content
+            {tr("Report incorrect content")}
           </a>
         </div>
       )
@@ -173,7 +176,7 @@ export function App({ path }: { path: string }) {
   return (
     <>
       <Header path={path} />
-      {failed && <p role="alert">Storage is full or unavailable. Changes may not persist.</p>}
+      {failed && <p role="alert">{tr("Storage is full or unavailable. Changes may not persist.")}</p>}
       <main id="main">
         {path === '/' ? (
           <HomePage />

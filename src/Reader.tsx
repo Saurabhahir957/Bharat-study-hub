@@ -1,3 +1,4 @@
+import {tr} from './i18n'
 import { useEffect, useState } from 'react'
 import { get, set, del, keys } from 'idb-keyval'
 import {
@@ -270,17 +271,17 @@ export function Reader({ lesson: l }: { lesson: Lesson }) {
     <div className={focus ? 'reader focus' : 'reader'}>
       <progress aria-label="Reading progress" value={progress} max="100" />
       <aside>
-        <b>In this lesson</b>
+        <b>{tr("In this lesson")}</b>
         {sectionNames.map((t) => (
           <a key={t} href={'#' + t.split(' ')[0].toLowerCase()}>
-            {t}
+            {tr(t)}
           </a>
         ))}
-        <a href={'/class/' + l.grade}>All class materials</a>
+        <a href={'/class/' + l.grade}>{tr("All class materials")}</a>
       </aside>
       <article style={{ fontSize: size }}>
         <div className="muted">
-          Class {l.grade} · {l.subject} · {l.board || 'General practice'} · {l.language}
+          {tr("Class")} {l.grade} · {l.subject} · {l.board || 'General practice'} · {l.language}
         </div>
         <h1 lang={l.language === 'Hindi' ? 'hi' : l.language==='Marathi'?'mr':'en'}>{l.title}</h1>
         <div className="reader-tools">
@@ -289,19 +290,19 @@ export function Reader({ lesson: l }: { lesson: Lesson }) {
             onClick={() => bookmark(marked ? marks.filter((v) => v !== l.id) : [...marks, l.id])}
           >
             <Bookmark size={18} fill={marked ? 'currentColor' : 'none'} />
-            {marked ? 'Bookmarked' : 'Bookmark'}
+            {marked ? tr("Bookmarked") : tr("Bookmark")}
           </button>
           <button onClick={() => save(l)}>
             <WifiOff size={17} />
-            {saved ? 'Remove offline' : 'Save offline'}
+            {saved ? tr("Remove offline") : tr("Save offline")}
           </button>
           <button onClick={download}>
             <Download size={17} />
-            Notes
+            {tr("Notes")}
           </button>
           <button onClick={() => print()}>
             <Printer size={17} />
-            Print / PDF
+            {tr("Print / PDF")}
           </button>
           <button aria-label="A− Smaller text" disabled={size <= 16} onClick={() => resize(size - 2)}>
             A−
@@ -311,16 +312,16 @@ export function Reader({ lesson: l }: { lesson: Lesson }) {
           </button>
           <button onClick={() => toggle(!focus)}>
             {focus ? <Minimize size={16} /> : <Maximize size={16} />}
-            {focus ? 'Exit focus' : 'Focus'}
+            {focus ? tr("Exit focus") : tr("Focus")}
           </button>
         </div>
-        {message && <small role="status">{message}</small>}
+        {message && <small role="status">{tr(message)}</small>}
         <div lang={l.language === 'Hindi' ? 'hi' : 'en'}>
           <div className="objective">{l.objective}</div>
-          <h2 id="concept">Concept</h2>
+          <h2 id="concept">{tr("Concept")}</h2>
           <Markdown text={l.body} />
           <MathLine tex={l.formula} />
-          <h2 id="worked">Worked example</h2>
+          <h2 id="worked">{tr("Worked example")}</h2>
           <p>{l.example}</p>
           {isLab(l) && <Diagram id={l.id} />}
           {['light', 'acids', 'metals'].includes(l.id) && (
@@ -335,16 +336,16 @@ export function Reader({ lesson: l }: { lesson: Lesson }) {
               </p>
             </details>
           )}
-          <h2 id="practice">Practice</h2>
+          <h2 id="practice">{tr("Practice")}</h2>
           <p>{l.task}</p>
           <details>
-            <summary>Show worked solution</summary>
+            <summary>{tr("Show worked solution")}</summary>
             <p>{l.solution}</p>
           </details>
           <a className="inline-link print-hide" href={'/practice?lesson=' + l.id}>
-            Practise MCQs <ArrowRight size={18} />
+            {tr("Practise MCQs")} <ArrowRight size={18} />
           </a>
-          <h2 id="quick">Quick revision</h2>
+          <h2 id="quick">{tr("Quick revision")}</h2>
           <p>
             {excerpt(l)} {l.questions[0].explanation}
           </p>
@@ -363,7 +364,7 @@ export function Reader({ lesson: l }: { lesson: Lesson }) {
               ))}
           </details>
         )}
-        {l.board==='MSBSHSE'&&<a className="inline-link" href="/boards/msbshse">Explore Maharashtra textbooks →</a>}<h2 id="source">Source</h2>
+        {l.board==='MSBSHSE'&&<a className="inline-link" href="/boards/msbshse">Explore Maharashtra textbooks →</a>}<h2 id="source">{tr("Source")}</h2>
         <p className="muted">
           {l.review}.{' '}
           {l.board==='MSBSHSE'?'Publisher textbook reference · confirm the edition with your school':l.board ? 'Official syllabus reference' : 'Suggested textbook library for further reading'}.
@@ -377,7 +378,7 @@ export function Reader({ lesson: l }: { lesson: Lesson }) {
             done="Completed"
           />
           <a className="inline-link" href={'/report?lesson=' + l.id}>
-            Report a correction
+            {tr("Report a correction")}
           </a>
         </div>
         <div className="section-head print-hide">
@@ -386,7 +387,7 @@ export function Reader({ lesson: l }: { lesson: Lesson }) {
             {prev ? prev.title : 'Class ' + l.grade}
           </a>
           <a href={next ? '/learn/' + next.id : '/flashcards?lesson=' + l.id}>
-            {next ? next.title : 'Review flashcards'} <ArrowRight size={17} />
+            {next ? next.title : tr("Review flashcards")} <ArrowRight size={17} />
           </a>
         </div>
       </article>

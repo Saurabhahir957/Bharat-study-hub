@@ -2,7 +2,7 @@
 ## Phase 2
 
 - [x] Inspect current project, run board research, extend publisher metadata and book contents.
-- [ ] Split client data, implement chapter discovery, expand notes, tests and languages.
+- [x] Split client data, implement chapter discovery, expand notes, tests and languages.
 - [ ] Student calculators, local editor and verified release evidence.
 
 

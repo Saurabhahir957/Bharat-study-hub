@@ -1,3 +1,4 @@
+import {tr} from './i18n'
 import boardRows from '../data/boards.json'
 import lessonRows from '../data/lessons.json'
 import sourceRows from '../data/resources.json'
@@ -79,6 +80,7 @@ export const tools: Record<string, string> = {
   mock: 'Mock tests',
   flashcards: 'Flashcards',
   planner: 'Study planner',
+  calculators:'Calculators & periodic table',
   bookmarks: 'Bookmarks',
   recent: 'Recent studies',
   offline: 'Offline library',
@@ -263,4 +265,18 @@ export function search(q: string, list = results) {
     .filter((a) => a.score)
     .sort((a, b) => b.score - a.score)
     .map((a) => a.r)
+}
+
+export const marking: Record<string,[number,number,string]>={
+ 'jee-main':[4,1,'2026 · Paper 1 single-answer practice'],
+ 'neet':[4,1,'2026 · The official paper has 180 questions in 180 minutes.'],
+ 'cuet':[5,1,'2026 · Single-answer practice across language and general aptitude'],
+ 'nda':[1,1/3,'2026 · Normalised scoring with a one-third deduction'],
+ 'mht-cet':[1,0,'Independent equal-weight drill. The official test uses subject weights.'],
+ 'jee-advanced':[1,0,'Independent scoring. Follow the instructions for each official section.'],
+ 'nmms':[1,0,'Independent scoring. Check your state selection notice for timing and rules.']
+}
+export function markingText(id:string){
+ const [plus,minus]=marking[id]||[1,0]
+ return '+'+plus+' '+tr('correct')+' · '+(minus===1/3?'−⅓':minus?'−'+minus:'0')+' '+tr('incorrect')+' · 0 '+tr('skipped')
 }

@@ -61,6 +61,7 @@ const coverage = [
     ' lessons reference board-specific resources. The rest are standalone revision. Educator sign-off remains pending for all.',
   '- ' + sources.filter(r=>r.review.startsWith("Official index")).length + " references transcribed from official CBSE indexes. Individual availability is tracked separately.",
   "- " + Object.values(read("chapters")).flat().length + " indexed contents entries across " + Object.keys(read("chapters")).length + " Balbharati editions. Entries include literary units and parallel media. Session applicability is unconfirmed.",
+  "- "+(catalog.length-sources.length)+" additional broken references suppressed. "+uniqSubjects()+" distinct tagged subject labels including spelling and course variants. "+lessons.length+" printable mini papers reuse the chapter exercises.",
   "## Board coverage",
   'Grade shortcuts are provisional. The grade, stream and language of an individual listing take priority. A dash means no tagged content.',
   table(

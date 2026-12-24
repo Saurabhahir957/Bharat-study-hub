@@ -1,7 +1,8 @@
+import {tr,locale} from './i18n'
 import { useState, useEffect } from 'react'
 import { Clock, Trash2, ArrowRight } from 'lucide-react'
 import {
-  questionBank,
+  questionBank, marking, markingText, uniq,
   chapterQuestions,
   lessons,
   exams,
@@ -13,6 +14,7 @@ import { useParams, useLocal, Section, Empty, Tiles } from './ui'
 import { useSaved } from './Reader'
 import { Rows } from './Discover'
 type Attempt = {
+  points?:number
   title: string
   score: number
   total: number
@@ -36,6 +38,12 @@ const practiceSets = [
     questions: chapterQuestions(l),
   })),
 ]
+function subject(topic:string){
+ if(['Mechanics','Waves','Electricity','Electrostatics','Optics'].includes(topic))return 'Physics'
+ if(['Calculus','Trigonometry','Algebra','Vectors','Geometry','Arithmetic','Quantitative aptitude'].includes(topic))return 'Mathematics'
+ if(['Physiology','Ecology','Botany','Genetics'].includes(topic))return 'Biology'
+ return topic
+}
 export function Quiz({ timed }: { timed: boolean }) {
   const params = useParams(),
     [history, record] = useLocal<Attempt[]>('results', [])
@@ -49,9 +57,36 @@ export function Quiz({ timed }: { timed: boolean }) {
   const set = practiceSets.find((s) => s.id === id) || practiceSets[0]
   const minutes = exams.find((e) => e.id === id)?.minutes || set.questions.length
   useEffect(() => {
-    choose(params.get('lesson') || params.get('exam') || 'mixed')
+    if(!bank.length)choose(params.get('lesson') || params.get('exam') || 'mixed')
   }, [params])
+  const [flags,flag]=useState<number[]>([]), [filter,restrict]=useState('')
+  const subjects=uniq(set.questions.map(q=>subject(q.topic)))
+  const selection=set.questions.filter(q=>!filter||subject(q.topic)===filter)
+  const duration=Math.max(1,Math.round(minutes*selection.length/set.questions.length))
+  const key='bsh-session-v2-'+(timed?'mock':'practice')
+  useEffect(()=>{
+    try{
+      const raw=localStorage.getItem(key)
+      if(!raw)return
+      const a=JSON.parse(raw)
+      const requested=new URLSearchParams(location.search)
+      if((requested.get('lesson')||requested.get('exam')||a.id)!==a.id)return
+      const set=practiceSets.find(s=>s.id===a.id)
+      if(!set||!Array.isArray(a.texts)||a.texts.length>set.questions.length)return
+      const rows:Question[]=a.texts.map((t:string)=>set.questions.find(q=>q.text===t))
+      if(!rows[a.index]||rows.some(q=>!q)||!Array.isArray(a.flags)||!Array.isArray(a.answers))return
+      if(timed&&!Number.isFinite(a.end))return
+      choose(a.id);go(a.index);save(a.answers);flag(a.flags);start(rows);limit(a.end)
+      tick(Math.max(0,Math.ceil((a.end-Date.now())/1000)))
+    }catch{}
+  },[])
+  useEffect(()=>{
+    if(!bank.length||result)return
+    try{localStorage.setItem(key,JSON.stringify({id,index,answers,flags,end,texts:bank.map(q=>q.text)}))}
+    catch{window.dispatchEvent(new Event('storage-failed'))}
+  },[id,index,answers,flags,end,bank,result])
   function begin(qs: Question[], retry = false) {
+    flag([])
     go(0)
     finish(undefined)
     save([])
@@ -73,7 +108,11 @@ export function Quiz({ timed }: { timed: boolean }) {
       topics[q.topic][1]++
       if (answers[i] === q.answer) topics[q.topic][0]++
     })
+    const [plus,minus]=marking[id]||[1,0]
+    const points=(bank.length-wrong.length)*plus-bank.filter((q,i)=>Number.isInteger(answers[i])&&answers[i]!==q.answer).length*minus
+    try{localStorage.removeItem(key)}catch{}
     const a = {
+      points:Math.round(points*100)/100,
       title: set.title,
       score: bank.length - wrong.length,
       total: bank.length,
@@ -99,10 +138,10 @@ export function Quiz({ timed }: { timed: boolean }) {
   if (!bank.length)
     return (
       <div className="panel">
-        <h2>{timed ? 'Start a timed mock' : 'Choose a practice set'}</h2>
+        <h2>{timed ? tr("Start a timed mock") : tr("Choose a practice set")}</h2>
         <label className="field">
-          Question set
-          <select value={set.id} onChange={(e) => choose(e.target.value)}>
+          {tr("Question set")}
+          <select value={set.id} onChange={(e) => {choose(e.target.value);restrict("")}}>
             {practiceSets.map((s) => (
               <option value={s.id} key={s.id}>
                 {s.title}
@@ -110,13 +149,14 @@ export function Quiz({ timed }: { timed: boolean }) {
             ))}
           </select>
         </label>
+        {subjects.length>1&&<label className="field">{tr("Subject")}<select aria-label={tr('Subject')} value={filter} onChange={e=>restrict(e.target.value)}><option value="">{tr("All subjects")}</option>{subjects.map(v=><option key={v} value={v}>{v}</option>)}</select></label>}
         <p>
-          {set.questions.length} original questions ·{' '}
-          {timed ? minutes + ' min · Auto-submit when time runs out' : 'Untimed'} · 1 point each
+          {selection.length} {tr("original questions")} ·{' '}
+          {timed ? duration + ' min · '+tr('Auto-submit when time runs out') : tr("Untimed")} · {markingText(id)}
         </p>
-        <p className="muted">This is a short drill. Stay on this page until you submit.</p>
-        <button className="btn" onClick={() => begin(set.questions)}>
-          {timed ? 'Start mock test' : 'Start practice'}
+        <p className="muted">{tr("Short practice set. Refreshing restores answers. The timer keeps running.")}</p>
+        <button className="btn" onClick={() => begin(selection)}>
+          {timed ? tr("Start mock test") : tr("Start practice")}
         </button>
         {history[0]?.wrong.length > 0 && (
           <button
@@ -126,7 +166,7 @@ export function Quiz({ timed }: { timed: boolean }) {
               begin(history[0].wrong, true)
             }}
           >
-            Retry last mistakes
+            {tr("Retry last mistakes")}
           </button>
         )}
       </div>
@@ -136,9 +176,9 @@ export function Quiz({ timed }: { timed: boolean }) {
       <>
         <div className="panel">
           <h2>
-            Score · {result.score} / {result.total}
+            {tr("Score")} · {result.score} / {result.total}
           </h2>
-          <p>{result.title}</p>
+          <p>{result.title} · {result.points} {tr("points")}</p><p>{markingText(id)}</p>
           {Object.entries(result.topics).map(([k, [score, total]]) => (
             <p key={k}>
               {k} · {score}/{total}
@@ -147,11 +187,11 @@ export function Quiz({ timed }: { timed: boolean }) {
           <div className="actions flex-wrap">
             {result.wrong.length > 0 && (
               <button className="btn" onClick={() => begin(result.wrong)}>
-                Retry mistakes
+                {tr("Retry mistakes")}
               </button>
             )}
             <button className="outline" onClick={() => start([])}>
-              Choose another set
+              {tr("Choose another set")}
             </button>
           </div>
         </div>
@@ -160,8 +200,8 @@ export function Quiz({ timed }: { timed: boolean }) {
             <strong>
               {i + 1}. {q.text}
             </strong>
-            <p>Your answer · {q.choices[answers[i]] ?? 'Skipped'}</p>
-            <b>Correct answer · {q.choices[q.answer]}</b>
+            <p>{tr("Your answer")} · {q.choices[answers[i]] ?? tr("Skipped")}</p>
+            <b>{tr("Correct answer")} · {q.choices[q.answer]}</b>
             <p>{q.explanation}</p>
           </div>
         ))}
@@ -172,7 +212,7 @@ export function Quiz({ timed }: { timed: boolean }) {
     <div className="panel quiz">
       <div className="section-head">
         <strong>
-          Question {index + 1} of {bank.length}
+          {tr('Question')} {locale?bank.length:index+1} {tr('of')} {locale?index+1:bank.length}
         </strong>
         {timed && (
           <span role="timer">
@@ -181,6 +221,7 @@ export function Quiz({ timed }: { timed: boolean }) {
           </span>
         )}
       </div>
+      <progress max={bank.length} value={answers.filter(Number.isInteger).length} aria-label="Answered"/>
       <h2>{q.text}</h2>
       {q.choices.map((v, i) => (
         <button
@@ -199,21 +240,27 @@ export function Quiz({ timed }: { timed: boolean }) {
       ))}
       <div className="section-head">
         <button className="outline" disabled={!index} onClick={() => go(index - 1)}>
-          Previous
+          {tr("Previous")}
         </button>
         {index < bank.length - 1 ? (
           <button className="btn" onClick={() => go(index + 1)}>
-            Next <ArrowRight size={17} />
+            {tr("Next")} <ArrowRight size={17} />
           </button>
         ) : (
           <button className="btn" onClick={submit}>
-            Submit answers
+            {tr("Submit answers")}
           </button>
         )}
       </div>
       <p className="muted">
-        {answers.filter((x) => x !== undefined).length} answered · Skipped questions earn zero.
+        {answers.filter(Number.isInteger).length} {tr("answered")} · {markingText(id)}
       </p>
+      <div className="actions flex-wrap">
+        <button className="inline-link" aria-pressed={flags.includes(index)} onClick={()=>flag(flags.includes(index)?flags.filter(i=>i!==index):[...flags,index])}>{flags.includes(index)? tr("Remove flag"): tr("Flag for review")}</button>
+        <button className="inline-link" onClick={()=>{const a=answers.slice();delete a[index];save(a)}}>{tr("Clear answer")}</button>
+        {index!==bank.length-1&&<button className="inline-link" onClick={submit}>{tr("Finish now")}</button>}
+      </div>
+      <div className="question-nav">{bank.map((q,i)=><button key={i} aria-current={index===i?'step':undefined} aria-label={'Question '+(i+1)+(flags.includes(i)?' flagged':'')+(Number.isInteger(answers[i])?' answered':'')} className={Number.isInteger(answers[i])? tr("answered"):''} onClick={()=>go(i)}>{i+1}{flags.includes(i)?' ⚑':''}</button>)}</div>
     </div>
   )
 }
@@ -230,7 +277,7 @@ export function Flashcards() {
   return (
     <>
       <label className="field">
-        Chapter
+        {tr("Chapter")}
         <select
           value={id}
           onChange={(e) => {
@@ -239,7 +286,7 @@ export function Flashcards() {
             flip(false)
           }}
         >
-          <option value="">All lessons</option>
+          <option value="">{tr("All lessons")}</option>
           {lessons.map((l) => (
             <option key={l.id} value={l.id}>
               {l.title}
@@ -253,7 +300,7 @@ export function Flashcards() {
         </small>
         <strong>{back ? q.choices[q.answer] : q.text}</strong>
         {back && <span>{q.explanation}</span>}
-        <b>{back ? 'Show question' : 'Reveal answer'}</b>
+        <b>{back ? tr("Show question") : tr("Reveal answer")}</b>
       </button>
       <div className="section-head">
         {[-1, 1].map((d) => (
@@ -265,7 +312,7 @@ export function Flashcards() {
               flip(false)
             }}
           >
-            {d === 1 ? 'Next' : 'Previous'}
+            {d === 1 ? tr("Next") : tr("Previous")}
           </button>
         ))}
       </div>
@@ -278,15 +325,16 @@ export function Planner() {
     [date, set] = useLocal('date', '')
   const [task, edit] = useState(''),
     [time, when] = useState('')
+  const [subjects,plan]=useState(''),[start,from]=useState('')
   const now = new Date(),
     today = new Date(now.getFullYear(), now.getMonth(), now.getDate())
   const days = Math.round((new Date(date + 'T00:00').getTime() - today.getTime()) / 86400000)
   return (
     <>
       <div className="panel">
-        <h2>Exam countdown</h2>
+        <h2>{tr("Exam countdown")}</h2>
         <label className="field">
-          Exam date (optional)
+          {tr("Exam date (optional)")}
           <input type="date" value={date} onChange={(e) => set(e.target.value)} />
         </label>
         {date && (
@@ -307,7 +355,7 @@ export function Planner() {
         }}
       >
         <label className="field grow">
-          Study task
+          {tr("Study task")}
           <input
             required
             maxLength={100}
@@ -317,11 +365,29 @@ export function Planner() {
           />
         </label>
         <label className="field">
-          Date and time
+          {tr("Date and time")}
           <input required type="datetime-local" value={time} onChange={(e) => when(e.target.value)} />
         </label>
-        <button className="btn">Add task</button>
+        <button className="btn">{tr("Add task")}</button>
       </form>
+      <details className="panel">
+       <summary>{tr("Generate a weekly timetable")}</summary>
+       <form className="filters" onSubmit={e=>{
+         e.preventDefault()
+         const list=subjects.split(',').map(x=>x.trim()).filter(Boolean)
+         if(!list.length||!start)return
+         const next=Array.from({length:7},(_,i)=>{
+           const d=new Date(start);d.setDate(d.getDate()+i)
+           const time=new Date(+d-d.getTimezoneOffset()*60000).toISOString().slice(0,16)
+           return {id:Date.now()+'-'+i,task:list[i%list.length],time,done:false}
+         })
+         save([...tasks,...next.filter(t=>!tasks.some(x=>x.task===t.task&&x.time===t.time))].sort((a,b)=>a.time.localeCompare(b.time)))
+         plan('')
+       }}>
+       <label className="field grow">{tr("Subjects separated by commas")}<input required value={subjects} maxLength={100} onChange={e=>plan(e.target.value)}/></label>
+       <label className="field">{tr("First session")}<input required type="datetime-local" value={start} onChange={e=>from(e.target.value)}/></label>
+       <button className="btn">{tr("Plan 7 days")}</button>
+       </form></details>
       {tasks.map((t) => (
         <div className="row" key={t.id}>
           <label className="grow">
@@ -356,7 +422,7 @@ export function Personal({ kind }: { kind: string }) {
     <>
       {kind === 'progress' && (
         <>
-          <p>Your study history stays in this browser.</p>
+          <p>{tr("Your study history stays in this browser.")}</p>
           <div className="stats">
             {[
               [completed.length, 'Lessons completed'],
@@ -365,10 +431,12 @@ export function Personal({ kind }: { kind: string }) {
             ].map(([v, t]) => (
               <div className="panel" key={t}>
                 <strong>{v}</strong>
-                {t}
+                {tr(String(t))}
               </div>
             ))}
           </div>
+          {rows[0]&&<div className="panel"><h2>{tr("Continue learning")}</h2><Rows rows={rows.slice(0,1)}/><progress aria-label={tr("Lessons completed")} value={completed.length} max={lessons.length}/><small>{completed.length} / {lessons.length} lessons</small></div>}
+          {scores[0]?.wrong.length>0&&<div className="panel"><h2>{tr("Topics to revisit")}</h2><p>{uniq(scores[0].wrong.map(q=>q.topic)).join(' · ')}</p><a className="inline-link" href="/practice">Retry last mistakes →</a></div>}
           <Tiles items={Object.fromEntries(Object.entries(tools).filter(([k]) => k !== 'progress'))} />
           <Section title="Test history">
             {scores.length ? (
@@ -389,7 +457,7 @@ export function Personal({ kind }: { kind: string }) {
               </a>
             )}
           </Section>
-          <h2>Recent studies</h2>
+          <h2>{tr("Recent studies")}</h2>
         </>
       )}
       {message && <p>{message}</p>}
@@ -405,7 +473,7 @@ export function Personal({ kind }: { kind: string }) {
             <Rows rows={[r]} />
             <small>
               {completed.includes(r.lesson!.id)
-                ? 'Completed'
+                ? tr("Completed")
                 : (localStorage.getItem('bsh-read-' + r.lesson!.id) || '0') + '% read'}
             </small>
           </div>
@@ -413,11 +481,11 @@ export function Personal({ kind }: { kind: string }) {
       ) : (
         <Empty>
           {kind === 'bookmarks'
-            ? 'Bookmark a lesson to find it here.'
+            ? tr("Bookmark a lesson to find it here.")
             : kind === 'offline'
-              ? 'No saved lessons yet.'
-              : 'Lessons you open will appear here.'}{' '}
-          <a href="/notes">Explore notes</a>
+              ? tr("No saved lessons yet.")
+              : tr("Lessons you open will appear here.")}{' '}
+          <a href="/notes">{tr("Explore notes")}</a>
         </Empty>
       )}
     </>
