@@ -230,12 +230,13 @@ export function BoardPage({ b }: { b: (typeof boards)[number] }) {
         Directory reviewed {b.reviewed}. Class links are study shortcuts. Full class, medium, stream and
         session verification is pending.
       </p>
-      {matches.length>=8&&<Shelf matches={matches} maha={b.id==='MSBSHSE'}/>} 
+       
       {available.length > 0 && (
         <Section title="Select your class">
           <ClassList values={available} board={b.id} />
         </Section>
       )}
+      {matches.length>=8&&<Shelf matches={matches} maha={b.id==='MSBSHSE'}/>}
       {matches.length<8&&<Section title="Board resources">
         {matches.length ? (
           <Rows rows={matches} />

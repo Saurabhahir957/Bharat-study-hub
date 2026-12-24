@@ -480,6 +480,306 @@
     "status": "Reachable",
     "time": "2026-12-23T20:11:30+00:00"
   },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2025_26/Sindhi-SQP.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T04:04:47+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2025_26/SocialScience-MS.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T04:04:47+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2025_26/SocialScience-MS_hi.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T04:04:47+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2025_26/SocialScience-SQP.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T04:04:47+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2025_26/SocialScience-SQP_hi.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T04:04:47+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2025_26/Spanish-MS.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T04:04:47+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2025_26/Spanish-SQP.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T04:04:47+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2025_26/Tamang-MS.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T04:04:47+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2025_26/Tamang-SQP.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T04:04:47+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2025_26/Tamil-MS.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T04:04:47+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2025_26/Tamil-SQP.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T04:04:47+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2025_26/Tangkhul-MS.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T04:04:47+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2025_26/Tangkhul-SQP.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T04:04:47+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2025_26/Telgu-MS.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T04:04:47+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2025_26/TeluguAndhra-SQP.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T04:04:47+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2025_26/TeluguTelangana-SQP.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T04:04:47+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2025_26/TeluguTelengana-MS.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T04:04:47+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2025_26/Thai-MS.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T04:04:47+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2025_26/Thai-SQP.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T04:04:47+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2025_26/Tibetan-MS.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T04:04:47+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2025_26/Tibetan-SQP.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T04:04:47+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2025_26/UrduA-MS.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T04:04:47+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2025_26/UrduA-SQP.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T04:04:47+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2025_26/UrduB-MS.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T04:04:47+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2025_26/UrduB-SQP.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T04:04:47+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/Arabic-MS.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T04:04:47+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/Arabic-SQP.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T04:04:47+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/Assamese-MS.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T04:04:47+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/Assamese-SQP.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T04:04:47+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/Bengali-MS.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T04:04:47+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/Bengali-SQP.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T04:04:47+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/BhashaMalyeu-MS.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T04:04:47+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/BhashaMalyeu-SQP.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T04:04:47+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/Bhoti-MS.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T04:04:47+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/Bhoti-SQP.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T04:04:47+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/Bodo-MS.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T04:04:47+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/Bodo-SQP.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T04:04:47+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/CarnaticMelodicInstrument-MS.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T04:04:47+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/CarnaticMelodicInstrument-SQP.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T04:04:47+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/CarnaticMusicPercussion-MS.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T04:04:47+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/CarnaticMusicPercussion-SQP.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T04:04:47+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/CarnaticMusicVocal-MS.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T04:04:47+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/CarnaticMusicVocal-SQP.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T04:04:47+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/ComputerApplication-MS.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T04:04:47+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/ComputerApplication-SQP.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T04:04:47+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/ElementsBookKeepingAccountancy-MS.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T04:04:47+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/ElementsBookKeepingAccountancy-SQP.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T04:04:47+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/ElementsBusiness-MS.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T04:04:47+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/ElementsBusiness-SQP.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T04:04:47+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/EnglishComm-MS.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T04:04:47+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/EnglishComm-SQP.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T04:04:47+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/EnglishL-MS.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T04:04:47+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/EnglishL-SQP.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T04:04:47+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/French-MS.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T04:04:47+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/French-SQP.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T04:04:47+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/German-MS.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T04:04:47+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/German-SQP.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T04:04:47+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/Gujarati-MS.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T04:04:47+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/Gujarati-SQP.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T04:04:47+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/Gurung-MS.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T04:04:47+00:00"
+  },
   "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/Gurung-SQP.pdf": {
     "http": 200,
     "status": "Reachable",

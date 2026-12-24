@@ -1258,5 +1258,680 @@
     "verified": "2026-12-23",
     "license": "Original study material",
     "published": true
+  },
+  {
+    "id": "mh-sets",
+    "grade": 9,
+    "subject": "Mathematics",
+    "title": "Sets",
+    "language": "English",
+    "board": "MSBSHSE",
+    "stream": "",
+    "year": "",
+    "source": "mh-903000608",
+    "objective": "Use set membership to count a class survey without counting anyone twice.",
+    "body": "A **set** is a collection with a definite membership rule. “Students who borrowed a library book this week” gives a testable rule. “Students who love reading” needs a clearer test. In a roster, listing a member twice makes no difference.\n\nWrite A ∪ B for members in either club, including both. The **intersection** A ∩ B contains only members common to both. Draw two overlapping circles inside a rectangle representing the class. Enter the overlap first. Then subtract it from each club total before filling the outer regions.\n\nA common error is to treat “or” as excluding the overlap. In an inclusive union, each student in both groups must appear exactly once.",
+    "formula": "n(A\\cup B)=n(A)+n(B)-n(A\\cap B)",
+    "example": "Of 32 students, 18 draw, 15 sing and 6 do both. Put 6 in the middle, 12 in drawing alone and 9 in singing alone. The union is 27. Five students are outside both circles. The check is 12 + 6 + 9 + 5 = 32.",
+    "task": "In a class of 40, 25 use a bus, 19 walk at least part of the trip, and 3 do neither. Determine the overlap and explain why the totals exceed 40.",
+    "solution": "The union is 40 − 3 = 37. Subtract it from 25 + 19 to find 7 in both groups. Each of these seven was counted once in each travel total.",
+    "questions": [
+      {
+        "text": "If A = {1,2,4} and B = {2,3}, which is their intersection?",
+        "choices": [
+          "{1,4}",
+          "{2}",
+          "{1,2,3,4}",
+          "{3}"
+        ],
+        "answer": 1,
+        "explanation": "Only 2 appears in both rosters."
+      },
+      {
+        "text": "How many elements are in {a,b,b,c}?",
+        "choices": [
+          "3",
+          "2",
+          "4",
+          "1"
+        ],
+        "answer": 0,
+        "explanation": "Repeated symbols in a set do not create extra members."
+      }
+    ],
+    "review": "Original · educator review pending",
+    "verified": "2026-12-24",
+    "license": "Original study material",
+    "published": true
+  },
+  {
+    "id": "mh-motion",
+    "grade": 9,
+    "subject": "Science and Technology",
+    "title": "Laws of Motion",
+    "language": "English",
+    "board": "MSBSHSE",
+    "stream": "",
+    "year": "",
+    "source": "mh-903020456",
+    "objective": "Distinguish velocity from speed and connect net force to acceleration.",
+    "body": "**Velocity** describes displacement per unit time, including direction. Set the positive direction before recording any values. A cyclist travelling west has negative velocity if east is positive. Speed is the magnitude of the instantaneous velocity.\n\n**Acceleration** measures the change in velocity per second. A steady speed around a bend still involves acceleration because the direction changes. On a straight road a negative acceleration can mean speeding up if the cyclist is already moving west.\n\nFor an object of constant mass, the resultant force equals mass times acceleration. Combine opposing forces with signs before dividing by the mass. Equal forces on different objects never cancel on a single free-body diagram.",
+    "formula": "a=\\frac{v-u}{t},\\qquad F_{\\rm net}=ma",
+    "example": "A 3 kg cart changes from 2 m/s east to 8 m/s east in 3 s with constant acceleration. Subtract velocities to get 6 m/s. Divide by 3 s to get 2 m/s². Multiply by 3 kg to get a net force of 6 N east.",
+    "task": "The cart now moves east at 8 m/s. A constant 12 N force acts west for 3 s. Predict the velocity and explain when the cart turns.",
+    "solution": "Take east as positive. Acceleration is −12/3 = −4 m/s². It reaches zero velocity after 2 s, then reverses. After 3 s its velocity is 8 − 12 = −4 m/s, or 4 m/s west.",
+    "questions": [
+      {
+        "text": "Which can change when speed stays fixed?",
+        "choices": [
+          "Mass due to motion at school speeds",
+          "The value of speed",
+          "Direction of velocity",
+          "Elapsed time on a stopped clock"
+        ],
+        "answer": 2,
+        "explanation": "A turn changes the velocity vector even at steady speed."
+      },
+      {
+        "text": "A 5 kg trolley has 15 N forward and 5 N backward. Find acceleration.",
+        "choices": [
+          "3 m/s² forward",
+          "2 m/s² forward",
+          "4 m/s² forward",
+          "2 m/s² backward"
+        ],
+        "answer": 1,
+        "explanation": "The resultant is 10 N forward. Divide by 5 kg."
+      }
+    ],
+    "review": "Original · educator review pending",
+    "verified": "2026-12-24",
+    "license": "Original study material",
+    "published": true
+  },
+  {
+    "id": "mh-linear",
+    "grade": 10,
+    "subject": "Mathematics",
+    "title": "Linear Equations in Two Variables",
+    "language": "English",
+    "board": "MSBSHSE",
+    "stream": "",
+    "year": "",
+    "source": "mh-1003000608",
+    "objective": "Translate two conditions into simultaneous equations and check a solution.",
+    "body": "Each **linear equation** in two variables describes a straight line when the coefficients of the variables are not both zero. One line usually permits many pairs. A simultaneous solution is an ordered pair lying on both lines.\n\nTo eliminate a variable, first make its coefficients equal by multiplying every term of one or both equations. Subtract the equations, keeping parentheses around the second expression. Substitute the remaining value into an original equation.\n\nIf elimination leads to a false statement such as 0 = 7, the lines are parallel and distinct. An identity such as 0 = 0 indicates coincident lines when one equation is a multiple of the other.",
+    "formula": "2x+y=13,\\qquad x+2y=11",
+    "example": "Two notebooks and one pen cost ₹13. One notebook and two pens cost ₹11. Let their prices be x and y. Double the second equation to get 2x + 4y = 22. Subtract the first to obtain 3y = 9. Thus y = 3 and x = 5. Check 2(5) + 3 = 13.",
+    "task": "A school has 28 two-seat and three-seat desks with 72 places altogether. Find each count by elimination. Explain how you know that the solution is unique.",
+    "solution": "Write x + y = 28 and 2x + 3y = 72. Subtract twice the first equation from the second to get y = 16. Then x = 12. The coefficients are not proportional, so the lines intersect once.",
+    "questions": [
+      {
+        "text": "Which pair solves x + y = 7 and x − y = 3?",
+        "choices": [
+          "(2,5)",
+          "(4,3)",
+          "(7,0)",
+          "(5,2)"
+        ],
+        "answer": 3,
+        "explanation": "Add the equations to get 2x = 10, then y = 2."
+      },
+      {
+        "text": "The lines x + 2y = 3 and 2x + 4y = 9 have how many intersections?",
+        "choices": [
+          "One",
+          "Two",
+          "None",
+          "Infinitely many"
+        ],
+        "answer": 2,
+        "explanation": "Doubling the first equation gives the same left side as the second but a different right side."
+      }
+    ],
+    "review": "Original · educator review pending",
+    "verified": "2026-12-24",
+    "license": "Original study material",
+    "published": true
+  },
+  {
+    "id": "mh-quadratic",
+    "grade": 10,
+    "subject": "Mathematics",
+    "title": "Quadratic Equations",
+    "language": "English",
+    "board": "MSBSHSE",
+    "stream": "",
+    "year": "",
+    "source": "mh-1003000608",
+    "objective": "Use the discriminant to decide how many real solutions are possible.",
+    "body": "A **quadratic equation** has degree two after simplification. Collect all terms on one side before identifying a, b and c. The leading coefficient a cannot be zero. Coefficients include signs, so the middle coefficient of 2x² − 5x + 2 is −5.\n\nFor integer factors, look for two numbers whose product is ac and whose sum is b. Split the middle term and group. When this is inconvenient, completing the square gives the quadratic formula.\n\nThe expression under the square root is the **discriminant**. A positive value gives two distinct real roots, zero gives one repeated real root, and a negative value rules out real roots.",
+    "formula": "x=\\frac{-b\\pm\\sqrt{b^2-4ac}}{2a}",
+    "example": "Solve 2x² − 5x + 2 = 0. The discriminant is 25 − 16 = 9. Taking the square root gives 3. The roots are (5 + 3)/4 = 2 and (5 − 3)/4 = 1/2. Their product is 1, equal to c/a.",
+    "task": "A rectangular garden is 3 m longer than it is wide. Its area is 54 m². Form and solve the equation. Why is one answer unsuitable?",
+    "solution": "Write w(w + 3) = 54. Rearrange and factor to get (w + 9)(w − 6) = 0. Reject −9 because length is positive. The width is 6 m and the length is 9 m.",
+    "questions": [
+      {
+        "text": "Which discriminant gives a repeated real root?",
+        "choices": [
+          "0",
+          "4",
+          "−4",
+          "1"
+        ],
+        "answer": 0,
+        "explanation": "Only when the square root is zero do both branches coincide."
+      },
+      {
+        "text": "What are the roots of x² − 9 = 0?",
+        "choices": [
+          "Only 3",
+          "−9 and 9",
+          "0 and 9",
+          "−3 and 3"
+        ],
+        "answer": 3,
+        "explanation": "Factor as (x − 3)(x + 3)."
+      }
+    ],
+    "review": "Original · educator review pending",
+    "verified": "2026-12-24",
+    "license": "Original study material",
+    "published": true
+  },
+  {
+    "id": "mh-progression",
+    "grade": 10,
+    "subject": "Mathematics",
+    "title": "Arithmetic Progression",
+    "language": "English",
+    "board": "MSBSHSE",
+    "stream": "",
+    "year": "",
+    "source": "mh-1003000608",
+    "objective": "Predict a term and find a finite sum using a constant difference.",
+    "body": "An **arithmetic progression** has the same difference between successive terms. Check this by subtracting each term from the next in the same order. The difference may be negative or zero. A constant ratio alone is insufficient.\n\nStart at term a. Reaching term n requires exactly n − 1 jumps of size d. Sketching the jumps prevents an off-by-one error. To find a sum, write the terms once forwards and once backwards. Every vertical pair now adds to the same number, first plus last.\n\nThe paired list contains the sum twice. Divide by two even when n is odd. In that case the middle term pairs with itself.",
+    "formula": "a_n=a+(n-1)d,\\quad S_n=\\frac{n(a+a_n)}{2}",
+    "example": "A hall has 12 seats in the first row and two more seats in each successive row. Row 9 has 12 + 8 × 2 = 28 seats. Pair outer rows to get 40 per pair. With 9 rows the total is 9 × 40/2 = 180 seats.",
+    "task": "A reader starts with 30 pages on day one and reads two fewer each day. On which day will the target be 12 pages? Find the total up to that day.",
+    "solution": "Solve 30 − 2(n − 1) = 12. Nine downward steps give n = 10. The sum is 10(30 + 12)/2 = 210 pages.",
+    "questions": [
+      {
+        "text": "What is the sixth term of 4, 7, 10, …?",
+        "choices": [
+          "22",
+          "19",
+          "16",
+          "18"
+        ],
+        "answer": 1,
+        "explanation": "Five jumps of 3 added to 4 give 19."
+      },
+      {
+        "text": "What is the sum of 2, 4, 6, 8, 10?",
+        "choices": [
+          "30",
+          "25",
+          "60",
+          "20"
+        ],
+        "answer": 0,
+        "explanation": "There are five terms with mean (2 + 10)/2 = 6."
+      }
+    ],
+    "review": "Original · educator review pending",
+    "verified": "2026-12-24",
+    "license": "Original study material",
+    "published": true
+  },
+  {
+    "id": "mh-gravity",
+    "grade": 10,
+    "subject": "Science and Technology",
+    "title": "Gravitation",
+    "language": "English",
+    "board": "MSBSHSE",
+    "stream": "",
+    "year": "",
+    "source": "mh-1003000265",
+    "objective": "Connect the inverse-square law to weight at different distances.",
+    "body": "**Gravitation** is a mutual attractive interaction between masses. For two uniform spheres that do not overlap, measure the separation between their centres. Each feels an equally large force in the opposite direction. The smaller body accelerates more because its mass is smaller.\n\nThe gravitational force varies inversely with the square of separation. Tripling separation divides the force by nine. This comparison holds when the two masses remain fixed.\n\n**Weight** is gravitational force on a mass. At the surface of a spherical planet the gravitational field strength depends on the planet’s mass and radius. An astronaut’s mass stays constant as weight changes.",
+    "formula": "F=\\frac{Gm_1m_2}{r^2},\\qquad g=\\frac{GM}{R^2}",
+    "example": "Imagine an object weighing 80 N at a planet’s surface. Raise it one planetary radius above the surface. Its centre distance is now 2R. The new weight is 80 × (R/2R)² = 20 N. Its mass has not changed.",
+    "task": "Planet B has four times Earth’s mass and twice its radius. Compare surface gravity and the weight of a 5 kg object, taking Earth’s g as 9.8 N/kg.",
+    "solution": "The gravity ratio is 4/2² = 1. A 5 kg object weighs 49 N at either surface. The greater mass is offset by the squared distance factor.",
+    "questions": [
+      {
+        "text": "If both masses double at fixed separation, the force becomes…",
+        "choices": [
+          "Twice as large",
+          "Unchanged",
+          "Four times as large",
+          "One quarter as large"
+        ],
+        "answer": 2,
+        "explanation": "Each mass contributes a factor of two to the numerator."
+      },
+      {
+        "text": "Which quantity is measured in newtons?",
+        "choices": [
+          "Mass",
+          "Weight",
+          "Density",
+          "Distance"
+        ],
+        "answer": 1,
+        "explanation": "Weight is a force. Mass is measured in kilograms."
+      }
+    ],
+    "review": "Original · educator review pending",
+    "verified": "2026-12-24",
+    "license": "Original study material",
+    "published": true
+  },
+  {
+    "id": "mh-shredhi",
+    "grade": 10,
+    "subject": "Mathematics",
+    "title": "अंकगणित श्रेढी",
+    "language": "Marathi",
+    "board": "MSBSHSE",
+    "stream": "",
+    "year": "",
+    "source": "mh-1001000608",
+    "objective": "समान फरक ओळखून श्रेढीतील पद आणि पदांची बेरीज काढणे.",
+    "body": "एका पदातून त्याच्या आधीचे पद वजा केल्यावर प्रत्येक वेळी एकच संख्या मिळाली तर ती **अंकगणित श्रेढी** असते. या स्थिर संख्येला **समान फरक** म्हणतात. तो धन, ऋण किंवा शून्य असू शकतो.\n\nपहिल्या पदापासून पाचव्या पदापर्यंत जाण्यासाठी चार वेळा समान फरक मिळवावा लागतो. म्हणून n व्या पदासाठी n − 1 वेळा फरक मिळवतो. उतरत्या श्रेढीत फरकाचे ऋण चिन्ह जपावे.\n\nपहिले आणि शेवटचे पद यांची बेरीज ही दुसरे आणि शेवटून दुसरे पद यांच्या बेरजेइतकी असते. या जोड्यांच्या मदतीने सर्व पदांची बेरीज पटकन काढता येते.",
+    "formula": "t_n=a+(n-1)d,\\quad S_n=\\frac{n}{2}(a+t_n)",
+    "example": "एका बागेत पहिल्या रांगेत ५ रोपे आहेत. प्रत्येक पुढील रांगेत ३ रोपे जास्त आहेत. आठव्या रांगेत ५ + ७ × ३ = २६ रोपे असतील. आठ रांगांतील एकूण रोपे ८ × (५ + २६) ÷ २ = १२४ आहेत.",
+    "task": "४०, ३६, ३२, … या श्रेढीत १२ हे कितवे पद आहे? तिथपर्यंतच्या पदांची बेरीज काढा.",
+    "solution": "समान फरक ३६ − ४० = −४ आहे. ४० पासून १२ पर्यंत ७ वेळा ४ वजा करावे लागते. म्हणून १२ हे आठवे पद आहे. बेरीज ८ × (४० + १२) ÷ २ = २०८ आहे.",
+    "questions": [
+      {
+        "text": "७, १२, १७, … या श्रेढीचा समान फरक किती?",
+        "choices": [
+          "७",
+          "१२",
+          "१०",
+          "५"
+        ],
+        "answer": 3,
+        "explanation": "१२ मधून ७ वजा केल्यास ५ येते. १७ मधून १२ वजा केल्यासही ५ येते."
+      },
+      {
+        "text": "पहिल्या पदापासून दहाव्या पदापर्यंत किती टप्पे आहेत?",
+        "choices": [
+          "१०",
+          "११",
+          "९",
+          "८"
+        ],
+        "answer": 2,
+        "explanation": "पहिल्या पदासाठी टप्पा लागत नाही. उरलेल्या नऊ पदांसाठी नऊ टप्पे लागतात."
+      }
+    ],
+    "review": "Original · educator review pending",
+    "verified": "2026-12-24",
+    "license": "Original study material",
+    "published": true
+  },
+  {
+    "id": "mh-units",
+    "grade": 11,
+    "subject": "Physics",
+    "title": "Units and Measurements",
+    "language": "English",
+    "board": "MSBSHSE",
+    "stream": "Science",
+    "year": "",
+    "source": "mh-1103020415",
+    "objective": "Check a physical expression by its dimensions and report a measured result honestly.",
+    "body": "A **measurement** compares a physical quantity with a chosen unit. The numerical value changes when you change units, but the quantity does not. The SI unit of speed is metre per second. For speed, the dimension is length divided by time, regardless of the chosen unit.\n\n**Dimensional homogeneity** requires all terms being added to have the same dimensions. If one side of an equation represents length, every term on the other side must also represent length. This test catches mistakes but cannot detect a missing dimensionless number such as 1/2.\n\nSignificant figures express measurement precision. Retain guard digits during a calculation and round a product or quotient to the least number of significant figures in its measured inputs.",
+    "formula": "[v]=LT^{-1},\\quad [a]=LT^{-2},\\quad [at^2]=L",
+    "example": "A trolley travels 2.40 m in 1.6 s. Divide to obtain 1.5 m/s. The time has two significant figures, so 1.5 communicates the appropriate precision. Check that dividing length by time matches the dimension of speed.",
+    "task": "Someone suggests that displacement under constant acceleration is ut + at. Test both terms and suggest a dimensionally consistent correction. Can the test determine the coefficient?",
+    "solution": "The first term has dimension L. The second has dimension L/T. Multiplying the second by another t makes both lengths. Any dimensionless multiple would pass. Kinematics supplies the coefficient 1/2.",
+    "questions": [
+      {
+        "text": "Which pair has identical dimensions?",
+        "choices": [
+          "Work and torque",
+          "Speed and acceleration",
+          "Power and force",
+          "Pressure and energy"
+        ],
+        "answer": 0,
+        "explanation": "Both work and torque have dimensions of force times length, though their meanings differ."
+      },
+      {
+        "text": "How many significant figures are in 0.00420 m?",
+        "choices": [
+          "2",
+          "5",
+          "6",
+          "3"
+        ],
+        "answer": 3,
+        "explanation": "Leading zeros locate the decimal point. The final zero records precision."
+      }
+    ],
+    "review": "Original · educator review pending",
+    "verified": "2026-12-24",
+    "license": "Original study material",
+    "published": true
+  },
+  {
+    "id": "mh-journal",
+    "grade": 11,
+    "subject": "Accountancy",
+    "title": "Journal",
+    "language": "English",
+    "board": "MSBSHSE",
+    "stream": "Commerce",
+    "year": "",
+    "source": "mh-1103020425",
+    "objective": "Identify the two sides of a transaction and construct a balanced journal entry.",
+    "body": "The **journal** is a dated record of transactions before they are grouped by account in the ledger. Start by asking what changed for the business. Distinguish the business from its owner and distinguish goods held for sale from equipment used by the business.\n\nIn a double-entry system, an increase in an asset is a debit and a decrease is a credit. Liability and capital increases are credits. Expense increases are debits and income increases are credits. Debit and credit name sides of an account. Either side can increase a balance, depending on the account.\n\nRecord the debit first, then the credit and a brief narration. Equal totals catch some errors. A balanced entry can still use the wrong account.",
+    "formula": "{\\rm Assets}={\\rm Liabilities}+{\\rm Capital}",
+    "example": "A stationery shop buys a desk for office use for ₹4,000 in cash. Furniture increases, so debit Furniture ₹4,000. Cash decreases, so credit Cash ₹4,000. Both are assets. Total assets are unchanged. Charging Purchases would confuse equipment with resale stock.",
+    "task": "The owner introduces ₹20,000 cash. The shop then buys equipment worth ₹6,000 on credit from Mira. Write both entries and verify the closing equation.",
+    "solution": "Debit Cash and credit Capital by ₹20,000. Debit Equipment and credit Mira by ₹6,000. Cash plus equipment totals ₹26,000. The liability of ₹6,000 plus capital of ₹20,000 gives the same amount.",
+    "questions": [
+      {
+        "text": "The shop pays rent immediately. What is debited?",
+        "choices": [
+          "Cash",
+          "Rent expense",
+          "Owner’s capital",
+          "Sales"
+        ],
+        "answer": 1,
+        "explanation": "Rent is an expense and an increase in expense is debited."
+      },
+      {
+        "text": "Which error can leave journal totals balanced?",
+        "choices": [
+          "Using Furniture instead of Equipment for the same debit",
+          "Omitting only a credit",
+          "Doubling only the debit",
+          "Adding a second debit alone"
+        ],
+        "answer": 0,
+        "explanation": "The wrong account name does not change either amount."
+      }
+    ],
+    "review": "Original · educator review pending",
+    "verified": "2026-12-24",
+    "license": "Original study material",
+    "published": true
+  },
+  {
+    "id": "mh-database",
+    "grade": 11,
+    "subject": "Information Technology",
+    "title": "Introduction to DBMS",
+    "language": "English",
+    "board": "MSBSHSE",
+    "stream": "Science / Commerce / Arts & Humanities",
+    "year": "",
+    "source": "mh-1103000662",
+    "objective": "Choose a stable primary key and explain how linked tables reduce repetition.",
+    "body": "A **database management system** stores related facts and provides operations for reading and updating them. A table represents a category, a row represents one occurrence and a column stores one attribute. Decide exactly what a row represents before choosing a key.\n\nA **primary key** must be unique and present. Names can repeat and change. A library can instead label each physical copy with a distinct accession number. Different copies of the same title then remain distinguishable.\n\nA **foreign key** refers to a key in another table. Keep title and author with the book record and refer to that record from each copy. This avoids correcting the same spelling in many rows.",
+    "formula": "1\\ \\mathrm{title}\\longrightarrow n\\ \\mathrm{copies}",
+    "example": "A library has two copies of one atlas. Give the title code T7 to the atlas. Create copy rows (C41, T7) and (C42, T7). The copy IDs identify separate objects. To report both copies, look up T7 in the title table and match each copy by that code.",
+    "task": "Design a loan history for a library where the same copy can be borrowed repeatedly. Explain why CopyID alone fails as the loan key.",
+    "solution": "One loan row records LoanID, CopyID, issue date and return date. LoanID uniquely identifies the event. CopyID refers to the copy and can repeat on later loans. Keep the return date empty until return.",
+    "questions": [
+      {
+        "text": "Which rule suits a primary key?",
+        "choices": [
+          "Always alphabetic",
+          "May be absent",
+          "Unique and always present",
+          "Must describe a person"
+        ],
+        "answer": 2,
+        "explanation": "The key must distinguish every row and cannot be missing."
+      },
+      {
+        "text": "Where should a correction to an atlas title be made in the proposed design?",
+        "choices": [
+          "Every copy number",
+          "Its one title row",
+          "Every loan entry",
+          "Only the latest loan"
+        ],
+        "answer": 1,
+        "explanation": "The shared title row is the single source for the spelling."
+      }
+    ],
+    "review": "Original · educator review pending",
+    "verified": "2026-12-24",
+    "license": "Original study material",
+    "published": true
+  },
+  {
+    "id": "mh-mole",
+    "grade": 11,
+    "subject": "Chemistry",
+    "title": "Some Basic Concepts of Chemistry",
+    "language": "English",
+    "board": "MSBSHSE",
+    "stream": "Science",
+    "year": "",
+    "source": "mh-1103030414",
+    "objective": "Convert mass to amount of substance and identify which entities are counted.",
+    "body": "The **mole** measures amount of substance. One mole contains exactly 6.02214076 × 10²³ specified entities. State the entity each time. A mole of oxygen atoms and a mole of oxygen molecules contain the same number of entities but different numbers of atoms.\n\n**Molar mass** is mass per mole. Sum the atomic molar masses with their formula subscripts. If mass is measured in grams, express molar mass in grams per mole. Dividing the two cancels grams.\n\nFor a compound, distinguish a molecule count from an atom count. Multiply the amount of compound by the relevant subscript before converting to a number of atoms.",
+    "formula": "n=\\frac{m}{M},\\quad N=nN_A",
+    "example": "Take 11 g of carbon dioxide, with C = 12 and O = 16 in g/mol. Each mole has mass 12 + 2 × 16 = 44 g. The sample has 11/44 = 0.25 mol of molecules and 0.50 mol of oxygen atoms. That gives approximately 3.01 × 10²³ oxygen atoms.",
+    "task": "Compare the numbers of atoms in 4 g of helium and 16 g of oxygen gas. Use molar masses of 4 g/mol for He and 32 g/mol for O₂.",
+    "solution": "Helium gives 1 mol of atoms. Oxygen gives 0.5 mol of molecules. Each molecule contains two atoms, so it too supplies 1 mol of atoms.",
+    "questions": [
+      {
+        "text": "How many moles are in 22 g of CO₂ of molar mass 44 g/mol?",
+        "choices": [
+          "2",
+          "22",
+          "44",
+          "0.5"
+        ],
+        "answer": 3,
+        "explanation": "Divide 22 g by 44 g/mol."
+      },
+      {
+        "text": "Which count equals one mole of hydrogen atoms?",
+        "choices": [
+          "Two moles of H₂",
+          "One mole of H₂",
+          "Half a mole of H₂ molecules",
+          "A quarter mole of H₂"
+        ],
+        "answer": 2,
+        "explanation": "There are two hydrogen atoms per molecule."
+      }
+    ],
+    "review": "Original · educator review pending",
+    "verified": "2026-12-24",
+    "license": "Original study material",
+    "published": true
+  },
+  {
+    "id": "mh-logic",
+    "grade": 12,
+    "subject": "Mathematics and Statistics",
+    "title": "Mathematical Logic",
+    "language": "English",
+    "board": "MSBSHSE",
+    "stream": "Science / Arts & Humanities",
+    "year": "",
+    "source": "mh-1203020423",
+    "objective": "Evaluate an implication and distinguish its converse from its contrapositive.",
+    "body": "A **statement** has a definite truth value. A command such as “draw a triangle” has no truth value. For two statements p and q, the conjunction requires both to be true. An inclusive disjunction requires at least one.\n\nAn **implication** p ⇒ q fails exactly when p is true and q is false. To refute a universal implication, find one case meeting the condition but failing the conclusion. A case with a false condition cannot refute the claim.\n\nThe contrapositive reverses and negates both statements. It is equivalent to the original implication. The converse only reverses them and may have a different truth value.",
+    "formula": "p\\Rightarrow q\\ \\equiv\\ \\neg q\\Rightarrow\\neg p",
+    "example": "For integers, if n is a multiple of 6, then n is divisible by 3. Write n = 6k = 3(2k). The converse fails at n = 9. The contrapositive says any integer not divisible by 3 cannot be a multiple of 6.",
+    "task": "Write and test the converse and contrapositive of “If an integer is divisible by 4 then it is even.” Give a counterexample where needed.",
+    "solution": "The converse claims every even integer is divisible by 4, but 6 is even and is not divisible by 4. The contrapositive says an odd integer cannot be divisible by 4. Every multiple of 4 is twice an integer, so the contrapositive holds.",
+    "questions": [
+      {
+        "text": "When is p ⇒ q false?",
+        "choices": [
+          "p true and q false",
+          "p false and q true",
+          "Both true",
+          "Both false"
+        ],
+        "answer": 0,
+        "explanation": "A true premise paired with a false conclusion is the only failing row."
+      },
+      {
+        "text": "Which expression negates “p and q”?",
+        "choices": [
+          "Not p and not q",
+          "p or q",
+          "p and not q",
+          "Not p or not q"
+        ],
+        "answer": 3,
+        "explanation": "A conjunction fails whenever at least one component is false."
+      }
+    ],
+    "review": "Original · educator review pending",
+    "verified": "2026-12-24",
+    "license": "Original study material",
+    "published": true
+  },
+  {
+    "id": "mh-demand",
+    "grade": 12,
+    "subject": "Economics",
+    "title": "Elasticity of Demand",
+    "language": "English",
+    "board": "MSBSHSE",
+    "stream": "Commerce / Arts & Humanities",
+    "year": "",
+    "source": "mh-1203020029",
+    "objective": "Interpret the size of a demand response and distinguish it from the slope of a graph.",
+    "body": "**Price elasticity of demand** compares the percentage change in quantity demanded with the percentage change in price, other influences held constant. A movement along a demand curve follows a price change. Changes in income or tastes can shift the whole curve and complicate a comparison.\n\nFor the initial-value method, divide each change by its own starting value. The signed ratio is usually negative for ordinary goods. Economists often report its absolute magnitude. A magnitude above one is elastic, equal to one is unit elastic and below one is inelastic.\n\nSlope uses changes in units, while elasticity uses proportions. A straight demand line can have constant slope and changing elasticity.",
+    "formula": "E_d=\\left\\lvert\\frac{\\Delta Q/Q_0}{\\Delta P/P_0}\\right\\rvert",
+    "example": "A canteen reduces the price of fruit from ₹20 to ₹18. Purchases rise from 50 to 60 servings. Using initial values, price falls 10% while quantity rises 20%. The elasticity magnitude is 2. Revenue rises from ₹1,000 to ₹1,080.",
+    "task": "Quantity falls from 200 to 190 when price rises from ₹50 to ₹55. Calculate elasticity using the original values. Compare revenue and explain a limitation of the inference.",
+    "solution": "Quantity falls 5% and price rises 10%, so the magnitude is 0.5. Revenue rises from ₹10,000 to ₹10,450. A festival or change in competing prices could also influence purchases.",
+    "questions": [
+      {
+        "text": "Quantity rises by 9% after a 3% price cut. Find the elasticity magnitude.",
+        "choices": [
+          "0.33",
+          "3",
+          "6",
+          "12"
+        ],
+        "answer": 1,
+        "explanation": "Divide the absolute percentage change in quantity by that in price."
+      },
+      {
+        "text": "Why does the elasticity ratio lack units?",
+        "choices": [
+          "Both changes are relative",
+          "Prices never have units",
+          "It always equals one",
+          "It is measured in rupees"
+        ],
+        "answer": 0,
+        "explanation": "Dividing each change by its own base cancels its units."
+      }
+    ],
+    "review": "Original · educator review pending",
+    "verified": "2026-12-24",
+    "license": "Original study material",
+    "published": true
+  },
+  {
+    "id": "mh-density",
+    "grade": 12,
+    "subject": "Geography",
+    "title": "Population : Part - 1",
+    "language": "English",
+    "board": "MSBSHSE",
+    "stream": "Arts & Humanities",
+    "year": "",
+    "source": "mh-1203010011",
+    "objective": "Compare population density between regions and explain what the mean hides.",
+    "body": "**Population distribution** describes where people live. **Arithmetic density** divides a region’s population by its total land area. A small district can have fewer people yet a greater density than a larger district. Use boundaries and census dates that are comparable.\n\nAn average does not show clustering. A district with steep slopes and a settled valley can have the same mean density as one covered by small villages. Transport, water supply, employment and terrain all help explain the pattern.\n\nTo combine districts, add their populations and their areas separately. Averaging their densities directly gives each district equal weight regardless of its size.",
+    "formula": "D=\\frac{P}{A}\\quad(\\mathrm{persons/km^2})",
+    "example": "An imaginary coastal district has 240,000 people in 600 km². Its mean is 400 people per km². A plateau district has 360,000 in 1,800 km², or 200 per km². The plateau has more people, but the coastal district has twice its density.",
+    "task": "Calculate the combined density of the two districts. Explain why a map of village locations would add information.",
+    "solution": "Combine 600,000 people and 2,400 km² to get 250 people per km². The simple mean of 300 ignores area. A settlement map reveals whether residents cluster along rivers or roads.",
+    "questions": [
+      {
+        "text": "An area of 80 km² has 16,000 residents. What is its mean density?",
+        "choices": [
+          "20 per km²",
+          "1,280 per km²",
+          "200 per km²",
+          "500 per km²"
+        ],
+        "answer": 2,
+        "explanation": "Divide residents by area."
+      },
+      {
+        "text": "Which comparison best isolates change through time?",
+        "choices": [
+          "Different regions and different dates",
+          "The same boundaries at two census dates",
+          "Two maps without scales",
+          "Two districts using different units"
+        ],
+        "answer": 1,
+        "explanation": "Holding boundaries constant avoids changes caused only by redrawing the district."
+      }
+    ],
+    "review": "Original · educator review pending",
+    "verified": "2026-12-24",
+    "license": "Original study material",
+    "published": true
+  },
+  {
+    "id": "mh-torque",
+    "grade": 12,
+    "subject": "Physics",
+    "title": "Rotational Dynamics",
+    "language": "English",
+    "board": "MSBSHSE",
+    "stream": "Science",
+    "year": "",
+    "source": "mh-1203020415",
+    "objective": "Calculate torque using perpendicular distance and reason about angular acceleration.",
+    "body": "A **torque** describes the turning effect of a force about a chosen axis. Its magnitude equals force times the shortest distance from the axis to the force’s line of action. The distance along a handle is the correct lever arm only for a perpendicular force.\n\nKeep a sign convention, for example anticlockwise positive. Opposite torques subtract. A force through the axis has zero lever arm even when its magnitude is large.\n\nThe **moment of inertia** measures resistance to angular acceleration about that axis. Moving mass farther out increases it. For a rigid body on a fixed axis, net torque equals moment of inertia times angular acceleration.",
+    "formula": "\\tau=rF\\sin\\theta,\\qquad \\tau_{\\rm net}=I\\alpha",
+    "example": "A 10 N force acts at a distance of 0.40 m from a pivot, making a 30° angle with the radius. Its perpendicular component is 10 sin 30° = 5 N. The torque magnitude is 0.40 × 5 = 2 N m. A perpendicular push of the same magnitude would give 4 N m.",
+    "task": "A wheel of moment of inertia 0.5 kg m² experiences 3 N m anticlockwise and 1 N m clockwise. Find the angular acceleration. What happens if the moment of inertia doubles at fixed net torque?",
+    "solution": "Choose anticlockwise as positive. The net is +2 N m. Divide by 0.5 kg m² to give +4 rad/s². Doubling the moment of inertia halves this value to +2 rad/s².",
+    "questions": [
+      {
+        "text": "Which push produces maximum torque for fixed radius and force magnitude?",
+        "choices": [
+          "Towards the pivot",
+          "Along the radius outwards",
+          "At 30° to the radius",
+          "Perpendicular to the radius"
+        ],
+        "answer": 3,
+        "explanation": "Sine reaches its maximum at 90 degrees."
+      },
+      {
+        "text": "What happens to the moment of inertia of a point mass if its axis distance doubles?",
+        "choices": [
+          "It doubles",
+          "It halves",
+          "It quadruples",
+          "It stays constant"
+        ],
+        "answer": 2,
+        "explanation": "For a point mass I = mr²."
+      }
+    ],
+    "review": "Original · educator review pending",
+    "verified": "2026-12-24",
+    "license": "Original study material",
+    "published": true
   }
 ]

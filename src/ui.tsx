@@ -582,7 +582,7 @@ export function ResultRow({ r, q = '', suffix = '' }: { r: Result; q?: string; s
           </small>
         )}
         {r.lesson && (
-          <small>Original notes · {r.board ? 'Syllabus reference' : 'General practice'}</small>
+          <small>Original notes · {r.board==='MSBSHSE'?'Textbook reference':r.board ? 'Syllabus reference' : 'General practice'}</small>
         )}
       </span>
       {r.resource ? <ArrowUpRight /> : <ChevronRight />}

@@ -6,11 +6,11 @@ The catalogue counts links. It does not count every document a destination may c
 
 - 50 board directory entries. Portal checks include 28 Reachable, 2 Redirect, 18 Robots check inconclusive, 1 Restricted, 1 Pending.
 
-- 1454 publisher resource listings across 43 specific boards plus general and competitive resources. Checks include 30 Robots check inconclusive, 208 Reachable, 1 Redirect, 1212 Not checked, 1 Pending, 2 Broken.
+- 1452 publisher resource listings across 43 specific boards plus general and competitive resources. Checks include 30 Robots check inconclusive, 268 Reachable, 1 Redirect, 1152 Not checked, 1 Pending.
 
-- 28 original lessons with one worked example, a written exercise and a formula or equation each. 56 original chapter MCQs also power the flashcards. 7 exam guides include 21 additional MCQs. Timed practice reuses these banks.
+- 43 original lessons with one worked example, a written exercise and a formula or equation each. 86 original chapter MCQs also power the flashcards. 7 exam guides include 21 additional MCQs. Timed practice reuses these banks.
 
-- 19 lessons reference board-specific resources. The rest are standalone revision. Educator sign-off remains pending for all.
+- 34 lessons reference board-specific resources. The rest are standalone revision. Educator sign-off remains pending for all.
 
 - 1272 references transcribed from official CBSE indexes. Individual availability is tracked separately.
 
@@ -22,10 +22,10 @@ Grade shortcuts are provisional. The grade, stream and language of an individual
 
 | Board | Area | Class shortcuts | Resource links | HTTP 200 | Original lessons | Listed media |
 | --- | --- | --- | --- | --- | --- | --- |
-| CBSE | National | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12 | 1305 | 93 | 19 | English, Hindi |
+| CBSE | National | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12 | 1305 | 153 | 19 | English, Hindi |
 | CISCE | National | 10, 12 | 3 | 2 | 0 | English |
 | NIOS | National | 10, 12 | 4 | 3 | 0 | English, Hindi |
-| MSBSHSE | Maharashtra | 9, 10, 11, 12 | 59 | 59 | 0 | Marathi, Hindi, English, Urdu, Gujarati, Kannada, Telugu, Tamil, Bengali, Sindhi |
+| MSBSHSE | Maharashtra | 9, 10, 11, 12 | 59 | 59 | 15 | Marathi, Hindi, English, Urdu, Gujarati, Kannada, Telugu, Tamil, Bengali, Sindhi |
 | UPMSP | Uttar Pradesh | 9, 10, 11, 12 | 5 | 5 | 0 | Hindi |
 | BSEB | Bihar | 10, 12 | 4 | 4 | 0 | Hindi, English |
 | RBSE | Rajasthan | 10, 12 | 4 | 0 | 0 | Hindi |
@@ -87,6 +87,8 @@ Grade shortcuts are provisional. The grade, stream and language of an individual
 | 7 | Mathematics | English | General | Understanding percentages | 2 |
 | 8 | Mathematics | English | General | Linear equations in one variable | 2 |
 | 9 | Science | English | CBSE | Distance and displacement | 2 |
+| 9 | Mathematics | English | MSBSHSE | Sets | 2 |
+| 9 | Science and Technology | English | MSBSHSE | Laws of Motion | 2 |
 | 10 | Mathematics | English | CBSE | Real numbers and prime factors | 2 |
 | 10 | Mathematics | English | CBSE | Zeroes of polynomials | 2 |
 | 10 | Science | English | CBSE | Electricity and Ohm’s law | 2 |
@@ -99,12 +101,25 @@ Grade shortcuts are provisional. The grade, stream and language of an individual
 | 10 | Science | English | CBSE | Balancing chemical equations | 2 |
 | 10 | Science | English | CBSE | Acids, bases and pH | 2 |
 | 10 | Science | English | CBSE | Metals and displacement | 2 |
+| 10 | Mathematics | English | MSBSHSE | Linear Equations in Two Variables | 2 |
+| 10 | Mathematics | English | MSBSHSE | Quadratic Equations | 2 |
+| 10 | Mathematics | English | MSBSHSE | Arithmetic Progression | 2 |
+| 10 | Science and Technology | English | MSBSHSE | Gravitation | 2 |
+| 10 | Mathematics | Marathi | MSBSHSE | अंकगणित श्रेढी | 2 |
 | 11 | Mathematics | English | CBSE | Sets and intersections | 2 |
 | 11 | Physics | English | CBSE | Uniform acceleration | 2 |
 | 11 | Accountancy | English | CBSE | The accounting equation | 2 |
+| 11 | Physics | English | MSBSHSE | Units and Measurements | 2 |
+| 11 | Accountancy | English | MSBSHSE | Journal | 2 |
+| 11 | Information Technology | English | MSBSHSE | Introduction to DBMS | 2 |
+| 11 | Chemistry | English | MSBSHSE | Some Basic Concepts of Chemistry | 2 |
 | 12 | Mathematics | English | CBSE | Derivatives and rates of change | 2 |
 | 12 | Physics | English | CBSE | Capacitance and energy | 2 |
 | 12 | Geography | English | CBSE | Population density | 2 |
+| 12 | Mathematics and Statistics | English | MSBSHSE | Mathematical Logic | 2 |
+| 12 | Economics | English | MSBSHSE | Elasticity of Demand | 2 |
+| 12 | Geography | English | MSBSHSE | Population : Part - 1 | 2 |
+| 12 | Physics | English | MSBSHSE | Rotational Dynamics | 2 |
 
 ## Medium coverage
 
@@ -112,9 +127,9 @@ Publisher filters indicate possible media in a collection, not availability of e
 
 | Medium | Publisher listings | Original lessons |
 | --- | --- | --- |
-| English | 115 | 27 |
+| English | 113 | 41 |
 | Hindi | 75 | 1 |
-| Marathi | 7 | 0 |
+| Marathi | 7 | 1 |
 | Gujarati | 1 | 0 |
 | Bengali | 3 | 0 |
 | Tamil | 1 | 0 |
@@ -132,12 +147,12 @@ Publisher filters indicate possible media in a collection, not availability of e
 | Track | Original questions | Minutes | Official references |
 | --- | --- | --- | --- |
 | JEE Main | 3 | 3 | r26, ref-41 |
-| JEE Advanced | 3 | 3 | r27, r28, ref-40 |
+| JEE Advanced | 3 | 3 | r27, r28 |
 | NEET UG | 3 | 3 | r29, ed-6 |
 | MHT-CET | 3 | 3 | r30 |
 | CUET UG | 3 | 3 | r31, ref-42 |
 | NDA | 3 | 3 | r32, r33, ed-7 |
-| NMMS scholarship | 3 | 3 | r34, ed-8 |
+| NMMS scholarship | 3 | 3 | r34 |
 
 ## Resource-level mapping
 
@@ -412,22 +427,22 @@ An absent cell means unknown or collection-wide. References are link-only. The s
 | cb-135 | CBSE | 11, 12 | 2026-27 | Health and Physical Education | — | — | syllabus | Not checked |
 | cb-136 | CBSE | 11, 12 | 2026-27 | Work Experience | — | — | syllabus | Not checked |
 | cb-137 | CBSE | 11, 12 | 2026-27 | General Studies | — | — | syllabus | Not checked |
-| cb-138 | CBSE | 10 | 2026-27 | Elements of Book Keeping and Accountancy | — | — | samples | Not checked |
-| cb-139 | CBSE | 10 | 2026-27 | Elements of Book Keeping and Accountancy | — | — | samples | Not checked |
-| cb-140 | CBSE | 10 | 2026-27 | Elements of Business | — | — | samples | Not checked |
-| cb-141 | CBSE | 10 | 2026-27 | Elements of Business | — | — | samples | Not checked |
-| cb-142 | CBSE | 10 | 2026-27 | English (Language & Literature) | — | — | samples | Not checked |
-| cb-143 | CBSE | 10 | 2026-27 | English (Language & Literature) | — | — | samples | Not checked |
-| cb-144 | CBSE | 10 | 2026-27 | English (Communicative) | — | — | samples | Not checked |
-| cb-145 | CBSE | 10 | 2026-27 | English (Communicative) | — | — | samples | Not checked |
+| cb-138 | CBSE | 10 | 2026-27 | Elements of Book Keeping and Accountancy | — | — | samples | Reachable |
+| cb-139 | CBSE | 10 | 2026-27 | Elements of Book Keeping and Accountancy | — | — | samples | Reachable |
+| cb-140 | CBSE | 10 | 2026-27 | Elements of Business | — | — | samples | Reachable |
+| cb-141 | CBSE | 10 | 2026-27 | Elements of Business | — | — | samples | Reachable |
+| cb-142 | CBSE | 10 | 2026-27 | English (Language & Literature) | — | — | samples | Reachable |
+| cb-143 | CBSE | 10 | 2026-27 | English (Language & Literature) | — | — | samples | Reachable |
+| cb-144 | CBSE | 10 | 2026-27 | English (Communicative) | — | — | samples | Reachable |
+| cb-145 | CBSE | 10 | 2026-27 | English (Communicative) | — | — | samples | Reachable |
 | cb-146 | CBSE | 10 | 2026-27 | Hindi A | — | — | samples | Reachable |
 | cb-147 | CBSE | 10 | 2026-27 | Hindi A | — | — | samples | Reachable |
 | cb-148 | CBSE | 10 | 2026-27 | Hindi B | — | — | samples | Reachable |
 | cb-149 | CBSE | 10 | 2026-27 | Hindi B | — | — | samples | Reachable |
 | cb-150 | CBSE | 10 | 2026-27 | Home Science | — | — | samples | Reachable |
 | cb-151 | CBSE | 10 | 2026-27 | Home Science | — | — | samples | Reachable |
-| cb-152 | CBSE | 10 | 2026-27 | Computer Application | — | — | samples | Not checked |
-| cb-153 | CBSE | 10 | 2026-27 | Computer Application | — | — | samples | Not checked |
+| cb-152 | CBSE | 10 | 2026-27 | Computer Application | — | — | samples | Reachable |
+| cb-153 | CBSE | 10 | 2026-27 | Computer Application | — | — | samples | Reachable |
 | cb-154 | CBSE | 10 | 2026-27 | NCC | — | — | samples | Reachable |
 | cb-155 | CBSE | 10 | 2026-27 | NCC | — | — | samples | Reachable |
 | cb-156 | CBSE | 10 | 2026-27 | Hindustani Music (Melodic) | — | — | samples | Reachable |
@@ -436,35 +451,35 @@ An absent cell means unknown or collection-wide. References are link-only. The s
 | cb-159 | CBSE | 10 | 2026-27 | Hindustani Music (Percussion) | — | — | samples | Reachable |
 | cb-160 | CBSE | 10 | 2026-27 | Hindustani Music (Vocal) | — | — | samples | Reachable |
 | cb-161 | CBSE | 10 | 2026-27 | Hindustani Music (Vocal) | — | — | samples | Reachable |
-| cb-162 | CBSE | 10 | 2026-27 | Carnatic Music-Melodic Instruments | — | — | samples | Not checked |
-| cb-163 | CBSE | 10 | 2026-27 | Carnatic Music-Melodic Instruments | — | — | samples | Not checked |
-| cb-164 | CBSE | 10 | 2026-27 | Carnatic Music-Percussion Instruments | — | — | samples | Not checked |
-| cb-165 | CBSE | 10 | 2026-27 | Carnatic Music-Percussion Instruments | — | — | samples | Not checked |
-| cb-166 | CBSE | 10 | 2026-27 | Carnatic Music-Vocal | — | — | samples | Not checked |
-| cb-167 | CBSE | 10 | 2026-27 | Carnatic Music-Vocal | — | — | samples | Not checked |
+| cb-162 | CBSE | 10 | 2026-27 | Carnatic Music-Melodic Instruments | — | — | samples | Reachable |
+| cb-163 | CBSE | 10 | 2026-27 | Carnatic Music-Melodic Instruments | — | — | samples | Reachable |
+| cb-164 | CBSE | 10 | 2026-27 | Carnatic Music-Percussion Instruments | — | — | samples | Reachable |
+| cb-165 | CBSE | 10 | 2026-27 | Carnatic Music-Percussion Instruments | — | — | samples | Reachable |
+| cb-166 | CBSE | 10 | 2026-27 | Carnatic Music-Vocal | — | — | samples | Reachable |
+| cb-167 | CBSE | 10 | 2026-27 | Carnatic Music-Vocal | — | — | samples | Reachable |
 | cb-168 | CBSE | 10 | 2026-27 | Painting | — | — | samples | Reachable |
 | cb-169 | CBSE | 10 | 2026-27 | Painting | — | — | samples | Reachable |
-| cb-170 | CBSE | 10 | 2026-27 | Arabic | — | — | samples | Not checked |
-| cb-171 | CBSE | 10 | 2026-27 | Arabic | — | — | samples | Not checked |
-| cb-172 | CBSE | 10 | 2026-27 | Bengali | — | — | samples | Not checked |
-| cb-173 | CBSE | 10 | 2026-27 | Bengali | — | — | samples | Not checked |
-| cb-174 | CBSE | 10 | 2026-27 | Assamese | — | — | samples | Not checked |
-| cb-175 | CBSE | 10 | 2026-27 | Assamese | — | — | samples | Not checked |
-| cb-176 | CBSE | 10 | 2026-27 | Bahasa Melayu | — | — | samples | Not checked |
-| cb-177 | CBSE | 10 | 2026-27 | Bahasa Melayu | — | — | samples | Not checked |
-| cb-178 | CBSE | 10 | 2026-27 | Bhoti | — | — | samples | Not checked |
-| cb-179 | CBSE | 10 | 2026-27 | Bhoti | — | — | samples | Not checked |
+| cb-170 | CBSE | 10 | 2026-27 | Arabic | — | — | samples | Reachable |
+| cb-171 | CBSE | 10 | 2026-27 | Arabic | — | — | samples | Reachable |
+| cb-172 | CBSE | 10 | 2026-27 | Bengali | — | — | samples | Reachable |
+| cb-173 | CBSE | 10 | 2026-27 | Bengali | — | — | samples | Reachable |
+| cb-174 | CBSE | 10 | 2026-27 | Assamese | — | — | samples | Reachable |
+| cb-175 | CBSE | 10 | 2026-27 | Assamese | — | — | samples | Reachable |
+| cb-176 | CBSE | 10 | 2026-27 | Bahasa Melayu | — | — | samples | Reachable |
+| cb-177 | CBSE | 10 | 2026-27 | Bahasa Melayu | — | — | samples | Reachable |
+| cb-178 | CBSE | 10 | 2026-27 | Bhoti | — | — | samples | Reachable |
+| cb-179 | CBSE | 10 | 2026-27 | Bhoti | — | — | samples | Reachable |
 | cb-180 | CBSE | 10 | 2026-27 | Bhutia | — | — | samples | Reachable |
-| cb-181 | CBSE | 10 | 2026-27 | Bodo | — | — | samples | Not checked |
-| cb-182 | CBSE | 10 | 2026-27 | Bodo | — | — | samples | Not checked |
-| cb-183 | CBSE | 10 | 2026-27 | French | — | — | samples | Not checked |
-| cb-184 | CBSE | 10 | 2026-27 | French | — | — | samples | Not checked |
-| cb-185 | CBSE | 10 | 2026-27 | German | — | — | samples | Not checked |
-| cb-186 | CBSE | 10 | 2026-27 | German | — | — | samples | Not checked |
-| cb-187 | CBSE | 10 | 2026-27 | Gujarati | — | — | samples | Not checked |
-| cb-188 | CBSE | 10 | 2026-27 | Gujarati | — | — | samples | Not checked |
+| cb-181 | CBSE | 10 | 2026-27 | Bodo | — | — | samples | Reachable |
+| cb-182 | CBSE | 10 | 2026-27 | Bodo | — | — | samples | Reachable |
+| cb-183 | CBSE | 10 | 2026-27 | French | — | — | samples | Reachable |
+| cb-184 | CBSE | 10 | 2026-27 | French | — | — | samples | Reachable |
+| cb-185 | CBSE | 10 | 2026-27 | German | — | — | samples | Reachable |
+| cb-186 | CBSE | 10 | 2026-27 | German | — | — | samples | Reachable |
+| cb-187 | CBSE | 10 | 2026-27 | Gujarati | — | — | samples | Reachable |
+| cb-188 | CBSE | 10 | 2026-27 | Gujarati | — | — | samples | Reachable |
 | cb-189 | CBSE | 10 | 2026-27 | Gurung | — | — | samples | Reachable |
-| cb-190 | CBSE | 10 | 2026-27 | Gurung | — | — | samples | Not checked |
+| cb-190 | CBSE | 10 | 2026-27 | Gurung | — | — | samples | Reachable |
 | cb-191 | CBSE | 10 | 2026-27 | Japanese | — | — | samples | Reachable |
 | cb-192 | CBSE | 10 | 2026-27 | Japanese | — | — | samples | Reachable |
 | cb-193 | CBSE | 10 | 2026-27 | Kannada | — | — | samples | Reachable |
@@ -875,10 +890,10 @@ An absent cell means unknown or collection-wide. References are link-only. The s
 | cb-598 | CBSE | 10 | 2025-26 | Mathematics (Standard) | — | — | samples | Not checked |
 | cb-599 | CBSE | 10 | 2025-26 | Mathematics (Standard) | Hindi | — | samples | Not checked |
 | cb-600 | CBSE | 10 | 2025-26 | Mathematics (Standard) | — | — | samples | Not checked |
-| cb-601 | CBSE | 10 | 2025-26 | Social Science | — | — | samples | Not checked |
-| cb-602 | CBSE | 10 | 2025-26 | Social Science | Hindi | — | samples | Not checked |
-| cb-603 | CBSE | 10 | 2025-26 | Social Science | — | — | samples | Not checked |
-| cb-604 | CBSE | 10 | 2025-26 | Social Science | Hindi | — | samples | Not checked |
+| cb-601 | CBSE | 10 | 2025-26 | Social Science | — | — | samples | Reachable |
+| cb-602 | CBSE | 10 | 2025-26 | Social Science | Hindi | — | samples | Reachable |
+| cb-603 | CBSE | 10 | 2025-26 | Social Science | — | — | samples | Reachable |
+| cb-604 | CBSE | 10 | 2025-26 | Social Science | Hindi | — | samples | Reachable |
 | cb-605 | CBSE | 10 | 2025-26 | NCC | — | — | samples | Not checked |
 | cb-606 | CBSE | 10 | 2025-26 | NCC | — | — | samples | Not checked |
 | cb-607 | CBSE | 10 | 2025-26 | Hindustani Music (Melodic) | — | — | samples | Not checked |
@@ -957,28 +972,28 @@ An absent cell means unknown or collection-wide. References are link-only. The s
 | cb-680 | CBSE | 10 | 2025-26 | Sanskrit Communicative | — | — | samples | Not checked |
 | cb-681 | CBSE | 10 | 2025-26 | Sherpa | — | — | samples | Not checked |
 | cb-682 | CBSE | 10 | 2025-26 | Sherpa | — | — | samples | Not checked |
-| cb-683 | CBSE | 10 | 2025-26 | Sindhi | — | — | samples | Not checked |
+| cb-683 | CBSE | 10 | 2025-26 | Sindhi | — | — | samples | Reachable |
 | cb-684 | CBSE | 10 | 2025-26 | Sindhi | — | — | samples | Not checked |
-| cb-685 | CBSE | 10 | 2025-26 | Spanish | — | — | samples | Not checked |
-| cb-686 | CBSE | 10 | 2025-26 | Spanish | — | — | samples | Not checked |
-| cb-687 | CBSE | 10 | 2025-26 | Tamil | — | — | samples | Not checked |
-| cb-688 | CBSE | 10 | 2025-26 | Tamil | — | — | samples | Not checked |
-| cb-689 | CBSE | 10 | 2025-26 | Tamang | — | — | samples | Not checked |
-| cb-690 | CBSE | 10 | 2025-26 | Tamang | — | — | samples | Not checked |
-| cb-691 | CBSE | 10 | 2025-26 | Tangkhul | — | — | samples | Not checked |
-| cb-692 | CBSE | 10 | 2025-26 | Tangkhul | — | — | samples | Not checked |
-| cb-693 | CBSE | 10 | 2025-26 | Telugu AP | — | — | samples | Not checked |
-| cb-694 | CBSE | 10 | 2025-26 | Telugu AP | — | — | samples | Not checked |
-| cb-695 | CBSE | 10 | 2025-26 | Telugu Telangana | — | — | samples | Not checked |
-| cb-696 | CBSE | 10 | 2025-26 | Telugu Telangana | — | — | samples | Not checked |
-| cb-697 | CBSE | 10 | 2025-26 | Thai | — | — | samples | Not checked |
-| cb-698 | CBSE | 10 | 2025-26 | Thai | — | — | samples | Not checked |
-| cb-699 | CBSE | 10 | 2025-26 | Tibetan | — | — | samples | Not checked |
-| cb-700 | CBSE | 10 | 2025-26 | Tibetan | — | — | samples | Not checked |
-| cb-701 | CBSE | 10 | 2025-26 | Urdu A | — | — | samples | Not checked |
-| cb-702 | CBSE | 10 | 2025-26 | Urdu A | — | — | samples | Not checked |
-| cb-703 | CBSE | 10 | 2025-26 | Urdu B | — | — | samples | Not checked |
-| cb-704 | CBSE | 10 | 2025-26 | Urdu B | — | — | samples | Not checked |
+| cb-685 | CBSE | 10 | 2025-26 | Spanish | — | — | samples | Reachable |
+| cb-686 | CBSE | 10 | 2025-26 | Spanish | — | — | samples | Reachable |
+| cb-687 | CBSE | 10 | 2025-26 | Tamil | — | — | samples | Reachable |
+| cb-688 | CBSE | 10 | 2025-26 | Tamil | — | — | samples | Reachable |
+| cb-689 | CBSE | 10 | 2025-26 | Tamang | — | — | samples | Reachable |
+| cb-690 | CBSE | 10 | 2025-26 | Tamang | — | — | samples | Reachable |
+| cb-691 | CBSE | 10 | 2025-26 | Tangkhul | — | — | samples | Reachable |
+| cb-692 | CBSE | 10 | 2025-26 | Tangkhul | — | — | samples | Reachable |
+| cb-693 | CBSE | 10 | 2025-26 | Telugu AP | — | — | samples | Reachable |
+| cb-694 | CBSE | 10 | 2025-26 | Telugu AP | — | — | samples | Reachable |
+| cb-695 | CBSE | 10 | 2025-26 | Telugu Telangana | — | — | samples | Reachable |
+| cb-696 | CBSE | 10 | 2025-26 | Telugu Telangana | — | — | samples | Reachable |
+| cb-697 | CBSE | 10 | 2025-26 | Thai | — | — | samples | Reachable |
+| cb-698 | CBSE | 10 | 2025-26 | Thai | — | — | samples | Reachable |
+| cb-699 | CBSE | 10 | 2025-26 | Tibetan | — | — | samples | Reachable |
+| cb-700 | CBSE | 10 | 2025-26 | Tibetan | — | — | samples | Reachable |
+| cb-701 | CBSE | 10 | 2025-26 | Urdu A | — | — | samples | Reachable |
+| cb-702 | CBSE | 10 | 2025-26 | Urdu A | — | — | samples | Reachable |
+| cb-703 | CBSE | 10 | 2025-26 | Urdu B | — | — | samples | Reachable |
+| cb-704 | CBSE | 10 | 2025-26 | Urdu B | — | — | samples | Reachable |
 | cb-705 | CBSE | 12 | 2024-25 | Accountancy | — | — | samples | Not checked |
 | cb-706 | CBSE | 12 | 2024-25 | Accountancy | — | — | samples | Not checked |
 | cb-707 | CBSE | 12 | 2024-25 | Arabic | — | — | samples | Not checked |
@@ -1586,7 +1601,6 @@ An absent cell means unknown or collection-wide. References are link-only. The s
 | ref-37 | OSBME | — | 2025-26 | — | English | — | syllabus | Pending |
 | ref-38 | General | 10 | — | Mathematics | English | — | textbooks | Robots check inconclusive |
 | ref-39 | General | 10 | — | Science | English | — | textbooks | Robots check inconclusive |
-| ref-40 | jee-advanced | — | 2026 | — | English | — | guides | Broken |
 | ref-41 | jee-main | — | 2026 | — | English | — | papers | Reachable |
 | ref-42 | cuet | — | 2026 | — | English | — | guides | Reachable |
 | mh-1103020009 | MSBSHSE | 11 | — | History | English | Arts & Humanities | textbooks | Reachable |
@@ -1598,4 +1612,3 @@ An absent cell means unknown or collection-wide. References are link-only. The s
 | ed-5 | PSEB | 10 | 2023-24 | Mathematics | — | — | samples | Reachable |
 | ed-6 | neet | — | 2026 | — | English | — | guides | Reachable |
 | ed-7 | nda | — | 2026 | — | English | — | guides | Robots check inconclusive |
-| ed-8 | nmms | 8 | 2019 | — | English | — | guides | Broken |

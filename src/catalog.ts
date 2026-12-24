@@ -113,7 +113,7 @@ export type Question = Lesson['questions'][number] & { topic: string }
 export const chapterQuestions = (l: Lesson) => l.questions.map((q) => ({ ...q, topic: l.title }))
 export const questionBank = lessons.flatMap(chapterQuestions)
 export const excerpt = (l: Lesson) =>
-  l.body.replaceAll('**', '').split('।')[0].split('. ')[0] + (l.language === 'Hindi' ? '।' : '.')
+  l.body.replaceAll('**', '').split('\n')[0].split('।')[0].split('. ')[0].replace(/\.$/,'') + (l.language === 'Hindi' ? '।' : '.')
 export const boardPath = (id: string) => '/boards/' + id.toLowerCase()
 export const routeTitles: Record<string, string> = Object.fromEntries([
   ['/', 'Bharat Study Hub'],

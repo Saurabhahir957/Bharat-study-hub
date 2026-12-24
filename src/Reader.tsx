@@ -282,7 +282,7 @@ export function Reader({ lesson: l }: { lesson: Lesson }) {
         <div className="muted">
           Class {l.grade} · {l.subject} · {l.board || 'General practice'} · {l.language}
         </div>
-        <h1 lang={l.language === 'Hindi' ? 'hi' : 'en'}>{l.title}</h1>
+        <h1 lang={l.language === 'Hindi' ? 'hi' : l.language==='Marathi'?'mr':'en'}>{l.title}</h1>
         <div className="reader-tools">
           <button
             aria-pressed={marked}
@@ -363,10 +363,10 @@ export function Reader({ lesson: l }: { lesson: Lesson }) {
               ))}
           </details>
         )}
-        <h2 id="source">Source</h2>
+        {l.board==='MSBSHSE'&&<a className="inline-link" href="/boards/msbshse">Explore Maharashtra textbooks →</a>}<h2 id="source">Source</h2>
         <p className="muted">
           {l.review}.{' '}
-          {l.board ? 'Official syllabus reference' : 'Suggested textbook library for further reading'}.
+          {l.board==='MSBSHSE'?'Publisher textbook reference · confirm the edition with your school':l.board ? 'Official syllabus reference' : 'Suggested textbook library for further reading'}.
         </p>
         {original && <ResultRow r={original} />}
         <div className="section-head print-hide">

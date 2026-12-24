@@ -1,10 +1,11 @@
 import fs from 'node:fs'
 const read = (t) => JSON.parse(fs.readFileSync('data/' + t + '.json', 'utf8'))
-const [boards, lessons, sources, exams] = ['boards', 'lessons', 'resources', 'exams'].map((t) =>
+const [boards, lessons, catalog, exams] = ['boards', 'lessons', 'resources', 'exams'].map((t) =>
   read(t).filter((x) => x.published !== false),
 )
 const audit = read('checks')
 const status = (r) => audit[r.url]?.status ?? 'Not checked'
+const sources=catalog.filter(r=>status(r)!=='Broken')
 const checked = (r) => status(r) === 'Reachable'
 const tally = (rows) =>
   [...new Set(rows.map(status))]
@@ -32,6 +33,7 @@ const table = (header, rows) =>
   [header, header.map(() => '---'), ...rows]
     .map((row) => '| ' + row.map((v) => String(v).replaceAll('|', '&#124;')).join(' | ') + ' |')
     .join('\n')
+function uniqSubjects(){return new Set(sources.map(r=>r.subject).filter(Boolean)).size}
 const date = new Date().toISOString().slice(0, 10)
 const coverage = [
   '# Content coverage · ' + date,
@@ -146,7 +148,7 @@ fs.writeFileSync(
     'The date of source identification is separate from the automated HTTP check. A redirect, server error or inconclusive robots policy is not counted as a successful response.',
     table(
       ['ID', 'Official source', 'Publisher', 'Identified', "Evidence", 'HTTP check', 'Checked on'],
-      sources.map((r) => [
+      catalog.map((r) => [
         r.id,
         ref(r),
         r.publisher,
