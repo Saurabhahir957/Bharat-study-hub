@@ -1519,6 +1519,12 @@ The date of source identification is separate from the automated HTTP check. A r
 | ed-6 | [NEET UG information bulletin](https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2026/02/202602081576322299.pdf) | NTA | 2026-12-24 | Official source identified | Reachable | 2026-12-24 |
 | ed-7 | [NDA II examination notice](https://upsc.gov.in/uploads/2026/06/Notif-NDA-II-2026-Engl-200526.pdf) | UPSC | 2026-12-24 | Official source identified | Robots check inconclusive | 2026-12-24 |
 | ed-8 | [NMMS scholarship guidelines · historical reference](https://www.education.gov.in/sites/upload_files/mhrd/files/upload_document/Scheme_NMMS_updated_12022019.pdf) | Ministry of Education | 2026-12-24 | Official source identified | Broken | 2026-12-23 |
+| ncert-science | [Science · Class X contents](https://www.ncert.nic.in/textbook/pdf/jesc1ps.pdf) | NCERT | 2026-12-24 | Publisher contents identified · confirm edition | Robots check inconclusive | 2026-12-24 |
+| ncert-geography | [Contemporary India II · Class X contents](https://www.ncert.nic.in/textbook/pdf/jess1ps.pdf) | NCERT | 2026-12-24 | Publisher contents identified · confirm edition | Robots check inconclusive | 2026-12-24 |
+| ncert-biology | [Biology · Class XII contents](https://ncert.nic.in/textbook/pdf/lebo1ps.pdf) | NCERT | 2026-12-24 | Publisher contents identified · confirm edition | Robots check inconclusive | 2026-12-24 |
+| ncert-first-flight | [First Flight · Chapter 2](https://ncert.nic.in/textbook/pdf/jeff102.pdf) | NCERT | 2026-12-24 | Publisher reference identified | Robots check inconclusive | 2026-12-24 |
+| tn-maths | [Mathematics · Standard 10 · DIKSHA edition](https://obj.diksha.gov.in/ntp-content-production/content/assets/do_31290048590774272011470/b374_std_10_maths_em.pdf) | SCERT Tamil Nadu | 2026-12-24 | Publisher contents identified · confirm edition | Reachable | 2026-12-24 |
+| ts-inter | [Intermediate course combinations · historical reference](https://scert.telangana.gov.in/pdf/publication/others/1-intermediate%20courses.pdf) | SCERT Telangana | 2026-12-24 | Publisher reference identified | Robots check inconclusive | 2026-12-24 |
 
 ## Original lesson references
 

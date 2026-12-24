@@ -39,6 +39,7 @@ msbos.mh-ssc.ac.in
 nbsenl.edu.in
 ncert.nic.in
 neet.nta.nic.in
+obj.diksha.gov.in
 osbme.odisha.gov.in
 rajeduboard.rajasthan.gov.in
 rcbhopal.nios.ac.in

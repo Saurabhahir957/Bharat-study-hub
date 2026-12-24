@@ -1,22 +1,32 @@
-import {tr} from './i18n'
+import { hasDemo } from './Experiments'
+import { tr } from './i18n'
 import boardRows from '../data/boards.json'
 import lessonRows from '../data/lessons.json'
 import sourceRows from '../data/resources.json'
 import examRows from '../data/exams.json'
 import rawChapters from '../data/chapters.json'
 import rawChecks from '../data/checks.json'
-export type Units=Record<string,{no:string,title:string}[]>
-export type ClientData={lessons:typeof lessonRows, resources:typeof sourceRows, checks:Record<string,{status:string}>, chapters:Units}
-declare global { var studyData:ClientData|undefined }
-const local=globalThis.studyData
-const checks=local?.checks??rawChecks
-export const chapters:Units=local?.chapters??rawChapters
+export type Units = Record<string, { no: string; title: string }[]>
+export type ClientData = {
+  lessons: typeof lessonRows
+  resources: typeof sourceRows
+  checks: Record<string, { status: string }>
+  chapters: Units
+}
+declare global {
+  var studyData: ClientData | undefined
+}
+const local = globalThis.studyData
+const checks = local?.checks ?? rawChecks
+export const chapters: Units = local?.chapters ?? rawChapters
 export const status = (url: string) =>
   (checks as Record<string, { status: string }>)[url]?.status || 'Pending'
 export const boards = boardRows.filter(active),
-  lessons = (local?.lessons??lessonRows).filter(active),
+  lessons = (local?.lessons ?? lessonRows).filter(active),
   exams = examRows.filter(active)
-export const sources = (local?.resources??sourceRows).filter(active).filter((r) => status(r.url) !== 'Broken')
+export const sources = (local?.resources ?? sourceRows)
+  .filter(active)
+  .filter((r) => status(r.url) !== 'Broken')
 function active(r: object) {
   return !('published' in r) || r.published !== false
 }
@@ -80,7 +90,7 @@ export const tools: Record<string, string> = {
   mock: 'Mock tests',
   flashcards: 'Flashcards',
   planner: 'Study planner',
-  calculators:'Calculators & periodic table',
+  calculators: 'Calculators & periodic table',
   bookmarks: 'Bookmarks',
   recent: 'Recent studies',
   offline: 'Offline library',
@@ -115,7 +125,8 @@ export type Question = Lesson['questions'][number] & { topic: string }
 export const chapterQuestions = (l: Lesson) => l.questions.map((q) => ({ ...q, topic: l.title }))
 export const questionBank = lessons.flatMap(chapterQuestions)
 export const excerpt = (l: Lesson) =>
-  l.body.replaceAll('**', '').split('\n')[0].split('।')[0].split('. ')[0].replace(/\.$/,'') + (l.language === 'Hindi' ? '।' : '.')
+  l.body.replaceAll('**', '').split('\n')[0].split('।')[0].split('. ')[0].replace(/\.$/, '') +
+  (l.language === 'Hindi' ? '।' : '.')
 export const boardPath = (id: string) => '/boards/' + id.toLowerCase()
 export const routeTitles: Record<string, string> = Object.fromEntries([
   ['/', 'Bharat Study Hub'],
@@ -133,6 +144,7 @@ export const query = (path: string, params: Record<string, string | number | und
   return path + (q.size ? '?' + q : '')
 }
 export const isLab = (l: Lesson) =>
+  hasDemo(l.id) ||
   ['light', 'electricity', 'fractions', 'bhinn', 'polynomials', 'perimeter'].includes(l.id)
 export type Result = {
   title: string
@@ -175,7 +187,12 @@ export const schoolResults: Result[] = [
     ].join(' '),
     lesson: l,
   })),
-  ...sources.map((r) => ({ ...r, href: r.url, extra: [r.publisher, r.chapter, ...(chapters[r.id]||[]).map(x=>x.title)].join(' '), resource: r })),
+  ...sources.map((r) => ({
+    ...r,
+    href: r.url,
+    extra: [r.publisher, r.chapter, ...(chapters[r.id] || []).map((x) => x.title)].join(' '),
+    resource: r,
+  })),
 ]
 export const results: Result[] = [
   ...schoolResults,
@@ -267,16 +284,27 @@ export function search(q: string, list = results) {
     .map((a) => a.r)
 }
 
-export const marking: Record<string,[number,number,string]>={
- 'jee-main':[4,1,'2026 · Paper 1 single-answer practice'],
- 'neet':[4,1,'2026 · The official paper has 180 questions in 180 minutes.'],
- 'cuet':[5,1,'2026 · Single-answer practice across language and general aptitude'],
- 'nda':[1,1/3,'2026 · Normalised scoring with a one-third deduction'],
- 'mht-cet':[1,0,'Independent equal-weight drill. The official test uses subject weights.'],
- 'jee-advanced':[1,0,'Independent scoring. Follow the instructions for each official section.'],
- 'nmms':[1,0,'Independent scoring. Check your state selection notice for timing and rules.']
+export const marking: Record<string, [number, number, string]> = {
+  'jee-main': [4, 1, '2026 · Paper 1 single-answer practice'],
+  neet: [4, 1, '2026 · The official paper has 180 questions in 180 minutes.'],
+  cuet: [5, 1, '2026 · Single-answer practice across language and general aptitude'],
+  nda: [1, 1 / 3, '2026 · Normalised scoring with a one-third deduction'],
+  'mht-cet': [1, 0, 'Independent equal-weight drill. The official test uses subject weights.'],
+  'jee-advanced': [1, 0, 'Independent scoring. Follow the instructions for each official section.'],
+  nmms: [1, 0, 'Independent scoring. Check your state selection notice for timing and rules.'],
 }
-export function markingText(id:string){
- const [plus,minus]=marking[id]||[1,0]
- return '+'+plus+' '+tr('correct')+' · '+(minus===1/3?'−⅓':minus?'−'+minus:'0')+' '+tr('incorrect')+' · 0 '+tr('skipped')
+export function markingText(id: string) {
+  const [plus, minus] = marking[id] || [1, 0]
+  return (
+    '+' +
+    plus +
+    ' ' +
+    tr('correct') +
+    ' · ' +
+    (minus === 1 / 3 ? '−⅓' : minus ? '−' + minus : '0') +
+    ' ' +
+    tr('incorrect') +
+    ' · 0 ' +
+    tr('skipped')
+  )
 }

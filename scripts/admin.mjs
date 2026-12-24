@@ -136,26 +136,36 @@ function validate(t, rows) {
     }
   }
 }
-const contents=input('data/chapters.json')
+const contents = input('data/chapters.json')
 function validateAll() {
   for (const t of types) validate(t, catalog[t])
-  for(const [id,entries] of Object.entries(contents)){
-    const textbook=catalog.resources.find(r=>r.id===id)
-    assert(textbook?.kind==='textbooks','Missing book '+id)
-    assert(Array.isArray(entries)&&entries.length>0&&entries.length<=250)
-    const titles=new Set()
-    for(const entry of entries){
-      const {no,title}=entry
-      nonempty(no);nonempty(title)
-      assert(Object.keys(entry).length===2 && no.length<=20 && title.length<=300)
-      assert(!titles.has(no+' '+title),'Duplicate unit in '+id)
-      titles.add(no+' '+title)
+  for (const [id, entries] of Object.entries(contents)) {
+    const textbook = catalog.resources.find((r) => r.id === id)
+    assert(textbook?.kind === 'textbooks', 'Missing book ' + id)
+    assert(Array.isArray(entries) && entries.length > 0 && entries.length <= 250)
+    const titles = new Set()
+    for (const entry of entries) {
+      const { no, title } = entry
+      nonempty(no)
+      nonempty(title)
+      assert(Object.keys(entry).length === 2 && no.length <= 20 && title.length <= 300)
+      assert(!titles.has(no + ' ' + title), 'Duplicate unit in ' + id)
+      titles.add(no + ' ' + title)
     }
-    for(const l of catalog.lessons.filter(l=>l.source===id&&l.published!==false))
-      assert(entries.some(u=>u.title===l.title)&&textbook.grades.includes(l.grade)&&textbook.languages.includes(l.language)&&textbook.subject===l.subject,'Lesson does not match textbook '+l.id)
+    for (const l of catalog.lessons.filter((l) => l.source === id && l.published !== false))
+      assert(
+        entries.some((u) => u.title === l.title) &&
+          textbook.grades.includes(l.grade) &&
+          textbook.languages.includes(l.language) &&
+          textbook.subject === l.subject,
+        'Lesson does not match textbook ' + l.id,
+      )
   }
-  for(const row of [...catalog.lessons,...catalog.exams])
-     assert(new Set(row.questions.map(q=>q.text.trim().toLowerCase())).size===row.questions.length,'Duplicate question in '+row.id)
+  for (const row of [...catalog.lessons, ...catalog.exams])
+    assert(
+      new Set(row.questions.map((q) => q.text.trim().toLowerCase())).size === row.questions.length,
+      'Duplicate question in ' + row.id,
+    )
 }
 function privateStorage() {
   fs.mkdirSync(privateDir, { recursive: true, mode: 0o700 })
@@ -174,7 +184,11 @@ function log(action, records) {
 function backup() {
   privateStorage()
   const dest = privateDir + '/catalog-' + Date.now() + '.json'
-  fs.writeFileSync(dest, JSON.stringify({...catalog,chapters:contents,checks:input('data/checks.json')}, null, 2), { flag: 'wx' })
+  fs.writeFileSync(
+    dest,
+    JSON.stringify({ ...catalog, chapters: contents, checks: input('data/checks.json') }, null, 2),
+    { flag: 'wx' },
+  )
   console.log('Backup', dest)
 }
 function commit(t, next, ids) {
@@ -196,19 +210,19 @@ if (cmd === 'validate') {
     'Validated',
     types.map((t) => [t, catalog[t].length]),
   )
-} else if(cmd==='contents'){
-  assert(catalog.resources.some(r=>r.id===table&&r.kind==='textbooks'))
-  const incoming=input(arg)
-  const before=contents[table]
-  contents[table]=incoming
+} else if (cmd === 'contents') {
+  assert(catalog.resources.some((r) => r.id === table && r.kind === 'textbooks'))
+  const incoming = input(arg)
+  const before = contents[table]
+  contents[table] = incoming
   validateAll()
-  const next=JSON.stringify(contents,null,2)+'\n'
-  if(before)contents[table]=before
+  const next = JSON.stringify(contents, null, 2) + '\n'
+  if (before) contents[table] = before
   else delete contents[table]
   backup()
-  fs.writeFileSync('data/chapters.json.next',next,{flag:'wx'})
-  fs.renameSync('data/chapters.json.next','data/chapters.json')
-  log('contents',[table])
+  fs.writeFileSync('data/chapters.json.next', next, { flag: 'wx' })
+  fs.renameSync('data/chapters.json.next', 'data/chapters.json')
+  log('contents', [table])
   console.log('Saved contents. Rebuild to release.')
 } else if (cmd === 'backup') {
   backup()

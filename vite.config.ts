@@ -7,10 +7,12 @@ let browserBuild = false
 const publicCatalogue: Plugin = {
   name: 'public-catalogue',
   enforce: 'pre',
-  configResolved(c) { browserBuild = c.command==='build' && !c.build.ssr },
+  configResolved(c) {
+    browserBuild = c.command === 'build' && !c.build.ssr
+  },
   load(id) {
     if (browserBuild && /\/data\/(lessons|resources|checks|chapters)\.json$/.test(id))
-      return /(chapters|checks)\.json$/.test(id)?'{}':'[]'
+      return /(chapters|checks)\.json$/.test(id) ? '{}' : '[]'
     if (!/\/data\/(lessons|resources|boards|exams|checks)\.json$/.test(id)) return
     const read = (path: string) => JSON.parse(readFileSync(path, 'utf8'))
     const active = (r: { published?: boolean }) => r.published !== false

@@ -30736,7 +30736,7 @@
     ],
     "publisher": "NCERT",
     "url": "https://www.ncert.nic.in/textbook/pdf/jemh1ps.pdf",
-    "year": "",
+    "year": "2026-27",
     "languages": [
       "English"
     ],
@@ -31059,6 +31059,145 @@
     "license": "Link only",
     "verified": "2026-12-24",
     "review": "Official source identified",
+    "availability": "See link audit"
+  },
+  {
+    "id": "ncert-science",
+    "title": "Science · Class X contents",
+    "kind": "textbooks",
+    "board": "",
+    "grades": [
+      10
+    ],
+    "publisher": "NCERT",
+    "url": "https://www.ncert.nic.in/textbook/pdf/jesc1ps.pdf",
+    "year": "2026-27",
+    "languages": [
+      "English"
+    ],
+    "subject": "Science",
+    "stream": "",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-24",
+    "review": "Publisher contents identified · confirm edition",
+    "availability": "See link audit"
+  },
+  {
+    "id": "ncert-geography",
+    "title": "Contemporary India II · Class X contents",
+    "kind": "textbooks",
+    "board": "",
+    "grades": [
+      10
+    ],
+    "publisher": "NCERT",
+    "url": "https://www.ncert.nic.in/textbook/pdf/jess1ps.pdf",
+    "year": "2026-27",
+    "languages": [
+      "English"
+    ],
+    "subject": "Geography",
+    "stream": "",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-24",
+    "review": "Publisher contents identified · confirm edition",
+    "availability": "See link audit"
+  },
+  {
+    "id": "ncert-biology",
+    "title": "Biology · Class XII contents",
+    "kind": "textbooks",
+    "board": "",
+    "grades": [
+      12
+    ],
+    "publisher": "NCERT",
+    "url": "https://ncert.nic.in/textbook/pdf/lebo1ps.pdf",
+    "year": "2026-27",
+    "languages": [
+      "English"
+    ],
+    "subject": "Biology",
+    "stream": "",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-24",
+    "review": "Publisher contents identified · confirm edition",
+    "availability": "See link audit"
+  },
+  {
+    "id": "ncert-first-flight",
+    "title": "First Flight · Chapter 2",
+    "kind": "textbooks",
+    "board": "",
+    "grades": [
+      10
+    ],
+    "publisher": "NCERT",
+    "url": "https://ncert.nic.in/textbook/pdf/jeff102.pdf",
+    "year": "",
+    "languages": [
+      "English"
+    ],
+    "subject": "English",
+    "stream": "",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-24",
+    "review": "Publisher reference identified",
+    "availability": "See link audit"
+  },
+  {
+    "id": "tn-maths",
+    "title": "Mathematics · Standard 10 · DIKSHA edition",
+    "kind": "textbooks",
+    "board": "TN",
+    "grades": [
+      10
+    ],
+    "publisher": "SCERT Tamil Nadu",
+    "url": "https://obj.diksha.gov.in/ntp-content-production/content/assets/do_31290048590774272011470/b374_std_10_maths_em.pdf",
+    "year": "2019",
+    "languages": [
+      "English"
+    ],
+    "subject": "Mathematics",
+    "stream": "",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-24",
+    "review": "Publisher contents identified · confirm edition",
+    "availability": "See link audit"
+  },
+  {
+    "id": "ts-inter",
+    "title": "Intermediate course combinations · historical reference",
+    "kind": "guides",
+    "board": "TGBIE",
+    "grades": [
+      11,
+      12
+    ],
+    "publisher": "SCERT Telangana",
+    "url": "https://scert.telangana.gov.in/pdf/publication/others/1-intermediate%20courses.pdf",
+    "year": "",
+    "languages": [
+      "English"
+    ],
+    "subject": "",
+    "stream": "",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-24",
+    "review": "Publisher reference identified",
     "availability": "See link audit"
   }
 ]

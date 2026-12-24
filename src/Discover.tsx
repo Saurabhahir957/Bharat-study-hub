@@ -1,8 +1,19 @@
-import {tr} from './i18n'
+import { tr } from './i18n'
 import { useEffect, useState } from 'react'
-import { ArrowRight, ArrowUpRight, ChevronRight, School } from 'lucide-react'
 import {
-  chapters, marking, markingText,
+  BookOpen,
+  GraduationCap,
+  Calculator,
+  Compass,
+  ArrowRight,
+  ArrowUpRight,
+  ChevronRight,
+  School,
+} from 'lucide-react'
+import {
+  chapters,
+  marking,
+  markingText,
   boards,
   exams,
   sources,
@@ -26,28 +37,56 @@ import {
 import { SearchBox, Section, ResultRow, Empty, Tiles, useParams } from './ui'
 import { MathLine } from './MathLine'
 export function Rows({ rows, q, suffix }: { rows: Result[]; q?: string; suffix?: string }) {
-  const [limit,more]=useState(24)
+  const [limit, more] = useState(24)
   return rows.length ? (
     <div className="rows">
-      {rows.slice(0,limit).map((r) => {
-        const units=chapters[r.resource?.id||'']
-        const aligned=units&&lessons.filter(l=>l.source===r.resource?.id)
-        return <div key={r.href}>
-        <ResultRow r={r} q={q} suffix={r.lesson ? suffix : ''} />
-        {units&&<details className="units" open={!!q&&units.some(u=>u.title.toLowerCase().includes(q.toLowerCase()))}>
-        <summary>{units.length} contents entries {r.stream && ' · '+r.stream}</summary>
-        <p className="muted">Open the publisher book above for the full text. Links below open independent notes.</p>
-        {units.map(({title,no},i)=>{
-          const lesson=aligned.find(l=>l.title===title)
-          return <div className="unit" key={i}><b>{no}</b>{lesson?<a className="inline-link" href={'/learn/'+lesson.id}>{title} →</a>:title}</div>
-        })}
-        </details>}</div>
+      {rows.slice(0, limit).map((r) => {
+        const units = chapters[r.resource?.id || '']
+        const aligned = units && lessons.filter((l) => l.source === r.resource?.id)
+        return (
+          <div key={r.href}>
+            <ResultRow r={r} q={q} suffix={r.lesson ? suffix : ''} />
+            {units && (
+              <details
+                className="units"
+                open={!!q && units.some((u) => u.title.toLowerCase().includes(q.toLowerCase()))}
+              >
+                <summary>
+                  {units.length} contents entries {r.stream && ' · ' + r.stream}
+                </summary>
+                <p className="muted">
+                  Open the publisher book above for the full text. Links below open independent notes.
+                </p>
+                {units.map(({ title, no }, i) => {
+                  const lesson = aligned.find((l) => l.title === title)
+                  return (
+                    <div className="unit" key={i}>
+                      <b>{no}</b>
+                      {lesson ? (
+                        <a className="inline-link" href={'/learn/' + lesson.id}>
+                          {title} →
+                        </a>
+                      ) : (
+                        title
+                      )}
+                    </div>
+                  )
+                })}
+              </details>
+            )}
+          </div>
+        )
       })}
-      {rows.length>limit&&<button className="outline" onClick={()=>more(limit+24)}>{tr("Show more")} · {rows.length-limit}</button>}
+      {rows.length > limit && (
+        <button className="outline" onClick={() => more(limit + 24)}>
+          {tr('Show more')} · {rows.length - limit}
+        </button>
+      )}
     </div>
   ) : (
     <Empty>
-      {tr("No verified matches yet. Try a different filter or")} <a href="/library">{tr("browse all materials")}</a>.
+      {tr('No verified matches yet. Try a different filter or')}{' '}
+      <a href="/library">{tr('browse all materials')}</a>.
     </Empty>
   )
 }
@@ -66,7 +105,7 @@ export function Select({
     <label className="field">
       {tr(title)}
       <select aria-label={tr(title)} value={value} onChange={(e) => onChange(e.target.value)}>
-        <option value="">{tr("All")}</option>
+        <option value="">{tr('All')}</option>
         {values.map((v) => (
           <option key={v} value={v}>
             {title === 'Resource type'
@@ -96,10 +135,10 @@ export function Directory() {
       </p>
       <div className="filters">
         <label className="field grow">
-          {tr("Find a board")}
+          {tr('Find a board')}
           <input
             type="search"
-            placeholder={tr("Name, abbreviation or state")}
+            placeholder={tr('Name, abbreviation or state')}
             maxLength={75}
             value={filter}
             onChange={(e) => set(e.target.value)}
@@ -126,16 +165,14 @@ export function Directory() {
           </a>
         ))}
       </div>
-      {!filtered.length && <Empty>{tr("No matches. Clear the region or search by state.")}</Empty>}
+      {!filtered.length && <Empty>{tr('No matches. Clear the region or search by state.')}</Empty>}
     </>
   )
 }
 export function LanguagesPage() {
   return (
     <>
-      <p>
-        {tr("Choose your study medium separately. Subjects vary by publisher.")}
-      </p>
+      <p>{tr('Choose your study medium separately. Subjects vary by publisher.')}</p>
       <div className="boardgrid">
         {languages.map((l, i) => (
           <a href={query('/search', { language: l })} key={l}>
@@ -158,7 +195,7 @@ export function ClassList({ values, board }: { values: number[]; board?: string 
     <div className="chips">
       {values.map((g) => (
         <a key={g} href={query('/class/' + g, { board })}>
-          {tr("Class")} {g}
+          {tr('Class')} {g}
           <ChevronRight size={16} />
         </a>
       ))}
@@ -184,25 +221,139 @@ export function Classes() {
     </>
   )
 }
-function Shelf({matches,maha}:{matches:Result[],maha:boolean}){
-  const [grade,select]=useState(''),[medium,setMedium]=useState(''),[subject,setSubject]=useState(''),[year,setYear]=useState(''),[term,find]=useState(''),[stream,setStream]=useState(''),[kind,setKind]=useState('')
-  const grades=Array.from(new Set(matches.flatMap(r=>r.grades))).sort((a,b)=>a-b)
-  const rows=matches.filter(r=>(!grade||r.grades.includes(+grade))&&(!year||r.year===year)&&(!medium||r.languages.includes(medium))&&(!stream||r.stream.split(' / ').includes(stream))&&(!kind||kind===r.kind))
-  const subjects=uniq(rows.map(r=>r.subject))
-  const show=search(term,rows.filter(r=>!subject||r.subject===subject))
-  return <>
-    <div className="shelf">
-     <div className="section-head"><h2>{maha?'Maharashtra · SSC & HSC':tr('Board resources')}</h2><button className="inline-link" onClick={()=>{select('');setMedium('');setSubject('');setYear('');find('');setStream('');setKind('')}}>{tr("Clear filters")}</button></div>
-     {maha&&<p>Browse Balbharati contents by edition. Stream tags help you study. Confirm your subject combination and current edition with your school.</p>}
-     <div className="chips">{grades.map(g=><button key={g} aria-pressed={grade===String(g)} onClick={()=>{select(grade===String(g)?'':String(g));setSubject('');setStream('');setMedium('')}}>{tr("Class")} {g}{maha&&g===10?' · SSC':maha&&g===12?' · HSC':''}</button>)}</div>
-     <div className="filters">
-      <label className="field grow">{tr("Find a chapter or paper")}<input type="search" maxLength={90} value={term} onChange={e=>find(e.target.value)}/></label>
-      {[[year,setYear,'Year',uniq(matches.map(r=>r.year))],[kind,setKind,'Resource type',uniq(matches.map(r=>r.kind))],[medium,setMedium,'Medium',uniq(matches.flatMap(r=>r.languages))],[stream,setStream,'Stream',uniq(matches.flatMap(r=>r.stream.split(' / ')))],[subject,setSubject,'Subject',subjects] ] .map(([value,change,title,values])=>(values as string[]).length>0&&<Select key={String(title)} title={String(title)} values={values as string[]} value={String(value)} onChange={v=>{(change as (s:string)=>void)(v); if(title!=='Subject')setSubject('')}}/>)}
-     </div>
-     <b aria-live="polite">{show.length} {tr("results")}</b>
-    </div>
-    <Rows rows={show} q={term}/>
-  </>
+function Shelf({ matches, maha }: { matches: Result[]; maha: boolean }) {
+  const [grade, select] = useState(''),
+    [medium, setMedium] = useState(''),
+    [subject, setSubject] = useState(''),
+    [year, setYear] = useState(''),
+    [term, find] = useState(''),
+    [stream, setStream] = useState(''),
+    [kind, setKind] = useState('')
+  const grades = [9, 10, 11, 12]
+  const rows = matches.filter(
+    (r) =>
+      (!grade || r.grades.includes(+grade)) &&
+      (!year || r.year === year) &&
+      (!medium || r.languages.includes(medium)) &&
+      (!stream || r.stream.split(' / ').includes(stream)) &&
+      (!kind || kind === r.kind),
+  )
+  const subjects = uniq(rows.map((r) => r.subject))
+  const show = search(
+    term,
+    rows.filter((r) => !subject || r.subject === subject),
+  )
+  return (
+    <>
+      <div className="shelf">
+        <div className="section-head">
+          <h2>{maha ? 'Maharashtra · SSC & HSC' : tr('Board resources')}</h2>
+          <button
+            className="inline-link"
+            onClick={() => {
+              select('')
+              setMedium('')
+              setSubject('')
+              setYear('')
+              find('')
+              setStream('')
+              setKind('')
+            }}
+          >
+            {tr('Clear filters')}
+          </button>
+        </div>
+        {maha && (
+          <p>
+            Explore Balbharati textbooks and original lessons. Confirm the edition and subject
+            combination with your school.
+          </p>
+        )}
+        {maha && (
+          <div className="maha-cards">
+            {grades.map((g, i) => {
+              const Icon = [BookOpen, Calculator, Compass, GraduationCap][i]
+              const editions = matches.filter(
+                (r) => r.resource && chapters[r.resource.id] && r.grades.includes(g),
+              )
+              return (
+                <button
+                  key={g}
+                  aria-pressed={grade === String(g)}
+                  aria-label={'Class ' + g + (g === 10 ? ' · SSC' : g === 12 ? ' · HSC' : '')}
+                  onClick={() => {
+                    select(grade === String(g) ? '' : String(g))
+                    setSubject('')
+                    setStream('')
+                    setMedium('')
+                  }}
+                >
+                  <Icon size={24} />
+                  <b>
+                    {tr('Class')} {g}
+                    {g === 10 ? ' · SSC' : g === 12 ? ' · HSC' : ''}
+                  </b>
+                  <small>
+                    {editions.length} books ·{' '}
+                    {editions.reduce((a, b) => a + chapters[b.resource!.id].length, 0)} units
+                  </small>
+                </button>
+              )
+            })}
+          </div>
+        )}
+        <div className="filters">
+          {!maha && (
+            <Select
+              title="Class"
+              values={Array.from(new Set(matches.flatMap((r) => r.grades)))
+                .sort((a, b) => a - b)
+                .map(String)}
+              value={grade}
+              onChange={(x) => {
+                select(x)
+                setSubject('')
+              }}
+            />
+          )}
+          <label className="field grow">
+            {tr('Find a chapter or paper')}
+            <input type="search" maxLength={90} value={term} onChange={(e) => find(e.target.value)} />
+          </label>
+          {[
+            [year, setYear, 'Year', uniq(matches.map((r) => r.year))],
+            [kind, setKind, 'Resource type', uniq(matches.map((r) => r.kind))],
+            [medium, setMedium, 'Medium', uniq(matches.flatMap((r) => r.languages))],
+            [stream, setStream, 'Stream', uniq(matches.flatMap((r) => r.stream.split(' / ')))],
+            [subject, setSubject, 'Subject', subjects],
+          ].map(
+            ([value, change, title, values]) =>
+              (values as string[]).length > 0 && (
+                <Select
+                  key={String(title)}
+                  title={String(title)}
+                  values={values as string[]}
+                  value={String(value)}
+                  onChange={(v) => {
+                    ;(change as (s: string) => void)(v)
+                    if (title !== 'Subject') setSubject('')
+                  }}
+                />
+              ),
+          )}
+        </div>
+        <b aria-live="polite">
+          {show.length} {tr('results')}
+        </b>
+        {maha && (
+          <a className="inline-link block mt-3" href="/textbooks?board=MSBSHSE">
+            All Maharashtra textbooks · Classes 1–12 →
+          </a>
+        )}
+      </div>
+      <Rows rows={show} q={term} />
+    </>
+  )
 }
 export function BoardPage({ b }: { b: (typeof boards)[number] }) {
   const matches = schoolResults.filter((r) => r.board === b.id)
@@ -211,42 +362,41 @@ export function BoardPage({ b }: { b: (typeof boards)[number] }) {
   )
   return (
     <>
-      <p>
-        {b.region} · {b.name}
-      </p>
+      <p>{b.name}</p>
       <div className="actions flex-wrap">
         {['Reachable', 'Redirect'].includes(status(b.url)) ? (
           <a className="btn" href={b.url} rel="noreferrer" target="_blank">
-            {tr("Official website")} <ArrowUpRight size={17} />
+            {tr('Official website')} <ArrowUpRight size={17} />
           </a>
         ) : (
-          <span>{tr("Website availability pending")}</span>
+          <span>{tr('Website availability pending')}</span>
         )}
         <a href={b.evidence} className="inline-link" target="_blank" rel="noreferrer">
-          {tr("Directory source")} <ArrowUpRight size={17} />
+          {tr('Directory source')} <ArrowUpRight size={17} />
         </a>
       </div>
-      <p className="muted">
-        Directory reviewed {b.reviewed}. Class links are study shortcuts. Full class, medium, stream and
-        session verification is pending.
-      </p>
-       
-      {available.length > 0 && (
+      <small className="muted">
+        Directory reviewed {b.reviewed} · Session and eligibility checks pending.
+      </small>
+
+      {b.id !== 'MSBSHSE' && available.length > 0 && (
         <Section title="Select your class">
           <ClassList values={available} board={b.id} />
         </Section>
       )}
-      {matches.length>=8&&<Shelf matches={matches} maha={b.id==='MSBSHSE'}/>}
-      {matches.length<8&&<Section title="Board resources">
-        {matches.length ? (
-          <Rows rows={matches} />
-        ) : (
-          <Empty>
-            Course links for this board are awaiting verification.{' '}
-            <a href="/classes">Browse independent lessons by class</a>.
-          </Empty>
-        )}
-      </Section>}
+      {matches.length >= 8 && <Shelf matches={matches} maha={b.id === 'MSBSHSE'} />}
+      {matches.length < 8 && (
+        <Section title="Board resources">
+          {matches.length ? (
+            <Rows rows={matches} />
+          ) : (
+            <Empty>
+              Course links for this board are awaiting verification.{' '}
+              <a href="/classes">Browse independent lessons by class</a>.
+            </Empty>
+          )}
+        </Section>
+      )}
     </>
   )
 }
@@ -291,7 +441,11 @@ export function Materials({ kind, grade }: { kind: string; grade?: number }) {
       (!filters.language || r.languages.includes(filters.language)) &&
       (!filters.grade || r.grades.includes(+filters.grade)) &&
       ['board', 'year', 'subject', 'stream', 'kind', 'exam'].every(
-        (k) => !filters[k] || (k==='stream'?r.stream.split(' / ').includes(filters[k]):r[k as keyof Result] === filters[k]),
+        (k) =>
+          !filters[k] ||
+          (k === 'stream'
+            ? r.stream.split(' / ').includes(filters[k])
+            : r[k as keyof Result] === filters[k]),
       ),
   )
   const options = (key: keyof Result) =>
@@ -303,7 +457,7 @@ export function Materials({ kind, grade }: { kind: string; grade?: number }) {
             ((!filters.board || filters.board === r.board) &&
               (!filters.stream || r.stream.split(' / ').includes(filters.stream))),
         )
-        .flatMap((r) => key==='stream'?r.stream.split(' / '):[String(r[key])]),
+        .flatMap((r) => (key === 'stream' ? r.stream.split(' / ') : [String(r[key])])),
     )
   function select(key: string, label: string, values: string[]) {
     return (
@@ -338,7 +492,9 @@ export function Materials({ kind, grade }: { kind: string; grade?: number }) {
   return (
     <>
       {kind === 'library' && <Tiles items={libraries} />}
-      {(mode || grade || kind==='formulas'||kind==='library') && <SearchBox value={q} onSearch={(v) => set('q', v)} />}
+      {(mode || grade || kind === 'formulas' || kind === 'library') && (
+        <SearchBox value={q} onSearch={(v) => set('q', v)} />
+      )}
       {kind === 'practicepapers' && (
         <p>
           Original mini papers by chapter. Select your class and subject to print just those sections.
@@ -361,19 +517,24 @@ export function Materials({ kind, grade }: { kind: string; grade?: number }) {
             history.replaceState({}, '', location.pathname)
           }}
         >
-          {tr("Clear filters")}
+          {tr('Clear filters')}
         </button>
       </div>
-      {grade && subjectList.length > 25 && select("subject","Subject",subjectList)}
+      {grade && subjectList.length > 25 && select('subject', 'Subject', subjectList)}
       {grade && subjectList.length > 0 && (
         <div className="chips">
-          {['', ...(subjectList.length>25?subjectList.filter(v=>lessons.some(l=>l.grade===grade&&l.subject===v)):subjectList)].map((v) => (
+          {[
+            '',
+            ...(subjectList.length > 25
+              ? subjectList.filter((v) => lessons.some((l) => l.grade === grade && l.subject === v))
+              : subjectList),
+          ].map((v) => (
             <button
               key={v}
               aria-pressed={v === (filters.subject || '')}
               onClick={() => set('subject', v)}
             >
-              {v || tr("All subjects")}
+              {v || tr('All subjects')}
             </button>
           ))}
         </div>
@@ -387,7 +548,8 @@ export function Materials({ kind, grade }: { kind: string; grade?: number }) {
         </p>
       )}
       <p role="status" className="muted">
-        {filtered.length} {filtered.length === 1 ? tr('result') : tr('results')} {q ? 'for “' + q + '”' : ''}
+        {filtered.length} {filtered.length === 1 ? tr('result') : tr('results')}{' '}
+        {q ? 'for “' + q + '”' : ''}
       </p>
       {grade && filtered.some((r) => r.lesson) && (
         <div className="study-links">
@@ -407,14 +569,14 @@ export function Materials({ kind, grade }: { kind: string; grade?: number }) {
       {special && filtered.length > 0 && kind !== 'diagrams' && kind !== 'practicals' ? (
         <div className="sheets">
           <button className="btn print-hide" onClick={() => print()}>
-            {tr("Print or save PDF")}
+            {tr('Print or save PDF')}
           </button>
           {filtered.map(
             ({ lesson: l }) =>
               l && (
                 <section key={l.id}>
                   <a href={'/learn/' + l.id}>
-                    {tr("Class")} {l.grade} · {l.title}
+                    {tr('Class')} {l.grade} · {l.title}
                   </a>
                   {kind === 'practicepapers' ? (
                     <>
@@ -447,7 +609,7 @@ export function Materials({ kind, grade }: { kind: string; grade?: number }) {
                     <>
                       <p>{l.task}</p>
                       <details>
-                        <summary>{tr("Show solution")}</summary>
+                        <summary>{tr('Show solution')}</summary>
                         <p>{l.solution}</p>
                       </details>
                     </>
@@ -462,7 +624,7 @@ export function Materials({ kind, grade }: { kind: string; grade?: number }) {
                         ))}
                       </ol>
                       <details>
-                        <summary>{tr("Answer key")}</summary>
+                        <summary>{tr('Answer key')}</summary>
                         {l.solution} {l.questions.map((q) => q.choices[q.answer]).join(', ')}
                       </details>
                     </>
@@ -511,17 +673,21 @@ export function ExamPage({ exam: e }: { exam: (typeof exams)[number] }) {
     <>
       <p>{e.track} · Independent preparation</p>
       <div className="panel">
-        <div className="exam-badge">{e.title} · {e.minutes} min</div><h2>{tr("Preparation guide")}</h2>
+        <div className="exam-badge">
+          {e.title} · {e.minutes} min
+        </div>
+        <h2>{tr('Preparation guide')}</h2>
         <p>{e.guide}</p>
         <p>
-          {e.questions.length} {tr("original questions")} · {markingText(e.id)}. {marking[e.id]?.[2]} Check the official notice for full rules.
+          {e.questions.length} {tr('original questions')} · {markingText(e.id)}. {marking[e.id]?.[2]}{' '}
+          Check the official notice for full rules.
         </p>
         <div className="actions flex-wrap">
           <a className="btn" href={'/mock?exam=' + e.id}>
-            {tr("Timed mock")} · {e.minutes} min
+            {tr('Timed mock')} · {e.minutes} min
           </a>
           <a href={'/practice?exam=' + e.id} className="outline">
-            {tr("Practice questions")}
+            {tr('Practice questions')}
           </a>
         </div>
       </div>

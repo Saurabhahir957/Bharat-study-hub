@@ -1,21 +1,152 @@
-<!doctype html><html lang="en"><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Bharat Study Hub · Local editor</title>
-<style>
-body{font:16px/1.5 system-ui;color:#102349;background:#f1f6ff;margin:0}main{max-width:1150px;margin:auto;padding:24px}
-section,details{padding:20px;background:white;border-radius:16px;border:1px solid #dce4f3;margin:16px 0}
-b,h1{color:#163884}input,button,select,textarea{padding:11px;margin:5px 3px;border-radius:9px;border:1px solid #8d9ebd;font:inherit;max-width:100%;box-sizing:border-box}
-button{background:#164ada;color:white;cursor:pointer;border:none}button:hover{background:#102349}pre,textarea{font:14px/1.5 monospace;white-space:pre-wrap;overflow-wrap:anywhere}
-textarea{width:100%}pre{max-height:320px;overflow:auto}#status{position:sticky;top:0;background:#102349;color:white;border-radius:10px;padding:12px}#stats{color:#194ee4;font-weight:700}label{display:inline-block;max-width:100%}
-</style>
-<main><b>Bharat Study Hub / Private workspace</b><h1>Editorial desk</h1>
-<p id="status" role="status">Start the editor in a private terminal and enter the session key.</p>
-<section><label>Session key <input id="token" type="password" autocomplete="off"></label><button id="connect">Unlock</button></section>
-<div id="desk" hidden><section><p id="stats"></p><button data-op="stats">Link issues</button><button data-op="validate">Validate</button><button data-op="history">Review history</button><button data-op="reports">Reports</button><button data-op="backup">Create private backup</button><pre id="output"></pre></section>
-<section><h2>Edit content</h2><p>Choose a record to edit. Subjects live on lessons and resources. Questions belong to lessons or exam sets. To add a draft, change the ID and replace every field before importing. Review before rebuilding.</p>
-<label>Collection <select id="table"><option>lessons</option><option>boards</option><option>resources</option><option>exams</option><option>chapters</option></select></label>
-<label>Find <input type="search" id="find"></label><label>Record <select id="record"></select></label>
-<textarea id="json" rows="20" aria-label="Record JSON" spellcheck="false"></textarea>
-<button data-op="update">Save changes</button><button data-op="import">Import drafts</button><button data-op="publish">Publish</button><button data-op="unpublish">Unpublish</button>
-<details><summary>Bulk import and feedback</summary><p>Load a JSON object or array, or a UTF-8 CSV with field headers. Arrays and numbers use JSON syntax. Review the input above before saving. For feedback, load a downloaded report and use Receive report.</p>
-<input id="bulk" type="file" accept=".csv,.json" aria-label="Select editorial file"><button data-op="receive">Receive report</button></details>
-</section><details><summary>Private PDF intake</summary><p>Only authorized material under 3 MB. Files stay in private quarantine for manual scanning and rights review.</p>
-<label>License or permission reference <input id="license" maxlength="499"></label><input id="document" type="file" accept=".pdf" aria-label="Authorized document"><button id="send">Quarantine PDF</button></details></div></main><script src="/editor.js"></script></html>
+<!doctype html>
+<html lang="en">
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><title>
+    Bharat Study Hub · Local editor
+  </title>
+  <style>
+    body {
+      font: 16px/1.5 system-ui;
+      color: #102349;
+      background: #f1f6ff;
+      margin: 0;
+    }
+    main {
+      max-width: 1150px;
+      margin: auto;
+      padding: 24px;
+    }
+    section,
+    details {
+      padding: 20px;
+      background: white;
+      border-radius: 16px;
+      border: 1px solid #dce4f3;
+      margin: 16px 0;
+    }
+    b,
+    h1 {
+      color: #163884;
+    }
+    input,
+    button,
+    select,
+    textarea {
+      padding: 11px;
+      margin: 5px 3px;
+      border-radius: 9px;
+      border: 1px solid #8d9ebd;
+      font: inherit;
+      max-width: 100%;
+      box-sizing: border-box;
+    }
+    button {
+      background: #164ada;
+      color: white;
+      cursor: pointer;
+      border: none;
+    }
+    button:hover {
+      background: #102349;
+    }
+    pre,
+    textarea {
+      font: 14px/1.5 monospace;
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+    }
+    textarea {
+      width: 100%;
+    }
+    pre {
+      max-height: 320px;
+      overflow: auto;
+    }
+    #status {
+      position: sticky;
+      top: 0;
+      background: #102349;
+      color: white;
+      border-radius: 10px;
+      padding: 12px;
+    }
+    #stats {
+      color: #194ee4;
+      font-weight: 700;
+    }
+    label {
+      display: inline-block;
+      max-width: 100%;
+    }
+  </style>
+  <main>
+    <b>Bharat Study Hub / Private workspace</b>
+    <h1>Editorial desk</h1>
+    <p id="status" role="status">Start the editor in a private terminal and enter the session key.</p>
+    <section>
+      <label>Session key <input id="token" type="password" autocomplete="off" /></label
+      ><button id="connect">Unlock</button>
+    </section>
+    <div id="desk" hidden>
+      <section>
+        <p id="stats"></p>
+        <button data-op="stats">Link issues</button><button data-op="validate">Validate</button
+        ><button data-op="history">Review history</button><button data-op="reports">Reports</button
+        ><button data-op="backup">Create private backup</button>
+        <pre id="output"></pre>
+      </section>
+      <section>
+        <h2>Edit content</h2>
+        <p>
+          Choose a record to edit. Subjects live on lessons and resources. Questions belong to lessons or
+          exam sets. To add a draft, change the ID and replace every field before importing. Review
+          before rebuilding.
+        </p>
+        <label
+          >Collection
+          <select id="table">
+            <option>lessons</option>
+            <option>boards</option>
+            <option>resources</option>
+            <option>exams</option>
+            <option>chapters</option>
+          </select></label
+        >
+        <label>Find <input type="search" id="find" /></label
+        ><label
+          >Record
+          <select id="record"></select
+        ></label>
+        <textarea id="json" rows="20" aria-label="Record JSON" spellcheck="false"></textarea>
+        <button data-op="update">Save changes</button><button data-op="import">Import drafts</button
+        ><button data-op="publish">Publish</button><button data-op="unpublish">Unpublish</button>
+        <details>
+          <summary>Bulk import and feedback</summary>
+          <p>
+            Load a JSON object or array, or a UTF-8 CSV with field headers. Arrays and numbers use JSON
+            syntax. Review the input above before saving. For feedback, load a downloaded report and use
+            Receive report.
+          </p>
+          <input id="bulk" type="file" accept=".csv,.json" aria-label="Select editorial file" /><button
+            data-op="receive"
+          >
+            Receive report
+          </button>
+        </details>
+      </section>
+      <details>
+        <summary>Private PDF intake</summary>
+        <p>
+          Only authorized material under 3 MB. Files stay in private quarantine for manual scanning and
+          rights review.
+        </p>
+        <label>License or permission reference <input id="license" maxlength="499" /></label
+        ><input id="document" type="file" accept=".pdf" aria-label="Authorized document" /><button
+          id="send"
+        >
+          Quarantine PDF
+        </button>
+      </details>
+    </div>
+  </main>
+  <script src="/editor.js"></script>
+</html>

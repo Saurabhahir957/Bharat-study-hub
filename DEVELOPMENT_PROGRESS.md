@@ -22,3 +22,7 @@ Expanded the seven exam drills to 12 questions each. Added subject selection, an
 ## Private editorial workflow
 
 The editor runs on loopback with a random credential per process, a same-origin API, bounded requests and private quarantine. Tested isolated CSV draft creation, bad credentials and origin rejection, chapter validation and private backups. PGlite passed public access and optional editor/reviewer role tests with a local identity fixture. Chromium, WebKit and Firefox passed the new student workflow tests after fixing subject labelling, waiting for math fonts, and replacing the cross-document browser transition with a reduced-motion-aware CSS effect.
+
+## Contents review and additional diagrams
+
+Recorded 55 more headings across NCERT and the Tamil Nadu DIKSHA textbook. Added a historical SCERT Telangana course guide. The published register now has 1,458 entries across 44 boards, plus national and entrance resources included in that total. Eight new interactive diagrams cover sets, motion, progressions in English and Marathi, gravity, torque, quadratics and density. A screenshot review led to a dedicated four-class Maharashtra selector. Production build, release-mode SEO and note/paper exports passed.

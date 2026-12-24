@@ -6,7 +6,7 @@ The catalogue counts links. It does not count every document a destination may c
 
 - 50 board directory entries. Portal checks include 28 Reachable, 2 Redirect, 18 Robots check inconclusive, 1 Restricted, 1 Pending.
 
-- 1452 publisher resource listings across 43 specific boards plus general and competitive resources. Checks include 57 Robots check inconclusive, 330 Reachable, 1 Redirect, 1062 Not checked, 2 Pending.
+- 1458 publisher resource listings across 44 specific boards plus general and competitive resources. Checks include 62 Robots check inconclusive, 331 Reachable, 1 Redirect, 1062 Not checked, 2 Pending.
 
 - 43 original lessons with one worked example, a written exercise and a formula or equation each. 86 original chapter MCQs also power the flashcards. 7 exam guides include 84 additional MCQs. Timed practice reuses these banks.
 
@@ -14,7 +14,7 @@ The catalogue counts links. It does not count every document a destination may c
 
 - 1272 references transcribed from official CBSE indexes. Individual availability is tracked separately.
 
-- 613 indexed contents entries across 56 Balbharati editions. Entries include literary units and parallel media. Session applicability is unconfirmed.
+- 668 indexed contents entries across 61 books including 56 Balbharati editions, 4 NCERT indexes and a Tamil Nadu textbook. Entries include literary units and parallel media. Session applicability is unconfirmed.
 
 - 2 additional broken references suppressed. 158 distinct tagged subject labels including spelling and course variants. 43 printable mini papers reuse the chapter exercises.
 
@@ -34,11 +34,11 @@ Grade shortcuts are provisional. The grade, stream and language of an individual
 | MPBSE | Madhya Pradesh | 10, 12 | 3 | 0 | 0 | Hindi, English |
 | GSEB | Gujarat | 10, 12 | 0 | 0 | 0 | — |
 | KSEAB | Karnataka | 10, 12 | 0 | 0 | 0 | — |
-| TN | Tamil Nadu | 10, 12 | 1 | 0 | 0 | — |
+| TN | Tamil Nadu | 10, 12 | 2 | 1 | 0 | English |
 | KBPE | Kerala | 10 | 2 | 2 | 0 | English |
 | DHSE | Kerala | 11, 12 | 1 | 1 | 0 | — |
 | BSE-TG | Telangana | 10 | 1 | 0 | 0 | English |
-| TGBIE | Telangana | 11, 12 | 0 | 0 | 0 | — |
+| TGBIE | Telangana | 11, 12 | 1 | 0 | 0 | English |
 | BSEAP | Andhra Pradesh | 10 | 1 | 0 | 0 | Telugu |
 | BIEAP | Andhra Pradesh | 11, 12 | 1 | 0 | 0 | — |
 | WBBSE | West Bengal | 10 | 3 | 0 | 0 | Bengali, English |
@@ -74,6 +74,72 @@ Grade shortcuts are provisional. The grade, stream and language of an individual
 | BSSB | Bihar | — | 1 | 1 | 0 | — |
 | USEB | Uttarakhand | — | 1 | 1 | 0 | — |
 | OSBME | Odisha | — | 1 | 0 | 0 | English |
+
+## Book contents and lesson links
+
+| Publisher book | Grade | Medium | Contents entries | Linked independent notes |
+| --- | --- | --- | --- | --- |
+| mh-902000609 · Mathematics · II · Hindi | 9 | Hindi | 9 | 0 |
+| mh-903000608 · Mathematics · I · English | 9 | English | 7 | 1 |
+| mh-903010491 · History and Political Science · English | 9 | English | 10 | 0 |
+| mh-903020011 · Geography · English | 9 | English | 12 | 0 |
+| mh-903020456 · Science and Technology · English | 9 | English | 18 | 1 |
+| mh-903030024 · English · Kumarbharati · English | 9 | English | 20 | 0 |
+| mh-1001000608 · Mathematics · I · Marathi | 10 | Marathi | 6 | 1 |
+| mh-1001000609 · Mathematics · II · Marathi | 10 | Marathi | 6 | 0 |
+| mh-1001030024 · Marathi · कुमारभारती · Marathi | 10 | Marathi | 2 | 0 |
+| mh-1002000609 · Mathematics · II · Hindi | 10 | Hindi | 6 | 0 |
+| mh-1002030024 · Hindi · Hindi | 10 | Hindi | 24 | 0 |
+| mh-1002030027 · Hindi · भारत महिमा व इतर पाठ · Hindi | 10 | Hindi | 22 | 0 |
+| mh-1003000265 · Science and Technology · I · English | 10 | English | 10 | 1 |
+| mh-1003000270 · Science and Technology · II · English | 10 | English | 10 | 0 |
+| mh-1003000608 · Mathematics · I · English | 10 | English | 6 | 3 |
+| mh-1003000609 · Mathematics · II · English | 10 | English | 7 | 0 |
+| mh-1003010491 · History and Political Science · English | 10 | English | 9 | 0 |
+| mh-1003020011 · Geography · English | 10 | English | 9 | 0 |
+| mh-1003030024 · English · Kumarbharati · English | 10 | English | 24 | 0 |
+| mh-1103000662 · Information Technology · English | 11 | English | 5 | 1 |
+| mh-1103010011 · Geography · English | 11 | English | 9 | 0 |
+| mh-1103010503 · Political Science · English | 11 | English | 10 | 0 |
+| mh-1103020029 · Economics · English | 11 | English | 10 | 0 |
+| mh-1103020415 · Physics · English | 11 | English | 14 | 1 |
+| mh-1103020417 · Secretarial Practice · English | 11 | English | 12 | 0 |
+| mh-1103020422 · Co-operation · English | 11 | English | 10 | 0 |
+| mh-1103020423 · Mathematics and Statistics · I · English | 11 | English | 9 | 0 |
+| mh-1103020424 · Mathematics and Statistics · II · English | 11 | English | 9 | 0 |
+| mh-1103020425 · Accountancy · Book-keeping & Accountancy · English | 11 | English | 10 | 1 |
+| mh-1103030414 · Chemistry · English | 11 | English | 16 | 1 |
+| mh-1103030418 · Mathematics and Statistics · I · English | 11 | English | 9 | 0 |
+| mh-1103030419 · Mathematics and Statistics · II · English | 11 | English | 9 | 0 |
+| mh-1103030421 · Biology · English | 11 | English | 16 | 0 |
+| mh-1103040026 · English · Yuvakbharati · English | 11 | English | 21 | 0 |
+| mh-1201010503 · Political Science · Marathi | 12 | Marathi | 6 | 0 |
+| mh-1201020416 · Organisation of Commerce and Management · Marathi | 12 | Marathi | 8 | 0 |
+| mh-1203010011 · Geography · English | 12 | English | 8 | 1 |
+| mh-1203010498 · Information Technology · English | 12 | English | 6 | 0 |
+| mh-1203010499 · Information Technology · English | 12 | English | 6 | 0 |
+| mh-1203010500 · Information Technology · English | 12 | English | 6 | 0 |
+| mh-1203010502 · Geology · English | 12 | English | 8 | 0 |
+| mh-1203020009 · History · English | 12 | English | 12 | 0 |
+| mh-1203020029 · Economics · English | 12 | English | 11 | 1 |
+| mh-1203020416 · Organisation of Commerce and Management · English | 12 | English | 8 | 0 |
+| mh-1203020417 · Secretarial Practice · English | 12 | English | 12 | 0 |
+| mh-1203020423 · Mathematics and Statistics · I · English | 12 | English | 7 | 1 |
+| mh-1203020424 · Mathematics and Statistics · II · English | 12 | English | 8 | 0 |
+| mh-1203020425 · Accountancy · Book-keeping & Accountancy · English | 12 | English | 10 | 0 |
+| mh-1203030414 · Chemistry · English | 12 | English | 16 | 0 |
+| mh-1203030418 · Mathematics and Statistics · I · English | 12 | English | 8 | 0 |
+| mh-1203030419 · Mathematics and Statistics · II · English | 12 | English | 8 | 0 |
+| mh-1203030421 · Biology · English | 12 | English | 15 | 0 |
+| mh-1203040026 · English · Yuvakbharati · English | 12 | English | 26 | 0 |
+| mh-1203020415 · Physics · English | 12 | English | 16 | 1 |
+| mh-1103020009 · History · English | 11 | English | 16 | 0 |
+| mh-1203010504 · Sociology · English | 12 | English | 6 | 0 |
+| ref-38 · Mathematics · Class X contents | 10 | English | 14 | 0 |
+| ncert-science · Science · Class X contents | 10 | English | 13 | 0 |
+| ncert-biology · Biology · Class XII contents | 12 | English | 13 | 0 |
+| ncert-geography · Contemporary India II · Class X contents | 10 | English | 7 | 0 |
+| tn-maths · Mathematics · Standard 10 · DIKSHA edition | 10 | English | 8 | 0 |
 
 ## Class and subject coverage
 
@@ -129,7 +195,7 @@ Publisher filters indicate possible media in a collection, not availability of e
 
 | Medium | Publisher listings | Original lessons |
 | --- | --- | --- |
-| English | 113 | 41 |
+| English | 119 | 41 |
 | Hindi | 75 | 1 |
 | Marathi | 7 | 1 |
 | Gujarati | 1 | 0 |
@@ -1601,7 +1667,7 @@ An absent cell means unknown or collection-wide. References are link-only. The s
 | ref-35 | DHSE | 12 | 2021 | — | — | — | papers | Reachable |
 | ref-36 | MBSE | — | — | — | — | — | textbooks | Robots check inconclusive |
 | ref-37 | OSBME | — | 2025-26 | — | English | — | syllabus | Pending |
-| ref-38 | General | 10 | — | Mathematics | English | — | textbooks | Robots check inconclusive |
+| ref-38 | General | 10 | 2026-27 | Mathematics | English | — | textbooks | Robots check inconclusive |
 | ref-39 | General | 10 | — | Science | English | — | textbooks | Robots check inconclusive |
 | ref-41 | jee-main | — | 2026 | — | English | — | papers | Reachable |
 | ref-42 | cuet | — | 2026 | — | English | — | guides | Reachable |
@@ -1614,3 +1680,9 @@ An absent cell means unknown or collection-wide. References are link-only. The s
 | ed-5 | PSEB | 10 | 2023-24 | Mathematics | — | — | samples | Reachable |
 | ed-6 | neet | — | 2026 | — | English | — | guides | Reachable |
 | ed-7 | nda | — | 2026 | — | English | — | guides | Robots check inconclusive |
+| ncert-science | General | 10 | 2026-27 | Science | English | — | textbooks | Robots check inconclusive |
+| ncert-geography | General | 10 | 2026-27 | Geography | English | — | textbooks | Robots check inconclusive |
+| ncert-biology | General | 12 | 2026-27 | Biology | English | — | textbooks | Robots check inconclusive |
+| ncert-first-flight | General | 10 | — | English | English | — | textbooks | Robots check inconclusive |
+| tn-maths | TN | 10 | 2019 | Mathematics | English | — | textbooks | Reachable |
+| ts-inter | TGBIE | 11, 12 | — | — | English | — | guides | Robots check inconclusive |

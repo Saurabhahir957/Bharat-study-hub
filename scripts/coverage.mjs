@@ -5,7 +5,7 @@ const [boards, lessons, catalog, exams] = ['boards', 'lessons', 'resources', 'ex
 )
 const audit = read('checks')
 const status = (r) => audit[r.url]?.status ?? 'Not checked'
-const sources=catalog.filter(r=>status(r)!=='Broken')
+const sources = catalog.filter((r) => status(r) !== 'Broken')
 const checked = (r) => status(r) === 'Reachable'
 const tally = (rows) =>
   [...new Set(rows.map(status))]
@@ -33,7 +33,9 @@ const table = (header, rows) =>
   [header, header.map(() => '---'), ...rows]
     .map((row) => '| ' + row.map((v) => String(v).replaceAll('|', '&#124;')).join(' | ') + ' |')
     .join('\n')
-function uniqSubjects(){return new Set(sources.map(r=>r.subject).filter(Boolean)).size}
+function uniqSubjects() {
+  return new Set(sources.map((r) => r.subject).filter(Boolean)).size
+}
 const date = new Date().toISOString().slice(0, 10)
 const coverage = [
   '# Content coverage · ' + date,
@@ -59,10 +61,22 @@ const coverage = [
   '- ' +
     lessons.filter((l) => l.board).length +
     ' lessons reference board-specific resources. The rest are standalone revision. Educator sign-off remains pending for all.',
-  '- ' + sources.filter(r=>r.review.startsWith("Official index")).length + " references transcribed from official CBSE indexes. Individual availability is tracked separately.",
-  "- " + Object.values(read("chapters")).flat().length + " indexed contents entries across " + Object.keys(read("chapters")).length + " Balbharati editions. Entries include literary units and parallel media. Session applicability is unconfirmed.",
-  "- "+(catalog.length-sources.length)+" additional broken references suppressed. "+uniqSubjects()+" distinct tagged subject labels including spelling and course variants. "+lessons.length+" printable mini papers reuse the chapter exercises.",
-  "## Board coverage",
+  '- ' +
+    sources.filter((r) => r.review.startsWith('Official index')).length +
+    ' references transcribed from official CBSE indexes. Individual availability is tracked separately.',
+  '- ' +
+    Object.values(read('chapters')).flat().length +
+    ' indexed contents entries across ' +
+    Object.keys(read('chapters')).length +
+    ' books including 56 Balbharati editions, 4 NCERT indexes and a Tamil Nadu textbook. Entries include literary units and parallel media. Session applicability is unconfirmed.',
+  '- ' +
+    (catalog.length - sources.length) +
+    ' additional broken references suppressed. ' +
+    uniqSubjects() +
+    ' distinct tagged subject labels including spelling and course variants. ' +
+    lessons.length +
+    ' printable mini papers reuse the chapter exercises.',
+  '## Board coverage',
   'Grade shortcuts are provisional. The grade, stream and language of an individual listing take priority. A dash means no tagged content.',
   table(
     [
@@ -84,6 +98,20 @@ const coverage = [
         matches.filter(checked).length,
         lessons.filter((l) => l.board === b.id).length,
         list(matches.flatMap((x) => x.languages)),
+      ]
+    }),
+  ),
+  '## Book contents and lesson links',
+  table(
+    ['Publisher book', 'Grade', 'Medium', 'Contents entries', 'Linked independent notes'],
+    Object.entries(read('chapters')).map(([id, items]) => {
+      const book = catalog.find((r) => r.id === id)
+      return [
+        id + ' · ' + book.title,
+        list(book.grades),
+        list(book.languages),
+        items.length,
+        lessons.filter((l) => l.source === id).length,
       ]
     }),
   ),
@@ -148,12 +176,13 @@ fs.writeFileSync(
     '## Official resources',
     'The date of source identification is separate from the automated HTTP check. A redirect, server error or inconclusive robots policy is not counted as a successful response.',
     table(
-      ['ID', 'Official source', 'Publisher', 'Identified', "Evidence", 'HTTP check', 'Checked on'],
+      ['ID', 'Official source', 'Publisher', 'Identified', 'Evidence', 'HTTP check', 'Checked on'],
       catalog.map((r) => [
         r.id,
         ref(r),
         r.publisher,
-        r.verified, r.review,
+        r.verified,
+        r.review,
         status(r),
         audit[r.url]?.time.slice(0, 10) || '—',
       ]),

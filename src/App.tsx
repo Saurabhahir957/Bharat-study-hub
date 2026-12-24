@@ -1,4 +1,4 @@
-import {tr} from './i18n'
+import { tr } from './i18n'
 import { Calculators } from './Calculators'
 import { Sponsorship } from './Sponsorship'
 import { useEffect, useState } from 'react'
@@ -85,7 +85,7 @@ function Feedback({ report }: { report: boolean }) {
       </p>
       {params.get('lesson') && <b>Lesson · {params.get('lesson')}</b>}
       <label className="field">
-        {report ? tr("What needs correcting?") : tr("Your feedback")}
+        {report ? tr('What needs correcting?') : tr('Your feedback')}
         <textarea
           required
           maxLength={1800}
@@ -98,7 +98,7 @@ function Feedback({ report }: { report: boolean }) {
         />
       </label>
       <p className="muted">Leave out names, contact details and other personal information.</p>
-      <button className="btn">{tr("Download report")}</button>
+      <button className="btn">{tr('Download report')}</button>
       {saved && <p role="status">Download requested. Nothing was sent online.</p>}
     </form>
   )
@@ -131,9 +131,9 @@ export function App({ path }: { path: string }) {
     if (!Object.hasOwn(routeTitles, path))
       return (
         <>
-          <p>{tr("This address is unavailable. Search for a chapter or start again from home.")}</p>
+          <p>{tr('This address is unavailable. Search for a chapter or start again from home.')}</p>
           <a className="btn" href="/">
-            {tr("Back to home")}
+            {tr('Back to home')}
           </a>
         </>
       )
@@ -146,7 +146,7 @@ export function App({ path }: { path: string }) {
     if (kind === 'tools') return <Tiles items={tools} />
     if (kind === 'mock' || kind === 'practice') return <Quiz timed={kind === 'mock'} />
     if (kind === 'flashcards') return <Flashcards />
-    if (kind === 'calculators') return <Calculators/>
+    if (kind === 'calculators') return <Calculators />
     if (kind === 'planner') return <Planner />
     if (tools[kind]) return <Personal kind={kind} />
     if (kind === 'sitemap')
@@ -167,7 +167,7 @@ export function App({ path }: { path: string }) {
             <p key={p}>{p}</p>
           ))}
           <a className="inline-link" href="/report">
-            {tr("Report incorrect content")}
+            {tr('Report incorrect content')}
           </a>
         </div>
       )
@@ -176,7 +176,7 @@ export function App({ path }: { path: string }) {
   return (
     <>
       <Header path={path} />
-      {failed && <p role="alert">{tr("Storage is full or unavailable. Changes may not persist.")}</p>}
+      {failed && <p role="alert">{tr('Storage is full or unavailable. Changes may not persist.')}</p>}
       <main id="main">
         {path === '/' ? (
           <HomePage />
@@ -187,8 +187,10 @@ export function App({ path }: { path: string }) {
               (info[kind] || ['practice', 'mock', 'flashcards'].includes(kind) ? 'narrow' : '')
             }
           >
-            <Breadcrumb title={title} parent={parent} />
-            {!(lesson && kind === 'learn') && <h1>{b ? b.id : title}</h1>}
+            <Breadcrumb title={b ? b.id : title} parent={parent} />
+            {!(lesson && kind === 'learn') && (
+              <h1>{b?.id === 'MSBSHSE' ? 'Maharashtra Board' : b ? b.id : title}</h1>
+            )}
             {content()}
           </div>
         )}

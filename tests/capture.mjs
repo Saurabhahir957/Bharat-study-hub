@@ -18,10 +18,20 @@ for (const [key, w, h, link] of [
   ['laptop', 1280, 860, '/'],
   ['reader', 1280, 940, '/learn/electricity'],
   ['classes', 390, 850, '/class/10?board=CBSE'],
+  ['maharashtra', 1440, 1000, '/boards/msbshse'],
+  ['maharashtra-mobile', 390, 880, '/boards/msbshse'],
+  ['ssc', 390, 880, '/learn/mh-progression'],
+  ['exam', 1280, 880, '/mock?exam=jee-main'],
+  ['calculators', 1280, 920, '/calculators'],
   ['dark', 1024, 900, '/'],
 ]) {
   await page.setViewportSize({ width: w, height: h })
   await page.goto('http://localhost:3000' + link)
+  await page.locator('html[data-ready=true]').waitFor()
+  if (key === 'exam') {
+    await page.getByText('12 original questions', { exact: false }).first().waitFor()
+    await page.getByRole('button', { name: 'Start mock test' }).click()
+  }
   if (key === 'dark') await page.getByRole('button', { name: 'Use dark mode' }).click()
   await page.evaluate(() => document.fonts.ready)
   await page.waitForTimeout(700)

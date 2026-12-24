@@ -2562,5 +2562,235 @@
       "no": "6",
       "title": "Social Problems in India"
     }
+  ],
+  "ref-38": [
+    {
+      "no": "1",
+      "title": "Real Numbers"
+    },
+    {
+      "no": "2",
+      "title": "Polynomials"
+    },
+    {
+      "no": "3",
+      "title": "Pair of Linear Equations in Two Variables"
+    },
+    {
+      "no": "4",
+      "title": "Quadratic Equations"
+    },
+    {
+      "no": "5",
+      "title": "Arithmetic Progressions"
+    },
+    {
+      "no": "6",
+      "title": "Triangles"
+    },
+    {
+      "no": "7",
+      "title": "Coordinate Geometry"
+    },
+    {
+      "no": "8",
+      "title": "Introduction to Trigonometry"
+    },
+    {
+      "no": "9",
+      "title": "Some Applications of Trigonometry"
+    },
+    {
+      "no": "10",
+      "title": "Circles"
+    },
+    {
+      "no": "11",
+      "title": "Areas Related to Circles"
+    },
+    {
+      "no": "12",
+      "title": "Surface Areas and Volumes"
+    },
+    {
+      "no": "13",
+      "title": "Statistics"
+    },
+    {
+      "no": "14",
+      "title": "Probability"
+    }
+  ],
+  "ncert-science": [
+    {
+      "no": "1",
+      "title": "Chemical Reactions and Equations"
+    },
+    {
+      "no": "2",
+      "title": "Acids, Bases and Salts"
+    },
+    {
+      "no": "3",
+      "title": "Metals and Non-metals"
+    },
+    {
+      "no": "4",
+      "title": "Carbon and its Compounds"
+    },
+    {
+      "no": "5",
+      "title": "Life Processes"
+    },
+    {
+      "no": "6",
+      "title": "Control and Coordination"
+    },
+    {
+      "no": "7",
+      "title": "How do Organisms Reproduce?"
+    },
+    {
+      "no": "8",
+      "title": "Heredity"
+    },
+    {
+      "no": "9",
+      "title": "Light – Reflection and Refraction"
+    },
+    {
+      "no": "10",
+      "title": "The Human Eye and the Colourful World"
+    },
+    {
+      "no": "11",
+      "title": "Electricity"
+    },
+    {
+      "no": "12",
+      "title": "Magnetic Effects of Electric Current"
+    },
+    {
+      "no": "13",
+      "title": "Our Environment"
+    }
+  ],
+  "ncert-biology": [
+    {
+      "no": "1",
+      "title": "Sexual Reproduction in Flowering Plants"
+    },
+    {
+      "no": "2",
+      "title": "Human Reproduction"
+    },
+    {
+      "no": "3",
+      "title": "Reproductive Health"
+    },
+    {
+      "no": "4",
+      "title": "Principles of Inheritance and Variation"
+    },
+    {
+      "no": "5",
+      "title": "Molecular Basis of Inheritance"
+    },
+    {
+      "no": "6",
+      "title": "Evolution"
+    },
+    {
+      "no": "7",
+      "title": "Human Health and Disease"
+    },
+    {
+      "no": "8",
+      "title": "Microbes in Human Welfare"
+    },
+    {
+      "no": "9",
+      "title": "Biotechnology : Principles and Processes"
+    },
+    {
+      "no": "10",
+      "title": "Biotechnology and its Applications"
+    },
+    {
+      "no": "11",
+      "title": "Organisms and Populations"
+    },
+    {
+      "no": "12",
+      "title": "Ecosystem"
+    },
+    {
+      "no": "13",
+      "title": "Biodiversity and Conservation"
+    }
+  ],
+  "ncert-geography": [
+    {
+      "no": "1",
+      "title": "Resources and Development"
+    },
+    {
+      "no": "2",
+      "title": "Forest and Wildlife Resources"
+    },
+    {
+      "no": "3",
+      "title": "Water Resources"
+    },
+    {
+      "no": "4",
+      "title": "Agriculture"
+    },
+    {
+      "no": "5",
+      "title": "Minerals and Energy Resources"
+    },
+    {
+      "no": "6",
+      "title": "Manufacturing Industries"
+    },
+    {
+      "no": "7",
+      "title": "Lifelines of National Economy"
+    }
+  ],
+  "tn-maths": [
+    {
+      "no": "1",
+      "title": "Relations and Functions"
+    },
+    {
+      "no": "2",
+      "title": "Numbers and Sequences"
+    },
+    {
+      "no": "3",
+      "title": "Algebra"
+    },
+    {
+      "no": "4",
+      "title": "Geometry"
+    },
+    {
+      "no": "5",
+      "title": "Coordinate Geometry"
+    },
+    {
+      "no": "6",
+      "title": "Trigonometry"
+    },
+    {
+      "no": "7",
+      "title": "Mensuration"
+    },
+    {
+      "no": "8",
+      "title": "Statistics and Probability"
+    }
   ]
 }

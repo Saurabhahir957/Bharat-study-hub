@@ -170,6 +170,10 @@ try {
     ['/practice', 390],
     ['/search', 1440],
     ['/boards', 375],
+    ['/boards/msbshse', 390],
+    ['/calculators', 1280],
+    ['/learn/mh-sets', 375],
+    ['/mock?exam=jee-main', 390],
   ]) {
     await p.setViewportSize({ width: w, height: 900 })
     await go(path)

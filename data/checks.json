@@ -1732,10 +1732,23 @@
     "status": "Robots check inconclusive",
     "time": "2026-12-24T03:56:17+00:00"
   },
+  "https://ncert.nic.in/textbook/pdf/jeff102.pdf": {
+    "status": "Robots check inconclusive",
+    "time": "2026-12-24T04:24:40+00:00"
+  },
+  "https://ncert.nic.in/textbook/pdf/lebo1ps.pdf": {
+    "status": "Robots check inconclusive",
+    "time": "2026-12-24T04:24:40+00:00"
+  },
   "https://neet.nta.nic.in/document/syllabus-for-neet-ug-2026-examination/": {
     "http": 200,
     "status": "Reachable",
     "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://obj.diksha.gov.in/ntp-content-production/content/assets/do_31290048590774272011470/b374_std_10_maths_em.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T04:24:42+00:00"
   },
   "https://osbme.odisha.gov.in/": {
     "http": 200,
@@ -1839,6 +1852,10 @@
   "https://scert.telangana.gov.in/pdf/publication/ebooks/10%20mathematics%20em%202024-25.pdf": {
     "status": "Robots check inconclusive",
     "time": "2026-12-24T03:56:17+00:00"
+  },
+  "https://scert.telangana.gov.in/pdf/publication/others/1-intermediate%20courses.pdf": {
+    "status": "Robots check inconclusive",
+    "time": "2026-12-24T04:24:51+00:00"
   },
   "https://sos.cg.nic.in/": {
     "http": 200,
@@ -2110,6 +2127,14 @@
   "https://www.ncert.nic.in/textbook/pdf/jesc111.pdf": {
     "status": "Robots check inconclusive",
     "time": "2026-12-24T04:04:47+00:00"
+  },
+  "https://www.ncert.nic.in/textbook/pdf/jesc1ps.pdf": {
+    "status": "Robots check inconclusive",
+    "time": "2026-12-24T04:24:38+00:00"
+  },
+  "https://www.ncert.nic.in/textbook/pdf/jess1ps.pdf": {
+    "status": "Robots check inconclusive",
+    "time": "2026-12-24T04:24:38+00:00"
   },
   "https://www.nios.ac.in/": {
     "http": 200,
