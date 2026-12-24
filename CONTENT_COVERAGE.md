@@ -6,9 +6,9 @@ The catalogue counts links. It does not count every document a destination may c
 
 - 50 board directory entries. Portal checks include 28 Reachable, 2 Redirect, 18 Robots check inconclusive, 1 Restricted, 1 Pending.
 
-- 1458 publisher resource listings across 44 specific boards plus general and competitive resources. Checks include 62 Robots check inconclusive, 331 Reachable, 1 Redirect, 1062 Not checked, 2 Pending.
+- 1458 publisher resource listings across 44 specific boards plus general and competitive resources. Checks include 62 Robots check inconclusive, 396 Reachable, 1 Redirect, 997 Not checked, 2 Pending.
 
-- 43 original lessons with one worked example, a written exercise and a formula or equation each. 86 original chapter MCQs also power the flashcards. 7 exam guides include 84 additional MCQs. Timed practice reuses these banks.
+- 57 original lessons with one worked example, a written exercise and a formula or equation each. 128 original chapter MCQs also power the flashcards. 7 exam guides include 84 additional MCQs. Timed practice reuses these banks.
 
 - 34 lessons reference board-specific resources. The rest are standalone revision. Educator sign-off remains pending for all.
 
@@ -16,7 +16,7 @@ The catalogue counts links. It does not count every document a destination may c
 
 - 668 indexed contents entries across 61 books including 56 Balbharati editions, 4 NCERT indexes and a Tamil Nadu textbook. Entries include literary units and parallel media. Session applicability is unconfirmed.
 
-- 2 additional broken references suppressed. 158 distinct tagged subject labels including spelling and course variants. 43 printable mini papers reuse the chapter exercises.
+- 2 additional broken references suppressed. 158 distinct tagged subject labels including spelling and course variants. 57 printable mini papers reuse the chapter exercises.
 
 ## Board coverage
 
@@ -24,7 +24,7 @@ Grade shortcuts are provisional. The grade, stream and language of an individual
 
 | Board | Area | Class shortcuts | Resource links | HTTP 200 | Original lessons | Listed media |
 | --- | --- | --- | --- | --- | --- | --- |
-| CBSE | National | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12 | 1305 | 215 | 19 | English, Hindi |
+| CBSE | National | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12 | 1305 | 280 | 19 | English, Hindi |
 | CISCE | National | 10, 12 | 3 | 2 | 0 | English |
 | NIOS | National | 10, 12 | 4 | 3 | 0 | English, Hindi |
 | MSBSHSE | Maharashtra | 9, 10, 11, 12 | 59 | 59 | 15 | Marathi, Hindi, English, Urdu, Gujarati, Kannada, Telugu, Tamil, Bengali, Sindhi |
@@ -135,7 +135,7 @@ Grade shortcuts are provisional. The grade, stream and language of an individual
 | mh-1203020415 · Physics · English | 12 | English | 16 | 1 |
 | mh-1103020009 · History · English | 11 | English | 16 | 0 |
 | mh-1203010504 · Sociology · English | 12 | English | 6 | 0 |
-| ref-38 · Mathematics · Class X contents | 10 | English | 14 | 0 |
+| ref-38 · Mathematics · Class X contents | 10 | English | 14 | 14 |
 | ncert-science · Science · Class X contents | 10 | English | 13 | 0 |
 | ncert-biology · Biology · Class XII contents | 12 | English | 13 | 0 |
 | ncert-geography · Contemporary India II · Class X contents | 10 | English | 7 | 0 |
@@ -174,6 +174,20 @@ Grade shortcuts are provisional. The grade, stream and language of an individual
 | 10 | Mathematics | English | MSBSHSE | Arithmetic Progression | 2 |
 | 10 | Science and Technology | English | MSBSHSE | Gravitation | 2 |
 | 10 | Mathematics | Marathi | MSBSHSE | अंकगणित श्रेढी | 2 |
+| 10 | Mathematics | English | General | Real Numbers | 3 |
+| 10 | Mathematics | English | General | Polynomials | 3 |
+| 10 | Mathematics | English | General | Pair of Linear Equations in Two Variables | 3 |
+| 10 | Mathematics | English | General | Quadratic Equations | 3 |
+| 10 | Mathematics | English | General | Arithmetic Progressions | 3 |
+| 10 | Mathematics | English | General | Triangles | 3 |
+| 10 | Mathematics | English | General | Coordinate Geometry | 3 |
+| 10 | Mathematics | English | General | Introduction to Trigonometry | 3 |
+| 10 | Mathematics | English | General | Some Applications of Trigonometry | 3 |
+| 10 | Mathematics | English | General | Circles | 3 |
+| 10 | Mathematics | English | General | Areas Related to Circles | 3 |
+| 10 | Mathematics | English | General | Surface Areas and Volumes | 3 |
+| 10 | Mathematics | English | General | Statistics | 3 |
+| 10 | Mathematics | English | General | Probability | 3 |
 | 11 | Mathematics | English | CBSE | Sets and intersections | 2 |
 | 11 | Physics | English | CBSE | Uniform acceleration | 2 |
 | 11 | Accountancy | English | CBSE | The accounting equation | 2 |
@@ -195,7 +209,7 @@ Publisher filters indicate possible media in a collection, not availability of e
 
 | Medium | Publisher listings | Original lessons |
 | --- | --- | --- |
-| English | 119 | 41 |
+| English | 119 | 55 |
 | Hindi | 75 | 1 |
 | Marathi | 7 | 1 |
 | Gujarati | 1 | 0 |
@@ -358,43 +372,43 @@ An absent cell means unknown or collection-wide. References are link-only. The s
 | mh-1203030421 | MSBSHSE | 12 | — | Biology | English | Science | textbooks | Reachable |
 | mh-1203040026 | MSBSHSE | 12 | — | English | English | — | textbooks | Reachable |
 | mh-1203020415 | MSBSHSE | 12 | — | Physics | English | Science | textbooks | Reachable |
-| cb-1 | CBSE | 9, 10 | 2026-27 | Arabic | — | — | syllabus | Not checked |
-| cb-2 | CBSE | 9, 10 | 2026-27 | Assamese | — | — | syllabus | Not checked |
-| cb-3 | CBSE | 9, 10 | 2026-27 | Bahasa Melayu | — | — | syllabus | Not checked |
-| cb-4 | CBSE | 9, 10 | 2026-27 | Bengali | — | — | syllabus | Not checked |
-| cb-5 | CBSE | 9, 10 | 2026-27 | Bhoti | — | — | syllabus | Not checked |
-| cb-6 | CBSE | 9, 10 | 2026-27 | Bhutia | — | — | syllabus | Not checked |
-| cb-7 | CBSE | 9, 10 | 2026-27 | Bodo | — | — | syllabus | Not checked |
-| cb-8 | CBSE | 9 | 2026-27 | Dogri | — | — | syllabus | Not checked |
-| cb-9 | CBSE | 9 | 2026-27 | English | — | — | syllabus | Not checked |
-| cb-10 | CBSE | 9, 10 | 2026-27 | French | — | — | syllabus | Not checked |
-| cb-11 | CBSE | 9, 10 | 2026-27 | German | — | — | syllabus | Not checked |
-| cb-12 | CBSE | 9, 10 | 2026-27 | Gujarati | — | — | syllabus | Not checked |
-| cb-13 | CBSE | 9, 10 | 2026-27 | Gurung | — | — | syllabus | Not checked |
-| cb-14 | CBSE | 9 | 2026-27 | Hindi | — | — | syllabus | Not checked |
-| cb-15 | CBSE | 9, 10 | 2026-27 | Japanese | — | — | syllabus | Not checked |
-| cb-16 | CBSE | 9 | 2026-27 | Kannada | — | — | syllabus | Not checked |
-| cb-17 | CBSE | 9, 10 | 2026-27 | Kashmiri | — | — | syllabus | Not checked |
-| cb-18 | CBSE | 9, 10 | 2026-27 | Kokborok | — | — | syllabus | Not checked |
-| cb-19 | CBSE | 9 | 2026-27 | Konkani | — | — | syllabus | Not checked |
-| cb-20 | CBSE | 9, 10 | 2026-27 | Lepcha | — | — | syllabus | Not checked |
-| cb-21 | CBSE | 9, 10 | 2026-27 | Limboo | — | — | syllabus | Not checked |
-| cb-22 | CBSE | 9, 10 | 2026-27 | Malayalam | — | — | syllabus | Not checked |
-| cb-23 | CBSE | 9, 10 | 2026-27 | Manipuri | — | — | syllabus | Not checked |
-| cb-24 | CBSE | 9, 10 | 2026-27 | Marathi | — | — | syllabus | Not checked |
-| cb-25 | CBSE | 9 | 2026-27 | Maithili | — | — | syllabus | Not checked |
-| cb-26 | CBSE | 9, 10 | 2026-27 | Mizo | — | — | syllabus | Not checked |
-| cb-27 | CBSE | 9, 10 | 2026-27 | Nepali | — | — | syllabus | Not checked |
-| cb-28 | CBSE | 9, 10 | 2026-27 | Odia | — | — | syllabus | Not checked |
-| cb-29 | CBSE | 9, 10 | 2026-27 | Persian | — | — | syllabus | Not checked |
-| cb-30 | CBSE | 9, 10 | 2026-27 | Punjabi | — | — | syllabus | Not checked |
-| cb-31 | CBSE | 9, 10 | 2026-27 | Rai | — | — | syllabus | Not checked |
-| cb-32 | CBSE | 9, 10 | 2026-27 | Russian | — | — | syllabus | Not checked |
-| cb-33 | CBSE | 9 | 2026-27 | Sanskrit | — | — | syllabus | Not checked |
-| cb-34 | CBSE | 9 | 2026-27 | Santhali | — | — | syllabus | Not checked |
-| cb-35 | CBSE | 9, 10 | 2026-27 | Sindhi | — | — | syllabus | Not checked |
-| cb-36 | CBSE | 9, 10 | 2026-27 | Spanish | — | — | syllabus | Not checked |
-| cb-37 | CBSE | 9, 10 | 2026-27 | Sherpa | — | — | syllabus | Not checked |
+| cb-1 | CBSE | 9, 10 | 2026-27 | Arabic | — | — | syllabus | Reachable |
+| cb-2 | CBSE | 9, 10 | 2026-27 | Assamese | — | — | syllabus | Reachable |
+| cb-3 | CBSE | 9, 10 | 2026-27 | Bahasa Melayu | — | — | syllabus | Reachable |
+| cb-4 | CBSE | 9, 10 | 2026-27 | Bengali | — | — | syllabus | Reachable |
+| cb-5 | CBSE | 9, 10 | 2026-27 | Bhoti | — | — | syllabus | Reachable |
+| cb-6 | CBSE | 9, 10 | 2026-27 | Bhutia | — | — | syllabus | Reachable |
+| cb-7 | CBSE | 9, 10 | 2026-27 | Bodo | — | — | syllabus | Reachable |
+| cb-8 | CBSE | 9 | 2026-27 | Dogri | — | — | syllabus | Reachable |
+| cb-9 | CBSE | 9 | 2026-27 | English | — | — | syllabus | Reachable |
+| cb-10 | CBSE | 9, 10 | 2026-27 | French | — | — | syllabus | Reachable |
+| cb-11 | CBSE | 9, 10 | 2026-27 | German | — | — | syllabus | Reachable |
+| cb-12 | CBSE | 9, 10 | 2026-27 | Gujarati | — | — | syllabus | Reachable |
+| cb-13 | CBSE | 9, 10 | 2026-27 | Gurung | — | — | syllabus | Reachable |
+| cb-14 | CBSE | 9 | 2026-27 | Hindi | — | — | syllabus | Reachable |
+| cb-15 | CBSE | 9, 10 | 2026-27 | Japanese | — | — | syllabus | Reachable |
+| cb-16 | CBSE | 9 | 2026-27 | Kannada | — | — | syllabus | Reachable |
+| cb-17 | CBSE | 9, 10 | 2026-27 | Kashmiri | — | — | syllabus | Reachable |
+| cb-18 | CBSE | 9, 10 | 2026-27 | Kokborok | — | — | syllabus | Reachable |
+| cb-19 | CBSE | 9 | 2026-27 | Konkani | — | — | syllabus | Reachable |
+| cb-20 | CBSE | 9, 10 | 2026-27 | Lepcha | — | — | syllabus | Reachable |
+| cb-21 | CBSE | 9, 10 | 2026-27 | Limboo | — | — | syllabus | Reachable |
+| cb-22 | CBSE | 9, 10 | 2026-27 | Malayalam | — | — | syllabus | Reachable |
+| cb-23 | CBSE | 9, 10 | 2026-27 | Manipuri | — | — | syllabus | Reachable |
+| cb-24 | CBSE | 9, 10 | 2026-27 | Marathi | — | — | syllabus | Reachable |
+| cb-25 | CBSE | 9 | 2026-27 | Maithili | — | — | syllabus | Reachable |
+| cb-26 | CBSE | 9, 10 | 2026-27 | Mizo | — | — | syllabus | Reachable |
+| cb-27 | CBSE | 9, 10 | 2026-27 | Nepali | — | — | syllabus | Reachable |
+| cb-28 | CBSE | 9, 10 | 2026-27 | Odia | — | — | syllabus | Reachable |
+| cb-29 | CBSE | 9, 10 | 2026-27 | Persian | — | — | syllabus | Reachable |
+| cb-30 | CBSE | 9, 10 | 2026-27 | Punjabi | — | — | syllabus | Reachable |
+| cb-31 | CBSE | 9, 10 | 2026-27 | Rai | — | — | syllabus | Reachable |
+| cb-32 | CBSE | 9, 10 | 2026-27 | Russian | — | — | syllabus | Reachable |
+| cb-33 | CBSE | 9 | 2026-27 | Sanskrit | — | — | syllabus | Reachable |
+| cb-34 | CBSE | 9 | 2026-27 | Santhali | — | — | syllabus | Reachable |
+| cb-35 | CBSE | 9, 10 | 2026-27 | Sindhi | — | — | syllabus | Reachable |
+| cb-36 | CBSE | 9, 10 | 2026-27 | Spanish | — | — | syllabus | Reachable |
+| cb-37 | CBSE | 9, 10 | 2026-27 | Sherpa | — | — | syllabus | Reachable |
 | cb-38 | CBSE | 9, 10 | 2026-27 | Tamang | — | — | syllabus | Not checked |
 | cb-39 | CBSE | 9, 10 | 2026-27 | Tamil | — | — | syllabus | Not checked |
 | cb-40 | CBSE | 9, 10 | 2026-27 | Tangkhul | — | — | syllabus | Not checked |
@@ -403,37 +417,37 @@ An absent cell means unknown or collection-wide. References are link-only. The s
 | cb-43 | CBSE | 9, 10 | 2026-27 | Tibetan | — | — | syllabus | Not checked |
 | cb-44 | CBSE | 9, 10 | 2026-27 | Thai | — | — | syllabus | Not checked |
 | cb-45 | CBSE | 9 | 2026-27 | Urdu | — | — | syllabus | Not checked |
-| cb-46 | CBSE | 9 | 2026-27 | Mathematics at Advanced Level | — | — | syllabus | Not checked |
-| cb-47 | CBSE | 9 | 2026-27 | Science at Advanced Level | — | — | syllabus | Not checked |
-| cb-48 | CBSE | 9 | 2026-27 | Physical Education & Well Being | — | — | syllabus | Not checked |
-| cb-49 | CBSE | 9 | 2026-27 | Art Education | — | — | syllabus | Not checked |
-| cb-50 | CBSE | 9 | 2026-27 | Home Science | — | — | syllabus | Not checked |
-| cb-51 | CBSE | 9 | 2026-27 | Painting | — | — | syllabus | Not checked |
-| cb-52 | CBSE | 9 | 2026-27 | National Cadet Corps (NCC) | — | — | syllabus | Not checked |
-| cb-53 | CBSE | 9 | 2026-27 | Computer Applications | — | — | syllabus | Not checked |
-| cb-54 | CBSE | 9 | 2026-27 | Elements of Business | — | — | syllabus | Not checked |
-| cb-55 | CBSE | 9 | 2026-27 | Elements of Book Keeping & Accountancy | — | — | syllabus | Not checked |
-| cb-56 | CBSE | 10 | 2026-27 | English - Language and Literature | — | — | syllabus | Not checked |
-| cb-57 | CBSE | 10 | 2026-27 | Kannada | — | — | syllabus | Not checked |
-| cb-58 | CBSE | 10 | 2026-27 | Sanskrit | — | — | syllabus | Not checked |
-| cb-59 | CBSE | 10 | 2026-27 | Sanskrit Communicative | — | — | syllabus | Not checked |
+| cb-46 | CBSE | 9 | 2026-27 | Mathematics at Advanced Level | — | — | syllabus | Reachable |
+| cb-47 | CBSE | 9 | 2026-27 | Science at Advanced Level | — | — | syllabus | Reachable |
+| cb-48 | CBSE | 9 | 2026-27 | Physical Education & Well Being | — | — | syllabus | Reachable |
+| cb-49 | CBSE | 9 | 2026-27 | Art Education | — | — | syllabus | Reachable |
+| cb-50 | CBSE | 9 | 2026-27 | Home Science | — | — | syllabus | Reachable |
+| cb-51 | CBSE | 9 | 2026-27 | Painting | — | — | syllabus | Reachable |
+| cb-52 | CBSE | 9 | 2026-27 | National Cadet Corps (NCC) | — | — | syllabus | Reachable |
+| cb-53 | CBSE | 9 | 2026-27 | Computer Applications | — | — | syllabus | Reachable |
+| cb-54 | CBSE | 9 | 2026-27 | Elements of Business | — | — | syllabus | Reachable |
+| cb-55 | CBSE | 9 | 2026-27 | Elements of Book Keeping & Accountancy | — | — | syllabus | Reachable |
+| cb-56 | CBSE | 10 | 2026-27 | English - Language and Literature | — | — | syllabus | Reachable |
+| cb-57 | CBSE | 10 | 2026-27 | Kannada | — | — | syllabus | Reachable |
+| cb-58 | CBSE | 10 | 2026-27 | Sanskrit | — | — | syllabus | Reachable |
+| cb-59 | CBSE | 10 | 2026-27 | Sanskrit Communicative | — | — | syllabus | Reachable |
 | cb-60 | CBSE | 10 | 2026-27 | Urdu Course A | — | — | syllabus | Not checked |
 | cb-61 | CBSE | 10 | 2026-27 | Urdu Course B | — | — | syllabus | Not checked |
-| cb-62 | CBSE | 10 | 2026-27 | Carnatic Music (Vocal) | — | — | syllabus | Not checked |
-| cb-63 | CBSE | 10 | 2026-27 | Carnatic Music (Melodic Instruments) | — | — | syllabus | Not checked |
-| cb-64 | CBSE | 10 | 2026-27 | Carnatic Music (Percussion Instruments) | — | — | syllabus | Not checked |
-| cb-65 | CBSE | 10 | 2026-27 | Hindustani Music (Vocal) | — | — | syllabus | Not checked |
-| cb-66 | CBSE | 10 | 2026-27 | Hindustani Music (Melodic Instruments) | — | — | syllabus | Not checked |
-| cb-67 | CBSE | 10 | 2026-27 | Hindustani Music (Percussion Instruments) | — | — | syllabus | Not checked |
-| cb-68 | CBSE | 10 | 2026-27 | Painting | — | — | syllabus | Not checked |
-| cb-69 | CBSE | 10 | 2026-27 | Home Science | — | — | syllabus | Not checked |
-| cb-70 | CBSE | 10 | 2026-27 | National Cadet Corps (NCC) | — | — | syllabus | Not checked |
-| cb-71 | CBSE | 10 | 2026-27 | Computer Applications | — | — | syllabus | Not checked |
-| cb-72 | CBSE | 10 | 2026-27 | Elements of Business | — | — | syllabus | Not checked |
-| cb-73 | CBSE | 10 | 2026-27 | Elements of Book Keeping and Accountancy | — | — | syllabus | Not checked |
-| cb-74 | CBSE | 10 | 2026-27 | Health and Physical Education | — | — | syllabus | Not checked |
+| cb-62 | CBSE | 10 | 2026-27 | Carnatic Music (Vocal) | — | — | syllabus | Reachable |
+| cb-63 | CBSE | 10 | 2026-27 | Carnatic Music (Melodic Instruments) | — | — | syllabus | Reachable |
+| cb-64 | CBSE | 10 | 2026-27 | Carnatic Music (Percussion Instruments) | — | — | syllabus | Reachable |
+| cb-65 | CBSE | 10 | 2026-27 | Hindustani Music (Vocal) | — | — | syllabus | Reachable |
+| cb-66 | CBSE | 10 | 2026-27 | Hindustani Music (Melodic Instruments) | — | — | syllabus | Reachable |
+| cb-67 | CBSE | 10 | 2026-27 | Hindustani Music (Percussion Instruments) | — | — | syllabus | Reachable |
+| cb-68 | CBSE | 10 | 2026-27 | Painting | — | — | syllabus | Reachable |
+| cb-69 | CBSE | 10 | 2026-27 | Home Science | — | — | syllabus | Reachable |
+| cb-70 | CBSE | 10 | 2026-27 | National Cadet Corps (NCC) | — | — | syllabus | Reachable |
+| cb-71 | CBSE | 10 | 2026-27 | Computer Applications | — | — | syllabus | Reachable |
+| cb-72 | CBSE | 10 | 2026-27 | Elements of Business | — | — | syllabus | Reachable |
+| cb-73 | CBSE | 10 | 2026-27 | Elements of Book Keeping and Accountancy | — | — | syllabus | Reachable |
+| cb-74 | CBSE | 10 | 2026-27 | Health and Physical Education | — | — | syllabus | Reachable |
 | cb-75 | CBSE | 10 | 2026-27 | Work Experience | — | — | syllabus | Not checked |
-| cb-76 | CBSE | 10 | 2026-27 | Art Education | — | — | syllabus | Not checked |
+| cb-76 | CBSE | 10 | 2026-27 | Art Education | — | — | syllabus | Reachable |
 | cb-77 | CBSE | 11, 12 | 2026-27 | Arabic | — | — | syllabus | Not checked |
 | cb-78 | CBSE | 11, 12 | 2026-27 | Assamese | — | — | syllabus | Not checked |
 | cb-79 | CBSE | 11, 12 | 2026-27 | Bengali | — | — | syllabus | Not checked |

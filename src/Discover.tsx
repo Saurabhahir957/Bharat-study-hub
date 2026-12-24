@@ -34,7 +34,7 @@ import {
   lessons,
   type Result,
 } from './catalog'
-import { SearchBox, Section, ResultRow, Empty, Tiles, useParams } from './ui'
+import { useLocal, SearchBox, Section, ResultRow, Empty, Tiles, useParams } from './ui'
 import { MathLine } from './MathLine'
 export function Rows({ rows, q, suffix }: { rows: Result[]; q?: string; suffix?: string }) {
   const [limit, more] = useState(24)
@@ -49,13 +49,17 @@ export function Rows({ rows, q, suffix }: { rows: Result[]; q?: string; suffix?:
             {units && (
               <details
                 className="units"
-                open={!!q && units.some((u) => u.title.toLowerCase().includes(q.toLowerCase()))}
+                open={
+                  r.resource?.id === 'ref-38' ||
+                  (!!q && units.some((u) => u.title.toLowerCase().includes(q.toLowerCase())))
+                }
               >
                 <summary>
                   {units.length} contents entries {r.stream && ' · ' + r.stream}
                 </summary>
                 <p className="muted">
-                  Open the publisher book above for the full text. Links below open independent notes.
+                  The publisher link opens the reference for this edition.{' '}
+                  {aligned.length > 0 && 'Linked titles open independent notes.'}
                 </p>
                 {units.map(({ title, no }, i) => {
                   const lesson = aligned.find((l) => l.title === title)
@@ -280,7 +284,6 @@ function Shelf({ matches, maha }: { matches: Result[]; maha: boolean }) {
                 <button
                   key={g}
                   aria-pressed={grade === String(g)}
-                  aria-label={'Class ' + g + (g === 10 ? ' · SSC' : g === 12 ? ' · HSC' : '')}
                   onClick={() => {
                     select(grade === String(g) ? '' : String(g))
                     setSubject('')
@@ -400,6 +403,70 @@ export function BoardPage({ b }: { b: (typeof boards)[number] }) {
     </>
   )
 }
+export function MathsBook() {
+  const [done] = useLocal<string[]>('done', [])
+  const [recent] = useLocal<string[]>('recent', [])
+  const book = schoolResults.find((r) => r.resource?.id === 'ref-38')
+  const chaptersInOrder = (chapters['ref-38'] || []).flatMap(({ title, no }) => {
+    const l = lessons.find((l) => l.source === 'ref-38' && l.title === title)
+    return l ? [{ ...l, no }] : []
+  })
+  const count = chaptersInOrder.filter((l) => done.includes(l.id)).length
+  const active =
+    recent
+      .map((id) => chaptersInOrder.find((l) => l.id === id))
+      .find((l) => l && !done.includes(l.id)) || chaptersInOrder.find((l) => !done.includes(l.id))
+  return (
+    <>
+      <div className="panel study-edition">
+        <div>
+          <b>English · 2026–27 reprint</b>
+          <p>
+            Follow the NCERT contents in order or choose a chapter to revise. These independent notes
+            cover selected concepts. Educator review is pending.
+          </p>
+          <progress
+            aria-label={tr('Lessons completed')}
+            value={count}
+            max={Math.max(chaptersInOrder.length, 1)}
+          />
+          <small>
+            {count} / {chaptersInOrder.length} {tr('Lessons completed')}
+          </small>
+        </div>
+        <div className="chips">
+          {active && (
+            <a className="btn" href={'/learn/' + active.id}>
+              {tr('Continue learning')} <ArrowRight size={17} />
+            </a>
+          )}
+          <a href="/practicepapers?grade=10&subject=Mathematics&year=2026-27&source=ref-38">
+            {tr('Practice papers')}
+          </a>
+        </div>
+      </div>
+      <Section title="Chapter list">
+        {chaptersInOrder.map((l) => (
+          <a key={l.id} href={'/learn/' + l.id} className="row">
+            <span className="ico">{l.no}</span>
+            <span className="grow">
+              <strong>{l.title}</strong>
+              <small>{l.objective}</small>
+            </span>
+            {done.includes(l.id) && <b>{tr('Completed')}</b>}
+            <ChevronRight size={18} />
+          </a>
+        ))}
+      </Section>
+      <Section title="Source">
+        {book && <ResultRow r={book} />}
+        <a className="inline-link" href="/class/10?subject=Mathematics">
+          Explore all Class 10 maths resources →
+        </a>
+      </Section>
+    </>
+  )
+}
 export function Materials({ kind, grade }: { kind: string; grade?: number }) {
   const params = useParams()
   const [filters, change] = useState<Record<string, string>>({})
@@ -438,6 +505,7 @@ export function Materials({ kind, grade }: { kind: string; grade?: number }) {
       )
   let filtered = search(q, base).filter(
     (r) =>
+      (!filters.source || filters.source === r.lesson?.source) &&
       (!filters.language || r.languages.includes(filters.language)) &&
       (!filters.grade || r.grades.includes(+filters.grade)) &&
       ['board', 'year', 'subject', 'stream', 'kind', 'exam'].every(
@@ -491,6 +559,17 @@ export function Materials({ kind, grade }: { kind: string; grade?: number }) {
     : options('board')
   return (
     <>
+      {(kind === 'textbooks' ||
+        (grade === 10 && !filters.board && filters.subject === 'Mathematics')) && (
+        <a className="inline-link" href="/ncert-class-10-maths">
+          NCERT Class 10 Mathematics · Chapter list →
+        </a>
+      )}
+      {filters.source === 'ref-38' && (
+        <a className="inline-link" href="/ncert-class-10-maths">
+          NCERT Class 10 Mathematics · Chapter list →
+        </a>
+      )}
       {kind === 'library' && <Tiles items={libraries} />}
       {(mode || grade || kind === 'formulas' || kind === 'library') && (
         <SearchBox value={q} onSearch={(v) => set('q', v)} />

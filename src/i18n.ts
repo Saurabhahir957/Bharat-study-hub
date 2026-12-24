@@ -1,5 +1,10 @@
 const dictionary: Record<string, [string, string]> = {
+  'Unable to load study tools. Check your connection and reload.': [
+    'अध्ययन के साधन लोड नहीं हुए। इंटरनेट कनेक्शन जाँच कर फिर खोलें।',
+    'अभ्यासाची साधने उपलब्ध नाहीत. इंटरनेट तपासून पान पुन्हा उघडा.',
+  ],
   'Skip to content': ['मुख्य भाग पर जाएँ', 'मुख्य भागावर जा'],
+  'Chapter list': ['अध्याय सूची', 'धड्यांची यादी'],
   Home: ['मुखपृष्ठ', 'मुखपृष्ठ'],
   Boards: ['बोर्ड', 'मंडळे'],
   'All boards': ['सभी बोर्ड', 'सर्व मंडळे'],

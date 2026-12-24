@@ -40,12 +40,14 @@ def group(item):
     rp = urllib.robotparser.RobotFileParser()
     code, data, mime = get('https://'+host+'/robots.txt', 200000)
     rp.parse(data.decode('utf-8','replace').splitlines())
-    pause = max(2, rp.crawl_delay(agent) or 0)
+    pause = max(2, int(os.getenv('MIN_PAUSE', '2')), rp.crawl_delay(agent) or 0)
     rate = rp.request_rate(agent)
     if rate:
         pause = max(pause, rate.seconds / max(rate.requests,1))
     results = {}
-    for url in sorted(urls,reverse=True)[:int(os.getenv('BATCH_PER_HOST','60'))]:
+    # Process never-checked destinations first, then the oldest checks.
+    queue = sorted(urls, key=lambda u:(checks.get(u, {}).get("time", ""), u))
+    for url in queue[:max(1, min(100, int(os.getenv('BATCH_PER_HOST','60'))))]:
         if code not in (200,404,410) or (code==200 and mime=='text/html'):
             result = 'Robots check inconclusive'
         elif not rp.can_fetch(agent,url):
@@ -58,11 +60,12 @@ def group(item):
                 else 'Pending')
             if url.lower().endswith('.pdf') and result=='Reachable' and not body.startswith(b'%PDF'):
                 result = 'Check format'
-            if status in (429,503):
-                code = status
         results[url] = {'time':now.isoformat(timespec='seconds'), 'status':result}
         if result not in ('Robots check inconclusive','Restricted'):
             results[url]['http'] = status
+            if status in (429,503):
+                print('Stopped on', host, status, 'leaving unattempted URLs in the queue', flush=True)
+                break
     return results
 
 with pool.ThreadPoolExecutor(max_workers=4) as workers:

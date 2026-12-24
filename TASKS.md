@@ -1,31 +1,24 @@
-# Build tracker
-## Phase 2
+# Bharat Study Hub · Phase 2 tracker
 
-- [x] Inspect current project, run board research, extend publisher metadata and book contents.
-- [x] Split client data, implement chapter discovery, expand notes, tests and languages.
-- [x] Student calculators and local editor.
-- [ ] Final release evidence and packaging.
+## Delivered in this checkout
 
+- [x] Preserve the existing student site, brand, local progress keys and version history.
+- [x] Research all 50 directory entries and extend subject, class, publisher, session and medium evidence where available.
+- [x] Index 1,272 unique CBSE Academic references and add regional study sources.
+- [x] Catalogue 668 book contents entries and connect Maharashtra Class 9, SSC, Class 11 and HSC study shelves.
+- [x] Author 15 Maharashtra lessons, 14 NCERT maths lessons, 72 corresponding MCQs and 63 further competitive questions. Retain independent review labels.
+- [x] Split static resource indexes, trim route data and paginate resource rows. Keep saved reader pages self-contained.
+- [x] Add independent Hindi and Marathi interface controls, graphing and calculation tools, periodic table, timetable generation and progress improvements.
+- [x] Add subject filters, weighted practice scoring, answer navigation, flags, refresh recovery and wrong-answer review.
+- [x] Add local editor, bulk intake, draft controls, private quarantine and staff-role migration.
+- [x] Run production build, static and browser tests, screenshot review and evidence collection. See TEST_REPORT.md for scope and unresolved checks.
 
-## Completed for the local release
+## Remaining work in priority order
 
-- [x] Inspect workspace and initialize independent version control.
-- [x] Build React, TypeScript and Tailwind design, responsive routes and original assets.
-- [x] Establish local educational data and optional normalized PostgreSQL migration.
-- [x] Record 50 board directory entries and 76 official resource links with source evidence.
-- [x] Author 28 original lessons, 56 school questions and 21 competitive questions.
-- [x] Implement search, reader, quizzes, timed drills, flashcards, planner, local state and offline reading.
-- [x] Implement resumable URL checks, local editorial controls and backups.
-- [x] Build private and release SEO modes, static deployment and privacy controls.
-- [x] Verify production routes, responsive layouts, timed and offline flows, access policies and package audit.
-- [x] Document measured coverage, deployment, limitations and next steps.
-
-## Prioritized remaining work
-
-1. **Before public release** · Verify all board names and recognition against current notifications, particularly regional and open-school entries. Resolve the 22 portal checks without a direct successful response. Check all 16 outstanding educational destinations listed in SOURCES.md, including r8 and r67. Record current session, grade, stream and medium scope separately. Respect restrictions and keep inaccessible items pending.
-2. **Editorial review** · Have subject teachers check the 28 modules, 77 questions, Hindi phrasing and diagrams. Resolve corrections and record named approvals privately. Add deeper examples, additional exercise types, prerequisite links and chapter-level syllabus evidence.
-3. **Coverage gaps** · Start with the 23 entries without tagged resources. Add primary and middle-school sources, verified vocational combinations, state SCERT materials, licensed videos and practical theory. Expand older archived material with verified current sessions. Never duplicate a chapter under other boards without evidence.
-4. **Competitive tracks** · Expand three-question drills to reviewed full-length tests with year-specific timing, scoring and subject selection. Keep the present short-drill label until verified.
-5. **Language** · Complete educator-reviewed Hindi coverage and introduce translated navigation. Expand regional lessons by verified medium, with Urdu direction and script-specific checks. Do not label independent translations official.
-6. **Operator setup** · Establish a real feedback destination and reviewed privacy policy. Keep administration local unless an authenticated provider with staff roles is deployed. Add an audited publication service and migration/import process only if shared database editing is needed.
-7. **Release engineering** · Split the catalogue before high-volume ingestion. Test physical low-end Android and iOS, Firefox, Safari, assistive technology, PWA updates and storage eviction. Configure a free public host and approved GitHub destination, rerun checks with the real HTTPS origin and verify Search Console. No ads until separately cleared.
+1. **Verify recognition and currency.** Review the current department and gazette record for each entry, including merged boards and historical names. Preserve original evidence links. The 22 portals without a direct 200 are MSBSHSE, BSEB, RBSE, MPBSE, KSEAB, TN, DHSE, BSE-TG, BSEAP, BIEAP, WBBSE, WBCHSE, CHSE, PSEB, JKBOSE, BOSEM, MBSE, NBSE, APOSS, MPSOS, WBBPE and WBBME. Stop at access controls. Record scope by session, recognition, examination, grade, medium and stream.
+2. **Close resource gaps.** GSEB, KSEAB, JKBOSE, APOSS, CGSOS and WBBPE have no board-tagged open resource in this snapshot. Gujarat’s question bank requires institutional access. Verify open alternatives through departments and textbook publishers. Repeat bounded monitoring for CBSE, investigate 62 inconclusive checks, two pending responses and one redirect. Replace broken ref-40 and ed-8 only after source confirmation. The 16 previously inconclusive resource checks remain part of the queue. There are 997 destinations without a direct check.
+3. **Fill the curriculum.** Start with current CBSE prescriptions, Maharashtra SSC and HSC combinations, UPMSP, BSEB, CISCE, NIOS, RBSE, GSEB, MPBSE and KSEAB. Continue with remaining state and open schools. Match each book to the exact approved session and validate unit titles, numbering, omissions, translations and deleted portions. Add primary, vocational, arts, practical, language and accessible video materials. See CONTENT_COVERAGE.md for the matrix.
+4. **Review teaching content.** Obtain educator review for all 57 lessons, 212 distinct MCQs and the interactive diagrams. Deepen the brief baseline lessons, add worked written answers and publish only verified chapter alignments. Work towards 300 comprehensive approved notes, 5,000 distinct questions, 100 independently composed papers and 100 diagrams. The 57 generated chapter papers use existing material. No complete board or full mock coverage is claimed.
+5. **Exams and language.** Source current official timing, subject and section rules for each exam and state scholarship variant. Expand reviewed question pools before adding full-length tests. Complete untranslated help and error text, calculator labels, metadata and policy translations. Review Hindi and Marathi with educators, then add further languages with native script and layout checks.
+6. **Operations.** Set up authorized feedback delivery, rights review and malware scanning for external documents. Keep manual staff review and private storage. If shared editing is needed, connect an approved Auth service, enrol staff, test the deployed policies, implement catalogue synchronization and independently review publication logs.
+7. **Release.** Retest on physical low-end Android, iOS and with screen readers. Check PWA upgrades, storage pressure and metered networks. Further split global search and large worksheet sets by demand. Configure an approved GitHub remote, final HTTPS host, header rules, redirects and Search Console. Keep monetization off until an eligible operator completes privacy and sponsorship checks.

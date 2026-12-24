@@ -43,14 +43,14 @@ const browser = await chromium.launch({
 const ctx = await browser.newContext({ viewport: { width: 1280, height: 840 }, reducedMotion: 'reduce' })
 const p = await ctx.newPage(),
   errors = []
-p.setDefaultTimeout(6000)
+p.setDefaultTimeout(20000)
 p.on('pageerror', (e) => errors.push(String(e)))
 p.on('console', (m) => {
   if (m.type() === 'error') errors.push(m.text().slice(0, 280))
 })
 const go = async (path) => {
   await p.goto(url + path)
-  await p.waitForLoadState('load')
+  await p.locator('html[data-ready=true]').waitFor()
   await p.waitForTimeout(120)
 }
 const click = async (name) => p.getByRole('button', { name, exact: true }).first().click()

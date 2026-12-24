@@ -26,3 +26,9 @@ The editor runs on loopback with a random credential per process, a same-origin 
 ## Contents review and additional diagrams
 
 Recorded 55 more headings across NCERT and the Tamil Nadu DIKSHA textbook. Added a historical SCERT Telangana course guide. The published register now has 1,458 entries across 44 boards, plus national and entrance resources included in that total. Eight new interactive diagrams cover sets, motion, progressions in English and Marathi, gravity, torque, quadratics and density. A screenshot review led to a dedicated four-class Maharashtra selector. Production build, release-mode SEO and note/paper exports passed.
+
+## NCERT maths and accessibility
+
+Added one original lesson and three MCQs per indexed chapter of NCERT Mathematics Class X, for 14 lessons and 42 MCQs. The chapter list and progress view are at /ncert-class-10-maths. The reader distinguishes textbook editions and links to a filtered practice-paper set. Flashcards use the selected lesson ID to avoid mixing identically named chapters. The home search retrieves a versioned title and chapter index on demand.
+
+The class cards now expose all visible text to assistive technology. An additional 65 checked CBSE documents brought direct availability confirmations to 396. Future checks prioritize new records, cap each batch and stop requesting a host after an overload response. The build renders 167 routes plus a custom 404.

@@ -2,7 +2,14 @@
 
 **One Nation. All Boards. Free Education.**
 
-A local-first school study library built with React, TypeScript, Vite and Tailwind. The production build renders a separate HTML document per route. Students need no account, contact details or payment. The interface is in English. The medium selector filters known resources and includes a Hindi lesson.
+A local-first school study library built with React, TypeScript, Vite and Tailwind. The production build renders a separate HTML document per route. Students need no account, contact details or payment. Students can use English, Hindi or Marathi controls independently of the language of a book. See [coverage](CONTENT_COVERAGE.md) for the exact content inventory.
+
+## Phase 2
+
+- Open `/ncert-class-10-maths` to move between the 14 indexed chapters in the 2026–27 English reprint. The notes, questions and solutions are original and awaiting teacher review.
+- Use `/boards/msbshse` for the Maharashtra shelf, `/boards/cbse` to filter the official curriculum and paper index, and `/calculators` for graphs, scientific calculations, marks, unit conversion and the periodic table.
+- Pick a subject at `/mock?exam=jee-main`. The local timer continues across refreshes. Return to `/progress` to resume a chapter or review recent mistakes. All seven tracks use short independent practice sets.
+- Run `npm run editor` only from a private local checkout. Its session key is printed in that terminal. See [staff operation](DATABASE_SCHEMA.md) for access restrictions and the publication workflow.
 
 ## Run the site
 
@@ -37,9 +44,9 @@ Open http://localhost:3000 in a local browser. Service workers require localhost
 | --- | --- |
 | App shell, home and design tokens | `src/App.tsx`, `src/ui.tsx`, `src/style.css` |
 | Content model, search and selection | `data/`, `src/catalog.ts`, `src/Discover.tsx` |
-| Reader, original diagrams and scoring | `src/Reader.tsx`, `src/Tools.tsx`, `src/MathLine.tsx` |
+| Reader, original diagrams and scoring | `src/Reader.tsx`, `src/Tools.tsx`, `src/MathLine.tsx`, `src/Experiments.tsx` |
 | Build, offline and security policy | `src/prerender.tsx`, `scripts/worker.js`, `scripts/headers.mjs` |
-| Administration and research | `scripts/admin.mjs`, `scripts/verify.py`, `scripts/coverage.mjs` |
-| PostgreSQL and tests | `db/001_catalog.sql`, `tests/` |
+| Administration and research | `scripts/admin.mjs`, `scripts/verify.py`, `scripts/coverage.mjs`, `scripts/editor.mjs`, `scripts/cbse_catalog.py` |
+| PostgreSQL and tests | `db/001_catalog.sql`, `db/002_staff.sql`, `tests/` |
 
 No paid API, analytics, remote font, live database or ad client is required. Production readiness still depends on content review, operator configuration and the outstanding checks in TASKS.md.

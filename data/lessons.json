@@ -1933,5 +1933,789 @@
     "verified": "2026-12-24",
     "license": "Original study material",
     "published": true
+  },
+  {
+    "id": "ncert-real",
+    "grade": 10,
+    "subject": "Mathematics",
+    "title": "Real Numbers",
+    "language": "English",
+    "board": "",
+    "stream": "",
+    "year": "2026-27",
+    "source": "ref-38",
+    "objective": "Use prime powers to test a claim about the square root of an integer.",
+    "body": "Every integer greater than one can be written as a product of primes in only one way apart from order. This is the **fundamental theorem of arithmetic**. When a whole number is squared, every exponent in its prime factorisation doubles. A perfect square therefore has even exponents.\n\nWhat if a square root is a fraction? Suppose √p = a/b for a prime p and positive integers a and b. Squaring and clearing the denominator gives a² = pb². Count how often p occurs in the prime factors. The left side has an even count. The right side has an odd count. The two sides cannot be equal.\n\nThis is a **proof by contradiction**. The contradiction rules out the initial assumption that √p is rational. A long calculator display alone cannot establish irrationality.",
+    "formula": "a^2=pb^2\\quad\\Longrightarrow\\quad 2m=1+2n",
+    "example": "Test √72. Write 72 = 2³ × 3². Take out the paired factors to get 6√2. If 6√2 were rational, dividing it by 6 would make √2 rational. The prime argument above rules that out.",
+    "task": "Find the least positive integer that must multiply 180 to give a perfect square. Then prove that √180 is irrational.",
+    "solution": "Factor 180 = 2² × 3² × 5. Only 5 has an odd power, so the least multiplier is 5. Indeed 180 × 5 = 900. Also √180 = 6√5, which cannot be rational because √5 is irrational.",
+    "questions": [
+      {
+        "text": "Which number is a perfect square?",
+        "choices": [
+          "2³ × 7²",
+          "2⁴ × 7²",
+          "2² × 7³",
+          "2 × 7"
+        ],
+        "answer": 1,
+        "explanation": "Each prime exponent must be even."
+      },
+      {
+        "text": "Which expression is irrational?",
+        "choices": [
+          "√49",
+          "15/7",
+          "3 + √7",
+          "0.125"
+        ],
+        "answer": 2,
+        "explanation": "Subtracting 3 from a rational sum would imply that √7 was rational."
+      },
+      {
+        "text": "Find the HCF of 2³ × 3 and 2² × 3².",
+        "choices": [
+          "36",
+          "72",
+          "6",
+          "12"
+        ],
+        "answer": 3,
+        "explanation": "Take the lower power of each common prime, giving 2² × 3."
+      }
+    ],
+    "review": "Original · educator review pending",
+    "verified": "2026-12-24",
+    "license": "Original study material",
+    "published": true
+  },
+  {
+    "id": "ncert-polynomials",
+    "grade": 10,
+    "subject": "Mathematics",
+    "title": "Polynomials",
+    "language": "English",
+    "board": "",
+    "stream": "",
+    "year": "2026-27",
+    "source": "ref-38",
+    "objective": "Reconstruct a quadratic from its zeroes and interpret its graph.",
+    "body": "A **zero** of a polynomial is an input for which its value is zero. In the graph of y = p(x), zeroes are the x-coordinates where the curve meets the horizontal axis. A curve can touch the axis and turn back. Such a point still gives a zero.\n\nIf the zeroes of a quadratic are α and β, its factors are proportional to (x − α)(x − β). Expand this product. The coefficient of x contains the negative of their sum and the constant contains their product. For a non-monic quadratic divide through by its leading coefficient before reading these quantities.\n\nMultiplying the entire polynomial by any nonzero constant leaves all zeroes fixed. To specify just one polynomial, give a leading coefficient or an additional value away from its zeroes.",
+    "formula": "\\alpha+\\beta=-\\frac{b}{a},\\quad\\alpha\\beta=\\frac{c}{a}",
+    "example": "Find a quadratic with leading coefficient 3 and zeroes −2 and 1/3. Start with 3(x + 2)(x − 1/3). Multiply out to obtain 3x² + 5x − 2. Its zeroes sum to −5/3 and multiply to −2/3, matching the coefficients.",
+    "task": "A graph meets the x-axis at 1 and 4 and passes through (0,8). Find the equation of this quadratic and explain how the third point fixes its scale.",
+    "solution": "Write p(x) = k(x − 1)(x − 4). At x = 0 this gives 4k = 8. Thus k = 2 and p(x) = 2x² − 10x + 8. Without the third point every nonzero k would produce the same zeroes.",
+    "questions": [
+      {
+        "text": "What is the sum of the zeroes of 5x² − 6x + 1?",
+        "choices": [
+          "6/5",
+          "−6/5",
+          "1/5",
+          "6"
+        ],
+        "answer": 0,
+        "explanation": "Use −b/a with b = −6."
+      },
+      {
+        "text": "Which polynomial has zeroes 0 and −3?",
+        "choices": [
+          "x² − 3x",
+          "x² + 3",
+          "x − 3",
+          "x² + 3x"
+        ],
+        "answer": 3,
+        "explanation": "Factoring x(x + 3) gives both specified zeroes."
+      },
+      {
+        "text": "How many distinct real zeroes does (x − 5)² have?",
+        "choices": [
+          "None",
+          "Two",
+          "One",
+          "Five"
+        ],
+        "answer": 2,
+        "explanation": "The same factor occurs twice. The graph touches the axis at x = 5."
+      }
+    ],
+    "review": "Original · educator review pending",
+    "verified": "2026-12-24",
+    "license": "Original study material",
+    "published": true
+  },
+  {
+    "id": "ncert-pair",
+    "grade": 10,
+    "subject": "Mathematics",
+    "title": "Pair of Linear Equations in Two Variables",
+    "language": "English",
+    "board": "",
+    "stream": "",
+    "year": "2026-27",
+    "source": "ref-38",
+    "objective": "Model two payment plans and decide whether a positive break-even point exists.",
+    "body": "A pair of linear equations asks for a point satisfying both conditions. When comparing plans with a fixed charge and a per-unit cost, choose the number of units as x and total cost as y. The fixed charge is the vertical intercept. The rate per unit is the **slope**.\n\nDistinct slopes produce one crossing. Equal slopes with different intercepts produce parallel lines. Equal slopes and equal intercepts give identical plans. A mathematical crossing is only useful when it lies in the allowed range. Negative travel distances or fractional numbers of books may be inadmissible.\n\nWhen both equations already give y, equate their right sides. Solve for x first, then calculate y using both plans and check the amounts agree.",
+    "formula": "y=m_1x+c_1=m_2x+c_2,\\quad x=\\frac{c_2-c_1}{m_1-m_2}",
+    "example": "A printer charges ₹40 plus ₹2 per page. Another charges ₹10 plus ₹3.50 per page. Equate 40 + 2x and 10 + 3.5x. The extra ₹30 is recovered at ₹1.50 per page, giving 20 pages. Both totals are ₹80. Above 20 pages the first printer costs less.",
+    "task": "A third printer charges ₹55 plus ₹2 per page. Compare it with both original plans. Which option costs least for 30 pages?",
+    "solution": "Its slope matches the first printer’s, and it costs ₹15 more at every page count. Against the second plan it breaks even when 45 = 1.5x, at 30 pages. Both then charge ₹115. The first charges ₹100 and is cheapest.",
+    "questions": [
+      {
+        "text": "What does the intercept in y = 12x + 50 represent here?",
+        "choices": [
+          "Number of units",
+          "Cost per unit",
+          "Total units ordered",
+          "Fixed cost"
+        ],
+        "answer": 3,
+        "explanation": "Setting x = 0 leaves the fixed amount 50."
+      },
+      {
+        "text": "Which line is parallel and distinct from y = 3x + 4?",
+        "choices": [
+          "y = 3x − 1",
+          "y = 4x + 3",
+          "y = −3x + 4",
+          "2y = 6x + 8"
+        ],
+        "answer": 0,
+        "explanation": "The slope is unchanged and the intercept differs."
+      },
+      {
+        "text": "At what x do y = 2x + 5 and y = 5x − 4 meet?",
+        "choices": [
+          "−3",
+          "3",
+          "1",
+          "9"
+        ],
+        "answer": 1,
+        "explanation": "Equating expressions gives 3x = 9."
+      }
+    ],
+    "review": "Original · educator review pending",
+    "verified": "2026-12-24",
+    "license": "Original study material",
+    "published": true
+  },
+  {
+    "id": "ncert-quadratics",
+    "grade": 10,
+    "subject": "Mathematics",
+    "title": "Quadratic Equations",
+    "language": "English",
+    "board": "",
+    "stream": "",
+    "year": "2026-27",
+    "source": "ref-38",
+    "objective": "Complete the square to identify possible values and solve a design problem.",
+    "body": "**Completing the square** turns a quadratic into a squared expression plus a constant. Start with x² + bx. Half the coefficient of x, square it and add and subtract that same quantity. The first three terms now form a square.\n\nIf the coefficient of x² differs from one, take it outside the variable terms before completing the square. A real square is always nonnegative. This gives a direct way to tell whether an equation can have real solutions.\n\nFor a product of two lengths with a fixed sum, completing the square also reveals the largest possible product. After solving, check that both lengths are positive and report any interchangeable dimensions only once.",
+    "formula": "x^2+bx=\\left(x+\\frac b2\\right)^2-\\frac{b^2}{4}",
+    "example": "Solve x² − 8x + 7 = 0. Move 7 to the other side. Add 16 to both sides to obtain (x − 4)² = 9. Either x − 4 = 3 or x − 4 = −3, giving x = 7 or x = 1. Both make the original expression zero.",
+    "task": "A 24 m fence forms a rectangle. Could it enclose 32 m²? Could it enclose 40 m²? Prove both answers without drawing to scale.",
+    "solution": "The two adjacent sides sum to 12. The area is x(12 − x) = 36 − (x − 6)². Area 32 gives (x − 6)² = 4 and dimensions 4 m by 8 m. Area 40 exceeds the maximum 36 m².",
+    "questions": [
+      {
+        "text": "What completes x² + 10x to a perfect square?",
+        "choices": [
+          "5",
+          "10",
+          "100",
+          "25"
+        ],
+        "answer": 3,
+        "explanation": "Square half the middle coefficient."
+      },
+      {
+        "text": "How many real roots has (x − 3)² = −1?",
+        "choices": [
+          "One",
+          "Two",
+          "Zero",
+          "Three"
+        ],
+        "answer": 2,
+        "explanation": "No real number has a negative square."
+      },
+      {
+        "text": "Find the least value of (2x + 1)² + 7.",
+        "choices": [
+          "8",
+          "7",
+          "0",
+          "−7"
+        ],
+        "answer": 1,
+        "explanation": "The square is zero when x = −1/2."
+      }
+    ],
+    "review": "Original · educator review pending",
+    "verified": "2026-12-24",
+    "license": "Original study material",
+    "published": true
+  },
+  {
+    "id": "ncert-ap",
+    "grade": 10,
+    "subject": "Mathematics",
+    "title": "Arithmetic Progressions",
+    "language": "English",
+    "board": "",
+    "stream": "",
+    "year": "2026-27",
+    "source": "ref-38",
+    "objective": "Infer an arithmetic progression from two known terms and sum a selected block.",
+    "body": "In an **arithmetic progression**, each step adds the same number d. Moving from term m to term n takes n − m steps. The difference between their values therefore equals the number of steps times d. This works even when the original first term is missing.\n\nOnce d is known, move backwards to find the first term. For a sum from term m through term n, count the endpoints too. There are n − m + 1 terms. Pair the first and last values to find the average of this block.\n\nA common counting trap is to use the number of gaps for the number of terms. List the positions in a small example before applying the formulas.",
+    "formula": "d=\\frac{a_n-a_m}{n-m},\\qquad S_{m:n}=\\frac{(n-m+1)(a_m+a_n)}{2}",
+    "example": "The fourth term is 17 and the tenth is 41. There are six gaps with a combined rise of 24. Hence d = 4. Subtract three steps from 17 to get the first term 5. The sum of terms 4 through 10 is 7 × (17 + 41)/2 = 203.",
+    "task": "A display has 64 lights in row 3 and 40 in row 9. Rows follow an arithmetic progression. Find the first row, the total in rows 3 to 9 and the last row with a positive count.",
+    "solution": "The difference is (40 − 64)/6 = −4. Row 1 has 72 lights. The seven selected rows contain 7 × 52 = 364. Row 18 has 4 lights and row 19 would have zero, so stop at 18.",
+    "questions": [
+      {
+        "text": "How many gaps lie between terms 5 and 17?",
+        "choices": [
+          "13",
+          "11",
+          "12",
+          "22"
+        ],
+        "answer": 2,
+        "explanation": "Subtract the positions to count steps."
+      },
+      {
+        "text": "If a₂ = 9 and a₆ = 1, what is d?",
+        "choices": [
+          "2",
+          "−4",
+          "−8",
+          "−2"
+        ],
+        "answer": 3,
+        "explanation": "A fall of 8 over four gaps gives −2."
+      },
+      {
+        "text": "The first and last values of a 9-term AP are 6 and 22. Find the sum.",
+        "choices": [
+          "126",
+          "252",
+          "112",
+          "144"
+        ],
+        "answer": 0,
+        "explanation": "Multiply the endpoint average 14 by nine terms."
+      }
+    ],
+    "review": "Original · educator review pending",
+    "verified": "2026-12-24",
+    "license": "Original study material",
+    "published": true
+  },
+  {
+    "id": "ncert-triangles",
+    "grade": 10,
+    "subject": "Mathematics",
+    "title": "Triangles",
+    "language": "English",
+    "board": "",
+    "stream": "",
+    "year": "2026-27",
+    "source": "ref-38",
+    "objective": "Use parallel lines and similarity to compare lengths and justify a construction.",
+    "body": "Two triangles are **similar** when their corresponding angles are equal and their corresponding sides have a common ratio. The order of the letters records correspondence. Writing △ABC ∼ △PQR pairs A with P, B with Q and C with R.\n\nThe angle-angle test works because two equal angle pairs force the third pair to agree. If D lies on AB, E lies on AC and DE is parallel to BC, corresponding angles agree. Thus △ADE ∼ △ABC. Compare a small side with its entire matching side when using the scale factor.\n\nThe basic proportionality theorem compares the two pieces on each side instead. Both methods agree, but mixing a whole-side ratio with a pieces ratio creates errors.",
+    "formula": "\\frac{AD}{AB}=\\frac{AE}{AC}=\\frac{DE}{BC},\\qquad \\frac{AD}{DB}=\\frac{AE}{EC}",
+    "example": "In the construction above let AD = 4 cm, DB = 6 cm, AC = 15 cm and BC = 12 cm. The scale is 4/(4 + 6) = 2/5. Then AE = 6 cm and DE = 4.8 cm. Check that AD/DB = 4/6 equals AE/EC = 6/9.",
+    "task": "D divides AB in the ratio 3 to 2. E is on AC with AE = 9 and EC = 6. Is DE parallel to BC? Explain and find BC if DE is 12.",
+    "solution": "The division ratios match because 9/6 = 3/2. By the converse of the basic proportionality theorem the lines are parallel. The small-to-large scale is 3/5, so BC = 12 × 5/3 = 20.",
+    "questions": [
+      {
+        "text": "If △ABC ∼ △XYZ, which side corresponds to AC?",
+        "choices": [
+          "XY",
+          "XZ",
+          "YZ",
+          "AB"
+        ],
+        "answer": 1,
+        "explanation": "The first and third vertices match X and Z."
+      },
+      {
+        "text": "Which information alone guarantees similarity?",
+        "choices": [
+          "Two matching angle pairs",
+          "One equal side",
+          "One matching angle",
+          "Equal perimeter"
+        ],
+        "answer": 0,
+        "explanation": "The third angle is fixed by the triangle angle sum."
+      },
+      {
+        "text": "If AD/AB = 0.6 and AC = 20 under the parallel-line condition, find AE.",
+        "choices": [
+          "8",
+          "16",
+          "30",
+          "12"
+        ],
+        "answer": 3,
+        "explanation": "The same scale factor applies to AC."
+      }
+    ],
+    "review": "Original · educator review pending",
+    "verified": "2026-12-24",
+    "license": "Original study material",
+    "published": true
+  },
+  {
+    "id": "ncert-coordinates",
+    "grade": 10,
+    "subject": "Mathematics",
+    "title": "Coordinate Geometry",
+    "language": "English",
+    "board": "",
+    "stream": "",
+    "year": "2026-27",
+    "source": "ref-38",
+    "objective": "Use the section formula and distances to locate and check a point on a segment.",
+    "body": "Take two points A and B on a coordinate grid. Horizontal and vertical changes form the legs of a right triangle. The distance formula comes from adding their squares. It works in every quadrant because reversing the signs of both changes leaves the squares unchanged.\n\nFor **internal division** AP to PB equals m to n. Starting at A, move the fraction m/(m + n) of the way towards B along both coordinates. This explains why B receives weight m in the section formula. Equal weights give the midpoint.\n\nA useful check is that each coordinate of an internal point lies between the endpoint values. If the required point is closer to A, its coordinates must also be weighted more heavily towards A.",
+    "formula": "P=\\left(\\frac{nx_A+mx_B}{m+n},\\frac{ny_A+my_B}{m+n}\\right)",
+    "example": "Take A = (−2,1) and B = (8,6). For AP to PB equal to 2 to 3, use two fifths of the change (10,5). Add (4,2) to A and obtain P = (2,3). The remaining change is (6,3), 1.5 times the first change.",
+    "task": "For A = (1,−2) and B = (7,6), find the midpoint M. Use distances to verify that M divides the segment into equal lengths.",
+    "solution": "Averaging gives M = (4,2). From A to M the changes are 3 and 4, giving distance 5. From M to B the changes are again 3 and 4. The full distance is √(6² + 8²) = 10.",
+    "questions": [
+      {
+        "text": "What is the distance between (−3,4) and (−3,−2)?",
+        "choices": [
+          "2",
+          "6",
+          "4",
+          "10"
+        ],
+        "answer": 1,
+        "explanation": "The horizontal change vanishes and the vertical separation is 6."
+      },
+      {
+        "text": "If AP to PB is 1 to 4, what fraction of AB is AP?",
+        "choices": [
+          "1/4",
+          "4/5",
+          "1/5",
+          "3/4"
+        ],
+        "answer": 2,
+        "explanation": "One out of five equal parts lies before P."
+      },
+      {
+        "text": "Which midpoint belongs to (−4,2) and (2,8)?",
+        "choices": [
+          "(1,3)",
+          "(−2,10)",
+          "(3,5)",
+          "(−1,5)"
+        ],
+        "answer": 3,
+        "explanation": "Average x and y separately."
+      }
+    ],
+    "review": "Original · educator review pending",
+    "verified": "2026-12-24",
+    "license": "Original study material",
+    "published": true
+  },
+  {
+    "id": "ncert-trig",
+    "grade": 10,
+    "subject": "Mathematics",
+    "title": "Introduction to Trigonometry",
+    "language": "English",
+    "board": "",
+    "stream": "",
+    "year": "2026-27",
+    "source": "ref-38",
+    "objective": "Build trigonometric ratios from a right triangle and simplify an identity.",
+    "body": "Pick one acute angle of a right triangle. The longest side, opposite the right angle, is the **hypotenuse**. Of the other two sides, one touches the chosen angle and the other lies opposite it. Switching to the other acute angle swaps these roles.\n\nSine is opposite divided by hypotenuse. Cosine is adjacent divided by hypotenuse. Tangent is opposite divided by adjacent. Similar triangles explain why enlarging a drawing leaves all three ratios unchanged.\n\nDivide the Pythagorean equation by the square of the hypotenuse to derive the first identity below. For a simplification, replace one ratio at a time and keep track of denominators. Cancelling a term is valid only when it is a nonzero factor.",
+    "formula": "\\sin^2 A+\\cos^2 A=1,\\qquad \\tan A=\\frac{\\sin A}{\\cos A}",
+    "example": "For acute A with sin A = 5/13, sketch opposite side 5 and hypotenuse 13. The remaining side is √(169 − 25) = 12. Hence cos A = 12/13 and tan A = 5/12. The identity check gives (25 + 144)/169 = 1.",
+    "task": "Show that (1 − cos² A)/(sin A cos A) equals tan A for an acute angle. Explain why the expression on the left cannot be used at A = 0°.",
+    "solution": "Replace the numerator with sin² A. Cancel one sine factor. The quotient is sin A/cos A = tan A. At zero degrees sin A is zero, so the original expression would divide by zero.",
+    "questions": [
+      {
+        "text": "For acute A, sin A = 3/5. Find cos A.",
+        "choices": [
+          "4/5",
+          "3/4",
+          "5/4",
+          "2/5"
+        ],
+        "answer": 0,
+        "explanation": "The adjacent side in the corresponding 3–4–5 triangle has length 4."
+      },
+      {
+        "text": "If tan A = 1 for an acute angle, what is A?",
+        "choices": [
+          "30°",
+          "60°",
+          "90°",
+          "45°"
+        ],
+        "answer": 3,
+        "explanation": "The two legs are equal, so both acute angles are 45 degrees."
+      },
+      {
+        "text": "Which equals sin 30°?",
+        "choices": [
+          "tan 60°",
+          "cos 30°",
+          "cos 60°",
+          "sin 60°"
+        ],
+        "answer": 2,
+        "explanation": "Complementary angles swap opposite and adjacent sides."
+      }
+    ],
+    "review": "Original · educator review pending",
+    "verified": "2026-12-24",
+    "license": "Original study material",
+    "published": true
+  },
+  {
+    "id": "ncert-heights",
+    "grade": 10,
+    "subject": "Mathematics",
+    "title": "Some Applications of Trigonometry",
+    "language": "English",
+    "board": "",
+    "stream": "",
+    "year": "2026-27",
+    "source": "ref-38",
+    "objective": "Convert real sight lines into right triangles and account for the observer’s height.",
+    "body": "The **angle of elevation** is measured upwards from the horizontal at the observer’s eye. The **angle of depression** is measured downwards from that horizontal. The line of sight itself forms the sloping side. Mark the angle at the observer before naming the sides.\n\nOn level ground the horizontal separation is often known. The height opposite the angle is the difference between the target and the observer’s eye level. Tangent connects these two lengths directly. Add the eye height at the end when the target is above the observer.\n\nA useful reasonableness check is to keep the target fixed and imagine moving closer to it. The elevation angle should increase. When comparing two locations, use horizontal distances from the same vertical line.",
+    "formula": "H=h+d\\tan\\theta",
+    "example": "A student’s eyes are 1.5 m above level ground. From 18 m away the top of a flagpole appears at 30°. The rise above the eyes is 18/√3 = 6√3 m. Add 1.5 m to get a total height of approximately 11.89 m.",
+    "task": "At one position the angle to the top of a tower is 30°. Walking 20 m straight towards it makes the angle 60°. Both observations have eye height 1.6 m. Find the tower height.",
+    "solution": "Let the nearer distance be x metres. The same rise is x√3 and (x + 20)/√3. Multiplying by √3 gives 3x = x + 20, so x = 10. The height is 10√3 + 1.6 m, about 18.92 m.",
+    "questions": [
+      {
+        "text": "Which line is the reference for elevation?",
+        "choices": [
+          "Vertical tower",
+          "Sloping line of sight",
+          "Ground-to-top height",
+          "Horizontal through the eye"
+        ],
+        "answer": 3,
+        "explanation": "Elevation is the angle from a horizontal line to a higher target."
+      },
+      {
+        "text": "At 45° elevation and a horizontal distance of 14 m, what is the rise above eye level?",
+        "choices": [
+          "14 m",
+          "7 m",
+          "28 m",
+          "14√2 m"
+        ],
+        "answer": 0,
+        "explanation": "Tangent of 45° is one, so the two legs are equal."
+      },
+      {
+        "text": "Two level horizontal lines are parallel. A sight line cuts them. Which angle equals the depression angle at the higher end?",
+        "choices": [
+          "The angle to the vertical at the lower end",
+          "Elevation at the lower end",
+          "Twice the elevation",
+          "Half the elevation"
+        ],
+        "answer": 1,
+        "explanation": "The depression and elevation angles are alternate interior angles."
+      }
+    ],
+    "review": "Original · educator review pending",
+    "verified": "2026-12-24",
+    "license": "Original study material",
+    "published": true
+  },
+  {
+    "id": "ncert-circles",
+    "grade": 10,
+    "subject": "Mathematics",
+    "title": "Circles",
+    "language": "English",
+    "board": "",
+    "stream": "",
+    "year": "2026-27",
+    "source": "ref-38",
+    "objective": "Explain why tangent lengths from a common external point agree.",
+    "body": "A **tangent** to a circle meets it at a single point. Draw the radius to the point of contact. The radius is perpendicular to the tangent there. This gives a right triangle whenever the centre and an external point on the tangent are joined.\n\nLet two tangents from P touch the circle at A and B. In triangles OAP and OBP both right angles are at the contact points. Their hypotenuse OP is common and the radii OA and OB are equal. By right-angle, hypotenuse, side congruence, the triangles match. Thus PA = PB and OP bisects the angle at P.\n\nFor numerical work, identify the hypotenuse first. The segment from the centre to P must exceed the radius if P lies outside.",
+    "formula": "PA=PB=\\sqrt{OP^2-r^2}",
+    "example": "A circle has radius 9 cm and the point P is 15 cm from its centre. In the right triangle OAP, subtract the squared radius from the squared hypotenuse. This gives PA² = 225 − 81 = 144. Each tangent segment is 12 cm.",
+    "task": "A circle touches all four sides of quadrilateral ABCD. Prove AB + CD = BC + DA. Then find DA if AB, BC and CD are 7, 8 and 10 cm respectively.",
+    "solution": "Give the equal tangent lengths from A, B, C and D the names a, b, c and d. The sides are a + b, b + c, c + d and d + a. Each opposite pair adds to a + b + c + d. Hence DA = 7 + 10 − 8 = 9 cm.",
+    "questions": [
+      {
+        "text": "What angle lies between a tangent and the radius at contact?",
+        "choices": [
+          "45°",
+          "60°",
+          "180°",
+          "90°"
+        ],
+        "answer": 3,
+        "explanation": "The radius to the contact point is perpendicular to the tangent."
+      },
+      {
+        "text": "A circle has radius 5 cm and OP = 13 cm. Find a tangent length from P.",
+        "choices": [
+          "8 cm",
+          "18 cm",
+          "12 cm",
+          "√194 cm"
+        ],
+        "answer": 2,
+        "explanation": "The square of the length is 169 − 25 = 144."
+      },
+      {
+        "text": "How many tangents to a circle pass through a point strictly inside it?",
+        "choices": [
+          "One",
+          "Zero",
+          "Two",
+          "Infinitely many"
+        ],
+        "answer": 1,
+        "explanation": "Every straight line through an interior point cuts the circumference twice."
+      }
+    ],
+    "review": "Original · educator review pending",
+    "verified": "2026-12-24",
+    "license": "Original study material",
+    "published": true
+  },
+  {
+    "id": "ncert-sectors",
+    "grade": 10,
+    "subject": "Mathematics",
+    "title": "Areas Related to Circles",
+    "language": "English",
+    "board": "",
+    "stream": "",
+    "year": "2026-27",
+    "source": "ref-38",
+    "objective": "Distinguish an arc, a sector and a segment and select the correct measurement.",
+    "body": "An **arc** is part of a circumference. A **sector** is the region bounded by two radii and an arc. A **segment** lies between a chord and an arc. The first has a length. The latter two have areas.\n\nA sector with central angle θ degrees occupies θ/360 of a full turn. Multiply this fraction by the circumference for arc length and by the area of the disc for sector area. For the perimeter of the sector add both radii to the curved length.\n\nTo find the minor segment for an angle below 180°, subtract the triangle between the radii and chord from the corresponding sector. Retain π until the last step and distinguish cm from cm².",
+    "formula": "L=\\frac{\\theta}{360}\\,2\\pi r,\\quad A=\\frac{\\theta}{360}\\,\\pi r^2",
+    "example": "For a 90° sector of radius 8 cm, its arc is one quarter of 16π, or 4π cm. The sector area is 16π cm². The radii enclose a right triangle of area 32 cm², so the minor segment has area 16π − 32 cm².",
+    "task": "A circular path surrounds a garden of radius 7 m. The path is 2 m wide. A quarter of the path is resurfaced. Find that area and explain why using radius 2 m would be wrong.",
+    "solution": "The outer radius is 9 m. The entire path has area π(9² − 7²) = 32π m². A quarter covers 8π m². The width is the difference of two radii, not the radius of a separate disc.",
+    "questions": [
+      {
+        "text": "What fraction of a circle does a 72° sector cover?",
+        "choices": [
+          "1/4",
+          "2/5",
+          "1/5",
+          "1/6"
+        ],
+        "answer": 2,
+        "explanation": "Divide 72 by 360."
+      },
+      {
+        "text": "Which unit suits the length of an arc?",
+        "choices": [
+          "cm²",
+          "cm³",
+          "Degrees",
+          "cm"
+        ],
+        "answer": 3,
+        "explanation": "A curved distance is measured in a unit of length."
+      },
+      {
+        "text": "For a semicircular region of radius r, what is the perimeter?",
+        "choices": [
+          "πr + 2r",
+          "πr",
+          "2πr",
+          "πr²/2"
+        ],
+        "answer": 0,
+        "explanation": "Combine the semicircular arc and the straight diameter."
+      }
+    ],
+    "review": "Original · educator review pending",
+    "verified": "2026-12-24",
+    "license": "Original study material",
+    "published": true
+  },
+  {
+    "id": "ncert-solids",
+    "grade": 10,
+    "subject": "Mathematics",
+    "title": "Surface Areas and Volumes",
+    "language": "English",
+    "board": "",
+    "stream": "",
+    "year": "2026-27",
+    "source": "ref-38",
+    "objective": "Determine the exposed area of a composite solid and track volume during reshaping.",
+    "body": "**Volume** measures occupied space. **Surface area** measures the boundary open to the outside. Imagine painting an assembled object. A face sealed against another solid will receive no paint, so including both contact faces overstates the exposed area.\n\nFor a cylinder of radius r and height h, imagine opening the curved wall into a rectangle. Its length is the circumference and its width is the height. A hemisphere on one end adds curved area 2πr², while its circular base is hidden.\n\nWhen a solid is melted and reshaped without loss or density change, equate the old and new volumes. Surface area can change. Converting every measurement to one length unit first prevents errors of a factor of 100 or 1,000.",
+    "formula": "V_{\\text{cylinder}}=\\pi r^2h,\\qquad V_{\\text{hemisphere}}=\\frac{2}{3}\\pi r^3",
+    "example": "A closed model has a cylinder of radius 3 cm and height 8 cm capped by one hemisphere. The cylinder volume is 72π and the hemisphere volume is 18π, giving 90π cm³. The exposed area is 48π for the wall, 18π for the dome and 9π for the bottom, totalling 75π cm².",
+    "task": "A solid sphere of radius 6 cm is remoulded into spheres of radius 2 cm with no loss. Find their number and the factor by which total surface area changes.",
+    "solution": "The volume ratio is (6/2)³ = 27, so 27 small spheres result. Each has one ninth of the original surface area. Together they have 27/9 = 3 times the original area.",
+    "questions": [
+      {
+        "text": "A cylinder has radius 2 and height 5. Find its curved area.",
+        "choices": [
+          "10π",
+          "20π",
+          "28π",
+          "40π"
+        ],
+        "answer": 1,
+        "explanation": "Multiply the circumference 4π by height 5."
+      },
+      {
+        "text": "What is the total surface area of a solid hemisphere including its flat base?",
+        "choices": [
+          "3πr²",
+          "2πr²",
+          "4πr²",
+          "πr²"
+        ],
+        "answer": 0,
+        "explanation": "The curved part contributes 2πr² and the base adds πr²."
+      },
+      {
+        "text": "Doubling all dimensions of a cube changes volume by which factor?",
+        "choices": [
+          "4",
+          "2",
+          "6",
+          "8"
+        ],
+        "answer": 3,
+        "explanation": "Each of three independent dimensions doubles."
+      }
+    ],
+    "review": "Original · educator review pending",
+    "verified": "2026-12-24",
+    "license": "Original study material",
+    "published": true
+  },
+  {
+    "id": "ncert-statistics",
+    "grade": 10,
+    "subject": "Mathematics",
+    "title": "Statistics",
+    "language": "English",
+    "board": "",
+    "stream": "",
+    "year": "2026-27",
+    "source": "ref-38",
+    "objective": "Estimate a grouped mean and explain the limits of grouping.",
+    "body": "A **frequency distribution** records how many observations belong to each interval. With a convention such as 10 ≤ x < 20, a value of 20 belongs to the next interval. State this convention when interpreting boundary values.\n\nA **class mark** is the midpoint of an interval. To estimate a mean, replace every observation in each interval by that midpoint. Multiplication by frequency accounts for how many times each midpoint occurs. Adding the midpoints alone gives each group equal weight, regardless of its size.\n\nThe result is usually an estimate because the exact positions of the observations were discarded. To identify the median class, accumulate frequencies in order and locate the middle observation. The class with the highest frequency is the modal class for equal-width intervals.",
+    "formula": "\\bar{x}\\approx\\frac{\\sum f_i m_i}{\\sum f_i},\\qquad m_i=\\frac{l_i+u_i}{2}",
+    "example": "Travel times in minutes are grouped into [0,10), [10,20) and [20,30), with frequencies 2, 5 and 3. Midpoints are 5, 15 and 25. The weighted sum is 10 + 75 + 75 = 160. Divide by ten students to estimate 16 minutes. Positions five and six fall in the second class.",
+    "task": "Two new students both belong to [0,10). Recalculate the grouped mean and explain why the actual new mean cannot be determined from these counts.",
+    "solution": "The estimated sum rises by 2 × 5 = 10, giving 170 for 12 students. The estimated mean falls to about 14.17 minutes. Many different actual travel times fit the same intervals and counts.",
+    "questions": [
+      {
+        "text": "What is the midpoint of [30,40)?",
+        "choices": [
+          "30",
+          "35",
+          "40",
+          "10"
+        ],
+        "answer": 1,
+        "explanation": "Take the arithmetic mean of the lower and upper limits."
+      },
+      {
+        "text": "What should divide the weighted sum?",
+        "choices": [
+          "Number of intervals",
+          "Largest midpoint",
+          "Total frequency",
+          "Largest frequency"
+        ],
+        "answer": 2,
+        "explanation": "Every observation contributes once to total frequency."
+      },
+      {
+        "text": "For equal-width groups with counts 3, 9 and 5, which is modal?",
+        "choices": [
+          "First",
+          "Third",
+          "All three",
+          "Second"
+        ],
+        "answer": 3,
+        "explanation": "The largest frequency is 9 in the second interval."
+      }
+    ],
+    "review": "Original · educator review pending",
+    "verified": "2026-12-24",
+    "license": "Original study material",
+    "published": true
+  },
+  {
+    "id": "ncert-probability",
+    "grade": 10,
+    "subject": "Mathematics",
+    "title": "Probability",
+    "language": "English",
+    "board": "",
+    "stream": "",
+    "year": "2026-27",
+    "source": "ref-38",
+    "objective": "Construct an equally likely sample space for a random classroom selection.",
+    "body": "A **sample space** lists the possible outcomes of a random process. An event is a selection of those outcomes. In a classroom draw where each named student is equally likely to be chosen, count individual students before grouping them by activity. Simply counting activity names ignores different group sizes.\n\nAn event and its **complement** partition the sample space. Their probabilities add to one. To find the probability that at least one condition holds, it can be easier to count the students satisfying neither condition and subtract from one.\n\nIf two groups overlap, a student belonging to both is a single outcome. Subtract the overlap once when adding the group counts. This is the same counting principle as a union of sets.",
+    "formula": "P(E)=\\frac{n(E)}{n(S)},\\qquad P(E^c)=1-P(E)",
+    "example": "A class has 30 students. Twelve take music, fourteen take art and five take both. One name is chosen uniformly for a classroom demonstration. The union has 12 + 14 − 5 = 21 names. The probability of music or art is 21/30 = 7/10. The probability of neither is 3/10.",
+    "task": "A reading shelf has 24 distinct books. Nine are in Marathi, eight are biographies and three are Marathi biographies. If every book is equally likely to be selected, find the probability of exactly one of the two properties and the probability of neither.",
+    "solution": "There are 9 − 3 = 6 Marathi books outside biographies and 8 − 3 = 5 biographies in other languages. Exactly one property gives 11/24. The union contains 14 books, so neither has probability 10/24 = 5/12.",
+    "questions": [
+      {
+        "text": "If P(E) is 0.35, what is P(Eᶜ)?",
+        "choices": [
+          "0.65",
+          "0.35",
+          "1.35",
+          "0.75"
+        ],
+        "answer": 0,
+        "explanation": "Subtract 0.35 from 1."
+      },
+      {
+        "text": "A randomly selected weekday from Monday through Friday starts with T with what probability?",
+        "choices": [
+          "1/5",
+          "3/5",
+          "2/7",
+          "2/5"
+        ],
+        "answer": 3,
+        "explanation": "Tuesday and Thursday are two of the five equally likely weekdays."
+      },
+      {
+        "text": "Which value cannot be a probability?",
+        "choices": [
+          "0",
+          "1",
+          "1.2",
+          "0.02"
+        ],
+        "answer": 2,
+        "explanation": "Probabilities range from zero through one inclusive."
+      }
+    ],
+    "review": "Original · educator review pending",
+    "verified": "2026-12-24",
+    "license": "Original study material",
+    "published": true
   }
 ]

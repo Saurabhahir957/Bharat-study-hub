@@ -15,7 +15,16 @@ import {
   info,
 } from './catalog'
 import { Header, Footer, HomePage, Tiles, Breadcrumb, useParams } from './ui'
-import { Directory, BoardPage, Classes, LanguagesPage, Exams, ExamPage, Materials } from './Discover'
+import {
+  MathsBook,
+  Directory,
+  BoardPage,
+  Classes,
+  LanguagesPage,
+  Exams,
+  ExamPage,
+  Materials,
+} from './Discover'
 import { Reader } from './Reader'
 import { Quiz, Personal, Planner, Flashcards } from './Tools'
 
@@ -137,6 +146,7 @@ export function App({ path }: { path: string }) {
           </a>
         </>
       )
+    if (kind === 'ncert-class-10-maths') return <MathsBook />
     if (kind === 'boards') return b ? <BoardPage b={b} /> : <Directory />
     if (kind === 'classes') return <Classes />
     if (kind === 'class') return <Materials kind={kind} grade={+id} />

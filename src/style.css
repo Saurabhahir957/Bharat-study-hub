@@ -1617,3 +1617,31 @@ html:is(:lang(hi), :lang(mr)) .hero h1 {
     flex-wrap: wrap;
   }
 }
+
+.study-edition {
+  background: var(--subtle);
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(200px, 30%);
+  gap: 26px;
+  align-items: center;
+}
+.study-edition .chips {
+  justify-content: center;
+  margin: 0;
+}
+.study-edition .chips a {
+  width: 100%;
+  justify-content: center;
+  background: var(--paper);
+  color: var(--action);
+}
+.study-edition .chips .btn {
+  background: var(--primary);
+  color: #fff;
+}
+@media (max-width: 720px) {
+  .study-edition {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+}

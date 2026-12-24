@@ -1,4 +1,4 @@
-import { codes, locale } from './i18n'
+import { codes, locale, tr } from './i18n'
 import { hydrateRoot, createRoot } from 'react-dom/client'
 import type { ClientData } from './catalog'
 import '@fontsource-variable/plus-jakarta-sans'
@@ -37,7 +37,7 @@ async function boot() {
 boot().catch(() => {
   const msg = document.createElement('p')
   msg.role = 'alert'
-  msg.textContent = 'Unable to load study tools. Check your connection and reload.'
+  msg.textContent = tr('Unable to load study tools. Check your connection and reload.')
   root.prepend(msg)
 })
 if (import.meta.env.PROD && 'serviceWorker' in navigator)

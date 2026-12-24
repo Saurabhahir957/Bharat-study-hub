@@ -8,6 +8,7 @@ import rawChapters from '../data/chapters.json'
 import rawChecks from '../data/checks.json'
 export type Units = Record<string, { no: string; title: string }[]>
 export type ClientData = {
+  lookup?: string
   lessons: typeof lessonRows
   resources: typeof sourceRows
   checks: Record<string, { status: string }>
@@ -110,6 +111,7 @@ export const info: Record<string, string> = {
 export const pages: Record<string, string> = {
   boards: 'All boards',
   classes: 'Browse by class',
+  'ncert-class-10-maths': 'NCERT Class 10 Mathematics',
   library: 'Study materials',
   exams: 'Competitive exams',
   tools: 'Study tools',
@@ -133,7 +135,13 @@ export const routeTitles: Record<string, string> = Object.fromEntries([
   ...Object.entries(pages).map(([key, t]) => ['/' + key, t]),
   ...boards.map((b) => [boardPath(b.id), b.id + ' · ' + b.name]),
   ...grades.map((g) => ['/class/' + g, 'Class ' + g]),
-  ...lessons.map((l) => ['/learn/' + l.id, l.title + ' · Class ' + l.grade]),
+  ...lessons.map((l) => [
+    '/learn/' + l.id,
+    l.title +
+      ' · Class ' +
+      l.grade +
+      (l.source === 'ref-38' ? ' · NCERT study notes' : l.board ? ' · ' + l.board : ''),
+  ]),
   ...exams.map((e) => ['/exams/' + e.id, e.title + ' preparation']),
 ])
 export const libraryRoutes = Object.keys(libraries)
@@ -247,7 +255,31 @@ export function searchText(r: Result) {
     .toLocaleLowerCase()
     .normalize('NFC')
 }
-const words = new Map(results.map((r) => [r, searchText(r)]))
+const words = new WeakMap(results.map((r) => [r, searchText(r)]))
+type LookupRow = [string, string, string, number[], string[], string, string, string, string, string]
+export async function suggest() {
+  const file = local?.lookup
+  if (!file) return results
+  const response = await fetch(file)
+  if (!response.ok) throw Error('Title index unavailable')
+  const entries: LookupRow[] = await response.json()
+  const byHref = new Map<string, Result>()
+  for (const [title, kind, board, grades, languages, subject, year, stream, exam, extra] of entries) {
+    const href = query('/search', {
+      q: title,
+      kind,
+      board,
+      grade: grades.length === 1 ? grades[0] : undefined,
+      year,
+      subject,
+      language: languages.length === 1 ? languages[0] : undefined,
+    })
+    const row = { title, kind, board, grades, languages, subject, year, stream, exam, extra, href }
+    words.set(row, searchText(row))
+    byHref.set(href, row)
+  }
+  return [...results, ...byHref.values()]
+}
 function close(a: string, b: string) {
   if (Math.abs(a.length - b.length) > 1) return false
   if (a.length > b.length) return close(b, a)

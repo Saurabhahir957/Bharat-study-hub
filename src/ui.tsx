@@ -51,6 +51,7 @@ import {
   pages,
   query,
   search,
+  suggest,
   type Result,
 } from './catalog'
 
@@ -380,7 +381,20 @@ export function SearchBox({ value = '', onSearch }: { value?: string; onSearch?:
     media.addEventListener('change', update)
     return () => media.removeEventListener('change', update)
   }, [])
-  const hits = opened && v.trim() ? search(v).slice(0, 5) : []
+  const [index, setIndex] = useState<Result[]>()
+  useEffect(() => {
+    if (!opened || index || onSearch) return
+    let active = true
+    suggest()
+      .then((rows) => {
+        if (active) setIndex(rows)
+      })
+      .catch(() => {})
+    return () => {
+      active = false
+    }
+  }, [opened, index, onSearch])
+  const hits = opened && v.trim() ? search(v, index).slice(0, 5) : []
   return (
     <form
       className="searchbox"
@@ -428,7 +442,7 @@ export function SearchBox({ value = '', onSearch }: { value?: string; onSearch?:
           {hits.map((h) => (
             <a key={h.href} href={h.href}>
               {h.title}
-              <small>{tr(pages[h.kind])}</small>
+              <small>{[tr(pages[h.kind]), h.board, h.year].filter(Boolean).join(' · ')}</small>
             </a>
           ))}
         </div>
@@ -464,7 +478,7 @@ export function HomePage() {
             <div className="popular">
               <b>{tr('Quick links')}</b>
               {[
-                ['Class 10 Maths', '/class/10?subject=Mathematics'],
+                ['Class 10 Maths', '/ncert-class-10-maths'],
                 ['NCERT Books', '/textbooks?q=NCERT'],
                 ['JEE Main', '/exams/jee-main'],
               ].map(([t, h]) => (
@@ -597,11 +611,13 @@ export function ResultRow({ r, q = '', suffix = '' }: { r: Result; q?: string; s
         {r.lesson && (
           <small>
             Original notes ·{' '}
-            {r.board === 'MSBSHSE'
-              ? 'Textbook reference'
-              : r.board
-                ? 'Syllabus reference'
-                : 'General practice'}
+            {r.lesson.source === 'ref-38'
+              ? 'NCERT textbook reference'
+              : r.board === 'MSBSHSE'
+                ? 'Textbook reference'
+                : r.board
+                  ? 'Syllabus reference'
+                  : 'General practice'}
           </small>
         )}
       </span>

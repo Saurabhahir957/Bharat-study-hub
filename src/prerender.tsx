@@ -13,6 +13,27 @@ const urls: string[] = []
 const routes = Object.keys(routeTitles)
 // Versioned, shared indexes. Reader and offline pages are self-contained.
 mkdirSync('dist/catalog', { recursive: true })
+// Autocomplete stays outside the initial homepage transfer. One title per edition or indexed unit.
+const suggestions = sources.flatMap((r) =>
+  [r.title, ...(chapters[r.id] || []).map((u) => u.title)].map((title) => [
+    title,
+    r.kind,
+    r.board,
+    r.grades,
+    r.languages,
+    r.subject,
+    r.year,
+    r.stream,
+    r.exam,
+    r.publisher,
+  ]),
+)
+const suggestionJson = JSON.stringify(suggestions)
+const lookup =
+  '/catalog/lookup-' +
+  createHash('sha256').update(suggestionJson).digest('hex').slice(0, 12) +
+  '.json.txt'
+writeFileSync('dist' + lookup, suggestionJson)
 const groups = new Map<string, number[]>()
 sources.forEach((r, i) => {
   const k =
@@ -36,6 +57,7 @@ function bootData(path: string) {
   const lesson = lessons.find((l) => kind === 'learn' && l.id === id)
   const keep = (r: (typeof sources)[number]) =>
     ['library', 'search', 'languages'].includes(kind) ||
+    (kind === 'ncert-class-10-maths' && r.id === 'ref-38') ||
     kind === r.kind ||
     (kind === 'class' && r.grades.includes(+id) && !r.exam) ||
     (kind === 'boards' && r.board.toLowerCase() === id) ||
@@ -73,6 +95,7 @@ function bootData(path: string) {
     '<script type="application/json" id="study-data">' +
     JSON.stringify({
       files,
+      lookup: path === '/' ? lookup : undefined,
       lessons: rows,
       checks,
       chapters: contents,
@@ -91,6 +114,7 @@ for (const path of [...routes, '/404']) {
   const indexable =
     ![
       '/404',
+      '/ncert-class-10-maths',
       '/search',
       '/offline',
       '/recent',

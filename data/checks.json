@@ -375,10 +375,140 @@
     "status": "Reachable",
     "time": "2026-12-23T20:11:30+00:00"
   },
+  "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Arabic_SecP1_2026-27.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T08:05:27+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Art_Education_SecP1IX_2026-27.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T08:05:27+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Art_Education_SecP1_2026-27.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T08:05:27+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Assamese_SecP1_2026-27.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T08:05:27+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Bahasa_Melayu_SecP1_2026-27.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T08:05:27+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Bengali_SecP1_2026-27.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T08:05:27+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Bhoti_SecP1_2026-27.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T08:05:27+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Bhutia_SecP1_2026-27.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T08:05:27+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Bodo_SecP1_2026-27.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T08:05:27+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Carnatic_Melodic_SecP1_2026-27.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T08:05:27+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Carnatic_Percussion_SecP1_2026-27.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T08:05:27+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Carnatic_Vocal_SecP1_2026-27.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T08:05:27+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Computer_Applications_SecP1IX_2026-27.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T08:05:27+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Computer_Applications_SecP1X_2026-27.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T08:05:27+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Dogri_SecP1_2026-27.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T08:05:27+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Elements_of_BK_Acc_SecP1IX_2026-27.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T08:05:27+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Elements_of_BK_Acc_SecP1X_2026-27.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T08:05:27+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Elements_of_Business_SecP1IX_2026-27.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T08:05:27+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Elements_of_Business_SecP1X_2026-27.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T08:05:27+00:00"
+  },
   "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/English_Communicative_SecP1_2026-27.pdf": {
     "http": 200,
     "status": "Reachable",
     "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/English_LL_SecP1IX_2026-27.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T08:05:27+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/English_LL_SecP1_2026-27.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T08:05:27+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/French_SecP1_2026-27.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T08:05:27+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/German_SecP1_2026-27.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T08:05:27+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Gujarati_SecP1_2026-27.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T08:05:27+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Gurung_SecP1_2026-27.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T08:05:27+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/HPE_SecP1_2026-27.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T08:05:27+00:00"
   },
   "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Hindi_A_SecP1_2026-27.pdf": {
     "http": 200,
@@ -390,6 +520,101 @@
     "status": "Reachable",
     "time": "2026-12-23T20:11:30+00:00"
   },
+  "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Hindi_SecP1IX_2026-27.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T08:05:27+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Hindustani_Music_Melodic_SecP1_2026-27.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T08:05:27+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Hindustani_Music_Percussion_SecP1_2026-27.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T08:05:27+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Hindustani_Music_Vocal_SecP1_2026-27.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T08:05:27+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Home_Science_SecP1IX_2026-27.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T08:05:27+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Home_Science_SecP1X_2026-27.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T08:05:27+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Japanese_SecP1_2026-27.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T08:05:27+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/KOKBOROK_SecP1_2026-27.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T08:05:27+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/KONKANI_SecP1_2026-27.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T08:05:27+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Kannada_SecP1IX_2026-27.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T08:05:27+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Kannada_SecP1X_2026-27.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T08:05:27+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Kashmiri_SecP1_2026-27.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T08:05:27+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Lepcha_SecP1_2026-27.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T08:05:27+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Limboo_SecP1_2026-27.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T08:05:27+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/MAITHILI_SecP1_2026-27.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T08:05:27+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Malyalam_SecP1_2026-27.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T08:05:27+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Manipuri_SecP1_2026-27.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T08:05:27+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Marathi_SecP1_2026-27.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T08:05:27+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/MathsAd_SecP1_2026-27.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T08:05:27+00:00"
+  },
   "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1IX_2026-27.pdf": {
     "http": 200,
     "status": "Reachable",
@@ -399,6 +624,91 @@
     "http": 200,
     "status": "Reachable",
     "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Mizo_SecP1_2026-27.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T08:05:27+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/NCC_SecP1IX_2026-27.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T08:05:27+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/NCC_SecP1X_2026-27.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T08:05:27+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Nepali_SecP1_2026-27.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T08:05:27+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Odia_SecP1_2026-27.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T08:05:27+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/PEWB_SecP1_2026-27.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T08:05:27+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Painting_SecP1IX_2026-27.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T08:05:27+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Painting_SecP1_2026-27.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T08:05:27+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Persian_SecP1_2026-27.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T08:05:27+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Punjabi_SecP1_2026-27.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T08:05:27+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Rai_SecP1_2026-27.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T08:05:27+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Russian_SecP1_2026-27.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T08:05:27+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Sanskrit_Communiucative_SecP1_2026-27.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T08:05:27+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Sanskrit_SecP1IX_2026-27.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T08:05:27+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Sanskrit_SecP1_2026-27.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T08:05:27+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Santhali_SecP1_2026-27.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T08:05:27+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/ScienceAd_SecP1_2026-27.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T08:05:27+00:00"
   },
   "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/ScienceSt_SecP1_2026-27.pdf": {
     "http": 200,
@@ -410,6 +720,16 @@
     "status": "Reachable",
     "time": "2026-12-23T20:11:30+00:00"
   },
+  "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Sherpa_SecP1_2026-27.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T08:05:27+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Sindhi_SecP1_2026-27.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T08:05:27+00:00"
+  },
   "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1IX_2026-27.pdf": {
     "http": 200,
     "status": "Reachable",
@@ -419,6 +739,11 @@
     "http": 200,
     "status": "Reachable",
     "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Spanish_SecP1_2026-27.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T08:05:27+00:00"
   },
   "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Accountancy_SecP2_2026-27.pdf": {
     "http": 200,

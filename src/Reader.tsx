@@ -228,7 +228,8 @@ export function Reader({ lesson: l }: { lesson: Lesson }) {
       row.grade === l.grade &&
       row.subject === l.subject &&
       row.language === l.language &&
-      row.board === l.board,
+      row.board === l.board &&
+      (l.source === 'ref-38' ? row.source === l.source : row.source !== 'ref-38'),
   )
   const index = siblings.indexOf(l),
     prev = siblings[index - 1],
@@ -282,7 +283,9 @@ export function Reader({ lesson: l }: { lesson: Lesson }) {
       </aside>
       <article style={{ fontSize: size }}>
         <div className="muted">
-          {tr('Class')} {l.grade} · {l.subject} · {l.board || 'General practice'} · {l.language}
+          {tr('Class')} {l.grade} · {l.subject} ·{' '}
+          {l.source === 'ref-38' ? 'NCERT · 2026–27 reprint' : l.board || 'General practice'} ·{' '}
+          {l.language}
         </div>
         <h1 lang={l.language === 'Hindi' ? 'hi' : l.language === 'Marathi' ? 'mr' : 'en'}>{l.title}</h1>
         <div className="reader-tools">
@@ -365,6 +368,11 @@ export function Reader({ lesson: l }: { lesson: Lesson }) {
               ))}
           </details>
         )}
+        {l.source === 'ref-38' && (
+          <a href="/ncert-class-10-maths" className="inline-link">
+            NCERT Class 10 Mathematics · {tr('Chapter list')} →
+          </a>
+        )}
         {l.board === 'MSBSHSE' && (
           <a className="inline-link" href="/boards/msbshse">
             Explore Maharashtra textbooks →
@@ -373,11 +381,13 @@ export function Reader({ lesson: l }: { lesson: Lesson }) {
         <h2 id="source">{tr('Source')}</h2>
         <p className="muted">
           {l.review}.{' '}
-          {l.board === 'MSBSHSE'
-            ? 'Publisher textbook reference · confirm the edition with your school'
-            : l.board
-              ? 'Official syllabus reference'
-              : 'Suggested textbook library for further reading'}
+          {l.source === 'ref-38'
+            ? 'NCERT Mathematics, Class X, 2026–27 reprint. These independent notes cover selected concepts from this chapter'
+            : l.board === 'MSBSHSE'
+              ? 'Publisher textbook reference · confirm the edition with your school'
+              : l.board
+                ? 'Official syllabus reference'
+                : 'Suggested textbook library for further reading'}
           .
         </p>
         {original && <ResultRow r={original} />}

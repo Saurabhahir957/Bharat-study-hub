@@ -36,7 +36,12 @@ const practiceSets = [
   },
   ...exams,
   ...lessons.map((l) => ({
-    title: 'Class ' + l.grade + ' · ' + l.title,
+    title:
+      'Class ' +
+      l.grade +
+      ' · ' +
+      l.title +
+      (l.source === 'ref-38' ? ' · NCERT' : l.board ? ' · ' + l.board : ''),
     id: l.id,
     questions: chapterQuestions(l),
   })),
@@ -373,9 +378,8 @@ export function Flashcards() {
     [n, go] = useState(0),
     [back, flip] = useState(false)
   useEffect(() => set(params.get('lesson') || ''), [params])
-  const list = lessons.some((l) => l.id === id)
-    ? questionBank.filter((q) => q.topic === lessons.find((l) => l.id === id)?.title)
-    : questionBank
+  const selected = lessons.find((l) => l.id === id)
+  const list = selected ? chapterQuestions(selected) : questionBank
   const q = list[n % list.length]
   return (
     <>
@@ -392,7 +396,7 @@ export function Flashcards() {
           <option value="">{tr('All lessons')}</option>
           {lessons.map((l) => (
             <option key={l.id} value={l.id}>
-              {l.title}
+              {l.title} · {l.source === 'ref-38' ? 'NCERT' : l.board || l.subject} · {l.grade}
             </option>
           ))}
         </select>

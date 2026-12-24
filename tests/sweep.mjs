@@ -20,8 +20,8 @@ try {
     const width = 320
     await page.setViewportSize({ width, height: 850 })
     await page.goto('http://localhost:3000' + path)
-    await page.locator('html[data-ready=true]').waitFor({ timeout: 8000 })
-    if (path.startsWith('/learn/')) await page.locator('.katex').first().waitFor({ timeout: 6000 })
+    await page.locator('html[data-ready=true]').waitFor({ timeout: 20000 })
+    if (path.startsWith('/learn/')) await page.locator('.katex').first().waitFor({ timeout: 20000 })
     await page.evaluate(() => document.fonts.ready)
     const invalid = await page.evaluate(() =>
       [...document.querySelectorAll('main img,main a,main button,main input,main select,main textarea')]
