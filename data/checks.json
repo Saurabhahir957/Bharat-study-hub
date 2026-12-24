@@ -1,7 +1,7 @@
 {
   "https://apopenschool.ap.gov.in/": {
     "status": "Robots check inconclusive",
-    "time": "2026-12-23T20:11:30+00:00"
+    "time": "2026-12-24T03:56:17+00:00"
   },
   "https://asseb.in/": {
     "http": 200,
@@ -15,24 +15,294 @@
   },
   "https://bie.ap.gov.in/papers": {
     "status": "Robots check inconclusive",
-    "time": "2026-12-23T20:30:27+00:00"
+    "time": "2026-12-24T03:56:17+00:00"
   },
   "https://bieap.apcfss.in/": {
     "status": "Robots check inconclusive",
-    "time": "2026-12-23T20:11:30+00:00"
+    "time": "2026-12-24T03:56:17+00:00"
   },
   "https://biharboardonline.bihar.gov.in/": {
     "status": "Robots check inconclusive",
-    "time": "2026-12-23T20:11:30+00:00"
+    "time": "2026-12-24T03:56:17+00:00"
   },
   "https://books.ebalbharati.in/": {
     "http": 200,
     "status": "Reachable",
     "time": "2026-12-23T20:11:30+00:00"
   },
+  "https://books.ebalbharati.in/pdfs/1001000608.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://books.ebalbharati.in/pdfs/1001000609.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://books.ebalbharati.in/pdfs/1001030024.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://books.ebalbharati.in/pdfs/1002000609.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://books.ebalbharati.in/pdfs/1002030024.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://books.ebalbharati.in/pdfs/1002030027.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://books.ebalbharati.in/pdfs/1003000265.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://books.ebalbharati.in/pdfs/1003000270.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://books.ebalbharati.in/pdfs/1003000608.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://books.ebalbharati.in/pdfs/1003000609.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://books.ebalbharati.in/pdfs/1003010491.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://books.ebalbharati.in/pdfs/1003020011.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://books.ebalbharati.in/pdfs/1003030024.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://books.ebalbharati.in/pdfs/1103000662.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://books.ebalbharati.in/pdfs/1103010011.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://books.ebalbharati.in/pdfs/1103010503.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://books.ebalbharati.in/pdfs/1103020029.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://books.ebalbharati.in/pdfs/1103020415.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://books.ebalbharati.in/pdfs/1103020417.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://books.ebalbharati.in/pdfs/1103020422.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://books.ebalbharati.in/pdfs/1103020423.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://books.ebalbharati.in/pdfs/1103020424.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://books.ebalbharati.in/pdfs/1103020425.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://books.ebalbharati.in/pdfs/1103030414.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://books.ebalbharati.in/pdfs/1103030418.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://books.ebalbharati.in/pdfs/1103030419.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://books.ebalbharati.in/pdfs/1103030421.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://books.ebalbharati.in/pdfs/1103040026.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://books.ebalbharati.in/pdfs/1201010503.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://books.ebalbharati.in/pdfs/1201020416.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://books.ebalbharati.in/pdfs/1203010011.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://books.ebalbharati.in/pdfs/1203010498.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://books.ebalbharati.in/pdfs/1203010499.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://books.ebalbharati.in/pdfs/1203010500.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://books.ebalbharati.in/pdfs/1203010502.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://books.ebalbharati.in/pdfs/1203020009.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://books.ebalbharati.in/pdfs/1203020029.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://books.ebalbharati.in/pdfs/1203020415.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://books.ebalbharati.in/pdfs/1203020416.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://books.ebalbharati.in/pdfs/1203020417.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://books.ebalbharati.in/pdfs/1203020423.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://books.ebalbharati.in/pdfs/1203020424.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://books.ebalbharati.in/pdfs/1203020425.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://books.ebalbharati.in/pdfs/1203030414.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://books.ebalbharati.in/pdfs/1203030418.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://books.ebalbharati.in/pdfs/1203030419.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://books.ebalbharati.in/pdfs/1203030421.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://books.ebalbharati.in/pdfs/1203040026.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://books.ebalbharati.in/pdfs/902000609.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://books.ebalbharati.in/pdfs/903000608.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://books.ebalbharati.in/pdfs/903010491.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://books.ebalbharati.in/pdfs/903020011.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://books.ebalbharati.in/pdfs/903020456.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://books.ebalbharati.in/pdfs/903030024.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
   "https://bse.ap.gov.in/": {
     "status": "Robots check inconclusive",
-    "time": "2026-12-23T20:11:30+00:00"
+    "time": "2026-12-24T03:56:17+00:00"
   },
   "https://bseh.org.in/home": {
     "http": 200,
@@ -46,7 +316,7 @@
   },
   "https://bsem.nic.in/": {
     "status": "Robots check inconclusive",
-    "time": "2026-12-23T20:11:30+00:00"
+    "time": "2026-12-24T03:56:17+00:00"
   },
   "https://bsmeb.org/": {
     "http": 200,
@@ -173,6 +443,141 @@
     "status": "Reachable",
     "time": "2026-12-23T20:11:30+00:00"
   },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/Gurung-SQP.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/HindiCourseA-MS.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/HindiCourseA-SQP.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/HindiCourseB-MS.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/HindiCourseB-SQP.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/HindustaniMelodic-MS.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/HindustaniMelodic-SQP.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/HindustaniMusicPercussion-MS.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/HindustaniMusicPercussion-SQP.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/HindustaniVocal-MS.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/HindustaniVocal-SQP.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/HomeScience-MS.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/HomeScience-SQP.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/Japanese-MS.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/Japanese-SQP.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/Kannada-MS.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/Kannada-SQP.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/Kashmiri-MS.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/Kashmiri-SQP.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/Kokborok-MS.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/Kokborok-SQP.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/Malayalam-MS.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/Malayalam-SQP.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/Manipuri-MS.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/Manipuri-SQP.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/Marathi-MS.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/Marathi-SQP.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
   "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/MathsBasic-MS.pdf": {
     "http": 200,
     "status": "Reachable",
@@ -193,6 +598,106 @@
     "status": "Reachable",
     "time": "2026-12-23T20:11:30+00:00"
   },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/NCC-MS.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/NCC-SQP.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/Nepali-MS.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/Nepali-SQP.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/Odia-MS.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/Odia-SQP.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/Painting-MS.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/Painting-SQP.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/Persian-MS.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/Persian-SQP.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/Punjabi-MS.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/Punjabi-SQP.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/RAI-MS.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/RAI-SQP.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/Russian-MS.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/Russian-SQP.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/Sanskrit-Comm-MS.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/Sanskrit-Comm-SQP.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/Sanskrit-MS.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/Sanskrit-SQP.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
   "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/Science-MS.pdf": {
     "http": 200,
     "status": "Reachable",
@@ -203,6 +708,16 @@
     "status": "Reachable",
     "time": "2026-12-23T20:11:30+00:00"
   },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/Sindhi-MS.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/Sindhi-SQP.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
   "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/SocialScience-MS.pdf": {
     "http": 200,
     "status": "Reachable",
@@ -212,6 +727,61 @@
     "http": 200,
     "status": "Reachable",
     "time": "2026-12-23T20:11:30+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/Spanish-MS.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/Spanish-SQP.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/Tamang-MS.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/Tamang-SQP.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/Thai-MS.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/Thai-SQP.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/UrduA-MS.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/UrduA-SQP.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/UrduB-MS.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/UrduB-SQP.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://cbseacademic.nic.in/web_material/SQP/ClassX_2026_27/error.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-24T03:59:14+00:00"
   },
   "https://cetcell.mahacet.org/wp-content/uploads/2026/11/Cet_2027_28.pdf": {
     "http": 200,
@@ -225,7 +795,7 @@
   },
   "https://chseodisha.nic.in/": {
     "status": "Robots check inconclusive",
-    "time": "2026-12-23T20:11:30+00:00"
+    "time": "2026-12-24T03:56:17+00:00"
   },
   "https://ciet.ncert.gov.in/pmevidyadthtvchannelslist": {
     "http": 200,
@@ -269,11 +839,11 @@
   },
   "https://dge.tn.gov.in/questionbank.html": {
     "status": "Robots check inconclusive",
-    "time": "2026-12-23T20:11:30+00:00"
+    "time": "2026-12-24T03:56:17+00:00"
   },
   "https://diksha.gov.in/": {
     "status": "Robots check inconclusive",
-    "time": "2026-12-23T20:11:30+00:00"
+    "time": "2026-12-24T03:56:17+00:00"
   },
   "https://dsel.education.gov.in/scheme/nmmss": {
     "http": 404,
@@ -287,7 +857,7 @@
   },
   "https://epathshala.nic.in/QR/books/11InformaticsPractice/DatabaseDesign2ndEdition.pdf": {
     "status": "Robots check inconclusive",
-    "time": "2026-12-23T20:13:57+00:00"
+    "time": "2026-12-24T03:56:17+00:00"
   },
   "https://hpbose.org/": {
     "http": 200,
@@ -321,17 +891,17 @@
   },
   "https://jkbose.nic.in/": {
     "status": "Robots check inconclusive",
-    "time": "2026-12-23T20:11:30+00:00"
+    "time": "2026-12-24T03:56:17+00:00"
   },
   "https://kseab.karnataka.gov.in/english": {
     "http": 307,
     "status": "Redirect",
-    "time": "2026-12-23T20:11:30+00:00"
+    "time": "2026-12-24T03:56:17+00:00"
   },
   "https://mahahsscboard.in/": {
     "http": 302,
     "status": "Redirect",
-    "time": "2026-12-23T20:11:30+00:00"
+    "time": "2026-12-24T03:56:17+00:00"
   },
   "https://msbos.mh-ssc.ac.in/": {
     "http": 200,
@@ -341,16 +911,15 @@
   "https://nbsenl.edu.in/": {
     "http": 503,
     "status": "Pending",
-    "time": "2026-12-23T20:11:30+00:00"
+    "time": "2026-12-24T03:56:17+00:00"
   },
   "https://nbsenl.edu.in/cms/document/58/syllabi": {
-    "http": 503,
-    "status": "Pending",
-    "time": "2026-12-23T20:30:27+00:00"
+    "status": "Robots check inconclusive",
+    "time": "2026-12-24T03:56:17+00:00"
   },
   "https://ncert.nic.in/textbook.php": {
     "status": "Robots check inconclusive",
-    "time": "2026-12-23T20:11:30+00:00"
+    "time": "2026-12-24T03:56:17+00:00"
   },
   "https://neet.nta.nic.in/document/syllabus-for-neet-ug-2026-examination/": {
     "http": 200,
@@ -364,11 +933,11 @@
   },
   "https://rajeduboard.rajasthan.gov.in/": {
     "status": "Robots check inconclusive",
-    "time": "2026-12-23T20:11:30+00:00"
+    "time": "2026-12-24T03:56:17+00:00"
   },
   "https://rajeduboard.rajasthan.gov.in/books/model.htm": {
     "status": "Robots check inconclusive",
-    "time": "2026-12-23T20:11:30+00:00"
+    "time": "2026-12-24T03:56:17+00:00"
   },
   "https://rcbhopal.nios.ac.in/page/secondary-courses-material.html": {
     "http": 200,
@@ -407,7 +976,7 @@
   },
   "https://scert.telangana.gov.in/pdf/publication/ebooks/10%20mathematics%20em%202024-25.pdf": {
     "status": "Robots check inconclusive",
-    "time": "2026-12-23T20:30:27+00:00"
+    "time": "2026-12-24T03:56:17+00:00"
   },
   "https://sos.cg.nic.in/": {
     "http": 200,
@@ -451,23 +1020,23 @@
   },
   "https://wbbme.org/": {
     "status": "Robots check inconclusive",
-    "time": "2026-12-23T20:11:30+00:00"
+    "time": "2026-12-24T03:56:17+00:00"
   },
   "https://wbbprimaryeducation.org/": {
     "status": "Robots check inconclusive",
-    "time": "2026-12-23T20:11:30+00:00"
+    "time": "2026-12-24T03:56:17+00:00"
   },
   "https://wbbse.wb.gov.in/": {
     "status": "Robots check inconclusive",
-    "time": "2026-12-23T20:11:30+00:00"
+    "time": "2026-12-24T03:56:17+00:00"
   },
   "https://wbchse.wb.gov.in/": {
     "status": "Robots check inconclusive",
-    "time": "2026-12-23T20:11:30+00:00"
+    "time": "2026-12-24T03:56:17+00:00"
   },
   "https://wbchse.wb.gov.in/student/curriculum-syllabus/": {
     "status": "Robots check inconclusive",
-    "time": "2026-12-23T20:11:30+00:00"
+    "time": "2026-12-24T03:56:17+00:00"
   },
   "https://wbcros.ac.in/": {
     "http": 200,
@@ -481,11 +1050,11 @@
   },
   "https://www.bse.ap.gov.in/MQP_26/General%20Science%20Paper%20II%20%28TM%29%20Model%20Paper%201.pdf": {
     "status": "Robots check inconclusive",
-    "time": "2026-12-23T20:30:27+00:00"
+    "time": "2026-12-24T03:56:17+00:00"
   },
   "https://www.bsem.nic.in/downloads/qDesignRevCurriculum.pdf": {
     "status": "Robots check inconclusive",
-    "time": "2026-12-23T20:30:27+00:00"
+    "time": "2026-12-24T03:56:17+00:00"
   },
   "https://www.bseodisha.ac.in/": {
     "http": 200,
@@ -499,7 +1068,7 @@
   },
   "https://www.bsetelangana.gov.in/": {
     "status": "Robots check inconclusive",
-    "time": "2026-12-23T20:11:30+00:00"
+    "time": "2026-12-24T03:56:17+00:00"
   },
   "https://www.bssbpatna.ac/": {
     "http": 200,
@@ -524,15 +1093,15 @@
   "https://www.cisce.org/wp-content/uploads/2025/02/1.-Regulations.pdf": {
     "http": 301,
     "status": "Redirect",
-    "time": "2026-12-23T20:13:57+00:00"
+    "time": "2026-12-24T03:56:17+00:00"
   },
   "https://www.dge.tn.gov.in/": {
     "status": "Robots check inconclusive",
-    "time": "2026-12-23T20:11:30+00:00"
+    "time": "2026-12-24T03:56:17+00:00"
   },
   "https://www.dhsekerala.gov.in/": {
     "status": "Robots check inconclusive",
-    "time": "2026-12-23T20:11:30+00:00"
+    "time": "2026-12-24T03:56:17+00:00"
   },
   "https://www.education.gov.in/sites/upload_files/mhrd/files/upload_document/Scheme_NMMS_updated_12022019.pdf": {
     "http": 404,
@@ -571,23 +1140,23 @@
   },
   "https://www.mbse-govt.in/": {
     "status": "Robots check inconclusive",
-    "time": "2026-12-23T20:11:30+00:00"
+    "time": "2026-12-24T03:56:17+00:00"
   },
   "https://www.mpbse.nic.in/": {
     "status": "Robots check inconclusive",
-    "time": "2026-12-23T20:11:30+00:00"
+    "time": "2026-12-24T03:56:17+00:00"
   },
   "https://www.mpbse.nic.in/ModelPaper.html": {
     "status": "Robots check inconclusive",
-    "time": "2026-12-23T20:11:30+00:00"
+    "time": "2026-12-24T03:56:17+00:00"
   },
   "https://www.mpbse.nic.in/ModelPaper/2026-27/10th%20Maths%20%28standard%29.PDF": {
     "status": "Robots check inconclusive",
-    "time": "2026-12-23T20:11:30+00:00"
+    "time": "2026-12-24T03:56:17+00:00"
   },
   "https://www.mpsos.nic.in/": {
     "status": "Robots check inconclusive",
-    "time": "2026-12-23T20:11:30+00:00"
+    "time": "2026-12-24T03:56:17+00:00"
   },
   "https://www.nios.ac.in/": {
     "http": 200,
@@ -610,10 +1179,10 @@
   },
   "https://www.upsc.gov.in/uploads/2026/05/National-Defence-Academy-and-Naval-Academy-Examination-I-2026-Notice-E.pdf": {
     "status": "Robots check inconclusive",
-    "time": "2026-12-23T20:11:30+00:00"
+    "time": "2026-12-24T03:56:17+00:00"
   },
   "https://www.upsc.gov.in/uploads/2026/05/QP-NDA-NA-I-26-MATHEMATICS-130426.pdf": {
     "status": "Robots check inconclusive",
-    "time": "2026-12-23T20:11:30+00:00"
+    "time": "2026-12-24T03:56:17+00:00"
   }
 }

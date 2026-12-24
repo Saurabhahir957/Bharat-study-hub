@@ -54,7 +54,9 @@
     "name": "Maharashtra State Board of Secondary and Higher Secondary Education",
     "url": "https://mahahsscboard.in/",
     "grades": [
+      9,
       10,
+      11,
       12
     ],
     "evidence": "https://www.education.gov.in/sites/upload_files/mhrd/files/List_School_Boards.pdf",

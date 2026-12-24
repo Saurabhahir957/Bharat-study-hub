@@ -1,4 +1,6 @@
 # Resume Bharat Study Hub
+Phase 2 in progress. Run npm run coverage after every import. Use BATCH_PER_HOST=60 npm run audit:links for bounded checks. Continue with TASKS.md.
+
 
 The project lives at `/workspace/bharat-study-hub` on local branch main. There is no GitHub remote. The Cloud preview is configured to restart the built server on port 3000. Use the following steps in a fresh checkout or after changes.
 

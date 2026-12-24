@@ -15,8 +15,9 @@ for table in ('resources', 'boards'):
         parts = urllib.parse.urlsplit(url)
         if parts.scheme != 'https' or parts.netloc not in allowed or parts.username:
             raise ValueError('Unreviewed URL '+url)
+        if os.getenv('CHECK_HOST') and parts.netloc!=os.getenv('CHECK_HOST'):continue
         last = checks.get(url, {}).get('time')
-        if last and (now - datetime.datetime.fromisoformat(last)).days < int(os.getenv('MAX_DAYS','7')):
+        if last and not (os.getenv('RETRY_PENDING') and checks[url]['status'] in ('Pending','Redirect','Robots check inconclusive')) and (now - datetime.datetime.fromisoformat(last)).days < int(os.getenv('MAX_DAYS','7')):
             continue
         groups.setdefault(parts.netloc, set()).add(url)
 
@@ -44,7 +45,7 @@ def group(item):
     if rate:
         pause = max(pause, rate.seconds / max(rate.requests,1))
     results = {}
-    for url in sorted(urls):
+    for url in sorted(urls,reverse=True)[:int(os.getenv('BATCH_PER_HOST','60'))]:
         if code not in (200,404,410) or (code==200 and mime=='text/html'):
             result = 'Robots check inconclusive'
         elif not rp.can_fetch(agent,url):

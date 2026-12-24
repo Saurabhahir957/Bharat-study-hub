@@ -8,3 +8,7 @@
 7. Added 12 state resource records, eight CBSE Class 10 modules, printable practice sheets, lab guidance and coverage generation. Production metadata and the interactive suite passed. Viewport checks identified tight spacing at 881–1100 px.
 8. Final production build generated 136 routes and a 404. All-route Chromium sweep and 20 homepage widths passed after the spacing fix. The release fixture generated 96 indexable URLs. Tested offline access, print, accessibility rules, filtering, timers and permissions. Lighthouse produced 99 performance, 100 accessibility, 100 best practices and 66 SEO in private mode.
 9. Prepared free hosting guidance, verification evidence, coverage limits and a prioritized editorial backlog. Local-only administration, downloaded reports and disabled advertising remain the defaults.
+
+## 24 December 2026 · Phase 2 catalogue
+
+Reviewed official search results board by board and rechecked pending endpoints within policy. Imported unique document references from CBSE Academic curriculum and four sample-paper sessions. Recorded Balbharati book and unit metadata for Classes 9–12 and expanded regional coverage. Direct link monitoring is bounded per host and resumable. Source identification, HTTP reachability, current applicability and teacher verification remain distinct.

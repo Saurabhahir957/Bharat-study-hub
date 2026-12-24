@@ -56,8 +56,10 @@ const coverage = [
     ' additional MCQs. Timed practice reuses these banks.',
   '- ' +
     lessons.filter((l) => l.board).length +
-    ' lessons reference a board syllabus. The rest are standalone revision. Educator sign-off remains pending for all.',
-  '## Board coverage',
+    ' lessons reference board-specific resources. The rest are standalone revision. Educator sign-off remains pending for all.',
+  '- ' + sources.filter(r=>r.review.startsWith("Official index")).length + " references transcribed from official CBSE indexes. Individual availability is tracked separately.",
+  "- " + Object.values(read("chapters")).flat().length + " indexed contents entries across " + Object.keys(read("chapters")).length + " Balbharati editions. Entries include literary units and parallel media. Session applicability is unconfirmed.",
+  "## Board coverage",
   'Grade shortcuts are provisional. The grade, stream and language of an individual listing take priority. A dash means no tagged content.',
   table(
     [
@@ -91,7 +93,7 @@ const coverage = [
       .map((l) => [l.grade, l.subject, l.language, l.board || 'General', l.title, l.questions.length]),
   ),
   '## Medium coverage',
-  'Publisher filters indicate possible media in a collection, not availability of each combination. Interface language is English.',
+  'Publisher filters indicate possible media in a collection, not availability of each combination. Interface and content languages are tracked separately.',
   table(
     ['Medium', 'Publisher listings', 'Original lessons'],
     languages.map((l) => [
@@ -143,12 +145,12 @@ fs.writeFileSync(
     '## Official resources',
     'The date of source identification is separate from the automated HTTP check. A redirect, server error or inconclusive robots policy is not counted as a successful response.',
     table(
-      ['ID', 'Official source', 'Publisher', 'Identified', 'HTTP check', 'Checked on'],
+      ['ID', 'Official source', 'Publisher', 'Identified', "Evidence", 'HTTP check', 'Checked on'],
       sources.map((r) => [
         r.id,
         ref(r),
         r.publisher,
-        r.verified,
+        r.verified, r.review,
         status(r),
         audit[r.url]?.time.slice(0, 10) || '—',
       ]),
