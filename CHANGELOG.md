@@ -1,8 +1,8 @@
 # Changelog
 
-## GitHub migration checkpoint
+## GitHub migration
 
-- Preserved complete local Git history, project data and the in-progress Maharashtra documentation.
+- Published the complete verified source and Git history to the owner-approved public main branch. Preserved the in-progress Maharashtra documentation.
 - Added shared agent instructions, project status, a handover and an environment example.
 - Added a dependency-free formatting and syntax check using the installed formatter and system runtimes.
 - Updated the regression runner to wait for the DOM and application readiness. Slow ancillary resources no longer block navigation until the entire load event.

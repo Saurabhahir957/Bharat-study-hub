@@ -3,7 +3,7 @@
 | Area | Status |
 |---|---|
 | Project | Bharat Study Hub. Vite, React and TypeScript frontend, generated static routes, Node preview and private editorial server, optional PostgreSQL schema |
-| Repository | GitHub destination configured as origin. See HANDOVER.md for migration state |
+| Repository | Public main is published and tracks origin. See HANDOVER.md for verification |
 | Preview | Existing Cloud port 3000. See DEPLOYMENT_GUIDE.md for staging and rollback |
 | Focus | Maharashtra State Board. Other boards are outside the current content scope |
 | Class 8 | Five English-medium editions have 84 structured guides and 149 selected solutions or reading responses. The bank has 420 interactive items, 168 written prompts and 121 printable arrangements |
@@ -19,4 +19,4 @@
 
 ## Migration verification
 
-Recovered the eight uncommitted documents and added the shared workflow files. Formatting, TypeScript, staged build, browser regression, content, editor, database role checks, SEO and dependency audit passed. The GitHub destination is public and initially had no refs. Write access is established by a dry run. The source history stays local pending the visibility decision. The existing Class 8 preview responded with 200 on port 3000 in the Cloud workspace.
+Recovered the eight uncommitted documents and added the shared workflow files. Formatting, TypeScript, staged build, browser regression, content, editor, database role checks, SEO and dependency audit passed. The owner approved public access. The full source tree and Git history were pushed to the previously empty main branch. The first remote commit and its 118-file tree matched the verified local checkpoint. The existing Class 8 preview responded with 200 on port 3000 in the Cloud workspace.

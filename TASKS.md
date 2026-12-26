@@ -40,5 +40,5 @@
 - [x] Configure the requested GitHub origin, fetch refs, and verify write access with a dry run.
 - [x] Add shared agent instructions, status, handover, changelog and environment example.
 - [x] Verify the build, regression suite, locked dependencies and release content.
-- [ ] Resolve the public repository visibility decision, push the runnable source tree and verify the remote commit.
-- [ ] Resume the Maharashtra-only content queue after confirming the source migration.
+- [x] Push the approved public source and history to main. Verify the remote commit and all 118 files in the initial tree.
+- [x] Resume the Maharashtra-only content queue after confirming the source migration.
