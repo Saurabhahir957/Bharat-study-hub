@@ -33,3 +33,12 @@
 5. **Exams and language.** Source current official timing, subject and section rules for each exam and state scholarship variant. Expand reviewed question pools before adding full-length tests. Complete untranslated help and error text, calculator labels, metadata and policy translations. Review Hindi and Marathi with educators, then add further languages with native script and layout checks.
 6. **Operations.** Set up authorized feedback delivery, rights review and malware scanning for external documents. Keep manual staff review and private storage. If shared editing is needed, connect an approved Auth service, enrol staff, test the deployed policies, implement catalogue synchronization and independently review publication logs.
 7. **Release.** Retest on physical low-end Android, iOS and with screen readers. Profile script evaluation and hydration on the homepage and Maharashtra board. Investigate the high Lighthouse blocking times in TEST_REPORT.md, reduce initial script work and repeat on a calibrated mobile device. Check PWA upgrades, storage pressure and metered networks. Further split global search and large worksheet sets by demand. Configure an approved GitHub remote, final HTTPS host, header rules, redirects and Search Console. Keep monetization off until an eligible operator completes privacy and sponsorship checks.
+
+## GitHub migration checkpoint
+
+- [x] Verify a complete local backup and preserve the original Git history and uncommitted documentation.
+- [x] Configure the requested GitHub origin, fetch refs, and verify write access with a dry run.
+- [x] Add shared agent instructions, status, handover, changelog and environment example.
+- [x] Verify the build, regression suite, locked dependencies and release content.
+- [ ] Resolve the public repository visibility decision, push the runnable source tree and verify the remote commit.
+- [ ] Resume the Maharashtra-only content queue after confirming the source migration.

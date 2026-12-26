@@ -16,3 +16,7 @@
 1. Close Class 8 edition and medium gaps. Verify current prescriptions, remaining exercise coverage, curriculum alignment, translations and official exam material with publisher evidence and an educator.
 2. Expand Classes 1–7 and then the Classes 9–12 subject, medium and stream sets from verified sources.
 3. Retain the release evidence and run the checks in AGENTS.md before updating the preview.
+
+## Migration verification
+
+Recovered the eight uncommitted documents and added the shared workflow files. Formatting, TypeScript, staged build, browser regression, content, editor, database role checks, SEO and dependency audit passed. The GitHub destination is public and initially had no refs. Write access is established by a dry run. The source history stays local pending the visibility decision. The existing Class 8 preview responded with 200 on port 3000 in the Cloud workspace.

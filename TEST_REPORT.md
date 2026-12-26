@@ -11,7 +11,7 @@ The results below apply to the current build. The older Phase 2 report further d
 - The earlier local PostgreSQL, role separation, CLI, private editor and dependency audit checks passed. No live Supabase instance was used. No vulnerabilities were reported by npm audit at the time of the check.
 - The Class 8 HTML file measured 93,966 bytes before compression and 22,501 bytes with Python gzip. The 18 Maharashtra content chunks totalled 99,764 bytes using the same compression and were excluded from service worker precaching. These are file sizes. A full network waterfall, current Lighthouse score, Firefox, WebKit, screen reader and physical device checks for the new rooms are outstanding.
 
-The persisted regression run at the interruption passed the interactive flows then timed out waiting for the full load event during the accessibility sweep. The migration checkpoint reruns it with a DOM readiness wait and a separate navigation timeout.
+The regression run at the interruption passed the interactive flows then timed out during the accessibility sweep. The migration rerun used a DOM readiness wait and a separate navigation timeout. It passed all 167 routes, 5,768 internal link occurrences, student flows and 11 accessibility samples. The rerun recorded zero browser errors and zero axe findings.
 # Phase 2 verification · 24 December 2026
 
 Checks ran against the local production build. The QA archive contains machine output, screenshots, two example print exports and the Lighthouse reports. See [RESUME.md](RESUME.md) for commands and [KNOWN_LIMITATIONS.md](KNOWN_LIMITATIONS.md) for the scope of this release.
@@ -55,3 +55,11 @@ The noindex directive in the private build failed the crawlability audit as inte
 ## Verification limits
 
 The local checks did not certify board recognition, publisher rights or the accuracy of answers. Of 1,458 searchable external listings, 396 directly returned successful responses, 997 had no direct check, 62 had inconclusive robots checks, two remained pending and one redirected. Two broken references were excluded from search. No live Supabase instance was connected. No paid service, public site or advertising was activated.
+
+## GitHub migration checks · 26 December 2026
+
+- The complete pre-edit checkout archive, history bundle and patch for eight uncommitted documents were read back successfully. Checksums matched.
+- The local history and staged changes were checked for excluded paths and common credential patterns. No matches were found. The data uses external official PDF links.
+- Formatting and syntax checks passed. The isolated production build passed TypeScript and rendered 167 routes plus the custom 404. The inventory check passed for 331 files in the running build.
+- Class 8 content, CLI validation, local PostgreSQL roles, the private editor, public-mode SEO and dependency auditing passed. npm audit reported zero known vulnerabilities. Publisher reachability uses the verified audit cache from this Maharashtra release.
+- GitHub authenticated a push dry run to an initially empty public repository. The dry run sent no project files. External preview gateway access from the owner's device remains unverified.
