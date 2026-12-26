@@ -1,7 +1,7 @@
 import { tr } from './i18n'
 import { Calculators } from './Calculators'
 import { Sponsorship } from './Sponsorship'
-import { useEffect, useState } from 'react'
+import { lazy, Suspense, useEffect, useState } from 'react'
 import {
   boards,
   boardPath,
@@ -28,6 +28,39 @@ import {
 import { Reader } from './Reader'
 import { Quiz, Personal, Planner, Flashcards } from './Tools'
 
+const Maharashtra = lazy(() => import('./Maharashtra'))
+function ClassRoom({ grade }: { grade: number }) {
+  const [view, setView] = useState('loading')
+  useEffect(() => {
+    const params = new URLSearchParams(location.search)
+    setView(
+      params.get('board') === 'MSBSHSE' ||
+        (grade === 8 && !params.has('board') && !params.has('library'))
+        ? 'mh'
+        : 'general',
+    )
+  }, [grade])
+  const loading = (
+    <div className="panel" role="status">
+      Opening your class…
+    </div>
+  )
+  if (view === 'loading' && grade === 8) return loading
+  if (view === 'mh')
+    return (
+      <Suspense fallback={loading}>
+        <Maharashtra grade={grade} />
+      </Suspense>
+    )
+  return (
+    <>
+      <a className="inline-link" href={'/class/' + grade + '?board=MSBSHSE'}>
+        Maharashtra State Board · Study room →
+      </a>
+      <Materials kind="class" grade={grade} />
+    </>
+  )
+}
 const policies: Record<string, string[]> = {
   about: [
     'Bharat Study Hub is an independent, free study library for school students in India. You can read notes and practise without creating an account.',
@@ -149,7 +182,7 @@ export function App({ path }: { path: string }) {
     if (kind === 'ncert-class-10-maths') return <MathsBook />
     if (kind === 'boards') return b ? <BoardPage b={b} /> : <Directory />
     if (kind === 'classes') return <Classes />
-    if (kind === 'class') return <Materials kind={kind} grade={+id} />
+    if (kind === 'class') return <ClassRoom grade={+id} />
     if (kind === 'languages') return <LanguagesPage />
     if (kind === 'exams') return exam ? <ExamPage exam={exam} /> : <Exams />
     if (kind === 'learn' && lesson) return <Reader lesson={lesson} />

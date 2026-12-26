@@ -1,0 +1,50 @@
+.mh-spot {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+.mh-interact {
+  margin: 1.4em 0;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 14px;
+  background: var(--subtle);
+  break-inside: avoid;
+}
+.mh-interact svg {
+  display: block;
+  margin: 0 auto;
+  width: 100%;
+  max-width: 430px;
+  border-radius: 10px;
+  background: #fff;
+}
+.mh-interact label {
+  display: flex;
+  gap: 0.6rem;
+  align-items: center;
+  flex-wrap: wrap;
+  font-size: 1rem;
+  font-weight: 700;
+  margin: 0.6rem 0;
+}
+.mh-interact input[type='range'] {
+  flex: 1 1 160px;
+  max-width: 100%;
+  height: 40px;
+  accent-color: var(--primary);
+  cursor: pointer;
+  padding: 0;
+}
+.mh-interact figcaption {
+  font-size: 0.95em;
+  line-height: 1.65;
+}
+@media print {
+  .mh-interact label {
+    display: none;
+  }
+  .mh-interact figcaption {
+    color: #102349;
+  }
+}

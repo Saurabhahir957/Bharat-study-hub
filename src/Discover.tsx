@@ -70,6 +70,13 @@ export function Rows({ rows, q, suffix }: { rows: Result[]; q?: string; suffix?:
                         <a className="inline-link" href={'/learn/' + lesson.id}>
                           {title} →
                         </a>
+                      ) : r.board === 'MSBSHSE' && r.grades[0] === 8 ? (
+                        <a
+                          className="inline-link"
+                          href={'/class/8?board=MSBSHSE&book=' + r.resource?.id + '&chapter=' + (i + 1)}
+                        >
+                          {title} →
+                        </a>
                       ) : (
                         title
                       )}
@@ -382,6 +389,21 @@ export function BoardPage({ b }: { b: (typeof boards)[number] }) {
         Directory reviewed {b.reviewed} · Session and eligibility checks pending.
       </small>
 
+      {b.id === 'MSBSHSE' && (
+        <Section title="Maharashtra study rooms">
+          <div className="flex flex-wrap gap-2">
+            {grades.map((g) => (
+              <a
+                key={g}
+                className={String(g) === '8' ? 'btn' : 'outline'}
+                href={'/class/' + g + '?board=MSBSHSE'}
+              >
+                Standard {g}
+              </a>
+            ))}
+          </div>
+        </Section>
+      )}
       {b.id !== 'MSBSHSE' && available.length > 0 && (
         <Section title="Select your class">
           <ClassList values={available} board={b.id} />

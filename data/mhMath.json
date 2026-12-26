@@ -56,7 +56,7 @@
         "why": "The intersections have identical corner angles."
       },
       {
-        "question": "An interior angle is 121°. The same-side interior partner is…",
+        "question": "A transversal crosses parallel lines. An interior angle is 121°. The same-side interior partner is…",
         "options": [
           "59°",
           "121°",
@@ -250,7 +250,7 @@
     "recap": "A diagonal lets you apply triangle construction twice.",
     "quiz": [
       {
-        "question": "Three angles measure 80°, 90° and 110°. Find the fourth.",
+        "question": "Three angles of a quadrilateral measure 80°, 90° and 110°. Find the fourth.",
         "options": [
           "90°",
           "100°",
@@ -488,7 +488,7 @@
     "recap": "Multiply the average parallel length by perpendicular height.",
     "quiz": [
       {
-        "question": "For parallel sides 6 and 10 cm and height 4 cm, find the area.",
+        "question": "For a trapezium with parallel sides 6 and 10 cm and height 4 cm, find the area.",
         "options": [
           "64 cm²",
           "32 cm²",

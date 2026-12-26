@@ -1,0 +1,459 @@
+.mhroom {
+  position: relative;
+  line-height: 1.6;
+}
+.mhroom :is(button, a, label) {
+  font-weight: 650;
+}
+.mhhead,
+.mhbar,
+.mhcontrols,
+.mhfoot,
+.mhtabs,
+.mhresume,
+.mhstate,
+.mhfoot a,
+.mhbar button,
+.mhcard span,
+.mhsearch {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.mhhead {
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+.mhstate {
+  font-size: 19px;
+  color: var(--action);
+}
+.mhroom select,
+.mhsearch {
+  background: var(--paper);
+  border: 1px solid var(--input);
+  border-radius: 12px;
+  color: var(--ink);
+  padding: 10px 14px;
+  font-size: 15px;
+  max-width: 100%;
+  min-height: 46px;
+}
+.mhcontrols {
+  padding: 18px;
+  background: var(--subtle);
+  border-radius: 18px;
+  gap: 16px;
+}
+.mhcontrols label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.mhsearch {
+  flex: 1 1 260px;
+  flex-wrap: nowrap;
+  margin: 16px 0;
+}
+.mhcontrols .mhsearch {
+  margin: 0;
+}
+.mhsearch input {
+  flex: 1;
+  outline: 0;
+}
+.mhsearch:focus-within {
+  box-shadow: 0 0 0 3px var(--action);
+}
+.mhroom .outline {
+  min-height: 42px;
+  font-size: 14px;
+}
+.mhroom [aria-pressed='true'].outline {
+  background: var(--tint);
+  color: var(--action);
+}
+.mhroom h2 {
+  margin: 26px 0 18px;
+}
+.mhgrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(292px, 100%), 1fr));
+  gap: 18px;
+}
+.mhcard {
+  --hue: #d8e7ff;
+  position: relative;
+  padding: 24px 14px 22px 22px;
+  border-radius: 19px;
+  border: 1px solid color-mix(in srgb, var(--hue), var(--ink) 12%);
+  background: color-mix(in srgb, var(--hue) 58%, white);
+  color: #112951;
+  text-align: left;
+  isolation: isolate;
+  display: flex;
+  align-items: start;
+  flex-direction: column;
+  min-height: 184px;
+  overflow: hidden;
+}
+.mhcard:nth-child(5n + 2) {
+  --hue: #c6f2e4;
+}
+.mhcard:nth-child(5n + 3) {
+  --hue: #ffebbe;
+}
+.mhcard:nth-child(5n + 4) {
+  --hue: #e6ddff;
+}
+.mhcard:nth-child(5n + 5) {
+  --hue: #ffdbd7;
+}
+.dark .mhcard {
+  background: color-mix(in srgb, var(--hue) 12%, var(--paper));
+  border-color: var(--line);
+  color: var(--ink);
+}
+.mhportrait {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  width: 32%;
+  max-width: 143px;
+  transform: translateY(-50%);
+  z-index: -1;
+}
+.mhportrait svg {
+  width: 100%;
+  height: auto;
+}
+.mhcard strong {
+  font-size: 20px;
+  line-height: 1.3;
+  letter-spacing: -0.55px;
+  max-width: 67%;
+}
+.mhcard small {
+  font-weight: 550;
+  max-width: 60%;
+  margin: 7px 0 20px;
+  font-size: 14px;
+}
+.mhcard span,
+.mhfoot,
+.mhresume {
+  font-size: 14px;
+  color: #1745ac;
+  margin-top: auto;
+}
+.dark .mhcard span,
+.mhfoot,
+.mhresume {
+  color: var(--action);
+}
+.mhcard:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow);
+  color: #122749;
+}
+.dark .mhcard:hover {
+  color: white;
+}
+.mhfoot,
+.mhresume {
+  justify-content: space-between;
+  gap: 16px;
+  margin: 24px 0;
+  padding: 16px 0;
+  border-block: 1px solid var(--line);
+}
+.mhresume {
+  width: 100%;
+  text-align: left;
+}
+.mhbar {
+  margin: 18px 0;
+  font-size: 15px;
+}
+.mhbar label {
+  display: grid;
+  gap: 8px;
+}
+.mhbar .btn {
+  margin-left: auto;
+}
+.mhlist {
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  overflow: hidden;
+  margin-bottom: 25px;
+}
+.mhrow {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  text-align: left;
+  padding: 15px;
+  gap: 14px;
+}
+.mhrow + .mhrow {
+  border-top: 1px solid var(--line);
+}
+.mhrow:hover,
+.mhnum {
+  background: var(--tint);
+  color: var(--action);
+}
+.mhrow svg,
+.mhnum {
+  flex-shrink: 0;
+}
+.mhnum {
+  padding: 6px;
+  border-radius: 10px;
+  text-align: center;
+  min-width: 36px;
+}
+.mhrow span:nth-child(2) {
+  flex: 1;
+}
+.mhrow small {
+  display: block;
+  color: var(--text);
+  font-weight: 500;
+}
+.mhtabs {
+  border-bottom: 1px solid var(--line);
+  gap: 4px;
+  position: sticky;
+  top: 0;
+  background: var(--paper);
+  z-index: 3;
+}
+.mhtabs button {
+  padding: 12px 18px;
+  border-bottom: 3px solid transparent;
+}
+.mhtabs [aria-pressed='true'] {
+  color: var(--action);
+  border-color: currentColor;
+}
+.mhread {
+  max-width: 780px;
+  line-height: 1.8;
+  margin-block: 24px;
+}
+.mhread h3 {
+  font-size: 1.2em;
+  line-height: 1.4;
+  margin: 22px 0 10px;
+  font-weight: 750;
+}
+.mhbox,
+.mhquestion,
+.mhsolution {
+  break-inside: avoid;
+  margin: 18px 0;
+  padding: 16px 20px;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+}
+.mhbox {
+  --accent: #1764d9;
+  border: none;
+  border-left: 4px solid var(--accent);
+  background: color-mix(in srgb, var(--accent) 9%, var(--paper));
+}
+.mhbox strong {
+  color: color-mix(in srgb, var(--accent) 64%, var(--ink));
+  display: block;
+}
+.mhbox.formula {
+  --accent: #8534e1;
+}
+.mhbox.good {
+  --accent: #118347;
+}
+.mhbox.tip {
+  --accent: #db9700;
+}
+.mhbox.tip strong {
+  color: var(--ink);
+}
+.mhbox.mistake {
+  --accent: #cf2525;
+}
+.dark .mhbox strong {
+  color: var(--ink);
+}
+.dark .mhbox {
+  background: color-mix(in srgb, var(--accent) 20%, var(--paper));
+}
+.mhsolution summary {
+  color: var(--action);
+  font-weight: 700;
+}
+.mhsolution summary span {
+  display: block;
+  color: var(--ink);
+  font-weight: 550;
+}
+.mhsolution ol {
+  list-style: decimal;
+  padding-left: 24px;
+  margin-top: 16px;
+}
+.mhfocus {
+  max-width: 760px;
+  margin: auto;
+}
+body:has(.mhfocus) :is(header, footer, .bottom, .crumb, .mhhead, .print-hide, .inner > h1) {
+  display: none;
+}
+@media (min-width: 800px) {
+  .mhhead {
+    position: absolute;
+    bottom: 100%;
+    right: 0;
+    margin-bottom: 27px;
+  }
+  .mhstate {
+    font-size: 16px;
+  }
+  .mhgrid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+@media (max-width: 900px) {
+  .mhcard {
+    padding: 18px 12px;
+  }
+  .mhcard strong {
+    font-size: 17px;
+  }
+  .mhcard small {
+    font-size: 13px;
+  }
+}
+@media (max-width: 700px) {
+  .mhroom .mhhead {
+    gap: 12px;
+  }
+  .mhstate {
+    font-size: 15px;
+  }
+  .mhgrid {
+    gap: 12px;
+    grid-template-columns: 1fr;
+  }
+  .mhcard {
+    min-height: 142px;
+    padding: 18px;
+  }
+  .mhcard strong {
+    font-size: 19px;
+  }
+  .mhportrait {
+    max-width: 108px;
+  }
+  .mhcontrols {
+    gap: 10px;
+    padding: 12px;
+  }
+  .mhcontrols label {
+    font-size: 14px;
+  }
+  .mhroom select {
+    padding: 8px;
+  }
+  .mhbar .btn {
+    margin-left: 0;
+  }
+  .mhtabs button {
+    font-size: 14px;
+    padding: 10px 6px;
+  }
+  .mhrow {
+    padding: 12px;
+    gap: 9px;
+  }
+  .mhread .mhbox,
+  .mhsolution {
+    padding: 12px;
+  }
+  .mhcontrols label:has(select) {
+    flex-wrap: wrap;
+  }
+}
+@media print {
+  .mhhead,
+  .mhbar,
+  .mhtabs,
+  .mhroom button,
+  .mhroom .muted {
+    display: none !important;
+  }
+  .mhread {
+    max-width: none;
+  }
+  .mhbox {
+    border: 1px solid #555;
+  }
+  .mhbox strong {
+    color: black !important;
+  }
+}
+.mhportrait {
+  top: 0;
+  bottom: 0;
+  display: grid;
+  align-items: center;
+  transform: none;
+}
+.mhroom select {
+  width: auto;
+}
+.mhcontrols label {
+  white-space: nowrap;
+}
+.mhcard.mhlibrary {
+  --hue: #c7eefb;
+}
+.mhlibrary .mhportrait {
+  width: 24%;
+  right: 7%;
+  color: var(--action);
+}
+.mhread select {
+  width: 100%;
+}
+.mhread .mhbar {
+  align-items: flex-end;
+}
+.mhhead select {
+  min-width: 112px;
+}
+@media (max-width: 420px) {
+  .mhhead {
+    margin-top: -10px;
+  }
+  .mhhead select {
+    min-width: auto;
+    font-size: 14px;
+  }
+  .mhstate {
+    gap: 5px;
+    font-size: 14px;
+  }
+  .mhroom .mhcontrols label:has(select) {
+    flex-wrap: nowrap;
+  }
+  .mhcontrols {
+    padding: 10px;
+    gap: 8px;
+  }
+  .mhroom .mhcontrols select {
+    max-width: 112px;
+  }
+}
