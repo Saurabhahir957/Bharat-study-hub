@@ -58,3 +58,11 @@ No paid component is required. Free plans can cap bandwidth, builds, number of f
 The sponsorship component returns nothing by default. It is limited to the ends of the homepage and library. Only after eligibility, privacy and editorial approval can a build supply both VITE_CONTEXTUAL_APPROVED and a public VITE_EDUCATIONAL_SPONSOR name. That renders labelled text only. No ad script, publisher ID, personalized ad slot or payment mechanism is integrated. A future AdSense integration requires separate review, provider consent controls and a CSP review.
 
 To use PostgreSQL later, see [DATABASE_SCHEMA.md](DATABASE_SCHEMA.md). For GitHub, use an approved empty repository and push the existing main branch only after the owner supplies the destination. Keep private reports, caches, build files and environment files out of version control.
+
+## Maharashtra update · 26 December 2026
+
+The Maharashtra dist ZIP is a fully built, non-indexed static snapshot. It contains the existing website and the Class 8 experience. Unpack the entire archive at the root of the origin. Do not upload only the class directory or edit the hashed asset names. Preserve queries on /class/8 for individual book links and support clean paths as described above.
+
+For a replacement in the existing checkout, run node tests/mh-content.mjs and npm run coverage, then sh scripts/build-preview.sh. This script builds in a unique local staging folder. It retains the previous dist and .build folders in the logged workspace before switching the server output. A failed compilation leaves the running preview intact. Do not serve .cache. The two directory moves are not an atomic switch. For managed hosting, use a complete release upload and the provider’s rollback feature.
+
+Test /class/8, /class/8?board=MSBSHSE&book=mh8-science&chapter=3 and /boards/msbshse. Use node tests/mh-ui.mjs and node tests/mh-chapters.mjs against port 3000. The personal Cloud address requires access to the owning environment. Its gateway can return 503 while that environment is unavailable even if the local tests passed.

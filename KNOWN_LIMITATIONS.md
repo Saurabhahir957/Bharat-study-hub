@@ -1,3 +1,7 @@
+# Current Maharashtra limitations
+
+See [current scope](MH_PROGRESS.md) and [chapter coverage](MH_TRACKER.md). The study rooms add 84 independent Class 8 guides to the earlier reader collection. These guides and quizzes have separate progress and are not available as saved offline lessons. The catalogue includes 1,485 visible publisher listings, 423 with successful direct checks. The section below records the earlier baseline.
+
 # Known limitations · 24 December 2026
 
 ## Curriculum and source evidence

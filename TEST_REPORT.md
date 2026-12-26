@@ -1,3 +1,17 @@
+# Maharashtra release · 26 December 2026
+
+The results below apply to the current build. The older Phase 2 report further down records a separate snapshot.
+
+- The staged build ran validation, TypeScript and both Vite builds, then rendered 167 routes and a custom 404. The deployment inventory and public-origin metadata test passed. The fixture produced 69 indexable routes. The actual private build disables indexing.
+- On the non-loopback address, the Class 8 route, a science lesson link, Maharashtra board page and service worker returned 200. The admin path returned 404. The external authenticated gateway was not independently tested.
+- The publisher checks returned nonempty HTTP 200 PDF signatures for all 27 additions. These checks establish response type at inspection time. The year prescription and complete mapping require human source review.
+- `node tests/mh-content.mjs` passed 84 guides, 149 selected answer references, 168 multiple-choice questions, 252 other interactive items and 121 arrangements of 168 written questions. Some answers were independently recomputed. See [review scope](docs/mhReview.md) and [marking](docs/mhAssessment.md). Earlier checkpoints in data.log show the initial smaller set.
+- `node tests/mh-chapters.mjs` opened all 84 indexed English-medium Class 8 units in order at 360 px in Chromium. Each objective and expected exercise count matched. It observed 32 diagram placements, no page overflow in the guide checks, no console errors and no HTTP failures on requested local assets.
+- `node tests/mh-ui.mjs` passed for all twelve class selectors at 320, 375, 768 and 1440 px. It exercised Marathi search, independent study material in five subjects, quiz feedback and recovery, missed-answer revision, bookmarking, reading mode, answer expansion, a diagram control, dark mode, textbook links, printable marking keys and a PDF export. The five WCAG 2.0/2.1 A and AA axe samples reported zero findings after the font-size label correction. Browser checks exercised selected flows and did not open every external PDF.
+- The earlier local PostgreSQL, role separation, CLI, private editor and dependency audit checks passed. No live Supabase instance was used. No vulnerabilities were reported by npm audit at the time of the check.
+- The Class 8 HTML file measured 93,966 bytes before compression and 22,501 bytes with Python gzip. The 18 Maharashtra content chunks totalled 99,764 bytes using the same compression and were excluded from service worker precaching. These are file sizes. A full network waterfall, current Lighthouse score, Firefox, WebKit, screen reader and physical device checks for the new rooms are outstanding.
+
+The persisted regression run at the interruption passed the interactive flows then timed out waiting for the full load event during the accessibility sweep. The migration checkpoint reruns it with a DOM readiness wait and a separate navigation timeout.
 # Phase 2 verification · 24 December 2026
 
 Checks ran against the local production build. The QA archive contains machine output, screenshots, two example print exports and the Lighthouse reports. See [RESUME.md](RESUME.md) for commands and [KNOWN_LIMITATIONS.md](KNOWN_LIMITATIONS.md) for the scope of this release.

@@ -1,3 +1,14 @@
+# Maharashtra-only queue · 26 December 2026
+
+[Edition and chapter tracker](MH_TRACKER.md) · [Progress](MH_PROGRESS.md)
+
+1. Confirm session-specific book lists, compulsory subjects, options and language choices with Balbharati and MSCERT. Tick off each edition independently.
+2. Review every selected answer and page anchor, the new diagrams and all marking keys with a Maharashtra educator. Add remaining exercises. Verify official previous papers and class-specific assessment circulars before claiming exam alignment.
+3. Complete the other ten Class 8 contents lists and commission verified regional-language lessons. English-medium notes cannot substitute for local-language materials.
+4. Continue primary and middle school subjects. The current Classes 1–7 shelf only links one mathematics book per class. Check Class 1 and 2 index completeness, then import Classes 3–7.
+5. Audit the previous Classes 9–12 mappings, verify current SSC and HSC stream combinations and expand their 15 existing lessons.
+6. Test offline room updates, accessibility with native speakers and real Android and iOS devices. Keep the other board backlog below paused until Maharashtra meets the acceptance criteria.
+
 # Bharat Study Hub · Phase 2 tracker
 
 ## Delivered in this checkout

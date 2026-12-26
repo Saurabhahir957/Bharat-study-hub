@@ -1,3 +1,7 @@
+# Maharashtra study rooms
+
+Start at /class/8 or /boards/msbshse. See [coverage](MH_TRACKER.md), [remaining work](TASKS.md) and [verification](TEST_REPORT.md). Use [RESUME.md](RESUME.md) for data checks and the staged preview build.
+
 # Bharat Study Hub
 
 **One Nation. All Boards. Free Education.**
@@ -50,3 +54,7 @@ Open http://localhost:3000 in a local browser. Service workers require localhost
 | PostgreSQL and tests | `db/001_catalog.sql`, `db/002_staff.sql`, `tests/` |
 
 No paid API, analytics, remote font, live database or ad client is required. Production readiness still depends on content review, operator configuration and the outstanding checks in TASKS.md.
+
+## Shared development
+
+Start with [agent instructions](AGENTS.md), [project status](PROJECT_STATUS.md), and the [handover](HANDOVER.md). The [changelog](CHANGELOG.md) records shipped checkpoints. Run npm run lint for formatting and script syntax checks.

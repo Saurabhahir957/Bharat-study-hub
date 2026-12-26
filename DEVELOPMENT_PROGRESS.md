@@ -40,3 +40,9 @@ The production build passed inventory checks for 309 files, 14 shared index file
 Mobile Lighthouse performance ranged from 53 to 69, with high blocking times. Accessibility and best practices scored 100 on the four measured routes. SEO scored 66 with private indexing disabled. The separate public fixture produced 69 indexable pages. See TEST_REPORT.md for metric details.
 
 The production ZIP matches all 309 files in dist. The local release includes 14 screenshots, two print exports and coverage, deployment, security and resume documentation. Open work includes current board recognition, 22 unresolved portal checks, 6 board-specific resource gaps, 1,062 unconfirmed resource destinations, educator review, complete translations, larger exam banks, performance work and public deployment.
+
+## Maharashtra-only continuation · 26 December 2026
+
+Eight specialist assignments contributed curriculum research, textbook verification, selected exercise answers, original lessons, paper design, quizzes, illustrations and an independent review. This release adds class access at /class/8 and /class/N?board=MSBSHSE for Classes 1–12. The five guided English-medium editions span 84 entries. Read MH_PROGRESS.md for scope, MH_TRACKER.md for individual contents and TASKS.md for unfinished work. No class received final curriculum or educator approval.
+
+The first accessibility audit found a visible text mismatch on the reading-size control. The revised controls include their printed labels. A reduced-motion screenshot also exposed clipped subject art. The updated cover placement uses grid alignment. During a rebuild the Class 8 request failed while the server output folder was being regenerated. The staged build script avoids clearing the live folder during compilation. All 331 final deployment files matched the tested output byte for byte.

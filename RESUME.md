@@ -1,3 +1,28 @@
+# Resume the Maharashtra update
+
+Work in the existing checkout. Use Node 24. After npm ci, run these commands in order.
+
+```sh
+node scripts/mh-import.mjs
+node tests/mh-content.mjs
+npm run coverage
+npm run test:data
+sh scripts/build-preview.sh
+node tests/inventory.mjs
+npm run test:seo
+```
+
+Keep the existing server on port 3000. Run npm start if it is absent. With Chromium installed run the following.
+
+```sh
+export ARTIFACTS="$PWD/.cache/mhqa"
+node tests/mh-ui.mjs
+node tests/mh-chapters.mjs
+npm test
+```
+
+The active queue is at the top of TASKS.md. For an edition change, compare its full sequence against the publisher before changing positions. Migrate dependent question keys and browser progress if positions shift. Update scripts/mh-records.mjs and the public import allowlist in src/mhLoad.ts together. Never place drafts in those files. The previous release notes follow.
+
 # Resume Bharat Study Hub · Phase 2
 
 The existing Git checkout is /workspace/bharat-study-hub on main. It has no remote. The project is built in place. The source ZIP contains a snapshot. The separate Git bundle preserves the history. The personal preview runs the static server through the configured port 3000 restart command. Never expose the editor through a preview port.

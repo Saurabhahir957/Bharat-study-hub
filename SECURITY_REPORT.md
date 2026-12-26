@@ -23,3 +23,9 @@
 The locked dependency audit reported zero known vulnerabilities. Local tests verified 404s for administrator, data and secret paths, 405 on POST, CSP delivery, draft protection, invalid imports, duplicate prevention and restricted PostgreSQL roles. These were bounded implementation checks. Production penetration testing and legal review remain outstanding.
 
 Do not expose the development server. For public hosting, use host-level traffic controls, TLS, compression, controlled release permissions and monitoring without student tracking. The static student build has no write API. Any future report or staff API needs authenticated staff actions, server-side validation, abuse controls, retention rules, audit trails and appropriate privacy review before release. Do not put database credentials or private values in VITE_ variables. Re-run the dependency audit when the lockfile changes.
+
+## Maharashtra update · 26 December 2026
+
+Classroom files in the explicit mhLoad.ts allowlist are public study data. Do not place unreviewed imports containing personal information, private staff feedback or credentials in those files. The selection logic only constructs paths from the edition IDs in the public catalogue. Links to publisher files remain external. Quiz responses, chapter keys and the current reading size use local browser storage. Printing and copying are user-triggered. No additional account, API or advertising script was introduced.
+
+The existing role and publication tests ran on a local PGlite fixture. The loopback editor suite passed on this workspace. npm audit returned zero known vulnerabilities during this upgrade. A final server check returned 404 for /admin. The rollout did not create an external database or a public hosting account.
