@@ -1,0 +1,704 @@
+[
+  {
+    "book": "mh8-math",
+    "chapter": 1,
+    "exercise": "Practice Set 1.3",
+    "question": "1 (1)",
+    "prompt": "Convert 9/37 to a decimal.",
+    "answer": "0.243243…",
+    "steps": [
+      "Multiply both terms by 27 to get 243/999.",
+      "A three-digit block over 999 repeats every three places. Check by subtracting x from 1000x to obtain 999x = 243."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=14"
+  },
+  {
+    "book": "mh8-math",
+    "chapter": 1,
+    "exercise": "Practice Set 1.3",
+    "question": "1 (2)",
+    "prompt": "Convert 18/42.",
+    "answer": "0.428571428571…",
+    "steps": [
+      "Divide by 6 to obtain 3/7.",
+      "Divide successively. The remainders are 2, 6, 4, 5, 1, 3 after the digits 4, 2, 8, 5, 7, 1.",
+      "The starting remainder 3 returns, so this block repeats."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=14"
+  },
+  {
+    "book": "mh8-math",
+    "chapter": 1,
+    "exercise": "Practice Set 1.3",
+    "question": "1 (4)",
+    "prompt": "Convert −103/5.",
+    "answer": "−20.6",
+    "steps": [
+      "Multiply numerator and denominator by 2.",
+      "The resulting −206 tenths is −20.6."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=14"
+  },
+  {
+    "book": "mh8-math",
+    "chapter": 2,
+    "exercise": "Practice Set 2.3",
+    "question": "1",
+    "prompt": "Construct the parallel at A.",
+    "answer": "The second perpendicular is the required line.",
+    "steps": [
+      "With A as centre, draw an arc cutting the given line at U and V. Choose a radius large enough for two distinct cuts.",
+      "Using equal radii from U and V, locate a second point of the perpendicular bisector apart from A. Join it to A to get a perpendicular.",
+      "Construct a perpendicular to this new line at A. Two lines perpendicular to the same line in a plane are parallel."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=23"
+  },
+  {
+    "book": "mh8-math",
+    "chapter": 3,
+    "exercise": "Practice Set 3.1",
+    "question": "1 (1)",
+    "prompt": "Write the fifth root of 13 as a power.",
+    "answer": "13^(1/5)",
+    "steps": [
+      "A fifth root raised to power 5 must return 13.",
+      "Multiplying the exponent 1/5 by 5 gives 1, as needed."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=25"
+  },
+  {
+    "book": "mh8-math",
+    "chapter": 3,
+    "exercise": "Practice Set 3.3",
+    "question": "1 (4)",
+    "prompt": "Evaluate ∛(−512).",
+    "answer": "−8",
+    "steps": [
+      "The cube root must be negative because a cube preserves the sign.",
+      "8 × 8 × 8 = 512, so (−8)³ = −512."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=28"
+  },
+  {
+    "book": "mh8-math",
+    "chapter": 3,
+    "exercise": "Practice Set 3.3",
+    "question": "1 (5)",
+    "prompt": "Evaluate ∛(−2744).",
+    "answer": "−14",
+    "steps": [
+      "Factor 2744 as 8 × 343 = 2³ × 7³.",
+      "Take one factor from each triple. The magnitude is 14, and the negative sign remains."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=28"
+  },
+  {
+    "book": "mh8-math",
+    "chapter": 3,
+    "exercise": "Practice Set 3.3",
+    "question": "3",
+    "prompt": "Evaluate ∛0.000729.",
+    "answer": "0.09",
+    "steps": [
+      "Write 0.000729 as 729/1,000,000.",
+      "The numerator is 9³ and the denominator is 100³. Their cube roots give 9/100."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=28"
+  },
+  {
+    "book": "mh8-math",
+    "chapter": 4,
+    "exercise": "Practice Set 4.1",
+    "question": "2",
+    "prompt": "Locate the altitudes’ meeting point in acute PQR.",
+    "answer": "O is the orthocentre inside the triangle.",
+    "steps": [
+      "Draw a triangle with every angle less than 90°.",
+      "From P draw a perpendicular to QR, then from Q draw one to PR. Label their intersection O.",
+      "The perpendicular from R to PQ should pass through O. Check using a set square."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=32"
+  },
+  {
+    "book": "mh8-math",
+    "chapter": 4,
+    "exercise": "Practice Set 4.1",
+    "question": "3",
+    "prompt": "Find the centroid in obtuse STV.",
+    "answer": "The medians intersect inside the triangle.",
+    "steps": [
+      "Draw STV with one angle greater than 90°. Bisect TV, VS and ST, marking their midpoints A, B and C respectively.",
+      "Join S to A and T to B. Mark their crossing G. Join V to C to check it passes through G.",
+      "As a check, SG should be twice GA."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=32"
+  },
+  {
+    "book": "mh8-math",
+    "chapter": 4,
+    "exercise": "Practice Set 4.1",
+    "question": "4",
+    "prompt": "Locate the orthocentre in obtuse LMN.",
+    "answer": "O lies outside LMN.",
+    "steps": [
+      "Make angle L obtuse. Extend the two sides meeting at L past L.",
+      "Drop perpendiculars from M to line LN and from N to line LM. Their intersection is O.",
+      "The altitude from L to MN passes through O when extended beyond L."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=32"
+  },
+  {
+    "book": "mh8-math",
+    "chapter": 5,
+    "exercise": "Practice Set 5.2",
+    "question": "1 (1)",
+    "prompt": "Expand (k + 4)³.",
+    "answer": "k³ + 12k² + 48k + 64",
+    "steps": [
+      "First square k + 4 to get k² + 8k + 16.",
+      "Multiplying by k gives k³ + 8k² + 16k. Multiplying by 4 gives 4k² + 32k + 64.",
+      "Combine like powers."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=35"
+  },
+  {
+    "book": "mh8-math",
+    "chapter": 5,
+    "exercise": "Practice Set 5.2",
+    "question": "1 (5)",
+    "prompt": "Evaluate 101³ by expansion.",
+    "answer": "1,030,301",
+    "steps": [
+      "Use 101 = 100 + 1.",
+      "Apply the sum cube identity to get 1,000,000 + 30,000 + 300 + 1."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=35"
+  },
+  {
+    "book": "mh8-math",
+    "chapter": 5,
+    "exercise": "Practice Set 5.3",
+    "question": "1 (1)",
+    "prompt": "Expand (2m − 5)³.",
+    "answer": "8m³ − 60m² + 150m − 125",
+    "steps": [
+      "Use (a − b)³ = a³ − 3a²b + 3ab² − b³.",
+      "Substitute 2m for a and 5 for b. The middle terms become −3 × 4m² × 5 and 3 × 2m × 25."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=37"
+  },
+  {
+    "book": "mh8-math",
+    "chapter": 5,
+    "exercise": "Practice Set 5.4",
+    "question": "1 (1)",
+    "prompt": "Expand (2p + q + 5)².",
+    "answer": "4p² + q² + 25 + 4pq + 20p + 10q",
+    "steps": [
+      "Square the three terms separately to obtain 4p², q² and 25.",
+      "Add twice each pairwise product. The three contributions are 4pq, 20p and 10q."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=38"
+  },
+  {
+    "book": "mh8-math",
+    "chapter": 6,
+    "exercise": "Practice Set 6.1",
+    "question": "1 (1)",
+    "prompt": "Factor x² + 9x + 18.",
+    "answer": "(x + 3)(x + 6)",
+    "steps": [
+      "Seek two numbers with product 18 and sum 9. The pair 3 and 6 works.",
+      "Split the middle term to obtain x(x + 3) + 6(x + 3), then extract the repeated bracket."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=40"
+  },
+  {
+    "book": "mh8-math",
+    "chapter": 6,
+    "exercise": "Practice Set 6.1",
+    "question": "1 (10)",
+    "prompt": "Factor 2x² + x − 45.",
+    "answer": "(2x − 9)(x + 5)",
+    "steps": [
+      "Multiply 2 by −45. Two numbers with product −90 and sum 1 are 10 and −9.",
+      "Group 2x² + 10x − 9x − 45 as 2x(x + 5) − 9(x + 5).",
+      "Remove the common factor x + 5."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=40"
+  },
+  {
+    "book": "mh8-math",
+    "chapter": 6,
+    "exercise": "Practice Set 6.2",
+    "question": "1 (1)",
+    "prompt": "Factor x³ + 64y³.",
+    "answer": "(x + 4y)(x² − 4xy + 16y²)",
+    "steps": [
+      "Recognise 64y³ as (4y)³.",
+      "Use a³ + b³ = (a + b)(a² − ab + b²). The middle sign in the second bracket is negative."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=41"
+  },
+  {
+    "book": "mh8-math",
+    "chapter": 6,
+    "exercise": "Practice Set 6.3",
+    "question": "1 (1)",
+    "prompt": "Factor y³ − 27.",
+    "answer": "(y − 3)(y² + 3y + 9)",
+    "steps": [
+      "Write 27 as 3³.",
+      "For a difference of cubes take the difference of the bases times the sum of their squares and product. Check by multiplying back."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=42"
+  },
+  {
+    "book": "mh8-math",
+    "chapter": 7,
+    "exercise": "Practice Set 7.1",
+    "question": "2",
+    "prompt": "Complete the apple cost table.",
+    "answer": "7 apples, ₹96 and 20 apples",
+    "steps": [
+      "One apple costs ₹8, so cost equals 8 times quantity.",
+      "Divide 56 by 8 to get 7 apples. Multiply 12 by 8 to get ₹96.",
+      "Divide 160 by 8 to get 20 apples."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=46"
+  },
+  {
+    "book": "mh8-math",
+    "chapter": 7,
+    "exercise": "Practice Set 7.2",
+    "question": "2 (1)",
+    "prompt": "Find the inverse rule linking p and q.",
+    "answer": "pq = 60, so p = 60/q",
+    "steps": [
+      "Inverse variation keeps the product constant.",
+      "Substitute p = 15 and q = 4. This gives 15 × 4 = 60. Divide both sides by nonzero q."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=48"
+  },
+  {
+    "book": "mh8-math",
+    "chapter": 7,
+    "exercise": "Practice Set 7.3",
+    "question": "2",
+    "prompt": "Finish the same wall in 30 hours.",
+    "answer": "24 workers",
+    "steps": [
+      "With equal working rates, the task takes 15 × 48 = 720 worker-hours.",
+      "Share 720 worker-hours across 30 hours. The quotient is 24 workers.",
+      "A shorter deadline requires more workers, consistent with 24 > 15."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=50"
+  },
+  {
+    "book": "mh8-math",
+    "chapter": 8,
+    "exercise": "Practice Set 8.2",
+    "question": "1",
+    "prompt": "Construct rectangle ABCD.",
+    "answer": "A rectangle measuring 6 cm by 4.5 cm",
+    "steps": [
+      "Draw AB of length 6 cm. At A and B erect perpendicular rays on the same side of AB.",
+      "Mark D on the first ray and C on the second, each 4.5 cm from its starting point. Join C to D.",
+      "Check that both diagonals measure 7.5 cm."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=56"
+  },
+  {
+    "book": "mh8-math",
+    "chapter": 8,
+    "exercise": "Practice Set 8.2",
+    "question": "3",
+    "prompt": "Construct rhombus KLMN.",
+    "answer": "All four sides measure 4 cm and angle K is 75°.",
+    "steps": [
+      "Draw KL of length 4 cm. At K construct a 75° ray from KL. Mark N on it at 4 cm from K.",
+      "Draw arcs of radius 4 cm from L and N. Their common point other than K is M.",
+      "Join LM and MN. Both have length 4 cm by construction."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=56"
+  },
+  {
+    "book": "mh8-math",
+    "chapter": 8,
+    "exercise": "Practice Set 8.3",
+    "question": "1",
+    "prompt": "Find the parallelogram angles from the two expressions.",
+    "answer": "37°, 143°, 37°, 143°",
+    "steps": [
+      "Opposite angles agree, giving 3x − 2 = 50 − x.",
+      "Thus 4x = 52 and x = 13. Each given angle is 37°.",
+      "Each neighbour is supplementary, giving 180° − 37° = 143°."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=59"
+  },
+  {
+    "book": "mh8-math",
+    "chapter": 9,
+    "exercise": "Practice Set 9.1",
+    "question": "1",
+    "prompt": "Find the price reduction.",
+    "answer": "₹160",
+    "steps": [
+      "Discount equals marked price less selling price.",
+      "Subtract ₹1,540 from ₹1,700. Adding ₹160 to ₹1,540 restores the original price."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=65"
+  },
+  {
+    "book": "mh8-math",
+    "chapter": 9,
+    "exercise": "Practice Set 9.2",
+    "question": "1",
+    "prompt": "Compute John’s commission.",
+    "answer": "₹675",
+    "steps": [
+      "Convert 15% to 15/100.",
+      "Calculate ₹4,500 × 15/100 = ₹45 × 15 = ₹675."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=67"
+  },
+  {
+    "book": "mh8-math",
+    "chapter": 9,
+    "exercise": "Practice Set 9.2",
+    "question": "2",
+    "prompt": "Split the flower sales between agent and seller.",
+    "answer": "Agent ₹600, Rafique ₹14,400",
+    "steps": [
+      "The agent takes 4 out of every 100 rupees.",
+      "Multiply ₹15,000 by 4/100 for ₹600. Subtract this from sales to obtain the seller’s share."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=67"
+  },
+  {
+    "book": "mh8-math",
+    "chapter": 10,
+    "exercise": "Practice Set 10.1",
+    "question": "1 (7)",
+    "prompt": "Divide 2y³ + 4y² + 3 by 2y².",
+    "answer": "Quotient y + 2, remainder 3",
+    "steps": [
+      "The leading term divided by 2y² gives y. Subtraction leaves 4y² + 3.",
+      "Take another 2 multiples of the divisor. The remaining constant has degree below 2, so stop."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=74"
+  },
+  {
+    "book": "mh8-math",
+    "chapter": 10,
+    "exercise": "Practice Set 10.2",
+    "question": "1 (2)",
+    "prompt": "Divide p² + 7p − 5 by p + 3.",
+    "answer": "Quotient p + 4, remainder −17",
+    "steps": [
+      "Subtract p(p + 3) from the dividend, leaving 4p − 5.",
+      "Subtract 4(p + 3) next. The remainder is −5 − 12 = −17.",
+      "Check by substituting −3 in the dividend, which gives 9 − 21 − 5 = −17."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=76"
+  },
+  {
+    "book": "mh8-math",
+    "chapter": 11,
+    "exercise": "Practice Set 11.1",
+    "question": "1",
+    "prompt": "Find mean saplings per student.",
+    "answer": "2.8 saplings per student",
+    "steps": [
+      "Multiply each count by its frequency. The contributions are 1 × 4, 2 × 6, 3 × 12 and 4 × 8.",
+      "The sum is 4 + 12 + 36 + 32 = 84. There are 4 + 6 + 12 + 8 = 30 students.",
+      "Divide 84 by 30. An average can be fractional even when individual counts are whole."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=79"
+  },
+  {
+    "book": "mh8-math",
+    "chapter": 12,
+    "exercise": "Practice Set 12.1",
+    "question": "2 (3)",
+    "prompt": "Solve 3x + 12 = 2x − 4.",
+    "answer": "x = −16",
+    "steps": [
+      "Subtract 2x from each side to obtain x + 12 = −4.",
+      "Subtract 12 to get −16. Both original sides now equal −36."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=87"
+  },
+  {
+    "book": "mh8-math",
+    "chapter": 12,
+    "exercise": "Practice Set 12.1",
+    "question": "2 (4)",
+    "prompt": "Solve 5(x − 3) = 3(x + 2).",
+    "answer": "x = 10.5",
+    "steps": [
+      "Expand both brackets to get 5x − 15 = 3x + 6.",
+      "Subtract 3x and add 15 on both sides, leaving 2x = 21.",
+      "Divide by 2. A check gives 37.5 on each side."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=87"
+  },
+  {
+    "book": "mh8-math",
+    "chapter": 12,
+    "exercise": "Practice Set 12.2",
+    "question": "1",
+    "prompt": "Determine the son’s current age.",
+    "answer": "12 years",
+    "steps": [
+      "The age difference stays 25 years. In eight years, the ratio 4 to 9 makes that difference worth five parts.",
+      "Each part is 25 ÷ 5 = 5 years. The son will then be 4 × 5 = 20.",
+      "Subtract eight years. Check that the future ages 20 and 45 reduce to the required ratio."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=89"
+  },
+  {
+    "book": "mh8-math",
+    "chapter": 12,
+    "exercise": "Practice Set 12.2",
+    "question": "2",
+    "prompt": "Recover the original fraction.",
+    "answer": "23/35",
+    "steps": [
+      "Let the numerator be n. The denominator is n + 12.",
+      "After the changes, (n − 2)/(n + 19) = 1/2. Cross multiplication gives 2n − 4 = n + 19.",
+      "Thus n = 23. The original denominator was 35. Check that 21/42 simplifies to one half."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=89"
+  },
+  {
+    "book": "mh8-math",
+    "chapter": 13,
+    "exercise": "Practice Set 13.1",
+    "question": "1 (i)",
+    "prompt": "Identify the triangle test for the kite-shaped diagram.",
+    "answer": "SAS, △XWZ ≅ △YWZ",
+    "steps": [
+      "The marks give WX = WY, and WZ belongs to both triangles.",
+      "The two angles at W on either side of WZ are equal. Each is between the two matched sides.",
+      "The included angle justifies SAS with X matching Y."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=95"
+  },
+  {
+    "book": "mh8-math",
+    "chapter": 13,
+    "exercise": "Practice Set 13.1",
+    "question": "1 (ii)",
+    "prompt": "Identify the test for the right triangles.",
+    "answer": "Hypotenuse–side, △KJI ≅ △LJI",
+    "steps": [
+      "Both triangles have a right angle at I.",
+      "The hypotenuses KJ and LJ have matching marks. JI is common.",
+      "One equal leg together with equal hypotenuses gives congruence."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=95"
+  },
+  {
+    "book": "mh8-math",
+    "chapter": 13,
+    "exercise": "Practice Set 13.1",
+    "question": "1 (iii)",
+    "prompt": "Compare the triangles meeting at E.",
+    "answer": "SSS, △EFG ≅ △EHG",
+    "steps": [
+      "The diagram marks EF = EH and FG = HG.",
+      "EG forms the third side in both triangles. All three pairs agree."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=95"
+  },
+  {
+    "book": "mh8-math",
+    "chapter": 14,
+    "exercise": "Practice Set 14.1",
+    "question": "1 (1)",
+    "prompt": "Compound ₹2,000 yearly at 5% for two years.",
+    "answer": "Amount ₹2,205, interest ₹205",
+    "steps": [
+      "Year one adds ₹100 to give ₹2,100.",
+      "Year two earns 5% of ₹2,100, or ₹105. Add to get ₹2,205.",
+      "Subtract the original ₹2,000 for total interest."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=100"
+  },
+  {
+    "book": "mh8-math",
+    "chapter": 14,
+    "exercise": "Practice Set 14.1",
+    "question": "1 (2)",
+    "prompt": "Compound ₹5,000 yearly at 8% for three years.",
+    "answer": "Amount ₹6,298.56, interest ₹1,298.56",
+    "steps": [
+      "Each year multiply the previous balance by 1.08.",
+      "The successive balances in rupees are 5,400, 5,832 and 6,298.56.",
+      "Subtract the principal of ₹5,000."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=100"
+  },
+  {
+    "book": "mh8-math",
+    "chapter": 14,
+    "exercise": "Practice Set 14.2",
+    "question": "1",
+    "prompt": "Find the workforce after two yearly increases.",
+    "answer": "500 workers",
+    "steps": [
+      "At 25% growth each new total equals the old total multiplied by 5/4.",
+      "Start with 320. After one year there are 400 workers, and after the second there are 400 × 5/4 = 500."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=103"
+  },
+  {
+    "book": "mh8-math",
+    "chapter": 15,
+    "exercise": "Practice Set 15.1",
+    "question": "2",
+    "prompt": "Recover the parallelogram’s height.",
+    "answer": "3.7 cm",
+    "steps": [
+      "Area equals base times perpendicular height.",
+      "Divide 29.6 cm² by 8 cm to obtain 3.7 cm."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=105"
+  },
+  {
+    "book": "mh8-math",
+    "chapter": 15,
+    "exercise": "Practice Set 15.2",
+    "question": "3",
+    "prompt": "Find the rhombus area from perimeter and a diagonal.",
+    "answer": "336 cm²",
+    "steps": [
+      "Each side measures 100 ÷ 4 = 25 cm. Half of the known diagonal is 24 cm.",
+      "The half diagonals meet at right angles. The missing half is √(25² − 24²) = 7 cm.",
+      "The other diagonal is 14 cm. Half the product 48 × 14 gives 336 cm²."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=107"
+  },
+  {
+    "book": "mh8-math",
+    "chapter": 15,
+    "exercise": "Practice Set 15.3",
+    "question": "2",
+    "prompt": "Find the trapezium’s area.",
+    "answer": "42 cm²",
+    "steps": [
+      "Average the parallel lengths to get (8.5 + 11.5)/2 = 10 cm.",
+      "Multiply by the perpendicular height of 4.2 cm. The product is an area, so the unit is cm²."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=109"
+  },
+  {
+    "book": "mh8-math",
+    "chapter": 15,
+    "exercise": "Practice Set 15.4",
+    "question": "1",
+    "prompt": "Use Heron’s formula for the triangle.",
+    "answer": "756 cm²",
+    "steps": [
+      "The semiperimeter is (45 + 39 + 42)/2 = 63 cm.",
+      "Subtract each side in turn, obtaining 18, 24 and 21 cm.",
+      "The area is √(63 × 18 × 24 × 21) = √571536 = 756 cm²."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=111"
+  },
+  {
+    "book": "mh8-math",
+    "chapter": 15,
+    "exercise": "Practice Set 15.6",
+    "question": "3",
+    "prompt": "Measure the road around the garden.",
+    "answer": "500.5 m² using π ≈ 22/7",
+    "steps": [
+      "Inner radius is 42 ÷ 2 = 21 m. Adding the width gives outer radius 24.5 m.",
+      "Subtract the two circular areas to get π(24.5² − 21²).",
+      "Factor the difference and evaluate (22/7) × 3.5 × 45.5."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=114"
+  },
+  {
+    "book": "mh8-math",
+    "chapter": 16,
+    "exercise": "Practice Set 16.2",
+    "question": "1 (1)",
+    "prompt": "Find both surface areas of the cylinder.",
+    "answer": "Curved 440 cm², total 748 cm² using π ≈ 22/7",
+    "steps": [
+      "Unroll the side into a rectangle. Its width is the circumference 2 × (22/7) × 7 = 44 cm.",
+      "Multiply by 10 cm height to obtain 440 cm².",
+      "Both circular ends together add 2 × (22/7) × 49 = 308 cm²."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=120"
+  },
+  {
+    "book": "mh8-math",
+    "chapter": 16,
+    "exercise": "Practice Set 16.3",
+    "question": "2",
+    "prompt": "Find the volume of iron in the rod.",
+    "answer": "138.6 cm³ using π ≈ 22/7",
+    "steps": [
+      "Halve the diameter of 1.4 cm to obtain 0.7 cm.",
+      "Multiply base area by length, giving (22/7) × 0.7² × 90 = 138.6 cm³."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=122"
+  },
+  {
+    "book": "mh8-math",
+    "chapter": 16,
+    "exercise": "Practice Set 16.3",
+    "question": "3",
+    "prompt": "Calculate tank capacity in litres.",
+    "answer": "1,408 L using π ≈ 22/7",
+    "steps": [
+      "The radius inside the tank is 1.6 ÷ 2 = 0.8 m.",
+      "Water volume is (22/7) × 0.8² × 0.7 = 1.408 m³.",
+      "Each cubic metre holds 1,000 L, so multiply by 1,000."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=122"
+  },
+  {
+    "book": "mh8-math",
+    "chapter": 17,
+    "exercise": "Practice Set 17.1",
+    "question": "2",
+    "prompt": "Find the centre-to-chord distance.",
+    "answer": "7 cm",
+    "steps": [
+      "A perpendicular from the centre halves the 48 cm chord, giving a leg of 24 cm.",
+      "The hypotenuse is the 25 cm radius. The remaining leg is √(25² − 24²) = √49."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=126"
+  },
+  {
+    "book": "mh8-math",
+    "chapter": 17,
+    "exercise": "Practice Set 17.1",
+    "question": "3",
+    "prompt": "Recover the radius from chord and distance.",
+    "answer": "15 cm",
+    "steps": [
+      "Divide the 24 cm chord into two equal parts at the perpendicular from O.",
+      "Each half forms a right triangle with the 9 cm distance. Its hypotenuse is √(12² + 9²) = √225."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=126"
+  },
+  {
+    "book": "mh8-math",
+    "chapter": 17,
+    "exercise": "Practice Set 17.2",
+    "question": "1",
+    "prompt": "Compare the arcs formed by perpendicular diameters.",
+    "answer": "Minor arcs PS, SQ, QR and RP are congruent.",
+    "steps": [
+      "Diameters cross at the centre. A perpendicular intersection divides a complete turn into four right angles.",
+      "Each minor arc subtends 90° at the centre. Equal central angles in this circle give congruent arcs."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=128"
+  }
+]

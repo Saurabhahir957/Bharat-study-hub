@@ -2792,5 +2792,733 @@
       "no": "8",
       "title": "Statistics and Probability"
     }
+  ],
+  "mh8-math": [
+    {
+      "no": "1",
+      "title": "Rational and Irrational numbers"
+    },
+    {
+      "no": "2",
+      "title": "Parallel lines and transversals"
+    },
+    {
+      "no": "3",
+      "title": "Indices and Cube root"
+    },
+    {
+      "no": "4",
+      "title": "Altitudes and Medians of a triangle"
+    },
+    {
+      "no": "5",
+      "title": "Expansion formulae"
+    },
+    {
+      "no": "6",
+      "title": "Factorisation of Algebraic expressions"
+    },
+    {
+      "no": "7",
+      "title": "Variation"
+    },
+    {
+      "no": "8",
+      "title": "Quadrilateral : Constructions and Types"
+    },
+    {
+      "no": "9",
+      "title": "Discount and Commission"
+    },
+    {
+      "no": "10",
+      "title": "Division of Polynomials"
+    },
+    {
+      "no": "11",
+      "title": "Statistics"
+    },
+    {
+      "no": "12",
+      "title": "Equations in one variable"
+    },
+    {
+      "no": "13",
+      "title": "Congruence of triangles"
+    },
+    {
+      "no": "14",
+      "title": "Compound interest"
+    },
+    {
+      "no": "15",
+      "title": "Area"
+    },
+    {
+      "no": "16",
+      "title": "Surface area and Volume"
+    },
+    {
+      "no": "17",
+      "title": "Circle : Chord and Arc"
+    }
+  ],
+  "mh8-science": [
+    {
+      "no": "1",
+      "title": "Living World and Classification of Microbes"
+    },
+    {
+      "no": "2",
+      "title": "Health and Diseases"
+    },
+    {
+      "no": "3",
+      "title": "Force and Pressure"
+    },
+    {
+      "no": "4",
+      "title": "Current Electricity and Magnetism"
+    },
+    {
+      "no": "5",
+      "title": "Inside the Atom"
+    },
+    {
+      "no": "6",
+      "title": "Composition of Matter"
+    },
+    {
+      "no": "7",
+      "title": "Metals and Nonmetals"
+    },
+    {
+      "no": "8",
+      "title": "Pollution"
+    },
+    {
+      "no": "9",
+      "title": "Disaster Management"
+    },
+    {
+      "no": "10",
+      "title": "Cell and Cell Organelles"
+    },
+    {
+      "no": "11",
+      "title": "Human Body and Organ System"
+    },
+    {
+      "no": "12",
+      "title": "Introduction to Acid and Base"
+    },
+    {
+      "no": "13",
+      "title": "Chemical Change and Chemical Bond"
+    },
+    {
+      "no": "14",
+      "title": "Measurement and Effects of Heat"
+    },
+    {
+      "no": "15",
+      "title": "Sound"
+    },
+    {
+      "no": "16",
+      "title": "Reflection of Light"
+    },
+    {
+      "no": "17",
+      "title": "Man made Materials"
+    },
+    {
+      "no": "18",
+      "title": "Ecosystems"
+    },
+    {
+      "no": "19",
+      "title": "Life Cycle of Stars"
+    }
+  ],
+  "mh8-geo": [
+    {
+      "no": "1",
+      "title": "Local Time and Standard Time"
+    },
+    {
+      "no": "2",
+      "title": "Interior of the Earth"
+    },
+    {
+      "no": "3",
+      "title": "Humidity and Clouds"
+    },
+    {
+      "no": "4",
+      "title": "Structure of Ocean Floor"
+    },
+    {
+      "no": "5",
+      "title": "Ocean Currents"
+    },
+    {
+      "no": "6",
+      "title": "Land Use"
+    },
+    {
+      "no": "7",
+      "title": "Population"
+    },
+    {
+      "no": "8",
+      "title": "Industries"
+    },
+    {
+      "no": "9",
+      "title": "Map Scale"
+    },
+    {
+      "no": "10",
+      "title": "Field Visit"
+    }
+  ],
+  "mh8-history": [
+    {
+      "no": "1",
+      "title": "Sources of History"
+    },
+    {
+      "no": "2",
+      "title": "Europe and India"
+    },
+    {
+      "no": "3",
+      "title": "Effects of British rule"
+    },
+    {
+      "no": "4",
+      "title": "The Freedom Struggle of 1857"
+    },
+    {
+      "no": "5",
+      "title": "Social and Religious Reforms"
+    },
+    {
+      "no": "6",
+      "title": "Beginning of Freedom Movement"
+    },
+    {
+      "no": "7",
+      "title": "Non-co-operation Movement"
+    },
+    {
+      "no": "8",
+      "title": "Civil Disobedience Movement"
+    },
+    {
+      "no": "9",
+      "title": "Last Phase of Struggle for Independence"
+    },
+    {
+      "no": "10",
+      "title": "Armed Revolutionary Movement"
+    },
+    {
+      "no": "11",
+      "title": "Struggle for Equality"
+    },
+    {
+      "no": "12",
+      "title": "India gains Independence"
+    },
+    {
+      "no": "13",
+      "title": "Fulfillment of Struggle for Independence"
+    },
+    {
+      "no": "14",
+      "title": "Formation of State of Maharashtra"
+    },
+    {
+      "no": "15",
+      "title": "Civics 1 · Introduction to the Parliamentary System"
+    },
+    {
+      "no": "16",
+      "title": "Civics 2 · The Indian Parliament"
+    },
+    {
+      "no": "17",
+      "title": "Civics 3 · The Union Executive"
+    },
+    {
+      "no": "18",
+      "title": "Civics 4 · The Indian Judicial System"
+    },
+    {
+      "no": "19",
+      "title": "Civics 5 · The State Government"
+    },
+    {
+      "no": "20",
+      "title": "Civics 6 · Bureaucracy"
+    }
+  ],
+  "mh8-english": [
+    {
+      "no": "1",
+      "title": "1.1 A Time to Believe"
+    },
+    {
+      "no": "2",
+      "title": "1.2 Dick Whittington and his Cat"
+    },
+    {
+      "no": "3",
+      "title": "1.3 The Pilgrim"
+    },
+    {
+      "no": "4",
+      "title": "1.4 Revathi’s Musical Plants"
+    },
+    {
+      "no": "5",
+      "title": "2.1 Vocation"
+    },
+    {
+      "no": "6",
+      "title": "2.2 Nature Created Man and Woman as Equals"
+    },
+    {
+      "no": "7",
+      "title": "2.3 The Worm"
+    },
+    {
+      "no": "8",
+      "title": "2.4 Three Visions for India"
+    },
+    {
+      "no": "9",
+      "title": "2.5 The Happy Prince"
+    },
+    {
+      "no": "10",
+      "title": "3.1 The Plate of Gold"
+    },
+    {
+      "no": "11",
+      "title": "3.2 The Kite Festival"
+    },
+    {
+      "no": "12",
+      "title": "3.3 The Last Leaf"
+    },
+    {
+      "no": "13",
+      "title": "3.4 Leisure"
+    },
+    {
+      "no": "14",
+      "title": "4.1 The Vet"
+    },
+    {
+      "no": "15",
+      "title": "4.2 Revolutionary Steps in Surgery"
+    },
+    {
+      "no": "16",
+      "title": "4.3 The Bees"
+    },
+    {
+      "no": "17",
+      "title": "4.4 Ramanujan"
+    },
+    {
+      "no": "18",
+      "title": "4.5 A Battle to Baffle"
+    }
+  ],
+  "mh-801020004": [
+    {
+      "no": "1",
+      "title": "परिमेय व अपरिमेय संख्या"
+    },
+    {
+      "no": "2",
+      "title": "समांतर रेषा व छेदिका"
+    },
+    {
+      "no": "3",
+      "title": "घातांक व घनमूळ"
+    },
+    {
+      "no": "4",
+      "title": "त्रिकोणाचे शिरोलंब व मध्यगा"
+    },
+    {
+      "no": "5",
+      "title": "विस्तार सूत्रे"
+    },
+    {
+      "no": "6",
+      "title": "बैजिक राशींचे अवयव"
+    },
+    {
+      "no": "7",
+      "title": "चलन"
+    },
+    {
+      "no": "8",
+      "title": "चौकोन रचना व चौकोनाचे प्रकार"
+    },
+    {
+      "no": "9",
+      "title": "सूट व कमिशन"
+    },
+    {
+      "no": "10",
+      "title": "बहुपदींचा भागाकार"
+    },
+    {
+      "no": "11",
+      "title": "सांख्यिकी"
+    },
+    {
+      "no": "12",
+      "title": "एकचल समीकरणे"
+    },
+    {
+      "no": "13",
+      "title": "त्रिकोणांची एकरुपता"
+    },
+    {
+      "no": "14",
+      "title": "चक्रवाढ व्याज"
+    },
+    {
+      "no": "15",
+      "title": "क्षेत्रफळ"
+    },
+    {
+      "no": "16",
+      "title": "पृष्ठफळ व घनफळ"
+    },
+    {
+      "no": "17",
+      "title": "वर्तुळ - जीवा व कंस"
+    }
+  ],
+  "mh-802020004": [
+    {
+      "no": "1",
+      "title": "परिमेय तथा अपरिमेय संख्याएँ"
+    },
+    {
+      "no": "2",
+      "title": "समांतर रेखा तथा तिर्यक रेखा"
+    },
+    {
+      "no": "3",
+      "title": "घातांक तथा घनमूल"
+    },
+    {
+      "no": "4",
+      "title": "त्रिभुज के शीर्षलंब तथा माध्यिका"
+    },
+    {
+      "no": "5",
+      "title": "विस्तार सूत्र"
+    },
+    {
+      "no": "6",
+      "title": "बैजिक राशियों के गुणनखंड"
+    },
+    {
+      "no": "7",
+      "title": "विचरण"
+    },
+    {
+      "no": "8",
+      "title": "चतुर्भुज की रचना तथा चतुर्भुजों के प्रकार"
+    },
+    {
+      "no": "9",
+      "title": "छूट और कमिशन"
+    },
+    {
+      "no": "10",
+      "title": "बहुपदों का भाजन"
+    },
+    {
+      "no": "11",
+      "title": "सांख्यिकी"
+    },
+    {
+      "no": "12",
+      "title": "एक चरांकवाले समीकरण"
+    },
+    {
+      "no": "13",
+      "title": "त्रिभुजों की सर्वांगसमता"
+    },
+    {
+      "no": "14",
+      "title": "चक्रवृद्‍धि ब्याज"
+    },
+    {
+      "no": "15",
+      "title": "क्षेत्रफल"
+    },
+    {
+      "no": "16",
+      "title": "पृष्ठफल एवं घनफल"
+    },
+    {
+      "no": "17",
+      "title": "वृत्त - जीवा एवं चाप"
+    }
+  ],
+  "mh-801020012": [
+    {
+      "no": "1",
+      "title": "सजीव सृष्टी व सूक्ष्मजीवांचे वर्गीकरण"
+    },
+    {
+      "no": "2",
+      "title": "आरोग्य व रोग"
+    },
+    {
+      "no": "3",
+      "title": "बल व दाब"
+    },
+    {
+      "no": "4",
+      "title": "धाराविद्युत आणि चुंबकत्व"
+    },
+    {
+      "no": "5",
+      "title": "अणूचे अंतरंग"
+    },
+    {
+      "no": "6",
+      "title": "द्रव्याचे संघटन"
+    },
+    {
+      "no": "7",
+      "title": "धातू-अधातू"
+    },
+    {
+      "no": "8",
+      "title": "प्रदूषण"
+    },
+    {
+      "no": "9",
+      "title": "आपत्ती व्यवस्थापन"
+    },
+    {
+      "no": "10",
+      "title": "पेशी व पेशीअंगके"
+    },
+    {
+      "no": "11",
+      "title": "मानवी शरीर व इंद्रिय संस्था"
+    },
+    {
+      "no": "12",
+      "title": "आम्ल, आम्लारी ओळख"
+    },
+    {
+      "no": "13",
+      "title": "रासायनिक बदल व रासायनिक बंध"
+    },
+    {
+      "no": "14",
+      "title": "उष्णतेचे मापन व परिणाम"
+    },
+    {
+      "no": "15",
+      "title": "ध्वनी"
+    },
+    {
+      "no": "16",
+      "title": "प्रकाशाचे परावर्तन"
+    },
+    {
+      "no": "17",
+      "title": "मानवनिर्मित पदार्थ"
+    },
+    {
+      "no": "18",
+      "title": "परिसंस्था"
+    },
+    {
+      "no": "19",
+      "title": "ताऱ्यांची जीवनयात्रा"
+    }
+  ],
+  "mh-802020012": [
+    {
+      "no": "1",
+      "title": "सजीव सृष्टि एवं सूक्ष्मजीवों का वर्गीकरण"
+    },
+    {
+      "no": "2",
+      "title": "स्वास्थ्य और रोग"
+    },
+    {
+      "no": "3",
+      "title": "बल तथा दाब"
+    },
+    {
+      "no": "4",
+      "title": "धारा विद्‌युत और चुंबकत्व"
+    },
+    {
+      "no": "5",
+      "title": "परमाणु का अंतर्भाग"
+    },
+    {
+      "no": "6",
+      "title": "द्रव्य की संरचना"
+    },
+    {
+      "no": "7",
+      "title": "धातु-अधातु"
+    },
+    {
+      "no": "8",
+      "title": "प्रदूषण"
+    },
+    {
+      "no": "9",
+      "title": "आपदा प्रबंधन"
+    },
+    {
+      "no": "10",
+      "title": "कोशिका तथा कोशिका के अंगक"
+    },
+    {
+      "no": "11",
+      "title": "मानव शरीर और अंग संस्थान"
+    },
+    {
+      "no": "12",
+      "title": "अम्ल, क्षारक की पहचान"
+    },
+    {
+      "no": "13",
+      "title": "रासायनिक परिवर्तन और रासायनिक बंध"
+    },
+    {
+      "no": "14",
+      "title": "उष्मा का मापन तथा प्रभाव"
+    },
+    {
+      "no": "15",
+      "title": "ध्वनि"
+    },
+    {
+      "no": "16",
+      "title": "प्रकाश का परावर्तन"
+    },
+    {
+      "no": "17",
+      "title": "मानवनिर्मित पदार्थ"
+    },
+    {
+      "no": "18",
+      "title": "परिसंस्था"
+    },
+    {
+      "no": "19",
+      "title": "तारों की जीवनयात्रा"
+    }
+  ],
+  "mh-801020001": [
+    {
+      "no": "1",
+      "title": "भारत देश महान (गीत)"
+    },
+    {
+      "no": "2",
+      "title": "माझ्या देशावर माझे प्रेम आहे"
+    },
+    {
+      "no": "3",
+      "title": "लाखाच्या...कोटीच्या गप्पा"
+    },
+    {
+      "no": "4",
+      "title": "नव्या युगाचे गाणे (कविता)"
+    },
+    {
+      "no": "5",
+      "title": "सुरांची जादूगिरी"
+    },
+    {
+      "no": "6",
+      "title": "असा रंगारी श्रावण (कविता)"
+    },
+    {
+      "no": "7",
+      "title": "अण्णा भाऊंची भेट"
+    },
+    {
+      "no": "8",
+      "title": "धाडसी कॅप्टन : राधिका मेनन"
+    },
+    {
+      "no": "9",
+      "title": "विद्याप्रशंसा (कविता)"
+    },
+    {
+      "no": "10",
+      "title": "लिओनार्दो दा व्हिंची (स्थूलवाचन)"
+    },
+    {
+      "no": "11",
+      "title": "स्वामी विवेकानंदांची भारतयात्रा"
+    },
+    {
+      "no": "12",
+      "title": "गोधडी (कविता)"
+    },
+    {
+      "no": "13",
+      "title": "पाड्यावरचा चहा"
+    },
+    {
+      "no": "14",
+      "title": "फुलपाखरे"
+    },
+    {
+      "no": "15",
+      "title": "आळाशी (कविता)"
+    },
+    {
+      "no": "16",
+      "title": "चोच आणि चारा"
+    },
+    {
+      "no": "17",
+      "title": "अन्नजाल (कविता)"
+    },
+    {
+      "no": "18",
+      "title": "जलदिंडी"
+    },
+    {
+      "no": "19",
+      "title": "गे मायभू (कविता)"
+    },
+    {
+      "no": "20",
+      "title": "शब्दकोश (स्थूलवाचन)"
+    },
+    {
+      "no": "21",
+      "title": "संतवाणी (अ) संत तुकाराम (आ) संत सावता माळी"
+    }
   ]
 }

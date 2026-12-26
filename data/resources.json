@@ -31199,5 +31199,626 @@
     "verified": "2026-12-24",
     "review": "Publisher reference identified",
     "availability": "See link audit"
+  },
+  {
+    "id": "mh8-math",
+    "title": "Mathematics · Standard Eight",
+    "kind": "textbooks",
+    "board": "MSBSHSE",
+    "grades": [
+      8
+    ],
+    "publisher": "Balbharati",
+    "url": "https://books.ebalbharati.in/pdfs/803020004.pdf",
+    "year": "",
+    "languages": [
+      "English"
+    ],
+    "subject": "Mathematics",
+    "stream": "",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-26",
+    "review": "Balbharati · PDF page 10, index, chapters 1–17 checked 2026-12-26. Current session applicability pending.",
+    "availability": "See link audit"
+  },
+  {
+    "id": "mh8-science",
+    "title": "General Science · Standard Eight",
+    "kind": "textbooks",
+    "board": "MSBSHSE",
+    "grades": [
+      8
+    ],
+    "publisher": "Balbharati",
+    "url": "https://ebooks.ebalbharati.in/pdfs/803020012.pdf",
+    "year": "",
+    "languages": [
+      "English"
+    ],
+    "subject": "General Science",
+    "stream": "",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-26",
+    "review": "Balbharati · Contents, lessons 1–19, printed pages 1–129 (start pages) checked 2026-12-26. Current session applicability pending.",
+    "availability": "See link audit"
+  },
+  {
+    "id": "mh8-geo",
+    "title": "Geography · Standard Eight",
+    "kind": "textbooks",
+    "board": "MSBSHSE",
+    "grades": [
+      8
+    ],
+    "publisher": "Balbharati",
+    "url": "https://books.ebalbharati.in/pdfs/803020011.pdf",
+    "year": "",
+    "languages": [
+      "English"
+    ],
+    "subject": "Geography",
+    "stream": "",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-26",
+    "review": "Balbharati · Contents, lessons 1–10, excluding glossary and activity page checked 2026-12-26. Current session applicability pending.",
+    "availability": "See link audit"
+  },
+  {
+    "id": "mh8-history",
+    "title": "History and Civics · Standard Eight",
+    "kind": "textbooks",
+    "board": "MSBSHSE",
+    "grades": [
+      8
+    ],
+    "publisher": "Balbharati",
+    "url": "https://books.ebalbharati.in/pdfs/803000584.pdf",
+    "year": "",
+    "languages": [
+      "English"
+    ],
+    "subject": "History and Civics",
+    "stream": "",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-26",
+    "review": "Balbharati · History index, chapters 1–14 and Civics contents on printed page 66, topics 1–6 checked 2026-12-26. Current session applicability pending.",
+    "availability": "See link audit"
+  },
+  {
+    "id": "mh8-english",
+    "title": "English Balbharati · Standard Eight",
+    "kind": "textbooks",
+    "board": "MSBSHSE",
+    "grades": [
+      8
+    ],
+    "publisher": "Balbharati",
+    "url": "https://books.ebalbharati.in/pdfs/803020001.pdf",
+    "year": "",
+    "languages": [
+      "English"
+    ],
+    "subject": "English",
+    "stream": "",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-26",
+    "review": "Balbharati · PDF page 10, contents, units 1–4 checked 2026-12-26. Current session applicability pending.",
+    "availability": "See link audit"
+  },
+  {
+    "id": "mh-801020004",
+    "title": "गणित",
+    "kind": "textbooks",
+    "board": "MSBSHSE",
+    "grades": [
+      8
+    ],
+    "publisher": "Balbharati",
+    "url": "https://books.ebalbharati.in/pdfs/801020004.pdf",
+    "year": "",
+    "languages": [
+      "Marathi"
+    ],
+    "subject": "Mathematics",
+    "stream": "",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-26",
+    "review": "26 Dec 2026 · Balbharati PDF responded (HTTP 200 and PDF signature). Contents checked on PDF page 10. Current prescription unconfirmed.",
+    "availability": "See link audit"
+  },
+  {
+    "id": "mh-802020004",
+    "title": "गणित",
+    "kind": "textbooks",
+    "board": "MSBSHSE",
+    "grades": [
+      8
+    ],
+    "publisher": "Balbharati",
+    "url": "https://books.ebalbharati.in/pdfs/802020004.pdf",
+    "year": "",
+    "languages": [
+      "Hindi"
+    ],
+    "subject": "Mathematics",
+    "stream": "",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-26",
+    "review": "26 Dec 2026 · Balbharati PDF responded (HTTP 200 and PDF signature). Contents checked on PDF page 10. Current prescription unconfirmed.",
+    "availability": "See link audit"
+  },
+  {
+    "id": "mh-801020012",
+    "title": "सामान्य विज्ञान",
+    "kind": "textbooks",
+    "board": "MSBSHSE",
+    "grades": [
+      8
+    ],
+    "publisher": "Balbharati",
+    "url": "https://books.ebalbharati.in/pdfs/801020012.pdf",
+    "year": "",
+    "languages": [
+      "Marathi"
+    ],
+    "subject": "General Science",
+    "stream": "",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-26",
+    "review": "26 Dec 2026 · Balbharati PDF responded (HTTP 200 and PDF signature). Contents checked on PDF page 10. Current prescription unconfirmed.",
+    "availability": "See link audit"
+  },
+  {
+    "id": "mh-802020012",
+    "title": "सामान्य विज्ञान",
+    "kind": "textbooks",
+    "board": "MSBSHSE",
+    "grades": [
+      8
+    ],
+    "publisher": "Balbharati",
+    "url": "https://books.ebalbharati.in/pdfs/802020012.pdf",
+    "year": "",
+    "languages": [
+      "Hindi"
+    ],
+    "subject": "General Science",
+    "stream": "",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-26",
+    "review": "26 Dec 2026 · Balbharati PDF responded (HTTP 200 and PDF signature). Contents checked on PDF page 10. Current prescription unconfirmed.",
+    "availability": "See link audit"
+  },
+  {
+    "id": "mh-801020011",
+    "title": "भूगोल",
+    "kind": "textbooks",
+    "board": "MSBSHSE",
+    "grades": [
+      8
+    ],
+    "publisher": "Balbharati",
+    "url": "https://books.ebalbharati.in/pdfs/801020011.pdf",
+    "year": "",
+    "languages": [
+      "Marathi"
+    ],
+    "subject": "Geography",
+    "stream": "",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-26",
+    "review": "26 Dec 2026 · Balbharati PDF responded (HTTP 200 and PDF signature). Title checked against publisher index. Current prescription unconfirmed.",
+    "availability": "See link audit"
+  },
+  {
+    "id": "mh-802020011",
+    "title": "भूगोल",
+    "kind": "textbooks",
+    "board": "MSBSHSE",
+    "grades": [
+      8
+    ],
+    "publisher": "Balbharati",
+    "url": "https://books.ebalbharati.in/pdfs/802020011.pdf",
+    "year": "",
+    "languages": [
+      "Hindi"
+    ],
+    "subject": "Geography",
+    "stream": "",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-26",
+    "review": "26 Dec 2026 · Balbharati PDF responded (HTTP 200 and PDF signature). Title checked against publisher index. Current prescription unconfirmed.",
+    "availability": "See link audit"
+  },
+  {
+    "id": "mh-801000584",
+    "title": "इतिहास व नागरिकशास्त्र",
+    "kind": "textbooks",
+    "board": "MSBSHSE",
+    "grades": [
+      8
+    ],
+    "publisher": "Balbharati",
+    "url": "https://books.ebalbharati.in/pdfs/801000584.pdf",
+    "year": "",
+    "languages": [
+      "Marathi"
+    ],
+    "subject": "History and Civics",
+    "stream": "",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-26",
+    "review": "26 Dec 2026 · Balbharati PDF responded (HTTP 200 and PDF signature). Book code and medium matched to National Digital Library of India catalogue (2022). Current prescription unconfirmed.",
+    "availability": "See link audit"
+  },
+  {
+    "id": "mh-802000584",
+    "title": "इतिहास एवं नागरिकशास्त्र",
+    "kind": "textbooks",
+    "board": "MSBSHSE",
+    "grades": [
+      8
+    ],
+    "publisher": "Balbharati",
+    "url": "https://books.ebalbharati.in/pdfs/802000584.pdf",
+    "year": "",
+    "languages": [
+      "Hindi"
+    ],
+    "subject": "History and Civics",
+    "stream": "",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-26",
+    "review": "26 Dec 2026 · Balbharati PDF responded (HTTP 200 and PDF signature). Book code and medium matched to National Digital Library of India catalogue (2022). Current prescription unconfirmed.",
+    "availability": "See link audit"
+  },
+  {
+    "id": "mh-801020001",
+    "title": "मराठी बालभारती",
+    "kind": "textbooks",
+    "board": "MSBSHSE",
+    "grades": [
+      8
+    ],
+    "publisher": "Balbharati",
+    "url": "https://books.ebalbharati.in/pdfs/801020001.pdf",
+    "year": "",
+    "languages": [
+      "Marathi"
+    ],
+    "subject": "Marathi",
+    "stream": "",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-26",
+    "review": "26 Dec 2026 · Balbharati PDF responded (HTTP 200 and PDF signature). Contents checked on PDF page 10. Current prescription unconfirmed.",
+    "availability": "See link audit"
+  },
+  {
+    "id": "mh-804020004",
+    "title": "Mathematics",
+    "kind": "textbooks",
+    "board": "MSBSHSE",
+    "grades": [
+      8
+    ],
+    "publisher": "Balbharati",
+    "url": "https://books.ebalbharati.in/pdfs/804020004.pdf",
+    "year": "",
+    "languages": [
+      "Urdu"
+    ],
+    "subject": "Mathematics",
+    "stream": "",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-26",
+    "review": "26 Dec 2026 · Balbharati PDF responded (HTTP 200 and PDF signature). Book code and medium matched to National Digital Library of India catalogue (2022). Current prescription unconfirmed.",
+    "availability": "See link audit"
+  },
+  {
+    "id": "mh-806020004",
+    "title": "Mathematics",
+    "kind": "textbooks",
+    "board": "MSBSHSE",
+    "grades": [
+      8
+    ],
+    "publisher": "Balbharati",
+    "url": "https://books.ebalbharati.in/pdfs/806020004.pdf",
+    "year": "",
+    "languages": [
+      "Kannada"
+    ],
+    "subject": "Mathematics",
+    "stream": "",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-26",
+    "review": "26 Dec 2026 · Balbharati PDF responded (HTTP 200 and PDF signature). Book code and medium matched to National Digital Library of India catalogue (2022). Current prescription unconfirmed.",
+    "availability": "See link audit"
+  },
+  {
+    "id": "mh-805020004",
+    "title": "Mathematics",
+    "kind": "textbooks",
+    "board": "MSBSHSE",
+    "grades": [
+      8
+    ],
+    "publisher": "Balbharati",
+    "url": "https://books.ebalbharati.in/pdfs/805020004.pdf",
+    "year": "",
+    "languages": [
+      "Gujarati"
+    ],
+    "subject": "Mathematics",
+    "stream": "",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-26",
+    "review": "26 Dec 2026 · Balbharati PDF responded (HTTP 200 and PDF signature). Book code and medium matched to National Digital Library of India catalogue (2022). Current prescription unconfirmed.",
+    "availability": "See link audit"
+  },
+  {
+    "id": "mh-807020004",
+    "title": "Mathematics",
+    "kind": "textbooks",
+    "board": "MSBSHSE",
+    "grades": [
+      8
+    ],
+    "publisher": "Balbharati",
+    "url": "https://books.ebalbharati.in/pdfs/807020004.pdf",
+    "year": "",
+    "languages": [
+      "Sindhi"
+    ],
+    "subject": "Mathematics",
+    "stream": "",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-26",
+    "review": "26 Dec 2026 · Balbharati PDF responded (HTTP 200 and PDF signature). Book code and medium matched to National Digital Library of India catalogue (2022). Current prescription unconfirmed.",
+    "availability": "See link audit"
+  },
+  {
+    "id": "mh-809020004",
+    "title": "Mathematics",
+    "kind": "textbooks",
+    "board": "MSBSHSE",
+    "grades": [
+      8
+    ],
+    "publisher": "Balbharati",
+    "url": "https://books.ebalbharati.in/pdfs/809020004.pdf",
+    "year": "",
+    "languages": [
+      "Telugu"
+    ],
+    "subject": "Mathematics",
+    "stream": "",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-26",
+    "review": "26 Dec 2026 · Balbharati PDF responded (HTTP 200 and PDF signature). Book code and medium matched to National Digital Library of India catalogue (2022). Current prescription unconfirmed.",
+    "availability": "See link audit"
+  },
+  {
+    "id": "mh-811020004",
+    "title": "Mathematics",
+    "kind": "textbooks",
+    "board": "MSBSHSE",
+    "grades": [
+      8
+    ],
+    "publisher": "Balbharati",
+    "url": "https://books.ebalbharati.in/pdfs/811020004.pdf",
+    "year": "",
+    "languages": [
+      "Bengali"
+    ],
+    "subject": "Mathematics",
+    "stream": "",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-26",
+    "review": "26 Dec 2026 · Balbharati PDF responded (HTTP 200 and PDF signature). Book code and medium matched to National Digital Library of India catalogue (2022). Current prescription unconfirmed.",
+    "availability": "See link audit"
+  },
+  {
+    "id": "mh-103030004",
+    "title": "Mathematics",
+    "kind": "textbooks",
+    "board": "MSBSHSE",
+    "grades": [
+      1
+    ],
+    "publisher": "Balbharati",
+    "url": "https://books.ebalbharati.in/pdfs/103030004.pdf",
+    "year": "",
+    "languages": [
+      "English"
+    ],
+    "subject": "Mathematics",
+    "stream": "",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-26",
+    "review": "26 Dec 2026 · Balbharati PDF responded (HTTP 200 and PDF signature). Book code and medium matched to National Digital Library of India catalogue (2022). Current prescription unconfirmed.",
+    "availability": "See link audit"
+  },
+  {
+    "id": "mh-203030004",
+    "title": "Mathematics",
+    "kind": "textbooks",
+    "board": "MSBSHSE",
+    "grades": [
+      2
+    ],
+    "publisher": "Balbharati",
+    "url": "https://books.ebalbharati.in/pdfs/203030004.pdf",
+    "year": "",
+    "languages": [
+      "English"
+    ],
+    "subject": "Mathematics",
+    "stream": "",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-26",
+    "review": "26 Dec 2026 · Balbharati PDF responded (HTTP 200 and PDF signature). Book code and medium matched to National Digital Library of India catalogue (2022). Current prescription unconfirmed.",
+    "availability": "See link audit"
+  },
+  {
+    "id": "mh-303020004",
+    "title": "Mathematics",
+    "kind": "textbooks",
+    "board": "MSBSHSE",
+    "grades": [
+      3
+    ],
+    "publisher": "Balbharati",
+    "url": "https://books.ebalbharati.in/pdfs/303020004.pdf",
+    "year": "",
+    "languages": [
+      "English"
+    ],
+    "subject": "Mathematics",
+    "stream": "",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-26",
+    "review": "26 Dec 2026 · Balbharati PDF responded (HTTP 200 and PDF signature). Book code and medium matched to National Digital Library of India catalogue (2022). Current prescription unconfirmed.",
+    "availability": "See link audit"
+  },
+  {
+    "id": "mh-403020004",
+    "title": "Mathematics",
+    "kind": "textbooks",
+    "board": "MSBSHSE",
+    "grades": [
+      4
+    ],
+    "publisher": "Balbharati",
+    "url": "https://books.ebalbharati.in/pdfs/403020004.pdf",
+    "year": "",
+    "languages": [
+      "English"
+    ],
+    "subject": "Mathematics",
+    "stream": "",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-26",
+    "review": "26 Dec 2026 · Balbharati PDF responded (HTTP 200 and PDF signature). Book code and medium matched to National Digital Library of India catalogue (2022). Current prescription unconfirmed.",
+    "availability": "See link audit"
+  },
+  {
+    "id": "mh-503020004",
+    "title": "Mathematics",
+    "kind": "textbooks",
+    "board": "MSBSHSE",
+    "grades": [
+      5
+    ],
+    "publisher": "Balbharati",
+    "url": "https://books.ebalbharati.in/pdfs/503020004.pdf",
+    "year": "",
+    "languages": [
+      "English"
+    ],
+    "subject": "Mathematics",
+    "stream": "",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-26",
+    "review": "26 Dec 2026 · Balbharati PDF responded (HTTP 200 and PDF signature). Book code and medium matched to National Digital Library of India catalogue (2022). Current prescription unconfirmed.",
+    "availability": "See link audit"
+  },
+  {
+    "id": "mh-603020004",
+    "title": "Mathematics",
+    "kind": "textbooks",
+    "board": "MSBSHSE",
+    "grades": [
+      6
+    ],
+    "publisher": "Balbharati",
+    "url": "https://books.ebalbharati.in/pdfs/603020004.pdf",
+    "year": "",
+    "languages": [
+      "English"
+    ],
+    "subject": "Mathematics",
+    "stream": "",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-26",
+    "review": "26 Dec 2026 · Balbharati PDF responded (HTTP 200 and PDF signature). Book code and medium matched to National Digital Library of India catalogue (2022). Current prescription unconfirmed.",
+    "availability": "See link audit"
+  },
+  {
+    "id": "mh-703020004",
+    "title": "Mathematics",
+    "kind": "textbooks",
+    "board": "MSBSHSE",
+    "grades": [
+      7
+    ],
+    "publisher": "Balbharati",
+    "url": "https://books.ebalbharati.in/pdfs/703020004.pdf",
+    "year": "",
+    "languages": [
+      "English"
+    ],
+    "subject": "Mathematics",
+    "stream": "",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-26",
+    "review": "26 Dec 2026 · Balbharati PDF responded (HTTP 200 and PDF signature). Book code and medium matched to National Digital Library of India catalogue (2022). Current prescription unconfirmed.",
+    "availability": "See link audit"
   }
 ]
