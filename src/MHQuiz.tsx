@@ -1,7 +1,17 @@
 import { useState } from 'react'
 import type { Note } from './mhTypes'
 import { useLocal } from './ui'
-import extra from '../data/mhExtra.json'
+export type Extra = {
+  book: string
+  chapter: number
+  statement: string
+  truth: boolean
+  explain: string
+  blank: string
+  answer: string
+  reason: string
+  pairs: string[][]
+}
 import './mhQuiz.css'
 
 type Item = {
@@ -16,9 +26,9 @@ const normal = (v: string) => {
   const value = v.trim().toLowerCase()
   return /^[-+]?\d+(?:\.\d+)?$/.test(value) ? String(Number(value)) : value
 }
-export default function MHQuiz({ note }: { note: Note }) {
+export default function MHQuiz({ note, more }: { note: Note; more?: Extra }) {
   const { book, chapter } = note
-  const more = extra.find((e) => e.book === book && e.chapter === chapter)
+
   const items: Item[] = note.quiz.map((q) => ({
     kind: 'Multiple choice',
     prompt: q.question,

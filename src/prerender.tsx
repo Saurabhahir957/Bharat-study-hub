@@ -241,7 +241,13 @@ const precache = [
   '/manifest.webmanifest',
   '/icon-192.png',
   '/icon-512.png',
-  ...assets.filter((f) => !f.includes('KaTeX') && !f.includes('math-')),
+  ...assets.filter(
+    (f) =>
+      !f.includes('KaTeX') &&
+      !f.includes('math-') &&
+      !/^\/assets\/mh/i.test(f) &&
+      !f.includes('/Maharashtra-'),
+  ),
 ]
 writeFileSync(
   'dist/sw.js',

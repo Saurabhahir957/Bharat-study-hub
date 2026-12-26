@@ -1,0 +1,362 @@
+[
+  {
+    "book": "mh8-english",
+    "chapter": 1,
+    "statement": "Anaphora always requires rhyme.",
+    "truth": false,
+    "explain": "It depends on repeated beginnings regardless of the endings.",
+    "blank": "Use the modal can. We ___ improve.",
+    "answer": "can",
+    "reason": "A modal precedes the base verb improve.",
+    "pairs": [
+      [
+        "could",
+        "modal verb"
+      ],
+      [
+        "confidence",
+        "abstract noun"
+      ]
+    ]
+  },
+  {
+    "book": "mh8-english",
+    "chapter": 2,
+    "statement": "Finally can introduce the last event.",
+    "truth": true,
+    "explain": "It signals the end of a sequence.",
+    "blank": "Yesterday the cat ___ home. Use the past of go.",
+    "answer": "went",
+    "reason": "Went is the simple past form of go.",
+    "pairs": [
+      [
+        "At dawn",
+        "time marker"
+      ],
+      [
+        "because",
+        "reason marker"
+      ]
+    ]
+  },
+  {
+    "book": "mh8-english",
+    "chapter": 3,
+    "statement": "An inference must be quoted word for word.",
+    "truth": false,
+    "explain": "The writer supplies clues. The reader draws the conclusion.",
+    "blank": "Use the noun form of kind. The gesture showed ___.",
+    "answer": "kindness",
+    "reason": "The suffix ness makes kindness a noun.",
+    "pairs": [
+      [
+        "she paused",
+        "action"
+      ],
+      [
+        "she cares",
+        "interpretation"
+      ]
+    ]
+  },
+  {
+    "book": "mh8-english",
+    "chapter": 4,
+    "statement": "Two plants can differ for several reasons.",
+    "truth": true,
+    "explain": "Light, water and initial size can all influence growth.",
+    "blank": "Give the past tense of grow. The stem ___ quickly.",
+    "answer": "grew",
+    "reason": "Grow changes to grew in the simple past.",
+    "pairs": [
+      [
+        "The stem is 8 cm",
+        "observation"
+      ],
+      [
+        "Music might affect growth",
+        "hypothesis"
+      ]
+    ]
+  },
+  {
+    "book": "mh8-english",
+    "chapter": 5,
+    "statement": "I always refers to the real author in a poem.",
+    "truth": false,
+    "explain": "An author can create an imaginary speaker.",
+    "blank": "Complete with the past of see. I ___ a potter.",
+    "answer": "saw",
+    "reason": "Saw is the past form of see.",
+    "pairs": [
+      [
+        "we",
+        "first person"
+      ],
+      [
+        "they",
+        "third person"
+      ]
+    ]
+  },
+  {
+    "book": "mh8-english",
+    "chapter": 6,
+    "statement": "An example can support an argument.",
+    "truth": true,
+    "explain": "A concrete case can show why a claim makes sense.",
+    "blank": "Complete with the plural of opportunity. Equal ___ matter.",
+    "answer": "opportunities",
+    "reason": "A consonant followed by y changes to ies in this plural.",
+    "pairs": [
+      [
+        "everyone deserves a turn",
+        "claim"
+      ],
+      [
+        "the class changed leaders weekly",
+        "example"
+      ]
+    ]
+  },
+  {
+    "book": "mh8-english",
+    "chapter": 7,
+    "statement": "Imperatives often leave you unstated.",
+    "truth": true,
+    "explain": "The listener is understood.",
+    "blank": "Use the base form of walking. ___ slowly.",
+    "answer": "walk",
+    "reason": "Instructions use the base verb.",
+    "pairs": [
+      [
+        "Wait here",
+        "command"
+      ],
+      [
+        "Where is it?",
+        "question"
+      ]
+    ]
+  },
+  {
+    "book": "mh8-english",
+    "chapter": 8,
+    "statement": "A speech can include a call to action.",
+    "truth": true,
+    "explain": "The speaker can invite a response.",
+    "blank": "Use the plural of vision. Three ___ guide us.",
+    "answer": "visions",
+    "reason": "Add s to this regular noun.",
+    "pairs": [
+      [
+        "our town",
+        "shared setting"
+      ],
+      [
+        "join today",
+        "invitation"
+      ]
+    ]
+  },
+  {
+    "book": "mh8-english",
+    "chapter": 9,
+    "statement": "All descriptions of statues are personification.",
+    "truth": false,
+    "explain": "Physical descriptions may be literal.",
+    "blank": "Give the past tense of worry. The statue ___ all night.",
+    "answer": "worried",
+    "reason": "Change y to i before ed.",
+    "pairs": [
+      [
+        "a lonely lamp",
+        "personification"
+      ],
+      [
+        "a brass lamp",
+        "literal description"
+      ]
+    ]
+  },
+  {
+    "book": "mh8-english",
+    "chapter": 10,
+    "statement": "One object can suggest several ideas.",
+    "truth": true,
+    "explain": "Its meaning depends on context.",
+    "blank": "Use the noun form of grateful. She showed ___.",
+    "answer": "gratitude",
+    "reason": "Gratitude names the feeling.",
+    "pairs": [
+      [
+        "a coin",
+        "concrete noun"
+      ],
+      [
+        "honesty",
+        "abstract noun"
+      ]
+    ]
+  },
+  {
+    "book": "mh8-english",
+    "chapter": 11,
+    "statement": "An event report needs invented numbers.",
+    "truth": false,
+    "explain": "Use only reliable counts.",
+    "blank": "Use the past of fly. The kite ___ high.",
+    "answer": "flew",
+    "reason": "Flew is irregular.",
+    "pairs": [
+      [
+        "fluttered",
+        "movement"
+      ],
+      [
+        "crimson",
+        "colour"
+      ]
+    ]
+  },
+  {
+    "book": "mh8-english",
+    "chapter": 12,
+    "statement": "A short sentence can slow attention at a key moment.",
+    "truth": true,
+    "explain": "The full stop creates a pause.",
+    "blank": "Write the plural of leaf. Two ___ fell.",
+    "answer": "leaves",
+    "reason": "Leaf changes f to ves.",
+    "pairs": [
+      [
+        "the wind rose",
+        "event"
+      ],
+      [
+        "will it fall?",
+        "uncertainty"
+      ]
+    ]
+  },
+  {
+    "book": "mh8-english",
+    "chapter": 13,
+    "statement": "Imagery appeals only to sight.",
+    "truth": false,
+    "explain": "It can appeal to any sense.",
+    "blank": "Use the past of feel. The bark ___ rough.",
+    "answer": "felt",
+    "reason": "Felt is the simple past form.",
+    "pairs": [
+      [
+        "a whistle",
+        "hearing"
+      ],
+      [
+        "a scent",
+        "smell"
+      ]
+    ]
+  },
+  {
+    "book": "mh8-english",
+    "chapter": 14,
+    "statement": "Every new speaker should share one paragraph.",
+    "truth": false,
+    "explain": "A fresh paragraph signals a change of speaker.",
+    "blank": "Use the past of ask. The vet ___ gently.",
+    "answer": "asked",
+    "reason": "Add ed to ask.",
+    "pairs": [
+      [
+        "the vet asked",
+        "speaker tag"
+      ],
+      [
+        "When did it begin?",
+        "spoken question"
+      ]
+    ]
+  },
+  {
+    "book": "mh8-english",
+    "chapter": 15,
+    "statement": "Passive sentences can omit the agent.",
+    "truth": true,
+    "explain": "The actor may be unknown or unimportant.",
+    "blank": "Use was or were. The tools ___ designed locally.",
+    "answer": "were",
+    "reason": "Tools is plural.",
+    "pairs": [
+      [
+        "The team built it",
+        "active"
+      ],
+      [
+        "It was built",
+        "passive"
+      ]
+    ]
+  },
+  {
+    "book": "mh8-english",
+    "chapter": 16,
+    "statement": "Alliteration requires end rhyme.",
+    "truth": false,
+    "explain": "It concerns repeated opening sounds.",
+    "blank": "Use the plural of bee. Three ___ hovered.",
+    "answer": "bees",
+    "reason": "Add s for the plural.",
+    "pairs": [
+      [
+        "hiss",
+        "onomatopoeia"
+      ],
+      [
+        "bright blue",
+        "alliteration"
+      ]
+    ]
+  },
+  {
+    "book": "mh8-english",
+    "chapter": 17,
+    "statement": "A writer should verify dates in a biography.",
+    "truth": true,
+    "explain": "Incorrect dates can change the order of events.",
+    "blank": "Use the past of study. He ___ numbers.",
+    "answer": "studied",
+    "reason": "A consonant plus y becomes ied in this past form.",
+    "pairs": [
+      [
+        "she",
+        "third person"
+      ],
+      [
+        "I",
+        "first person"
+      ]
+    ]
+  },
+  {
+    "book": "mh8-english",
+    "chapter": 18,
+    "statement": "A replacement can be checked by rereading the sentence.",
+    "truth": true,
+    "explain": "Rereading tests whether the idea still fits.",
+    "blank": "Use the past of baffle. The puzzle ___ us.",
+    "answer": "baffled",
+    "reason": "A verb ending in silent e usually takes d.",
+    "pairs": [
+      [
+        "puzzled",
+        "confused"
+      ],
+      [
+        "clear",
+        "easy to understand"
+      ]
+    ]
+  }
+]

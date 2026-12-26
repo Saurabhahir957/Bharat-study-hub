@@ -1,4 +1,4 @@
-import {notes as mhNotes,summary as mhSummary} from './mh-records.mjs'
+import { notes as mhNotes, summary as mhSummary } from './mh-records.mjs'
 import './mh-tracker.mjs'
 import fs from 'node:fs'
 const read = (t) => JSON.parse(fs.readFileSync('data/' + t + '.json', 'utf8'))
@@ -82,7 +82,9 @@ const coverage = [
     Object.values(read('chapters')).flat().length +
     ' indexed contents entries across ' +
     Object.keys(read('chapters')).length +
-    ' books including ' + Object.keys(read('chapters')).filter(id=>id.startsWith('mh')).length + ' Balbharati editions, 4 NCERT indexes and a Tamil Nadu textbook. Entries include literary units and parallel media. Session applicability is unconfirmed.',
+    ' books including ' +
+    Object.keys(read('chapters')).filter((id) => id.startsWith('mh')).length +
+    ' Balbharati editions, 4 NCERT indexes and a Tamil Nadu textbook. Entries include literary units and parallel media. Session applicability is unconfirmed.',
   '- ' +
     (catalog.length - sources.length) +
     ' additional broken references suppressed. ' +
@@ -90,7 +92,11 @@ const coverage = [
     ' distinct tagged subject labels including spelling and course variants. ' +
     lessons.length +
     ' printable mini papers reuse the chapter exercises.',
-  '## Maharashtra study room', '' + mhSummary + ' are tracked in MH_TRACKER.md. These are separate from the standard reader and exam counts below.', '## Board coverage',
+  '## Maharashtra study room',
+  '' +
+    mhSummary +
+    ' are tracked in MH_TRACKER.md. These are separate from the standard reader and exam counts below.',
+  '## Board coverage',
   'Grade shortcuts are provisional. The grade, stream and language of an individual listing take priority. A dash means no tagged content.',
   table(
     [
@@ -125,7 +131,7 @@ const coverage = [
         list(book.grades),
         list(book.languages),
         items.length,
-        lessons.filter((l) => l.source === id).length + mhNotes.filter(n=>n.book===id).length,
+        lessons.filter((l) => l.source === id).length + mhNotes.filter((n) => n.book === id).length,
       ]
     }),
   ),

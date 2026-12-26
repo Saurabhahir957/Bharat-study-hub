@@ -1,0 +1,889 @@
+[
+  {
+    "id": "mh8-english-ch1",
+    "book": "mh8-english",
+    "title": "Chapter 1 · Written check",
+    "chapters": [
+      1
+    ],
+    "minutes": 10,
+    "level": "Mixed",
+    "questions": [
+      {
+        "prompt": "Write a sentence about hope using a simile. Explain the comparison.",
+        "answer": "Hope was like a lamp on a dark path. The lamp helps a traveller see the next step, just as hope helps someone continue in a difficult time.",
+        "marks": 2,
+        "rubric": "1 mark · A clear simile. 1 mark · Explain the link."
+      },
+      {
+        "prompt": "Write an encouraging sentence that begins with “Although” and a second sentence explaining its tone.",
+        "answer": "Although the first attempt was difficult, you can try a different approach tomorrow. The tone is encouraging because it recognises difficulty and offers a way forward.",
+        "marks": 2,
+        "rubric": "1 mark · Complete contrast using Although. 1 mark · Explanation of tone."
+      }
+    ]
+  },
+  {
+    "id": "mh8-english-ch2",
+    "book": "mh8-english",
+    "title": "Chapter 2 · Written check",
+    "chapters": [
+      2
+    ],
+    "minutes": 10,
+    "level": "Mixed",
+    "questions": [
+      {
+        "prompt": "Rewrite in the past tense. “The boy carries a basket and the cat follows him.” Identify the two changed verbs.",
+        "answer": "The boy carried a basket and the cat followed him. The changed verbs are carried and followed.",
+        "marks": 2,
+        "rubric": "1 mark · Carried. 1 mark · Followed."
+      },
+      {
+        "prompt": "Combine “The cat waited by the gate” and “The gate was painted blue” using a relative clause. Identify its antecedent.",
+        "answer": "The cat waited by the gate that was painted blue. The clause that was painted blue tells us about its antecedent, the gate.",
+        "marks": 2,
+        "rubric": "1 mark · Correct relative clause. 1 mark · Gate."
+      }
+    ]
+  },
+  {
+    "id": "mh8-english-ch3",
+    "book": "mh8-english",
+    "title": "Chapter 3 · Written check",
+    "chapters": [
+      3
+    ],
+    "minutes": 10,
+    "level": "Mixed",
+    "questions": [
+      {
+        "prompt": "In a traveller’s journal, what does the word “pilgrim” suggest about the purpose of a journey? Use it in a sentence.",
+        "answer": "A pilgrim travels for a religious or spiritual purpose. The pilgrim walked to a shrine beside the river.",
+        "marks": 2,
+        "rubric": "1 mark · Explain the meaning. 1 mark · Accurate sentence."
+      },
+      {
+        "prompt": "Explain the literal and figurative meanings of “a long road ahead” using one example for each.",
+        "answer": "A walker facing ten kilometres has a literal long road ahead. A beginner who needs years of practice has a figurative long road ahead because learning takes time.",
+        "marks": 2,
+        "rubric": "1 mark · Literal example. 1 mark · Figurative example."
+      }
+    ]
+  },
+  {
+    "id": "mh8-english-ch4",
+    "book": "mh8-english",
+    "title": "Chapter 4 · Written check",
+    "chapters": [
+      4
+    ],
+    "minutes": 10,
+    "level": "Mixed",
+    "questions": [
+      {
+        "prompt": "A notebook says, “The plant grew two centimetres. It must love music.” Identify the observation and explain why the second sentence is an inference.",
+        "answer": "The measured two centimetres of growth is the observation. The claim about loving music is an interpretation that the measurement alone cannot establish.",
+        "marks": 2,
+        "rubric": "1 mark · Identify measured growth. 1 mark · Explain why the conclusion goes beyond the evidence."
+      },
+      {
+        "prompt": "Rewrite this active sentence in the passive voice and name the original object. “The pupils measured the plants.”",
+        "answer": "The plants were measured by the pupils. The original object, the plants, becomes the subject of the passive sentence.",
+        "marks": 2,
+        "rubric": "1 mark · Correct passive verb and sentence. 1 mark · Original object."
+      }
+    ]
+  },
+  {
+    "id": "mh8-english-ch5",
+    "book": "mh8-english",
+    "title": "Chapter 5 · Written check",
+    "chapters": [
+      5
+    ],
+    "minutes": 10,
+    "level": "Mixed",
+    "questions": [
+      {
+        "prompt": "Distinguish a vocation from a vacation. Use both in one sentence.",
+        "answer": "A vocation is a calling or occupation. A vacation is a holiday. During her vacation, Tara discovered her vocation as a nature guide.",
+        "marks": 2,
+        "rubric": "1 mark · Both meanings. 1 mark · Accurate use of both words."
+      },
+      {
+        "prompt": "Write a two-line dialogue in which a pupil asks about a career and a worker explains one skill it requires.",
+        "answer": "Pupil — What skill does a carpenter need? / Worker — I need to measure accurately so that the pieces fit together.",
+        "marks": 2,
+        "rubric": "1 mark · Relevant career question. 1 mark · Skill with explanation."
+      }
+    ]
+  },
+  {
+    "id": "mh8-english-ch6",
+    "book": "mh8-english",
+    "title": "Chapter 6 · Written check",
+    "chapters": [
+      6
+    ],
+    "minutes": 10,
+    "level": "Mixed",
+    "questions": [
+      {
+        "prompt": "Replace the gender stereotype in “Only boys can lead the science club” with an inclusive rule. Give a reason for your revision.",
+        "answer": "Any pupil who listens carefully and organises activities fairly can lead the science club. Those are leadership skills that people of any gender can develop.",
+        "marks": 2,
+        "rubric": "1 mark · Inclusive statement. 1 mark · Reason related to skills and fairness."
+      },
+      {
+        "prompt": "Join these sentences using “because” without changing the logic. “The judges read anonymous entries. They wanted to avoid bias.” Explain bias in this context.",
+        "answer": "The judges read anonymous entries because they wanted to avoid bias. Bias here means unfairly favouring or judging someone based on identity instead of the entry’s quality.",
+        "marks": 2,
+        "rubric": "1 mark · Correct cause and effect. 1 mark · Explain bias."
+      }
+    ]
+  },
+  {
+    "id": "mh8-english-ch7",
+    "book": "mh8-english",
+    "title": "Chapter 7 · Written check",
+    "chapters": [
+      7
+    ],
+    "minutes": 10,
+    "level": "Mixed",
+    "questions": [
+      {
+        "prompt": "Give a small garden creature a human action in one original sentence. Name the figure of speech.",
+        "answer": "The earthworm thanked the rain for softening its path. Giving it the human act of expressing thanks is personification.",
+        "marks": 2,
+        "rubric": "1 mark · An original human action. 1 mark · Identify personification."
+      },
+      {
+        "prompt": "Rewrite the command “Do not step on the worm” as a polite positive instruction. Explain what changes in tone.",
+        "answer": "Please step around the worm. The new instruction suggests what to do and uses please, making it sound more considerate.",
+        "marks": 2,
+        "rubric": "1 mark · Positive polite instruction. 1 mark · Tone explanation."
+      }
+    ]
+  },
+  {
+    "id": "mh8-english-ch8",
+    "book": "mh8-english",
+    "title": "Chapter 8 · Written check",
+    "chapters": [
+      8
+    ],
+    "minutes": 10,
+    "level": "Mixed",
+    "questions": [
+      {
+        "prompt": "Write a one-sentence vision for a cleaner neighbourhood followed by one measurable step a class could take.",
+        "answer": "We want streets free of litter. Our class will count discarded wrappers near the school gate every Friday for a month to track progress.",
+        "marks": 2,
+        "rubric": "1 mark · Clear vision. 1 mark · Specific measurable action."
+      },
+      {
+        "prompt": "Write a rhetorical question encouraging people to save water. State the response it is meant to suggest.",
+        "answer": "Can we afford to waste water when our wells run dry? The speaker expects the audience to agree that wasting water is unacceptable.",
+        "marks": 2,
+        "rubric": "1 mark · Persuasive rhetorical question. 1 mark · Implied response."
+      }
+    ]
+  },
+  {
+    "id": "mh8-english-ch9",
+    "book": "mh8-english",
+    "title": "Chapter 9 · Written check",
+    "chapters": [
+      9
+    ],
+    "minutes": 10,
+    "level": "Mixed",
+    "questions": [
+      {
+        "prompt": "Change this sentence into reported speech using a past reporting verb. “I am ready to share,” said the child.",
+        "answer": "The child said that they were ready to share. The pronoun shifts to refer to the child and the present tense shifts to the past.",
+        "marks": 2,
+        "rubric": "1 mark · Appropriate pronoun. 1 mark · Correct backshift and sentence."
+      },
+      {
+        "prompt": "In “A generous neighbour gave away her only umbrella,” identify the adjective that describes character. Explain which action supports it.",
+        "answer": "Generous describes her character. Giving away her only umbrella shows willingness to share even when it costs her something.",
+        "marks": 2,
+        "rubric": "1 mark · Generous. 1 mark · Evidence from the action."
+      }
+    ]
+  },
+  {
+    "id": "mh8-english-ch10",
+    "book": "mh8-english",
+    "title": "Chapter 10 · Written check",
+    "chapters": [
+      10
+    ],
+    "minutes": 10,
+    "level": "Mixed",
+    "questions": [
+      {
+        "prompt": "In “The plate shone like the morning sun,” identify the figure of speech and explain what quality is shared.",
+        "answer": "This is a simile because it makes a comparison using like. The shared quality is brightness.",
+        "marks": 2,
+        "rubric": "1 mark · Simile. 1 mark · Brightness."
+      },
+      {
+        "prompt": "Compare “a heart of gold” with “a plate of gold”. Which describes character and which could name a material?",
+        "answer": "A heart of gold figuratively describes kindness. A plate of gold can literally mean a plate made from the metal gold.",
+        "marks": 2,
+        "rubric": "1 mark · Figurative kindness. 1 mark · Literal material."
+      }
+    ]
+  },
+  {
+    "id": "mh8-english-ch11",
+    "book": "mh8-english",
+    "title": "Chapter 11 · Written check",
+    "chapters": [
+      11
+    ],
+    "minutes": 10,
+    "level": "Mixed",
+    "questions": [
+      {
+        "prompt": "Write a short notice inviting pupils to a kite exhibition. Include time, place and an instruction.",
+        "answer": "Kite Exhibition. Meet in the school hall at 10 am on Friday. Please bring a label with your kite’s name.",
+        "marks": 2,
+        "rubric": "1 mark · Time and place. 1 mark · Clear instruction."
+      },
+      {
+        "prompt": "Arrange these actions in a logical order and link them with time words. “We displayed the kites. We made the frames. We covered the frames with paper.”",
+        "answer": "First we made the frames. Next we covered them with paper. Finally we displayed the kites.",
+        "marks": 2,
+        "rubric": "1 mark · Logical order. 1 mark · Appropriate time connectives."
+      }
+    ]
+  },
+  {
+    "id": "mh8-english-ch12",
+    "book": "mh8-english",
+    "title": "Chapter 12 · Written check",
+    "chapters": [
+      12
+    ],
+    "minutes": 10,
+    "level": "Mixed",
+    "questions": [
+      {
+        "prompt": "Write two sentences describing a leaf in the wind. Include one visual detail and one sound.",
+        "answer": "A copper-coloured leaf spun above the path. It scraped softly across the stones.",
+        "marks": 2,
+        "rubric": "1 mark · Visual detail. 1 mark · Sound detail."
+      },
+      {
+        "prompt": "In the sentence “Though the storm grew louder, one leaf still held on,” explain what the opening clause suggests and how the ending surprises the reader.",
+        "answer": "The storm makes the reader expect the leaf to fall. The ending contrasts with that expectation because the leaf remains attached.",
+        "marks": 2,
+        "rubric": "1 mark · An expectation from the storm. 1 mark · Explain the contrast."
+      }
+    ]
+  },
+  {
+    "id": "mh8-english-ch13",
+    "book": "mh8-english",
+    "title": "Chapter 13 · Written check",
+    "chapters": [
+      13
+    ],
+    "minutes": 10,
+    "level": "Mixed",
+    "questions": [
+      {
+        "prompt": "Choose an antonym for “leisure” that fits a busy schedule. Use the contrast in a sentence.",
+        "answer": "Work can contrast with leisure. After an hour of work in the library, I had some leisure to draw.",
+        "marks": 2,
+        "rubric": "1 mark · Suitable contrast. 1 mark · Meaningful sentence."
+      },
+      {
+        "prompt": "Write an original rhyming couplet about a quiet moment. Identify the rhyming pair.",
+        "answer": "I watched a silver cloud drift by. / A swallow circled in the sky. The end words by and sky rhyme.",
+        "marks": 2,
+        "rubric": "1 mark · Coherent two-line idea with rhyme. 1 mark · Correct pair."
+      }
+    ]
+  },
+  {
+    "id": "mh8-english-ch14",
+    "book": "mh8-english",
+    "title": "Chapter 14 · Written check",
+    "chapters": [
+      14
+    ],
+    "minutes": 10,
+    "level": "Mixed",
+    "questions": [
+      {
+        "prompt": "Form a polite question asking a vet for advice about a pet. Identify the modal verb.",
+        "answer": "Could you tell me how often my rabbit needs a check-up? The modal verb could makes the request polite.",
+        "marks": 2,
+        "rubric": "1 mark · Polite question. 1 mark · Correct modal identification."
+      },
+      {
+        "prompt": "Punctuate the direct speech in “the vet asked is the puppy eating well” and explain the final punctuation.",
+        "answer": "The vet asked, “Is the puppy eating well?” A question mark ends the spoken words because the vet asks a direct question.",
+        "marks": 2,
+        "rubric": "1 mark · Capitals, comma and quotation marks. 1 mark · Question mark with reason."
+      }
+    ]
+  },
+  {
+    "id": "mh8-english-ch15",
+    "book": "mh8-english",
+    "title": "Chapter 15 · Written check",
+    "chapters": [
+      15
+    ],
+    "minutes": 10,
+    "level": "Mixed",
+    "questions": [
+      {
+        "prompt": "Explain how “revolutionary” differs from “new” in a description of an invention. Give one sentence using the stronger word.",
+        "answer": "New means recently introduced. Revolutionary suggests a major change in how things are done. The revolutionary invention transformed how distant villages communicated.",
+        "marks": 2,
+        "rubric": "1 mark · Explain degree of change. 1 mark · Suitable sentence."
+      },
+      {
+        "prompt": "Choose the more precise verb to replace “did” in “The team did a study.” Rewrite the sentence with a detail about its purpose.",
+        "answer": "The team conducted a study to compare waiting times in two clinics. Conducted names the action and the final phrase explains the purpose.",
+        "marks": 2,
+        "rubric": "1 mark · Precise verb. 1 mark · Clear purpose."
+      }
+    ]
+  },
+  {
+    "id": "mh8-english-ch16",
+    "book": "mh8-english",
+    "title": "Chapter 16 · Written check",
+    "chapters": [
+      16
+    ],
+    "minutes": 10,
+    "level": "Mixed",
+    "questions": [
+      {
+        "prompt": "Choose the correct verb in each clause and explain the difference. “A bee (visit/visits) a flower while other bees (wait/waits).”",
+        "answer": "A bee visits a flower while other bees wait. The singular subject takes visits and the plural subject takes wait.",
+        "marks": 2,
+        "rubric": "1 mark · Singular agreement. 1 mark · Plural agreement."
+      },
+      {
+        "prompt": "Compare the sound effects in “The bees buzzed” and “The bees moved.” Identify the word that imitates sound and name the device.",
+        "answer": "Buzzed suggests the actual sound of bees, while moved gives no particular sound. A word that imitates sound uses onomatopoeia.",
+        "marks": 2,
+        "rubric": "1 mark · Buzzed with comparison. 1 mark · Onomatopoeia."
+      }
+    ]
+  },
+  {
+    "id": "mh8-english-ch17",
+    "book": "mh8-english",
+    "title": "Chapter 17 · Written check",
+    "chapters": [
+      17
+    ],
+    "minutes": 10,
+    "level": "Mixed",
+    "questions": [
+      {
+        "prompt": "Turn these notes into a short biographical sentence. “Srinivasa Ramanujan / Indian mathematician / worked in number theory.” Add a question a reader might ask.",
+        "answer": "Srinivasa Ramanujan was an Indian mathematician who worked in number theory. What kinds of numbers did he study?",
+        "marks": 2,
+        "rubric": "1 mark · Coherent sentence from the facts. 1 mark · Related question."
+      },
+      {
+        "prompt": "Distinguish fact from opinion in “Ramanujan was a mathematician. Mathematics is the most beautiful subject.” Explain your choices.",
+        "answer": "His profession can be checked against historical records, so the first statement is factual. The second expresses a personal judgement about beauty, which readers may disagree with.",
+        "marks": 2,
+        "rubric": "1 mark · Fact and reason. 1 mark · Opinion and reason."
+      }
+    ]
+  },
+  {
+    "id": "mh8-english-ch18",
+    "book": "mh8-english",
+    "title": "Chapter 18 · Written check",
+    "chapters": [
+      18
+    ],
+    "minutes": 10,
+    "level": "Mixed",
+    "questions": [
+      {
+        "prompt": "Which sound repeats in “A Battle to Baffle”? Name this technique and describe one possible effect.",
+        "answer": "The initial b sound repeats in Battle and Baffle. This alliteration gives the title a memorable beat.",
+        "marks": 2,
+        "rubric": "1 mark · Initial b sound and alliteration. 1 mark · Plausible effect."
+      },
+      {
+        "prompt": "Use context to explain “baffle” in “The strange clue continued to baffle the team, who could make no sense of it.” Write a synonym that would fit.",
+        "answer": "The team could not understand the clue, so baffle means to cause confusion. Puzzle or bewilder would fit after to.",
+        "marks": 2,
+        "rubric": "1 mark · Meaning linked to the clue. 1 mark · Suitable synonym."
+      }
+    ]
+  },
+  {
+    "id": "mh8-english-unit1",
+    "book": "mh8-english",
+    "title": "Unit review · Unit 1",
+    "chapters": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "minutes": 15,
+    "level": "Foundation",
+    "questions": [
+      {
+        "prompt": "Write a sentence about hope using a simile. Explain the comparison.",
+        "answer": "Hope was like a lamp on a dark path. The lamp helps a traveller see the next step, just as hope helps someone continue in a difficult time.",
+        "marks": 2,
+        "rubric": "1 mark · A clear simile. 1 mark · Explain the link."
+      },
+      {
+        "prompt": "Rewrite in the past tense. “The boy carries a basket and the cat follows him.” Identify the two changed verbs.",
+        "answer": "The boy carried a basket and the cat followed him. The changed verbs are carried and followed.",
+        "marks": 2,
+        "rubric": "1 mark · Carried. 1 mark · Followed."
+      },
+      {
+        "prompt": "In a traveller’s journal, what does the word “pilgrim” suggest about the purpose of a journey? Use it in a sentence.",
+        "answer": "A pilgrim travels for a religious or spiritual purpose. The pilgrim walked to a shrine beside the river.",
+        "marks": 2,
+        "rubric": "1 mark · Explain the meaning. 1 mark · Accurate sentence."
+      },
+      {
+        "prompt": "A notebook says, “The plant grew two centimetres. It must love music.” Identify the observation and explain why the second sentence is an inference.",
+        "answer": "The measured two centimetres of growth is the observation. The claim about loving music is an interpretation that the measurement alone cannot establish.",
+        "marks": 2,
+        "rubric": "1 mark · Identify measured growth. 1 mark · Explain why the conclusion goes beyond the evidence."
+      }
+    ]
+  },
+  {
+    "id": "mh8-english-unit5",
+    "book": "mh8-english",
+    "title": "Unit review · Unit 2",
+    "chapters": [
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "minutes": 15,
+    "level": "Foundation",
+    "questions": [
+      {
+        "prompt": "Distinguish a vocation from a vacation. Use both in one sentence.",
+        "answer": "A vocation is a calling or occupation. A vacation is a holiday. During her vacation, Tara discovered her vocation as a nature guide.",
+        "marks": 2,
+        "rubric": "1 mark · Both meanings. 1 mark · Accurate use of both words."
+      },
+      {
+        "prompt": "Replace the gender stereotype in “Only boys can lead the science club” with an inclusive rule. Give a reason for your revision.",
+        "answer": "Any pupil who listens carefully and organises activities fairly can lead the science club. Those are leadership skills that people of any gender can develop.",
+        "marks": 2,
+        "rubric": "1 mark · Inclusive statement. 1 mark · Reason related to skills and fairness."
+      },
+      {
+        "prompt": "Give a small garden creature a human action in one original sentence. Name the figure of speech.",
+        "answer": "The earthworm thanked the rain for softening its path. Giving it the human act of expressing thanks is personification.",
+        "marks": 2,
+        "rubric": "1 mark · An original human action. 1 mark · Identify personification."
+      },
+      {
+        "prompt": "Write a one-sentence vision for a cleaner neighbourhood followed by one measurable step a class could take.",
+        "answer": "We want streets free of litter. Our class will count discarded wrappers near the school gate every Friday for a month to track progress.",
+        "marks": 2,
+        "rubric": "1 mark · Clear vision. 1 mark · Specific measurable action."
+      },
+      {
+        "prompt": "Change this sentence into reported speech using a past reporting verb. “I am ready to share,” said the child.",
+        "answer": "The child said that they were ready to share. The pronoun shifts to refer to the child and the present tense shifts to the past.",
+        "marks": 2,
+        "rubric": "1 mark · Appropriate pronoun. 1 mark · Correct backshift and sentence."
+      }
+    ]
+  },
+  {
+    "id": "mh8-english-unit10",
+    "book": "mh8-english",
+    "title": "Unit review · Unit 3",
+    "chapters": [
+      10,
+      11,
+      12,
+      13
+    ],
+    "minutes": 15,
+    "level": "Foundation",
+    "questions": [
+      {
+        "prompt": "In “The plate shone like the morning sun,” identify the figure of speech and explain what quality is shared.",
+        "answer": "This is a simile because it makes a comparison using like. The shared quality is brightness.",
+        "marks": 2,
+        "rubric": "1 mark · Simile. 1 mark · Brightness."
+      },
+      {
+        "prompt": "Write a short notice inviting pupils to a kite exhibition. Include time, place and an instruction.",
+        "answer": "Kite Exhibition. Meet in the school hall at 10 am on Friday. Please bring a label with your kite’s name.",
+        "marks": 2,
+        "rubric": "1 mark · Time and place. 1 mark · Clear instruction."
+      },
+      {
+        "prompt": "Write two sentences describing a leaf in the wind. Include one visual detail and one sound.",
+        "answer": "A copper-coloured leaf spun above the path. It scraped softly across the stones.",
+        "marks": 2,
+        "rubric": "1 mark · Visual detail. 1 mark · Sound detail."
+      },
+      {
+        "prompt": "Choose an antonym for “leisure” that fits a busy schedule. Use the contrast in a sentence.",
+        "answer": "Work can contrast with leisure. After an hour of work in the library, I had some leisure to draw.",
+        "marks": 2,
+        "rubric": "1 mark · Suitable contrast. 1 mark · Meaningful sentence."
+      }
+    ]
+  },
+  {
+    "id": "mh8-english-unit14",
+    "book": "mh8-english",
+    "title": "Unit review · Unit 4",
+    "chapters": [
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "minutes": 15,
+    "level": "Foundation",
+    "questions": [
+      {
+        "prompt": "Form a polite question asking a vet for advice about a pet. Identify the modal verb.",
+        "answer": "Could you tell me how often my rabbit needs a check-up? The modal verb could makes the request polite.",
+        "marks": 2,
+        "rubric": "1 mark · Polite question. 1 mark · Correct modal identification."
+      },
+      {
+        "prompt": "Explain how “revolutionary” differs from “new” in a description of an invention. Give one sentence using the stronger word.",
+        "answer": "New means recently introduced. Revolutionary suggests a major change in how things are done. The revolutionary invention transformed how distant villages communicated.",
+        "marks": 2,
+        "rubric": "1 mark · Explain degree of change. 1 mark · Suitable sentence."
+      },
+      {
+        "prompt": "Choose the correct verb in each clause and explain the difference. “A bee (visit/visits) a flower while other bees (wait/waits).”",
+        "answer": "A bee visits a flower while other bees wait. The singular subject takes visits and the plural subject takes wait.",
+        "marks": 2,
+        "rubric": "1 mark · Singular agreement. 1 mark · Plural agreement."
+      },
+      {
+        "prompt": "Turn these notes into a short biographical sentence. “Srinivasa Ramanujan / Indian mathematician / worked in number theory.” Add a question a reader might ask.",
+        "answer": "Srinivasa Ramanujan was an Indian mathematician who worked in number theory. What kinds of numbers did he study?",
+        "marks": 2,
+        "rubric": "1 mark · Coherent sentence from the facts. 1 mark · Related question."
+      },
+      {
+        "prompt": "Which sound repeats in “A Battle to Baffle”? Name this technique and describe one possible effect.",
+        "answer": "The initial b sound repeats in Battle and Baffle. This alliteration gives the title a memorable beat.",
+        "marks": 2,
+        "rubric": "1 mark · Initial b sound and alliteration. 1 mark · Plausible effect."
+      }
+    ]
+  },
+  {
+    "id": "mh8-english-first",
+    "book": "mh8-english",
+    "title": "First term practice · Chapters 1–9",
+    "chapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "minutes": 30,
+    "level": "Foundation",
+    "questions": [
+      {
+        "prompt": "Write a sentence about hope using a simile. Explain the comparison.",
+        "answer": "Hope was like a lamp on a dark path. The lamp helps a traveller see the next step, just as hope helps someone continue in a difficult time.",
+        "marks": 2,
+        "rubric": "1 mark · A clear simile. 1 mark · Explain the link."
+      },
+      {
+        "prompt": "Rewrite in the past tense. “The boy carries a basket and the cat follows him.” Identify the two changed verbs.",
+        "answer": "The boy carried a basket and the cat followed him. The changed verbs are carried and followed.",
+        "marks": 2,
+        "rubric": "1 mark · Carried. 1 mark · Followed."
+      },
+      {
+        "prompt": "In a traveller’s journal, what does the word “pilgrim” suggest about the purpose of a journey? Use it in a sentence.",
+        "answer": "A pilgrim travels for a religious or spiritual purpose. The pilgrim walked to a shrine beside the river.",
+        "marks": 2,
+        "rubric": "1 mark · Explain the meaning. 1 mark · Accurate sentence."
+      },
+      {
+        "prompt": "A notebook says, “The plant grew two centimetres. It must love music.” Identify the observation and explain why the second sentence is an inference.",
+        "answer": "The measured two centimetres of growth is the observation. The claim about loving music is an interpretation that the measurement alone cannot establish.",
+        "marks": 2,
+        "rubric": "1 mark · Identify measured growth. 1 mark · Explain why the conclusion goes beyond the evidence."
+      },
+      {
+        "prompt": "Distinguish a vocation from a vacation. Use both in one sentence.",
+        "answer": "A vocation is a calling or occupation. A vacation is a holiday. During her vacation, Tara discovered her vocation as a nature guide.",
+        "marks": 2,
+        "rubric": "1 mark · Both meanings. 1 mark · Accurate use of both words."
+      },
+      {
+        "prompt": "Replace the gender stereotype in “Only boys can lead the science club” with an inclusive rule. Give a reason for your revision.",
+        "answer": "Any pupil who listens carefully and organises activities fairly can lead the science club. Those are leadership skills that people of any gender can develop.",
+        "marks": 2,
+        "rubric": "1 mark · Inclusive statement. 1 mark · Reason related to skills and fairness."
+      },
+      {
+        "prompt": "Give a small garden creature a human action in one original sentence. Name the figure of speech.",
+        "answer": "The earthworm thanked the rain for softening its path. Giving it the human act of expressing thanks is personification.",
+        "marks": 2,
+        "rubric": "1 mark · An original human action. 1 mark · Identify personification."
+      },
+      {
+        "prompt": "Write a one-sentence vision for a cleaner neighbourhood followed by one measurable step a class could take.",
+        "answer": "We want streets free of litter. Our class will count discarded wrappers near the school gate every Friday for a month to track progress.",
+        "marks": 2,
+        "rubric": "1 mark · Clear vision. 1 mark · Specific measurable action."
+      },
+      {
+        "prompt": "Change this sentence into reported speech using a past reporting verb. “I am ready to share,” said the child.",
+        "answer": "The child said that they were ready to share. The pronoun shifts to refer to the child and the present tense shifts to the past.",
+        "marks": 2,
+        "rubric": "1 mark · Appropriate pronoun. 1 mark · Correct backshift and sentence."
+      }
+    ]
+  },
+  {
+    "id": "mh8-english-second",
+    "book": "mh8-english",
+    "title": "Second term practice · Chapters 10–18",
+    "chapters": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "minutes": 30,
+    "level": "Foundation",
+    "questions": [
+      {
+        "prompt": "In “The plate shone like the morning sun,” identify the figure of speech and explain what quality is shared.",
+        "answer": "This is a simile because it makes a comparison using like. The shared quality is brightness.",
+        "marks": 2,
+        "rubric": "1 mark · Simile. 1 mark · Brightness."
+      },
+      {
+        "prompt": "Write a short notice inviting pupils to a kite exhibition. Include time, place and an instruction.",
+        "answer": "Kite Exhibition. Meet in the school hall at 10 am on Friday. Please bring a label with your kite’s name.",
+        "marks": 2,
+        "rubric": "1 mark · Time and place. 1 mark · Clear instruction."
+      },
+      {
+        "prompt": "Write two sentences describing a leaf in the wind. Include one visual detail and one sound.",
+        "answer": "A copper-coloured leaf spun above the path. It scraped softly across the stones.",
+        "marks": 2,
+        "rubric": "1 mark · Visual detail. 1 mark · Sound detail."
+      },
+      {
+        "prompt": "Choose an antonym for “leisure” that fits a busy schedule. Use the contrast in a sentence.",
+        "answer": "Work can contrast with leisure. After an hour of work in the library, I had some leisure to draw.",
+        "marks": 2,
+        "rubric": "1 mark · Suitable contrast. 1 mark · Meaningful sentence."
+      },
+      {
+        "prompt": "Form a polite question asking a vet for advice about a pet. Identify the modal verb.",
+        "answer": "Could you tell me how often my rabbit needs a check-up? The modal verb could makes the request polite.",
+        "marks": 2,
+        "rubric": "1 mark · Polite question. 1 mark · Correct modal identification."
+      },
+      {
+        "prompt": "Explain how “revolutionary” differs from “new” in a description of an invention. Give one sentence using the stronger word.",
+        "answer": "New means recently introduced. Revolutionary suggests a major change in how things are done. The revolutionary invention transformed how distant villages communicated.",
+        "marks": 2,
+        "rubric": "1 mark · Explain degree of change. 1 mark · Suitable sentence."
+      },
+      {
+        "prompt": "Choose the correct verb in each clause and explain the difference. “A bee (visit/visits) a flower while other bees (wait/waits).”",
+        "answer": "A bee visits a flower while other bees wait. The singular subject takes visits and the plural subject takes wait.",
+        "marks": 2,
+        "rubric": "1 mark · Singular agreement. 1 mark · Plural agreement."
+      },
+      {
+        "prompt": "Turn these notes into a short biographical sentence. “Srinivasa Ramanujan / Indian mathematician / worked in number theory.” Add a question a reader might ask.",
+        "answer": "Srinivasa Ramanujan was an Indian mathematician who worked in number theory. What kinds of numbers did he study?",
+        "marks": 2,
+        "rubric": "1 mark · Coherent sentence from the facts. 1 mark · Related question."
+      },
+      {
+        "prompt": "Which sound repeats in “A Battle to Baffle”? Name this technique and describe one possible effect.",
+        "answer": "The initial b sound repeats in Battle and Baffle. This alliteration gives the title a memorable beat.",
+        "marks": 2,
+        "rubric": "1 mark · Initial b sound and alliteration. 1 mark · Plausible effect."
+      }
+    ]
+  },
+  {
+    "id": "mh8-english-model",
+    "book": "mh8-english",
+    "title": "Whole-book model · All 18 chapters",
+    "chapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "minutes": 55,
+    "level": "Mixed",
+    "questions": [
+      {
+        "prompt": "Write an encouraging sentence that begins with “Although” and a second sentence explaining its tone.",
+        "answer": "Although the first attempt was difficult, you can try a different approach tomorrow. The tone is encouraging because it recognises difficulty and offers a way forward.",
+        "marks": 2,
+        "rubric": "1 mark · Complete contrast using Although. 1 mark · Explanation of tone."
+      },
+      {
+        "prompt": "Combine “The cat waited by the gate” and “The gate was painted blue” using a relative clause. Identify its antecedent.",
+        "answer": "The cat waited by the gate that was painted blue. The clause that was painted blue tells us about its antecedent, the gate.",
+        "marks": 2,
+        "rubric": "1 mark · Correct relative clause. 1 mark · Gate."
+      },
+      {
+        "prompt": "Explain the literal and figurative meanings of “a long road ahead” using one example for each.",
+        "answer": "A walker facing ten kilometres has a literal long road ahead. A beginner who needs years of practice has a figurative long road ahead because learning takes time.",
+        "marks": 2,
+        "rubric": "1 mark · Literal example. 1 mark · Figurative example."
+      },
+      {
+        "prompt": "Rewrite this active sentence in the passive voice and name the original object. “The pupils measured the plants.”",
+        "answer": "The plants were measured by the pupils. The original object, the plants, becomes the subject of the passive sentence.",
+        "marks": 2,
+        "rubric": "1 mark · Correct passive verb and sentence. 1 mark · Original object."
+      },
+      {
+        "prompt": "Write a two-line dialogue in which a pupil asks about a career and a worker explains one skill it requires.",
+        "answer": "Pupil — What skill does a carpenter need? / Worker — I need to measure accurately so that the pieces fit together.",
+        "marks": 2,
+        "rubric": "1 mark · Relevant career question. 1 mark · Skill with explanation."
+      },
+      {
+        "prompt": "Join these sentences using “because” without changing the logic. “The judges read anonymous entries. They wanted to avoid bias.” Explain bias in this context.",
+        "answer": "The judges read anonymous entries because they wanted to avoid bias. Bias here means unfairly favouring or judging someone based on identity instead of the entry’s quality.",
+        "marks": 2,
+        "rubric": "1 mark · Correct cause and effect. 1 mark · Explain bias."
+      },
+      {
+        "prompt": "Rewrite the command “Do not step on the worm” as a polite positive instruction. Explain what changes in tone.",
+        "answer": "Please step around the worm. The new instruction suggests what to do and uses please, making it sound more considerate.",
+        "marks": 2,
+        "rubric": "1 mark · Positive polite instruction. 1 mark · Tone explanation."
+      },
+      {
+        "prompt": "Write a rhetorical question encouraging people to save water. State the response it is meant to suggest.",
+        "answer": "Can we afford to waste water when our wells run dry? The speaker expects the audience to agree that wasting water is unacceptable.",
+        "marks": 2,
+        "rubric": "1 mark · Persuasive rhetorical question. 1 mark · Implied response."
+      },
+      {
+        "prompt": "In “A generous neighbour gave away her only umbrella,” identify the adjective that describes character. Explain which action supports it.",
+        "answer": "Generous describes her character. Giving away her only umbrella shows willingness to share even when it costs her something.",
+        "marks": 2,
+        "rubric": "1 mark · Generous. 1 mark · Evidence from the action."
+      },
+      {
+        "prompt": "Compare “a heart of gold” with “a plate of gold”. Which describes character and which could name a material?",
+        "answer": "A heart of gold figuratively describes kindness. A plate of gold can literally mean a plate made from the metal gold.",
+        "marks": 2,
+        "rubric": "1 mark · Figurative kindness. 1 mark · Literal material."
+      },
+      {
+        "prompt": "Arrange these actions in a logical order and link them with time words. “We displayed the kites. We made the frames. We covered the frames with paper.”",
+        "answer": "First we made the frames. Next we covered them with paper. Finally we displayed the kites.",
+        "marks": 2,
+        "rubric": "1 mark · Logical order. 1 mark · Appropriate time connectives."
+      },
+      {
+        "prompt": "In the sentence “Though the storm grew louder, one leaf still held on,” explain what the opening clause suggests and how the ending surprises the reader.",
+        "answer": "The storm makes the reader expect the leaf to fall. The ending contrasts with that expectation because the leaf remains attached.",
+        "marks": 2,
+        "rubric": "1 mark · An expectation from the storm. 1 mark · Explain the contrast."
+      },
+      {
+        "prompt": "Write an original rhyming couplet about a quiet moment. Identify the rhyming pair.",
+        "answer": "I watched a silver cloud drift by. / A swallow circled in the sky. The end words by and sky rhyme.",
+        "marks": 2,
+        "rubric": "1 mark · Coherent two-line idea with rhyme. 1 mark · Correct pair."
+      },
+      {
+        "prompt": "Punctuate the direct speech in “the vet asked is the puppy eating well” and explain the final punctuation.",
+        "answer": "The vet asked, “Is the puppy eating well?” A question mark ends the spoken words because the vet asks a direct question.",
+        "marks": 2,
+        "rubric": "1 mark · Capitals, comma and quotation marks. 1 mark · Question mark with reason."
+      },
+      {
+        "prompt": "Choose the more precise verb to replace “did” in “The team did a study.” Rewrite the sentence with a detail about its purpose.",
+        "answer": "The team conducted a study to compare waiting times in two clinics. Conducted names the action and the final phrase explains the purpose.",
+        "marks": 2,
+        "rubric": "1 mark · Precise verb. 1 mark · Clear purpose."
+      },
+      {
+        "prompt": "Compare the sound effects in “The bees buzzed” and “The bees moved.” Identify the word that imitates sound and name the device.",
+        "answer": "Buzzed suggests the actual sound of bees, while moved gives no particular sound. A word that imitates sound uses onomatopoeia.",
+        "marks": 2,
+        "rubric": "1 mark · Buzzed with comparison. 1 mark · Onomatopoeia."
+      },
+      {
+        "prompt": "Distinguish fact from opinion in “Ramanujan was a mathematician. Mathematics is the most beautiful subject.” Explain your choices.",
+        "answer": "His profession can be checked against historical records, so the first statement is factual. The second expresses a personal judgement about beauty, which readers may disagree with.",
+        "marks": 2,
+        "rubric": "1 mark · Fact and reason. 1 mark · Opinion and reason."
+      },
+      {
+        "prompt": "Use context to explain “baffle” in “The strange clue continued to baffle the team, who could make no sense of it.” Write a synonym that would fit.",
+        "answer": "The team could not understand the clue, so baffle means to cause confusion. Puzzle or bewilder would fit after to.",
+        "marks": 2,
+        "rubric": "1 mark · Meaning linked to the clue. 1 mark · Suitable synonym."
+      }
+    ]
+  }
+]

@@ -1,0 +1,614 @@
+[
+  {
+    "book": "mh8-english",
+    "chapter": 1,
+    "objective": "Build a hopeful voice through repetition",
+    "concept": "Write about learning something difficult. Begin two lines alike, then change the ending of each line so the reader sees progress. Reading aloud helps you hear how the rhythm supports the speaker’s confidence.",
+    "definition": "Anaphora repeats words at the start of successive lines or clauses.",
+    "rule": "Keep the opening steady and vary the idea that follows.",
+    "example": "I can try a second sum. I can show my friend the steps. The repeated opening carries us from practice to teaching.",
+    "tip": "Quote only the repeated words when naming the device.",
+    "mistake": "A repeated ending alone does not establish anaphora.",
+    "recap": "Repetition gives a voice emphasis and rhythm.",
+    "quiz": [
+      {
+        "question": "What repeats in “Let us learn. Let us lead.”?",
+        "options": [
+          "Let us",
+          "lead",
+          "learn"
+        ],
+        "correct": 0,
+        "why": "Both clauses open with the same two words."
+      },
+      {
+        "question": "Which modal expresses ability in “I can swim”?",
+        "options": [
+          "I",
+          "can",
+          "swim"
+        ],
+        "correct": 1,
+        "why": "Can shows what the speaker is able to do."
+      }
+    ]
+  },
+  {
+    "book": "mh8-english",
+    "chapter": 2,
+    "objective": "Retell a journey in a clear sequence",
+    "concept": "Choose three events in an imaginary journey. Decide which event happened first and which caused the next. Use time words to guide the reader and a reason word where the character makes a choice.",
+    "definition": "A narrative is an account of connected events.",
+    "rule": "Use the simple past for completed events in a past-tense retelling.",
+    "example": "A kitten slipped out. Mira followed its paw prints because rain had softened the mud. At last she found it under a cart.",
+    "tip": "Replace a string of then with a precise time phrase.",
+    "mistake": "A later event need not be caused by the earlier event.",
+    "recap": "Time establishes order. Reasons explain decisions.",
+    "quiz": [
+      {
+        "question": "Which word introduces a reason?",
+        "options": [
+          "Later",
+          "Because",
+          "Finally"
+        ],
+        "correct": 1,
+        "why": "Because introduces an explanation."
+      },
+      {
+        "question": "Choose the past tense of find.",
+        "options": [
+          "Finding",
+          "Finds",
+          "Found"
+        ],
+        "correct": 2,
+        "why": "Find has the irregular past form found."
+      }
+    ]
+  },
+  {
+    "book": "mh8-english",
+    "chapter": 3,
+    "objective": "Infer a traveller’s values from an action",
+    "concept": "A writer can reveal a belief without stating it. Ask what an action costs the person and who benefits. Use this evidence to suggest a possible value and allow other readings supported by the text.",
+    "definition": "An inference is a conclusion drawn from clues and reasoning.",
+    "rule": "Combine a precise detail with a careful phrase such as this suggests.",
+    "example": "A walker pauses in the rain to mark a slippery bend. The delay helps later travellers, suggesting concern for strangers.",
+    "tip": "Choose a detail that actually supports your claim.",
+    "mistake": "Avoid inventing a character’s past to justify an inference.",
+    "recap": "An action plus its effect can reveal a value.",
+    "quiz": [
+      {
+        "question": "Which action most clearly suggests generosity?",
+        "options": [
+          "Sharing a packed lunch",
+          "Checking a clock",
+          "Counting steps"
+        ],
+        "correct": 0,
+        "why": "Giving part of a meal benefits someone else."
+      },
+      {
+        "question": "Which phrase signals an interpretation?",
+        "options": [
+          "At six o’clock",
+          "This may suggest",
+          "Three kilometres"
+        ],
+        "correct": 1,
+        "why": "May leaves room for another supported reading."
+      }
+    ]
+  },
+  {
+    "book": "mh8-english",
+    "chapter": 4,
+    "objective": "Separate observation from explanation",
+    "concept": "Describe an imaginary comparison of two plants. First record visible changes, then ask what might explain them. Language such as may or could shows that an explanation remains uncertain.",
+    "definition": "An observation records what someone notices or measures. A hypothesis offers a testable explanation.",
+    "rule": "State the result before suggesting a cause.",
+    "example": "A plant near a piano grew 3 cm. Another grew 2 cm. The first also got more sunlight, so music alone cannot explain the difference with certainty.",
+    "tip": "Give units with measurements.",
+    "mistake": "One comparison cannot establish that music caused growth.",
+    "recap": "Report what happened and qualify possible reasons.",
+    "quiz": [
+      {
+        "question": "Which is a measurement?",
+        "options": [
+          "It loved music",
+          "It looked happy",
+          "It grew 4 cm"
+        ],
+        "correct": 2,
+        "why": "A number and a length unit describe measurable growth."
+      },
+      {
+        "question": "Which word signals uncertainty?",
+        "options": [
+          "May",
+          "Definitely",
+          "Certainly"
+        ],
+        "correct": 0,
+        "why": "May marks a possibility."
+      }
+    ]
+  },
+  {
+    "book": "mh8-english",
+    "chapter": 5,
+    "objective": "Use the speaker’s point of view to describe work",
+    "concept": "Imagine two people watching the same task. A child may notice freedom while a worker notices effort. Rewrite the scene in both voices and compare what each chooses to include.",
+    "definition": "Point of view is the position from which a scene is described.",
+    "rule": "First-person narration uses I or we for the speaker.",
+    "example": "I wish I could paint signs all day. The painter replies that her wrists ache after every long shift. The two voices reveal different experiences.",
+    "tip": "Identify the speaker before describing their wishes.",
+    "mistake": "A poem’s speaker and its author may be different people.",
+    "recap": "The same occupation can look different from two viewpoints.",
+    "quiz": [
+      {
+        "question": "Which is first person?",
+        "options": [
+          "She sings",
+          "We sing",
+          "They sing"
+        ],
+        "correct": 1,
+        "why": "We includes the narrator."
+      },
+      {
+        "question": "Which noun names a profession?",
+        "options": [
+          "Painter",
+          "Painting quickly",
+          "Painted"
+        ],
+        "correct": 0,
+        "why": "Painter names a person doing the work."
+      }
+    ]
+  },
+  {
+    "book": "mh8-english",
+    "chapter": 6,
+    "objective": "Support an argument about equal opportunity",
+    "concept": "Make a clear claim, give a relevant example and explain the link. A classroom example helps your audience picture the practical effect of equal participation.",
+    "definition": "A claim gives a position. Evidence helps a reader judge it.",
+    "rule": "Choose examples that directly support your claim.",
+    "example": "Everyone should get a turn leading a team. Rotating the role lets each pupil practise planning and listening. These skills grow when pupils have a chance to use them.",
+    "tip": "Consider whether your example leaves anyone out.",
+    "mistake": "Avoid sweeping claims about abilities based on gender.",
+    "recap": "Explain why a fair rule makes a difference.",
+    "quiz": [
+      {
+        "question": "Which action shares responsibility?",
+        "options": [
+          "One permanent leader",
+          "No one speaks",
+          "Rotating the chair"
+        ],
+        "correct": 2,
+        "why": "Rotation gives several pupils a turn."
+      },
+      {
+        "question": "Choose the noun naming equal status.",
+        "options": [
+          "Equality",
+          "Equal",
+          "Equally"
+        ],
+        "correct": 0,
+        "why": "Equality names the condition."
+      }
+    ]
+  },
+  {
+    "book": "mh8-english",
+    "chapter": 7,
+    "objective": "Express care through imperatives",
+    "concept": "Imagine a tiny creature crossing a path. Write one command that protects it and one reason for the request. Compare a sharp order with a gentle appeal.",
+    "definition": "An imperative asks or tells someone to do something.",
+    "rule": "Begin a direct instruction with a base verb.",
+    "example": "Step around the worm, please. The short command draws attention to the danger while please softens the tone.",
+    "tip": "Identify whom the speaker addresses.",
+    "mistake": "A polite request can still be an imperative.",
+    "recap": "A command can express concern.",
+    "quiz": [
+      {
+        "question": "Choose an imperative.",
+        "options": [
+          "It moves",
+          "Walk carefully",
+          "Is it safe?"
+        ],
+        "correct": 1,
+        "why": "Walk gives an instruction."
+      },
+      {
+        "question": "Which word softens a request?",
+        "options": [
+          "Please",
+          "Now",
+          "Never"
+        ],
+        "correct": 0,
+        "why": "Please adds courtesy."
+      }
+    ]
+  },
+  {
+    "book": "mh8-english",
+    "chapter": 8,
+    "objective": "Organise a persuasive speech",
+    "concept": "Turn a broad hope for India into three practical actions. Give each action a similar grammar pattern so listeners remember the list.",
+    "definition": "Parallelism uses similar grammatical structures for related ideas.",
+    "rule": "Start each action with a verb in the same form.",
+    "example": "Save water, plant trees and protect lakes. Three active verbs make the appeal easy to repeat.",
+    "tip": "Finish with a specific request for your audience.",
+    "mistake": "Mixing nouns and commands can interrupt the rhythm.",
+    "recap": "Parallel verbs give a speech structure.",
+    "quiz": [
+      {
+        "question": "Which list is parallel?",
+        "options": [
+          "Read and write and share",
+          "Read and writing and shared",
+          "Reads and shared and writing"
+        ],
+        "correct": 0,
+        "why": "All three are base verbs."
+      },
+      {
+        "question": "Which pronoun includes the speaker and can include listeners?",
+        "options": [
+          "They",
+          "He",
+          "We"
+        ],
+        "correct": 2,
+        "why": "We can express a shared aim."
+      }
+    ]
+  },
+  {
+    "book": "mh8-english",
+    "chapter": 9,
+    "objective": "Recognise personification",
+    "concept": "Give a statue a human reaction. Choose a feeling that changes how readers see the surrounding scene. Explain the effect in one sentence.",
+    "definition": "Personification gives a nonhuman thing human traits.",
+    "rule": "Name the object and the human quality.",
+    "example": "The old fountain worried about thirsty birds. Giving the fountain concern makes a dry courtyard feel sad.",
+    "tip": "Explain why the chosen emotion fits the scene.",
+    "mistake": "Describing an object’s shape alone is literal.",
+    "recap": "Human emotions can bring objects to life.",
+    "quiz": [
+      {
+        "question": "Which line personifies a gate?",
+        "options": [
+          "It is iron",
+          "It is open",
+          "It misses the children"
+        ],
+        "correct": 2,
+        "why": "Missing someone is a human feeling."
+      },
+      {
+        "question": "Which detail is literal?",
+        "options": [
+          "A stone base",
+          "A hopeful wall",
+          "A jealous path"
+        ],
+        "correct": 0,
+        "why": "Stone is a material."
+      }
+    ]
+  },
+  {
+    "book": "mh8-english",
+    "chapter": 10,
+    "objective": "Use an object as a symbol",
+    "concept": "Imagine a medal passed between classmates. Ask why it matters to each pupil and how its meaning changes when shared.",
+    "definition": "A symbol is something concrete that suggests a larger idea.",
+    "rule": "Connect the object to an action before interpreting it.",
+    "example": "A runner gives her medal to the friend who trained with her. The medal now suggests gratitude as well as victory.",
+    "tip": "Use an action to justify a symbolic reading.",
+    "mistake": "Gold does not carry the same meaning in every story.",
+    "recap": "Context shapes what an object represents.",
+    "quiz": [
+      {
+        "question": "Which is an abstract idea?",
+        "options": [
+          "Plate",
+          "Gratitude",
+          "Ribbon"
+        ],
+        "correct": 1,
+        "why": "Gratitude names a feeling."
+      },
+      {
+        "question": "What best supports a symbolic reading?",
+        "options": [
+          "Page number",
+          "Font size",
+          "How characters use the object"
+        ],
+        "correct": 2,
+        "why": "Actions reveal the object’s significance."
+      }
+    ]
+  },
+  {
+    "book": "mh8-english",
+    "chapter": 11,
+    "objective": "Write a festival report",
+    "concept": "Put the event and setting first. Select one sound and one sight to bring the scene to life, then end with the outcome. Use only details you can support.",
+    "definition": "A report gives a factual account of an event.",
+    "rule": "Include who, what, when and where early.",
+    "example": "In an imaginary report, pupils met at the school ground on Friday for a kite display. Paper tails fluttered and drums echoed. The display ended at sunset.",
+    "tip": "Choose precise verbs such as soared or dipped.",
+    "mistake": "Never invent attendance figures for a real report.",
+    "recap": "Facts provide structure and sensory details add colour.",
+    "quiz": [
+      {
+        "question": "Which detail appeals to hearing?",
+        "options": [
+          "Drums echoed",
+          "Red paper",
+          "Bright sky"
+        ],
+        "correct": 0,
+        "why": "Echo describes a sound."
+      },
+      {
+        "question": "Which word tells when?",
+        "options": [
+          "Ground",
+          "Friday",
+          "Pupils"
+        ],
+        "correct": 1,
+        "why": "Friday identifies a day."
+      }
+    ]
+  },
+  {
+    "book": "mh8-english",
+    "chapter": 12,
+    "objective": "Create suspense with a small detail",
+    "concept": "Focus on one object that might change. Show what a character fears, pause before revealing the outcome and let the reader imagine what happens next.",
+    "definition": "Suspense is uncertainty that keeps readers interested in the outcome.",
+    "rule": "Raise a question before giving the answer.",
+    "example": "Only one leaf held on. The wind rose. Mira looked away. The delay makes us wonder whether the leaf will stay.",
+    "tip": "Explain the effect of the pause on readers.",
+    "mistake": "Simply adding exclamation marks cannot create a meaningful risk.",
+    "recap": "A small uncertainty can hold a reader’s attention.",
+    "quiz": [
+      {
+        "question": "What remains unresolved in the example?",
+        "options": [
+          "The name Mira",
+          "Whether the leaf stays",
+          "Whether wind rose"
+        ],
+        "correct": 1,
+        "why": "The ending leaves the leaf’s fate open."
+      },
+      {
+        "question": "Which change delays a reveal?",
+        "options": [
+          "A pause",
+          "Announcing the result",
+          "Giving the answer first"
+        ],
+        "correct": 0,
+        "why": "A pause prolongs uncertainty."
+      }
+    ]
+  },
+  {
+    "book": "mh8-english",
+    "chapter": 13,
+    "objective": "Build imagery from a quiet moment",
+    "concept": "Pause and notice one sound, one colour and one texture. Choose the strongest two details and let them create a mood without naming the emotion.",
+    "definition": "Imagery uses language that appeals to the senses.",
+    "rule": "Choose exact nouns and verbs before adding adjectives.",
+    "example": "Cool grass tickled my feet. A dove cooed above me. Touch and hearing help the reader imagine a peaceful pause.",
+    "tip": "Name the sense and the phrase that appeals to it.",
+    "mistake": "Imagery includes sound and touch as well as sight.",
+    "recap": "Specific sensory details create atmosphere.",
+    "quiz": [
+      {
+        "question": "Which detail appeals to touch?",
+        "options": [
+          "Blue sky",
+          "Church bells",
+          "Rough bark"
+        ],
+        "correct": 2,
+        "why": "Rough describes texture."
+      },
+      {
+        "question": "What is the mood of the example?",
+        "options": [
+          "Peaceful",
+          "Panicked",
+          "Angry"
+        ],
+        "correct": 0,
+        "why": "Soft sounds and gentle sensations suggest calm."
+      }
+    ]
+  },
+  {
+    "book": "mh8-english",
+    "chapter": 14,
+    "objective": "Write a clear animal-care dialogue",
+    "concept": "Give each speaker a different purpose. A pet owner can describe a concern while a vet asks for a precise detail. Read both parts aloud to check the exchange sounds natural.",
+    "definition": "Dialogue is a conversation represented in writing.",
+    "rule": "Begin a new paragraph whenever the speaker changes.",
+    "example": "“When did the puppy start limping?” asked the vet. The question mark belongs inside the closing quotation mark because the spoken words form a question.",
+    "tip": "Keep the speaker tag brief.",
+    "mistake": "Avoid changing speakers without a paragraph break.",
+    "recap": "Punctuation and paragraph breaks guide the reader.",
+    "quiz": [
+      {
+        "question": "Which word identifies a question in a speech tag?",
+        "options": [
+          "Whisper",
+          "Asked",
+          "Slept"
+        ],
+        "correct": 1,
+        "why": "Asked reports a question."
+      },
+      {
+        "question": "Where does a spoken question’s question mark go?",
+        "options": [
+          "Inside the quotation marks",
+          "After the speaker tag only",
+          "Before the first word"
+        ],
+        "correct": 0,
+        "why": "It belongs to the spoken question."
+      }
+    ]
+  },
+  {
+    "book": "mh8-english",
+    "chapter": 15,
+    "objective": "Describe an invention using active and passive voice",
+    "concept": "A history of surgery can focus on a person or a development. Practise changing the focus without changing who performed the action.",
+    "definition": "In the passive voice the subject receives the action.",
+    "rule": "Use a form of be with the past participle and keep the tense consistent.",
+    "example": "The team designed a lamp. A lamp was designed by the team. Both describe the same past event, but the second puts the invention first.",
+    "tip": "Use the active voice when the inventor matters most.",
+    "mistake": "Do not lose the past tense when switching voices.",
+    "recap": "Voice changes emphasis while preserving the event.",
+    "quiz": [
+      {
+        "question": "Which sentence is passive?",
+        "options": [
+          "They tested it",
+          "It worked",
+          "It was tested"
+        ],
+        "correct": 2,
+        "why": "Was tested places the object receiving the action first."
+      },
+      {
+        "question": "Which is a past participle of write?",
+        "options": [
+          "Wrote",
+          "Written",
+          "Writing"
+        ],
+        "correct": 1,
+        "why": "Was written uses the past participle."
+      }
+    ]
+  },
+  {
+    "book": "mh8-english",
+    "chapter": 16,
+    "objective": "Identify sound effects in a poem",
+    "concept": "Read a line about a garden aloud. Listen for words that imitate noise, then notice repeated opening sounds. Explain what each contributes to the scene.",
+    "definition": "Onomatopoeia imitates a sound. Alliteration repeats initial consonant sounds in nearby words.",
+    "rule": "Listen for sounds rather than counting letters.",
+    "example": "Busy bees buzz beside the bench. Buzz imitates the insect sound. The repeated b sound ties the words together.",
+    "tip": "A line may contain more than one device.",
+    "mistake": "The same first letter can represent different sounds.",
+    "recap": "Sound choices can make a scene audible.",
+    "quiz": [
+      {
+        "question": "Which word imitates a noise?",
+        "options": [
+          "Buzz",
+          "Flower",
+          "Yellow"
+        ],
+        "correct": 0,
+        "why": "Buzz resembles the sound of a bee."
+      },
+      {
+        "question": "Which phrase repeats an initial sound?",
+        "options": [
+          "Quiet tree",
+          "Soft sunlight",
+          "Cold city"
+        ],
+        "correct": 1,
+        "why": "Both words begin with the s sound."
+      }
+    ]
+  },
+  {
+    "book": "mh8-english",
+    "chapter": 17,
+    "objective": "Organise a short biography",
+    "concept": "Select a person’s field, one challenge and a contribution. Arrange events by time and explain why the work mattered. Verify dates before including them.",
+    "definition": "A biography is an account of someone’s life written by another person.",
+    "rule": "Use third person for a conventional biography and past tense for finished events.",
+    "example": "In a fictional profile, Mina studied number patterns at school. Later she designed puzzles for younger pupils. This links an early interest to a later contribution.",
+    "tip": "Check a historical claim against a reliable source.",
+    "mistake": "Avoid presenting an imagined conversation as a historical quotation.",
+    "recap": "A biography combines evidence with a clear sequence.",
+    "quiz": [
+      {
+        "question": "Who writes an autobiography?",
+        "options": [
+          "A neighbour",
+          "The subject",
+          "An unrelated critic"
+        ],
+        "correct": 1,
+        "why": "The person tells their own life story."
+      },
+      {
+        "question": "Which word marks a later event?",
+        "options": [
+          "Previously",
+          "Beforehand",
+          "Afterwards"
+        ],
+        "correct": 2,
+        "why": "Afterwards signals a following event."
+      }
+    ]
+  },
+  {
+    "book": "mh8-english",
+    "chapter": 18,
+    "objective": "Use context to untangle an unfamiliar word",
+    "concept": "Read the whole sentence before reaching for a dictionary. Look for an explanation or contrast nearby, suggest a meaning and test it by substitution.",
+    "definition": "A context clue is a nearby detail that helps explain a word.",
+    "rule": "A replacement should fit both the meaning and the grammar.",
+    "example": "The riddle baffled us, so we asked for a hint. Asking for help suggests puzzled. Replacing baffled with puzzled keeps the sentence sensible.",
+    "tip": "Underline the clue that led to your answer.",
+    "mistake": "A similar spelling does not guarantee a similar meaning.",
+    "recap": "Infer, substitute and verify.",
+    "quiz": [
+      {
+        "question": "Which word can replace baffled in the example?",
+        "options": [
+          "Praised",
+          "Carried",
+          "Puzzled"
+        ],
+        "correct": 2,
+        "why": "A difficult riddle can confuse its readers."
+      },
+      {
+        "question": "Which word links the confusion to its result?",
+        "options": [
+          "So",
+          "The",
+          "For"
+        ],
+        "correct": 0,
+        "why": "So introduces the consequence."
+      }
+    ]
+  }
+]

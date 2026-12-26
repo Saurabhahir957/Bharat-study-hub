@@ -1,6 +1,6 @@
 # Maharashtra coverage by class and edition
 
-66 Class 8 guides, 91 selected textbook solutions, 132 MCQs, 198 other interactive prompts and 132 written questions in 96 arrangements.
+84 Class 8 guides, 149 selected textbook solutions, 168 MCQs, 252 other interactive prompts and 168 written questions in 121 arrangements.
 
 Each row records a published edition or one contents heading. A dash means no recorded material. Source status refers to the PDF response at the recorded date. Neither a publication date nor an HTTP check establishes a prescribed academic session. Session, translation, official assessment pattern and educator review remain pending throughout.
 
@@ -15,7 +15,7 @@ Testing distinguishes structured Class 8 records from the earlier reader and fro
 | 5 | 1 | 0 | 0 | 0 | 0 |
 | 6 | 1 | 0 | 0 | 0 | 0 |
 | 7 | 1 | 0 | 0 | 0 | 0 |
-| 8 | 20 | 177 | 66 | 0 | 91 |
+| 8 | 20 | 177 | 84 | 0 | 149 |
 | 9 | 6 | 76 | 0 | 2 | 0 |
 | 10 | 13 | 141 | 0 | 5 | 0 |
 | 11 | 16 | 185 | 0 | 4 | 0 |
@@ -207,16 +207,16 @@ Contents pending. No chapter coverage confirmed.
 
 | Entry | Title | Solutions | Notes | Concepts | Written prompts | MCQs | Other quiz tasks | Papers | Test scope |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | Local Time and Standard Time | — | Draft | Draft | 2 | 2 | 3 | 4 | Data checks |
-| 2 | Interior of the Earth | — | Draft | Draft | 2 | 2 | 3 | 4 | Data checks |
-| 3 | Humidity and Clouds | — | Draft | Draft | 2 | 2 | 3 | 4 | Data checks |
-| 4 | Structure of Ocean Floor | — | Draft | Draft | 2 | 2 | 3 | 4 | Data checks |
-| 5 | Ocean Currents | — | Draft | Draft | 2 | 2 | 3 | 4 | Data checks |
-| 6 | Land Use | — | Draft | Draft | 2 | 2 | 3 | 4 | Data checks |
-| 7 | Population | — | Draft | Draft | 2 | 2 | 3 | 4 | Data checks |
-| 8 | Industries | — | Draft | Draft | 2 | 2 | 3 | 4 | Data checks |
-| 9 | Map Scale | — | Draft | Draft | 2 | 2 | 3 | 4 | Data checks |
-| 10 | Field Visit | — | Draft | Draft | 2 | 2 | 3 | 4 | Data checks |
+| 1 | Local Time and Standard Time | 2 | Draft | Draft | 2 | 2 | 3 | 4 | Data checks |
+| 2 | Interior of the Earth | 2 | Draft | Draft | 2 | 2 | 3 | 4 | Data checks |
+| 3 | Humidity and Clouds | 2 | Draft | Draft | 2 | 2 | 3 | 4 | Data checks |
+| 4 | Structure of Ocean Floor | 2 | Draft | Draft | 2 | 2 | 3 | 4 | Data checks |
+| 5 | Ocean Currents | 2 | Draft | Draft | 2 | 2 | 3 | 4 | Data checks |
+| 6 | Land Use | 2 | Draft | Draft | 2 | 2 | 3 | 4 | Data checks |
+| 7 | Population | 2 | Draft | Draft | 2 | 2 | 3 | 4 | Data checks |
+| 8 | Industries | 2 | Draft | Draft | 2 | 2 | 3 | 4 | Data checks |
+| 9 | Map Scale | 3 | Draft | Draft | 2 | 2 | 3 | 4 | Data checks |
+| 10 | Field Visit | 1 | Draft | Draft | 2 | 2 | 3 | 4 | Data checks |
 
 ## Class 8 · History and Civics · Standard Eight · English
 
@@ -224,26 +224,26 @@ Contents pending. No chapter coverage confirmed.
 
 | Entry | Title | Solutions | Notes | Concepts | Written prompts | MCQs | Other quiz tasks | Papers | Test scope |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | Sources of History | — | Draft | Draft | 2 | 2 | 3 | 4 | Data checks |
-| 2 | Europe and India | — | Draft | Draft | 2 | 2 | 3 | 4 | Data checks |
-| 3 | Effects of British rule | — | Draft | Draft | 2 | 2 | 3 | 4 | Data checks |
-| 4 | The Freedom Struggle of 1857 | — | Draft | Draft | 2 | 2 | 3 | 4 | Data checks |
-| 5 | Social and Religious Reforms | — | Draft | Draft | 2 | 2 | 3 | 4 | Data checks |
-| 6 | Beginning of Freedom Movement | — | Draft | Draft | 2 | 2 | 3 | 4 | Data checks |
-| 7 | Non-co-operation Movement | — | Draft | Draft | 2 | 2 | 3 | 4 | Data checks |
-| 8 | Civil Disobedience Movement | — | Draft | Draft | 2 | 2 | 3 | 4 | Data checks |
-| 9 | Last Phase of Struggle for Independence | — | Draft | Draft | 2 | 2 | 3 | 4 | Data checks |
-| 10 | Armed Revolutionary Movement | — | Draft | Draft | 2 | 2 | 3 | 4 | Data checks |
-| 11 | Struggle for Equality | — | Draft | Draft | 2 | 2 | 3 | 4 | Data checks |
-| 12 | India gains Independence | — | Draft | Draft | 2 | 2 | 3 | 4 | Data checks |
-| 13 | Fulfillment of Struggle for Independence | — | Draft | Draft | 2 | 2 | 3 | 4 | Data checks |
-| 14 | Formation of State of Maharashtra | — | Draft | Draft | 2 | 2 | 3 | 4 | Data checks |
-| 15 | Civics 1 · Introduction to the Parliamentary System | — | Draft | Draft | 2 | 2 | 3 | 4 | Data checks |
-| 16 | Civics 2 · The Indian Parliament | — | Draft | Draft | 2 | 2 | 3 | 4 | Data checks |
-| 17 | Civics 3 · The Union Executive | — | Draft | Draft | 2 | 2 | 3 | 4 | Data checks |
-| 18 | Civics 4 · The Indian Judicial System | — | Draft | Draft | 2 | 2 | 3 | 4 | Data checks |
-| 19 | Civics 5 · The State Government | — | Draft | Draft | 2 | 2 | 3 | 4 | Data checks |
-| 20 | Civics 6 · Bureaucracy | — | Draft | Draft | 2 | 2 | 3 | 4 | Data checks |
+| 1 | Sources of History | 1 | Draft | Draft | 2 | 2 | 3 | 4 | Data checks |
+| 2 | Europe and India | 1 | Draft | Draft | 2 | 2 | 3 | 4 | Data checks |
+| 3 | Effects of British rule | 1 | Draft | Draft | 2 | 2 | 3 | 4 | Data checks |
+| 4 | The Freedom Struggle of 1857 | 1 | Draft | Draft | 2 | 2 | 3 | 4 | Data checks |
+| 5 | Social and Religious Reforms | 1 | Draft | Draft | 2 | 2 | 3 | 4 | Data checks |
+| 6 | Beginning of Freedom Movement | 1 | Draft | Draft | 2 | 2 | 3 | 4 | Data checks |
+| 7 | Non-co-operation Movement | 1 | Draft | Draft | 2 | 2 | 3 | 4 | Data checks |
+| 8 | Civil Disobedience Movement | 1 | Draft | Draft | 2 | 2 | 3 | 4 | Data checks |
+| 9 | Last Phase of Struggle for Independence | 1 | Draft | Draft | 2 | 2 | 3 | 4 | Data checks |
+| 10 | Armed Revolutionary Movement | 1 | Draft | Draft | 2 | 2 | 3 | 4 | Data checks |
+| 11 | Struggle for Equality | 1 | Draft | Draft | 2 | 2 | 3 | 4 | Data checks |
+| 12 | India gains Independence | 1 | Draft | Draft | 2 | 2 | 3 | 4 | Data checks |
+| 13 | Fulfillment of Struggle for Independence | 1 | Draft | Draft | 2 | 2 | 3 | 4 | Data checks |
+| 14 | Formation of State of Maharashtra | 1 | Draft | Draft | 2 | 2 | 3 | 4 | Data checks |
+| 15 | Civics 1 · Introduction to the Parliamentary System | 1 | Draft | Draft | 2 | 2 | 3 | 4 | Data checks |
+| 16 | Civics 2 · The Indian Parliament | 1 | Draft | Draft | 2 | 2 | 3 | 4 | Data checks |
+| 17 | Civics 3 · The Union Executive | 1 | Draft | Draft | 2 | 2 | 3 | 4 | Data checks |
+| 18 | Civics 4 · The Indian Judicial System | 1 | Draft | Draft | 2 | 2 | 3 | 4 | Data checks |
+| 19 | Civics 5 · The State Government | 1 | Draft | Draft | 2 | 2 | 3 | 4 | Data checks |
+| 20 | Civics 6 · Bureaucracy | 1 | Draft | Draft | 2 | 2 | 3 | 4 | Data checks |
 
 ## Class 8 · English Balbharati · Standard Eight · English
 
@@ -251,24 +251,24 @@ Contents pending. No chapter coverage confirmed.
 
 | Entry | Title | Solutions | Notes | Concepts | Written prompts | MCQs | Other quiz tasks | Papers | Test scope |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | 1.1 A Time to Believe | — | — | — | — | — | — | — | Index only |
-| 2 | 1.2 Dick Whittington and his Cat | — | — | — | — | — | — | — | Index only |
-| 3 | 1.3 The Pilgrim | — | — | — | — | — | — | — | Index only |
-| 4 | 1.4 Revathi’s Musical Plants | — | — | — | — | — | — | — | Index only |
-| 5 | 2.1 Vocation | — | — | — | — | — | — | — | Index only |
-| 6 | 2.2 Nature Created Man and Woman as Equals | — | — | — | — | — | — | — | Index only |
-| 7 | 2.3 The Worm | — | — | — | — | — | — | — | Index only |
-| 8 | 2.4 Three Visions for India | — | — | — | — | — | — | — | Index only |
-| 9 | 2.5 The Happy Prince | — | — | — | — | — | — | — | Index only |
-| 10 | 3.1 The Plate of Gold | — | — | — | — | — | — | — | Index only |
-| 11 | 3.2 The Kite Festival | — | — | — | — | — | — | — | Index only |
-| 12 | 3.3 The Last Leaf | — | — | — | — | — | — | — | Index only |
-| 13 | 3.4 Leisure | — | — | — | — | — | — | — | Index only |
-| 14 | 4.1 The Vet | — | — | — | — | — | — | — | Index only |
-| 15 | 4.2 Revolutionary Steps in Surgery | — | — | — | — | — | — | — | Index only |
-| 16 | 4.3 The Bees | — | — | — | — | — | — | — | Index only |
-| 17 | 4.4 Ramanujan | — | — | — | — | — | — | — | Index only |
-| 18 | 4.5 A Battle to Baffle | — | — | — | — | — | — | — | Index only |
+| 1 | 1.1 A Time to Believe | 1 | Draft | Draft | 2 | 2 | 3 | 4 | Data checks |
+| 2 | 1.2 Dick Whittington and his Cat | 1 | Draft | Draft | 2 | 2 | 3 | 4 | Data checks |
+| 3 | 1.3 The Pilgrim | 1 | Draft | Draft | 2 | 2 | 3 | 4 | Data checks |
+| 4 | 1.4 Revathi’s Musical Plants | 1 | Draft | Draft | 2 | 2 | 3 | 4 | Data checks |
+| 5 | 2.1 Vocation | 1 | Draft | Draft | 2 | 2 | 3 | 4 | Data checks |
+| 6 | 2.2 Nature Created Man and Woman as Equals | 1 | Draft | Draft | 2 | 2 | 3 | 4 | Data checks |
+| 7 | 2.3 The Worm | 1 | Draft | Draft | 2 | 2 | 3 | 4 | Data checks |
+| 8 | 2.4 Three Visions for India | 1 | Draft | Draft | 2 | 2 | 3 | 4 | Data checks |
+| 9 | 2.5 The Happy Prince | 1 | Draft | Draft | 2 | 2 | 3 | 4 | Data checks |
+| 10 | 3.1 The Plate of Gold | 1 | Draft | Draft | 2 | 2 | 3 | 4 | Data checks |
+| 11 | 3.2 The Kite Festival | 1 | Draft | Draft | 2 | 2 | 3 | 4 | Data checks |
+| 12 | 3.3 The Last Leaf | 1 | Draft | Draft | 2 | 2 | 3 | 4 | Data checks |
+| 13 | 3.4 Leisure | 1 | Draft | Draft | 2 | 2 | 3 | 4 | Data checks |
+| 14 | 4.1 The Vet | 1 | Draft | Draft | 2 | 2 | 3 | 4 | Data checks |
+| 15 | 4.2 Revolutionary Steps in Surgery | 1 | Draft | Draft | 2 | 2 | 3 | 4 | Data checks |
+| 16 | 4.3 The Bees | 1 | Draft | Draft | 2 | 2 | 3 | 4 | Data checks |
+| 17 | 4.4 Ramanujan | 1 | Draft | Draft | 2 | 2 | 3 | 4 | Data checks |
+| 18 | 4.5 A Battle to Baffle | 1 | Draft | Draft | 2 | 2 | 3 | 4 | Data checks |
 
 ## Class 8 · गणित · Marathi
 

@@ -7,6 +7,7 @@ fs.mkdirSync(out, { recursive: true })
 const browser = await chromium.launch({ executablePath: '/usr/bin/chromium', args: ['--no-sandbox'] })
 const ctx = await browser.newContext({ viewport: { width: 1440, height: 960 }, reducedMotion: 'reduce' })
 const p = await ctx.newPage()
+p.setDefaultTimeout(60000)
 const errors = []
 p.on('pageerror', (e) => errors.push(e.message))
 p.on('console', (e) => {
@@ -91,6 +92,30 @@ try {
   await visit('/class/8?board=MSBSHSE&book=mh8-science&chapter=3')
   await see('Quick revision')
   await sizes('science')
+  await click('Solutions')
+  await p.locator('.mhsolution').first().waitFor()
+  for (const id of ['geo', 'history', 'english']) {
+    await visit('/class/8?board=MSBSHSE&book=mh8-' + id + '&chapter=1')
+    await see('Quick revision')
+    if (id === 'geo') {
+      const slider = p.locator('.mh-interact input')
+      await slider.press('ArrowRight')
+      await see('75° E')
+    }
+    await click('Quiz')
+    await p.locator('.mhq fieldset').nth(4).waitFor()
+    await click('Papers')
+    await click('Show marking key')
+    await see('Answers and marking')
+    console.log('PASS', id, 'note, quiz, papers')
+  }
+  await visit('/class/8')
+  await p.locator('.mhlibrary').click()
+  await p.locator('a.mhrow').first().waitFor()
+  assert.equal(await p.locator('a.mhrow').count(), 5)
+  await click('Use dark mode')
+  await sizes('dark-books')
+  await click('Use light mode')
   console.log('Passed search, medium, saving, reading, solutions, quiz, resume, marking and print')
   for (let i = 1; i <= 12; i++) {
     await visit('/class/' + i + '?board=MSBSHSE')

@@ -538,13 +538,74 @@ function model(key: string, n: number): [string, string, ReactNode] | null {
         </>,
       ]
     }
+    case 'g1': {
+      const lon = 15 * n
+      return [
+        'Longitude east of Greenwich',
+        'When local mean time at Greenwich is 08:00, it is ' +
+          String(8 + n).padStart(2, '0') +
+          ':00 at ' +
+          lon +
+          '° E. Each 15° east adds one hour.',
+        <>
+          {label(160, 24, 'Local mean solar time')}
+          <line x1="32" x2="288" y1="80" y2="80" />
+          {Array.from({ length: 9 }, (_, i) => (
+            <circle key={i} cx={32 + i * 32} cy="80" r={i === n ? 8 : 4} fill={i === n ? gold : blue} />
+          ))}
+          {label(32, 110, '0°')}
+          {label(Math.min(279, 32 + n * 32), 56, lon + '° E')}
+          {label(160, 142, '08:00 → ' + String(8 + n).padStart(2, '0') + ':00')}
+        </>,
+      ]
+    }
+    case 'g7':
+      return [
+        'People in four square kilometres',
+        n * 100 +
+          ' residents across 4 km² give an average of ' +
+          n * 25 +
+          ' people per km². Each dot represents 100 people. Distribution may be uneven.',
+        <>
+          {[0, 1, 2, 3].map((i) => (
+            <rect key={i} x={40 + 60 * i} y={40} width="60" height="60" fill="#dfedff" />
+          ))}
+          {Array.from({ length: n }, (_, i) => (
+            <circle key={i} cx={60 + 60 * (i % 4)} cy={i > 3 ? 81 : 58} r={7} fill={blue} />
+          ))}
+          {label(160, 130, n * 100 + ' ÷ 4 = ' + n * 25 + ' per km²')}
+        </>,
+      ]
+    case 'g9':
+      return [
+        'Map distance in centimetres',
+        'At scale 1 to 50,000 each map centimetre equals 500 m. ' +
+          n +
+          ' cm on the map represents ' +
+          n / 2 +
+          ' km on the ground.',
+        <>
+          {label(160, 25, 'Scale 1 ∶ 50,000')}
+          <rect x="32" y="50" width={32 * n} height="28" fill={aqua} />
+          {Array.from({ length: 9 }, (_, i) => (
+            <g key={i}>
+              <path d={'M' + (32 + i * 32) + ' 78v10'} />
+              {label(32 + i * 32, 108, String(i))}
+            </g>
+          ))}
+          {label(160, 143, n + ' cm → ' + n / 2 + ' km')}
+        </>,
+      ]
     default:
       return null
   }
 }
 export function Diagram({ book, chapter }: { book: string; chapter: number }) {
   const [n, change] = useState(4)
-  const info = model((book === 'mh8-math' ? 'm' : book === 'mh8-science' ? 's' : '') + chapter, n)
+  const info = model(
+    (book === 'mh8-math' ? 'm' : book === 'mh8-science' ? 's' : book === 'mh8-geo' ? 'g' : '') + chapter,
+    n,
+  )
   if (!info) return null
   const [title, description, content] = info
   return (

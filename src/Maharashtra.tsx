@@ -19,7 +19,7 @@ import { Cover } from './MHArt'
 import './maharashtra.css'
 const Study = lazy(() => import('./MHReading'))
 const room = (grade: number) => '/class/' + grade + '?board=MSBSHSE'
-const hasGuide = (id: string) => ['mh8-math', 'mh8-science'].includes(id)
+import { hasGuide, hasPapers, hasAnswers } from './mhLoad'
 export default function Maharashtra({ grade }: { grade: number }) {
   const books = sources.filter(
     (r) =>
@@ -50,7 +50,12 @@ export default function Maharashtra({ grade }: { grade: number }) {
   const key = selection.id + ':' + n
   const guided = hasGuide(selection.id)
   const modes = guided
-    ? ['Notes', ...(book?.id === 'mh8-math' ? ['Solutions'] : []), 'Quiz', 'Papers']
+    ? [
+        'Notes',
+        ...(hasAnswers(selection.id) ? ['Solutions'] : []),
+        'Quiz',
+        ...(hasPapers(selection.id) ? ['Papers'] : []),
+      ]
     : ['Textbook']
   const mode = modes.includes(selection.mode) ? selection.mode : modes[0]
   function open(id = '', n = 0, mode = 'Notes') {
@@ -77,9 +82,10 @@ export default function Maharashtra({ grade }: { grade: number }) {
   }, [])
   const q = query.trim().toLowerCase()
   const visible = books.filter(
-    (b) => onlySaved || (b.languages.includes(medium) && (!stream || stream === b.stream)),
+    (b) =>
+      onlySaved || (b.languages.includes(medium) && (!stream || b.stream.split(' / ').includes(stream))),
   )
-  const streams = uniq(books.map((b) => b.stream).filter(Boolean))
+  const streams = uniq(books.flatMap((b) => b.stream.split(' / ')).filter(Boolean))
   const prior = books.find((b) => b.id === last.split(':')[0]),
     pos = Number(last.split(':')[1])
   const rows = (id: string) =>
@@ -157,7 +163,14 @@ export default function Maharashtra({ grade }: { grade: number }) {
             {fields}
             <label>
               Medium
-              <select disabled={onlySaved} value={medium} onChange={(e) => choose(e.target.value)}>
+              <select
+                disabled={onlySaved}
+                value={medium}
+                onChange={(e) => {
+                  choose(e.target.value)
+                  filter('')
+                }}
+              >
                 {media.map((m) => (
                   <option key={m}>{m}</option>
                 ))}

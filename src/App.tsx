@@ -42,7 +42,11 @@ function ClassRoom({ grade }: { grade: number }) {
   }, [grade])
   const loading = (
     <div className="panel" role="status">
-      Opening your class…
+      <strong>Class {grade} study materials</strong>
+      <p>Opening your class…</p>
+      <a className="inline-link" href="/boards/msbshse">
+        Maharashtra textbooks and study resources →
+      </a>
     </div>
   )
   if (view === 'loading' && grade === 8) return loading

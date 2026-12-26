@@ -1,0 +1,265 @@
+[
+  {
+    "book": "mh8-geo",
+    "chapter": 1,
+    "exercise": "Exercises",
+    "question": "3 (a)",
+    "prompt": "It is noon at 60° E. What local time does a clock at 30° W show?",
+    "answer": "6 am on the same day.",
+    "steps": [
+      "The meridians lie on opposite sides of Greenwich. Their separation is 60° + 30° = 90°.",
+      "Earth rotates through 360° in 24 hours, so 90° corresponds to 6 hours. Going west means subtracting 6 hours from noon."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/803020011.pdf#page=18"
+  },
+  {
+    "book": "mh8-geo",
+    "chapter": 1,
+    "exercise": "Exercises",
+    "question": "4",
+    "prompt": "Start at Greenwich at 10 pm on 21 June. Find the local dates and times at A, B and C.",
+    "answer": "A is 6 am on 22 June. B is 11.20 am on 21 June. C is 2 am on 22 June.",
+    "steps": [
+      "Each degree represents four minutes. Add for east and subtract for west.",
+      "A at 120° E is 480 minutes ahead. Adding 8 hours to 22:00 crosses midnight.",
+      "B at 160° W is 640 minutes behind. Subtracting 10 hours 40 minutes gives 11:20.",
+      "C at 60° E is 240 minutes ahead. Four hours after 22:00 is 02:00 the next day."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/803020011.pdf#page=18"
+  },
+  {
+    "book": "mh8-geo",
+    "chapter": 2,
+    "exercise": "Exercises",
+    "question": "2 (B)",
+    "prompt": "Is the centre of Earth made of hard rock?",
+    "answer": "False. The core consists mainly of iron and nickel.",
+    "steps": [
+      "Deep inside Earth, the material changes from rocky mantle to metal-rich core.",
+      "The outer core is liquid. The inner core stays solid under enormous pressure."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/803020011.pdf#page=25"
+  },
+  {
+    "book": "mh8-geo",
+    "chapter": 2,
+    "exercise": "Exercises",
+    "question": "2 (C)",
+    "prompt": "Can secondary seismic waves travel through the outer core?",
+    "answer": "No. The textbook statement that they cannot pass through is correct.",
+    "steps": [
+      "Secondary waves shake material sideways relative to their direction of travel. The material must resist a sideways change in shape.",
+      "The outer core is liquid. It does not resist this shear as a solid does, so these waves cannot travel through it."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/803020011.pdf#page=25"
+  },
+  {
+    "book": "mh8-geo",
+    "chapter": 3,
+    "exercise": "Exercises",
+    "question": "6 (a)",
+    "prompt": "At 30°C the saturation value is 30.37 g/m³. Calculate relative humidity for 18 g/m³ of water vapour.",
+    "answer": "About 59.27%.",
+    "steps": [
+      "Compare the measured vapour density to the saturation value at the same temperature.",
+      "Divide 18 by 30.37 and multiply by 100. The result is 59.269…%.",
+      "The air contains less vapour than at saturation, so a result below 100% makes sense."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/803020011.pdf#page=33"
+  },
+  {
+    "book": "mh8-geo",
+    "chapter": 3,
+    "exercise": "Exercises",
+    "question": "6 (b)",
+    "prompt": "What is the absolute humidity if one cubic metre of air at 0°C contains 4.08 g of water vapour?",
+    "answer": "4.08 g/m³.",
+    "steps": [
+      "Absolute humidity measures the mass of water vapour per unit volume.",
+      "Divide 4.08 g by 1 m³. The given temperature needs no conversion for this calculation."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/803020011.pdf#page=33"
+  },
+  {
+    "book": "mh8-geo",
+    "chapter": 4,
+    "exercise": "Exercises",
+    "question": "3 (b)",
+    "prompt": "Why do continental shelves often support rich fishing grounds?",
+    "answer": "Shallow, nutrient-rich shelf waters can support large food webs.",
+    "steps": [
+      "Light penetrates the upper water, helping microscopic algae grow. Rivers and mixing can bring in nutrients.",
+      "Small animals feed on these algae. They in turn feed fish, attracting larger fish as well."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/803020011.pdf#page=38"
+  },
+  {
+    "book": "mh8-geo",
+    "chapter": 4,
+    "exercise": "Exercises",
+    "question": "3 (c)",
+    "prompt": "How can an island be the top of a mountain?",
+    "answer": "Only the part of a submarine mountain above sea level appears as an island.",
+    "steps": [
+      "Lava from repeated eruptions can build a volcanic mountain from the sea floor.",
+      "If the summit rises above the surface, waves surround the exposed land while most of the mountain remains hidden."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/803020011.pdf#page=38"
+  },
+  {
+    "book": "mh8-geo",
+    "chapter": 5,
+    "exercise": "Exercises",
+    "question": "2 (b)",
+    "prompt": "Is rapid flow typical of deep ocean currents?",
+    "answer": "False. Deep circulation usually moves slowly.",
+    "steps": [
+      "Cooling or increased salinity can make water denser so it sinks.",
+      "Dense water spreads at depth. This slow exchange can take centuries to move water between ocean basins."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/803020011.pdf#page=44"
+  },
+  {
+    "book": "mh8-geo",
+    "chapter": 5,
+    "exercise": "Exercises",
+    "question": "3 (a)",
+    "prompt": "How can a warm current change a coastal climate?",
+    "answer": "It can make nearby coastal air milder and more humid.",
+    "steps": [
+      "A current transports heat from warmer waters. Heat and evaporated water enter the air above it.",
+      "When winds blow towards land they carry this air inland. Rain is more likely if that moist air rises and cools."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/803020011.pdf#page=44"
+  },
+  {
+    "book": "mh8-geo",
+    "chapter": 6,
+    "exercise": "Exercises",
+    "question": "3 (B)",
+    "prompt": "Which features influence how land is used?",
+    "answer": "Relief, soil, water, climate, population, transport, investment and planning rules all matter.",
+    "steps": [
+      "First consider what the land can support. Flat land with fertile soil and enough water can support crops.",
+      "Then consider human needs. A nearby railway and demand for storage could encourage warehouses where zoning permits them."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/803020011.pdf#page=51"
+  },
+  {
+    "book": "mh8-geo",
+    "chapter": 6,
+    "exercise": "Exercises",
+    "question": "3 (C)",
+    "prompt": "Compare land use in villages and cities.",
+    "answer": "Farming, grazing and woodland often occupy much rural land. Housing, transport, services and industry take a larger share in towns.",
+    "steps": [
+      "A rural settlement may have a compact cluster of houses surrounded by fields.",
+      "An urban area must fit many people and jobs into a small area. Multi-storey buildings, roads and shared facilities help meet that demand."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/803020011.pdf#page=51"
+  },
+  {
+    "book": "mh8-geo",
+    "chapter": 7,
+    "exercise": "Exercises",
+    "question": "3 (c)",
+    "prompt": "What difficulties can arise where many people live in a small area?",
+    "answer": "Housing, water, transport and waste systems can come under pressure.",
+    "steps": [
+      "When population grows faster than housing supply, overcrowding and rising rents can follow.",
+      "Roads may become congested and drains overloaded. Good planning can reduce these problems even at high density."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/803020011.pdf#page=61"
+  },
+  {
+    "book": "mh8-geo",
+    "chapter": 7,
+    "exercise": "Exercises",
+    "question": "4 (c)",
+    "prompt": "Why should planners know the age distribution of residents?",
+    "answer": "Age groups need different services. A total population count cannot show which services to expand.",
+    "steps": [
+      "Two towns may each have 20,000 residents but very different numbers of children. The younger town will probably need more classrooms.",
+      "In a town with many older residents, accessible transport and healthcare may need more funding."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/803020011.pdf#page=61"
+  },
+  {
+    "book": "mh8-geo",
+    "chapter": 8,
+    "exercise": "Exercises",
+    "question": "2 (a)",
+    "prompt": "Do smaller industries necessarily harm heavy industry?",
+    "answer": "False. Small and medium firms can supply and service large factories.",
+    "steps": [
+      "A small engineering workshop can produce standard fittings for a large machinery plant.",
+      "Reliable local parts and repair services can shorten production delays. Orders from the plant also support smaller firms."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/803020011.pdf#page=69"
+  },
+  {
+    "book": "mh8-geo",
+    "chapter": 8,
+    "exercise": "Exercises",
+    "question": "3 (b)",
+    "prompt": "Explain how industrial growth can contribute to national development.",
+    "answer": "Manufacturing can add value, create jobs and support other sectors.",
+    "steps": [
+      "A cotton mill turns fibre into yarn that can sell for more than the raw cotton.",
+      "Transport, maintenance and packaging businesses gain work. Workers earn income, and exports can bring in foreign currency."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/803020011.pdf#page=69"
+  },
+  {
+    "book": "mh8-geo",
+    "chapter": 9,
+    "exercise": "Exercises",
+    "question": "1 (b)",
+    "prompt": "Which map has the larger scale if 1 cm represents either 100 m or 100 km?",
+    "answer": "The map with 1 cm representing 100 m has the larger scale.",
+    "steps": [
+      "Convert ground distances to centimetres. The two scales become 1:10,000 and 1:10,000,000.",
+      "A fraction with the smaller denominator is larger when both numerators are one. The first map can show more detail."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/803020011.pdf#page=77"
+  },
+  {
+    "book": "mh8-geo",
+    "chapter": 9,
+    "exercise": "Exercises",
+    "question": "3 (b)",
+    "prompt": "Convert 1 cm representing 53 km into a ratio.",
+    "answer": "1:5,300,000.",
+    "steps": [
+      "Each kilometre equals 1,000 m, or 100,000 cm.",
+      "Multiply 53 by 100,000 to get 5,300,000 cm. Compare 1 map centimetre to that many ground centimetres."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/803020011.pdf#page=77"
+  },
+  {
+    "book": "mh8-geo",
+    "chapter": 9,
+    "exercise": "Exercises",
+    "question": "3 (c)",
+    "prompt": "Write the numerical scale 1:10,000,000 in words using kilometres.",
+    "answer": "One centimetre on the map represents 100 kilometres on the ground.",
+    "steps": [
+      "The scale compares lengths measured in the same unit. One map centimetre corresponds to 10,000,000 ground centimetres.",
+      "Divide by 100 to obtain 100,000 metres. Divide again by 1,000 to obtain 100 kilometres."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/803020011.pdf#page=77"
+  },
+  {
+    "book": "mh8-geo",
+    "chapter": 10,
+    "exercise": "Election office questionnaire",
+    "question": "20",
+    "prompt": "What method did voters use before electronic voting machines?",
+    "answer": "A sample response for the field visit is that voters used paper ballots. Confirm local details with the office.",
+    "steps": [
+      "A voter privately marked a paper ballot and put it into a sealed ballot box.",
+      "At counting time staff examined the ballots and tallied valid votes. Ask the officer how the local process changed and record the actual reply separately."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/803020011.pdf#page=78"
+  }
+]

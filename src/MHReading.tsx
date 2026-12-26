@@ -1,16 +1,10 @@
-import { useState } from 'react'
+import { useState, useEffect } from 'react'
 import { Copy, Printer } from 'lucide-react'
 import type { Exercise, Note, Paper } from './mhTypes'
 import { useLocal } from './ui'
-import MHQuiz from './MHQuiz'
+import MHQuiz, { type Extra } from './MHQuiz'
 import { Diagram } from './MHArt'
-import solutions from '../data/mh8solutions.json'
-import maths from '../data/mhMath.json'
-import science from '../data/mhScience.json'
-import papers from '../data/mhPapers.json'
-export const notes: Note[] = [...maths, ...science]
-export const answers: Exercise[] = solutions
-export const tests: Paper[] = papers
+import { loadUnit } from './mhLoad'
 function CopyText({ value }: { value: string }) {
   const [msg, set] = useState('Copy')
   return (
@@ -114,10 +108,21 @@ export function Papers({ papers }: { papers: Paper[] }) {
     </article>
   )
 }
-export function Reading({ note, mode, items }: { note?: Note; mode: string; items: Exercise[] }) {
+export function Reading({
+  note,
+  mode,
+  items,
+  extra,
+}: {
+  extra?: Extra
+  note?: Note
+  mode: string
+  items: Exercise[]
+}) {
   const [size, resize] = useLocal('mh-size', 18)
   const [open, set] = useState(false)
-  if (mode === 'Quiz' && note) return <MHQuiz note={note} />
+  if (mode === 'Quiz' && note) return <MHQuiz note={note} more={extra} />
+  if (mode === 'Solutions' && !items.length) return <p>Answers for this chapter are pending.</p>
   if (mode === 'Solutions')
     return (
       <article className="mhread">
@@ -189,6 +194,11 @@ export function Reading({ note, mode, items }: { note?: Note; mode: string; item
         />
         <Print />
       </div>
+      {note.book === 'mh8-english' && (
+        <p className="muted">
+          Independent English skills practice for this title. Examples are original.
+        </p>
+      )}
       <h3>{note.objective}</h3>
       <p>{note.concept}</p>
       <Box kind="concept" title="Key concept" text={note.definition} />
@@ -208,13 +218,22 @@ export function Reading({ note, mode, items }: { note?: Note; mode: string; item
   )
 }
 export default function Study({ book, chapter, mode }: { book: string; chapter: number; mode: string }) {
-  if (mode === 'Papers')
-    return <Papers papers={tests.filter((p) => p.book === book && p.chapters.includes(chapter))} />
-  return (
-    <Reading
-      note={notes.find((n) => n.book === book && n.chapter === chapter)}
-      mode={mode}
-      items={answers.filter((x) => x.book === book && x.chapter === chapter)}
-    />
-  )
+  const [unit, set] = useState<Awaited<ReturnType<typeof loadUnit>>>()
+  const [failed, warn] = useState(false)
+  useEffect(() => {
+    let active = true
+    loadUnit(book, chapter, mode)
+      .then((data) => {
+        if (active) set(data)
+      })
+      .catch(() => {
+        if (active) warn(true)
+      })
+    return () => {
+      active = false
+    }
+  }, [book, chapter, mode])
+  if (failed) return <p role="alert">Unable to load this section. Check your connection and reload.</p>
+  if (!unit) return <p role="status">Loading {mode.toLowerCase()}…</p>
+  return mode === 'Papers' ? <Papers papers={unit.papers} /> : <Reading {...unit} mode={mode} />
 }

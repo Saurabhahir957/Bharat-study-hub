@@ -20,7 +20,7 @@ The catalogue counts links. It does not count every document a destination may c
 
 ## Maharashtra study room
 
-66 Class 8 guides, 91 selected textbook solutions, 132 MCQs, 198 other interactive prompts and 132 written questions in 96 arrangements are tracked in MH_TRACKER.md. These are separate from the standard reader and exam counts below.
+84 Class 8 guides, 149 selected textbook solutions, 168 MCQs, 252 other interactive prompts and 168 written questions in 121 arrangements are tracked in MH_TRACKER.md. These are separate from the standard reader and exam counts below.
 
 ## Board coverage
 
@@ -148,7 +148,7 @@ Grade shortcuts are provisional. The grade, stream and language of an individual
 | mh8-science · General Science · Standard Eight | 8 | English | 19 | 19 |
 | mh8-geo · Geography · Standard Eight | 8 | English | 10 | 10 |
 | mh8-history · History and Civics · Standard Eight | 8 | English | 20 | 20 |
-| mh8-english · English Balbharati · Standard Eight | 8 | English | 18 | 0 |
+| mh8-english · English Balbharati · Standard Eight | 8 | English | 18 | 18 |
 | mh-801020004 · गणित | 8 | Marathi | 17 | 0 |
 | mh-802020004 · गणित | 8 | Hindi | 17 | 0 |
 | mh-801020012 · सामान्य विज्ञान | 8 | Marathi | 19 | 0 |
