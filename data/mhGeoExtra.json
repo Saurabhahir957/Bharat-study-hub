@@ -1,0 +1,202 @@
+[
+  {
+    "book": "mh8-geo",
+    "chapter": 1,
+    "statement": "Locations on one meridian have the same local mean solar time.",
+    "truth": true,
+    "explain": "Their longitude is identical.",
+    "blank": "A difference of 5° longitude equals ___ minutes of local time.",
+    "answer": "20",
+    "reason": "Each degree represents four minutes.",
+    "pairs": [
+      [
+        "Move east",
+        "Add local time"
+      ],
+      [
+        "Move west",
+        "Subtract local time"
+      ]
+    ]
+  },
+  {
+    "book": "mh8-geo",
+    "chapter": 2,
+    "statement": "The entire mantle is liquid.",
+    "truth": false,
+    "explain": "Most mantle rock is solid but can deform slowly.",
+    "blank": "The rocky outermost layer of Earth is the ___.",
+    "answer": "crust",
+    "reason": "The mantle lies beneath the crust.",
+    "pairs": [
+      [
+        "Outer core",
+        "Liquid metal"
+      ],
+      [
+        "Inner core",
+        "Solid metal"
+      ]
+    ]
+  },
+  {
+    "book": "mh8-geo",
+    "chapter": 3,
+    "statement": "Cooling can raise relative humidity.",
+    "truth": true,
+    "explain": "Less vapour is needed for saturation at a lower temperature.",
+    "blank": "At saturation, relative humidity is ___ percent.",
+    "answer": "100",
+    "reason": "The actual and saturation amounts are equal.",
+    "pairs": [
+      [
+        "Evaporation",
+        "Liquid to vapour"
+      ],
+      [
+        "Condensation",
+        "Vapour to liquid"
+      ]
+    ]
+  },
+  {
+    "book": "mh8-geo",
+    "chapter": 4,
+    "statement": "The shelf is usually steeper than the continental slope.",
+    "truth": false,
+    "explain": "The gently sloping shelf gives way to the steeper slope.",
+    "blank": "A deep narrow ocean depression is a ___.",
+    "answer": "trench",
+    "reason": "A trench has exceptional depth and a narrow form.",
+    "pairs": [
+      [
+        "Ridge",
+        "Raised mountain chain"
+      ],
+      [
+        "Shelf",
+        "Shallow continental margin"
+      ]
+    ]
+  },
+  {
+    "book": "mh8-geo",
+    "chapter": 5,
+    "statement": "All ocean currents have the same temperature.",
+    "truth": false,
+    "explain": "Currents can originate in regions with different temperatures.",
+    "blank": "A current at 21 °C is ___ °C warmer than water at 16 °C.",
+    "answer": "5",
+    "reason": "Subtract 16 from 21.",
+    "pairs": [
+      [
+        "Warm current",
+        "Warmer than nearby water"
+      ],
+      [
+        "Cold current",
+        "Cooler than nearby water"
+      ]
+    ]
+  },
+  {
+    "book": "mh8-geo",
+    "chapter": 6,
+    "statement": "Building a road can change how nearby land is used.",
+    "truth": true,
+    "explain": "Improved access can attract shops, housing and other activities.",
+    "blank": "If 30 hectares out of 120 are forest, the forest share is ___ percent.",
+    "answer": "25",
+    "reason": "30 ÷ 120 × 100 gives 25.",
+    "pairs": [
+      [
+        "Residential use",
+        "Housing"
+      ],
+      [
+        "Agricultural use",
+        "Growing crops"
+      ]
+    ]
+  },
+  {
+    "book": "mh8-geo",
+    "chapter": 7,
+    "statement": "A more populous region must always have higher population density.",
+    "truth": false,
+    "explain": "A much larger area can lower the average number of residents per square kilometre.",
+    "blank": "A population of 6,000 spread over 20 km² averages ___ people per km².",
+    "answer": "300",
+    "reason": "6,000 ÷ 20 gives 300.",
+    "pairs": [
+      [
+        "Natural change",
+        "Births minus deaths"
+      ],
+      [
+        "Net migration",
+        "Arrivals minus departures"
+      ]
+    ]
+  },
+  {
+    "book": "mh8-geo",
+    "chapter": 8,
+    "statement": "A factory may need transport for both raw materials and finished products.",
+    "truth": true,
+    "explain": "Goods must reach the factory and then travel to buyers.",
+    "blank": "A unit that processes agricultural produce is called an ___-based industry.",
+    "answer": "agro",
+    "reason": "The term agro refers to agriculture.",
+    "pairs": [
+      [
+        "Sugarcane",
+        "Sugar mill"
+      ],
+      [
+        "Iron ore",
+        "Steel plant"
+      ]
+    ]
+  },
+  {
+    "book": "mh8-geo",
+    "chapter": 9,
+    "statement": "A representative fraction uses different units on its two sides.",
+    "truth": false,
+    "explain": "Express both distances in the same unit before forming the ratio.",
+    "blank": "At a scale of 1 : 25,000, a length of 4 cm represents ___ km.",
+    "answer": "1",
+    "reason": "4 × 25,000 cm equals 100,000 cm, which is 1 km.",
+    "pairs": [
+      [
+        "1 : 10,000",
+        "1 cm represents 100 m"
+      ],
+      [
+        "1 : 100,000",
+        "1 cm represents 1 km"
+      ]
+    ]
+  },
+  {
+    "book": "mh8-geo",
+    "chapter": 10,
+    "statement": "A short visit can establish traffic conditions for every hour of the year.",
+    "truth": false,
+    "explain": "The time sampled is limited and traffic can change across hours and seasons.",
+    "blank": "A group counts 45 bicycles in 15 minutes. Its mean count is ___ bicycles per minute.",
+    "answer": "3",
+    "reason": "Divide 45 by the 15-minute observation period.",
+    "pairs": [
+      [
+        "Observation",
+        "18 buses passed"
+      ],
+      [
+        "Possible explanation",
+        "A nearby event may have increased traffic"
+      ]
+    ]
+  }
+]

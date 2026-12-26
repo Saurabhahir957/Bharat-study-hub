@@ -1,0 +1,342 @@
+[
+  {
+    "book": "mh8-geo",
+    "chapter": 1,
+    "objective": "Calculate local time using longitude.",
+    "concept": "Earth turns eastward. A place farther east faces the Sun earlier. If each station kept its own local time, a railway timetable would be difficult to read. India uses a common time based on 82°30′ E.",
+    "definition": "Local mean solar time depends on longitude. Standard time is the common clock time adopted for a region.",
+    "rule": "360° in 24 hours gives 15° per hour. Each degree corresponds to four minutes. Add time going east and subtract going west.",
+    "example": "At noon IST, find local mean time at 75° E. The difference is 82.5° − 75° = 7.5°. Multiply by 4 to get 30 minutes. This place is west of the standard meridian, so local mean time is 11.30 am.",
+    "tip": "Sketch both meridians with east on the right before deciding whether to add or subtract.",
+    "mistake": "30 minutes of arc is half a degree. Write 82°30′ as 82.5°.",
+    "recap": "Longitude determines local solar time. Standard time uses a shared reference.",
+    "quiz": [
+      {
+        "question": "Local time at 70° E is noon. What is it at 73° E?",
+        "options": [
+          "11.48 am",
+          "12.12 pm",
+          "12.03 pm"
+        ],
+        "correct": 1,
+        "why": "Three degrees east adds 3 × 4 = 12 minutes."
+      },
+      {
+        "question": "Why do railway clocks in Pune and Nagpur agree?",
+        "options": [
+          "Both have the same longitude",
+          "Sunrise is simultaneous",
+          "Both use IST"
+        ],
+        "correct": 2,
+        "why": "A shared standard time lets travellers use a common timetable."
+      }
+    ]
+  },
+  {
+    "book": "mh8-geo",
+    "chapter": 2,
+    "objective": "Identify the major layers of Earth.",
+    "concept": "The rocky crust rests above a thicker mantle. Much of the mantle consists of solid rock that can deform slowly. The core contains mainly iron and nickel. Temperature and pressure generally increase with depth.",
+    "definition": "Seismic waves carry energy through Earth after an earthquake. Their paths and speeds change as materials change.",
+    "rule": "From outside inward, locate the crust, mantle, liquid outer core and solid inner core. S waves cannot travel through liquids, while P waves can.",
+    "example": "After an earthquake, instruments on the far side of Earth can receive P waves that crossed the core but no direct S waves through it. This helped scientists infer the presence of a liquid outer core.",
+    "tip": "Draw concentric circles and mark both parts of the core separately.",
+    "mistake": "The inner core can be solid despite great heat because pressure there is extremely high.",
+    "recap": "Wave evidence reveals layers too deep to inspect directly.",
+    "quiz": [
+      {
+        "question": "Which layer lies immediately below the crust?",
+        "options": [
+          "Inner core",
+          "Mantle",
+          "Outer core"
+        ],
+        "correct": 1,
+        "why": "The mantle extends down to the outer core."
+      },
+      {
+        "question": "Which evidence supports a liquid outer core?",
+        "options": [
+          "Direct S waves cannot cross it",
+          "The Moon changes phase",
+          "Ocean tides rise"
+        ],
+        "correct": 0,
+        "why": "S waves cannot pass through a liquid."
+      }
+    ]
+  },
+  {
+    "book": "mh8-geo",
+    "chapter": 3,
+    "objective": "Explain why cooling moist air can produce clouds.",
+    "concept": "Warm air can contain more vapour before reaching saturation than cooler air. Rising moist air expands and cools. When saturation is reached, water can condense around tiny airborne particles to form droplets.",
+    "definition": "Relative humidity compares the vapour present with the amount needed for saturation at the same temperature.",
+    "rule": "Relative humidity (%) = actual vapour density ÷ saturation vapour density × 100.",
+    "example": "One cubic metre of air contains 12 g of vapour. Saturation at that temperature requires 16 g per cubic metre. Relative humidity is 12 ÷ 16 × 100 = 75%. Cooling the air can raise this percentage.",
+    "tip": "Link rising air to expansion, cooling, saturation and possible condensation in order.",
+    "mistake": "A visible cloud consists of droplets or ice crystals. Water vapour is invisible.",
+    "recap": "Humidity depends on temperature as well as water content.",
+    "quiz": [
+      {
+        "question": "Air contains half its saturation amount of vapour. What is its relative humidity?",
+        "options": [
+          "2%",
+          "100%",
+          "50%"
+        ],
+        "correct": 2,
+        "why": "Half the saturation amount gives 0.5 × 100 = 50%."
+      },
+      {
+        "question": "Where do droplets outside a cold glass come from?",
+        "options": [
+          "Vapour in the air",
+          "Water passing through glass",
+          "Glass becoming water"
+        ],
+        "correct": 0,
+        "why": "Air cools beside the glass and its vapour condenses."
+      }
+    ]
+  },
+  {
+    "book": "mh8-geo",
+    "chapter": 4,
+    "objective": "Read a depth profile from the coast towards the deep ocean.",
+    "concept": "A gently sloping continental shelf extends underwater from many coasts. Beyond its edge the continental slope descends steeply. Farther offshore, sediments can cover broad parts of the deep basin, creating abyssal plains.",
+    "definition": "A mid-ocean ridge is a long underwater mountain chain. A trench is a narrow, exceptionally deep depression.",
+    "rule": "A greater change in depth over the same horizontal distance means a steeper slope.",
+    "example": "A ship measures depths of 80 m, 120 m and 1,120 m at equal 10 km intervals. The depth increases by 40 m and then 1,000 m. The second stretch is steeper, consistent with approaching the continental slope.",
+    "tip": "Label sea level and show depth increasing downwards.",
+    "mistake": "A submarine ridge can remain below sea level even when it towers above the surrounding sea floor.",
+    "recap": "Changes in depth reveal shelves, slopes, plains, ridges and trenches.",
+    "quiz": [
+      {
+        "question": "Which feature forms a broad flat part of a deep basin?",
+        "options": [
+          "Abyssal plain",
+          "Trench",
+          "Continental slope"
+        ],
+        "correct": 0,
+        "why": "Abyssal plains cover wide deep areas. Trenches are narrow and slopes are steep."
+      },
+      {
+        "question": "Why can an underwater peak be invisible from a ship?",
+        "options": [
+          "Mountains form only on land",
+          "Its summit is below sea level",
+          "Water removes all peaks"
+        ],
+        "correct": 1,
+        "why": "A summit may rise far above the ocean floor without reaching the surface."
+      }
+    ]
+  },
+  {
+    "book": "mh8-geo",
+    "chapter": 5,
+    "objective": "Explain how ocean currents redistribute heat.",
+    "concept": "Persistent winds drag surface water across oceans. Earth’s rotation deflects moving water and coastlines redirect its path. At depth, density differences linked to salt content and temperature help drive circulation.",
+    "definition": "An ocean current is a directed flow of seawater. A warm or cold current is classified relative to the waters it enters.",
+    "rule": "Warm currents carry heat into cooler regions. Wind direction influences how strongly the sea affects nearby land.",
+    "example": "Two towns at similar latitudes have offshore water temperatures of 18 °C and 12 °C. The difference is 6 °C. With winds blowing inland, the warmer sea may help the first town experience milder winters.",
+    "tip": "Use arrows to represent movement and label temperatures relative to surrounding water.",
+    "mistake": "A current in the tropics can be classified as cold if neighbouring water is warmer.",
+    "recap": "Currents move heat and can influence coastal climates.",
+    "quiz": [
+      {
+        "question": "A current at 17 °C enters water at 24 °C. How is it classified locally?",
+        "options": [
+          "Cold",
+          "Warm",
+          "Stationary"
+        ],
+        "correct": 0,
+        "why": "It is 7 °C cooler than the receiving water."
+      },
+      {
+        "question": "What supplies much of the push for surface currents?",
+        "options": [
+          "Moonlight",
+          "Beach sand colour",
+          "Persistent winds"
+        ],
+        "correct": 2,
+        "why": "Friction transfers momentum from moving air to surface water."
+      }
+    ]
+  },
+  {
+    "book": "mh8-geo",
+    "chapter": 6,
+    "objective": "Explain how physical conditions and human choices shape land use.",
+    "concept": "A level plain with fertile soil and water may support farming. The same land beside a growing town may attract housing because roads and jobs are nearby. Steep slopes can make construction difficult and clearing them may increase soil erosion. Different groups may need the same limited area.",
+    "definition": "Land use describes what people do with land. Land cover describes the material or vegetation visible on its surface.",
+    "rule": "Share of a land use (%) = area used for that purpose ÷ total area × 100. Use the same area units in both parts.",
+    "example": "A village covers 800 hectares. Farms occupy 480 hectares, giving 480 ÷ 800 × 100 = 60%. If 40 hectares of farmland become housing, farms occupy 440 hectares or 55%. The farm share falls by five percentage points.",
+    "tip": "In a land-use map, check the colour key before interpreting patches. Compare maps with the same boundaries.",
+    "mistake": "Unbuilt land can serve important purposes such as water storage, grazing or recreation. A blank-looking patch need not be unused.",
+    "recap": "Location, relief, soil, water, technology and demand can all affect a land-use decision.",
+    "quiz": [
+      {
+        "question": "A park covers 12 hectares of a 60-hectare neighbourhood. What share does it occupy?",
+        "options": [
+          "12%",
+          "20%",
+          "48%"
+        ],
+        "correct": 1,
+        "why": "The fraction 12 ÷ 60 is one fifth, equal to 20%."
+      },
+      {
+        "question": "Which factor makes a flat site attractive for a large factory?",
+        "options": [
+          "All plains are flood-free",
+          "Less ground levelling is needed",
+          "Flat land guarantees cheap power"
+        ],
+        "correct": 1,
+        "why": "A level site usually needs less cutting and filling. Flood risk and power supply require separate checks."
+      }
+    ]
+  },
+  {
+    "book": "mh8-geo",
+    "chapter": 7,
+    "objective": "Calculate population density and explain the role of migration in population change.",
+    "concept": "Population is distributed unevenly. Water, suitable land, transport, jobs and services can draw people to a place. A large population may occupy a vast area, while a smaller population can be crowded into a small space. Density helps compare places of different sizes.",
+    "definition": "Population density is the average number of people per unit area. Migration is a change in the place where a person usually lives.",
+    "rule": "Density = population ÷ land area. Population change = births − deaths + arrivals − departures, counting the same period and area throughout.",
+    "example": "A town of 24,000 covers 12 km², giving 2,000 people per km². During one year, births exceed deaths by 180, while 120 people arrive and 70 leave. The increase is 180 + 120 − 70 = 230. The new population is 24,230.",
+    "tip": "Give the year and area unit when comparing densities. State whether the boundary stayed the same.",
+    "mistake": "An average of 2,000 people per km² does not mean every square kilometre contains exactly 2,000 people.",
+    "recap": "Density accounts for area. Both natural change and migration affect population totals.",
+    "quiz": [
+      {
+        "question": "A district has 90,000 residents in 300 km². Find its density.",
+        "options": [
+          "3,000 people per km²",
+          "300 people per km²",
+          "30 people per km²"
+        ],
+        "correct": 1,
+        "why": "Divide 90,000 by 300 to get 300 people per square kilometre."
+      },
+      {
+        "question": "There are 70 arrivals and 110 departures. What is net migration?",
+        "options": [
+          "+40",
+          "−40",
+          "+180"
+        ],
+        "correct": 1,
+        "why": "Subtract departures from arrivals. 70 − 110 gives a net loss of 40 people."
+      }
+    ]
+  },
+  {
+    "book": "mh8-geo",
+    "chapter": 8,
+    "objective": "Classify industries by inputs and explain why a factory chooses a location.",
+    "concept": "An industry uses inputs such as materials, labour, energy, water and capital. Processing changes raw materials into usable goods. Location decisions balance the cost of collecting inputs with the cost of reaching buyers. Transport links and waste management also matter.",
+    "definition": "An agro-based industry processes agricultural produce. A mineral-based industry uses mineral resources as major raw materials.",
+    "rule": "Identify the main raw material before classifying an industry. Then ask which input is bulky, perishable, expensive to move or difficult to obtain.",
+    "example": "A sugar mill needs large amounts of freshly harvested sugarcane. Moving cane 20 km from farms instead of 80 km saves 60 km per trip. Shorter journeys can reduce transport costs and delays before crushing. The mill also needs reliable water and proper treatment of wastewater.",
+    "tip": "In a location question, give a factor and explain its effect on the named industry. A list of factors alone leaves the reasoning incomplete.",
+    "mistake": "A rural location does not automatically make a factory agro-based. Its raw material determines that classification.",
+    "recap": "Follow the path from raw material through processing to market. Each stage can influence location.",
+    "quiz": [
+      {
+        "question": "Which industry is agro-based?",
+        "options": [
+          "Cotton textiles",
+          "Iron and steel",
+          "Cement from limestone"
+        ],
+        "correct": 0,
+        "why": "Cotton comes from a crop. Iron ore and limestone come from mineral deposits."
+      },
+      {
+        "question": "Why might a fruit-processing unit locate near orchards?",
+        "options": [
+          "To eliminate all labour",
+          "To avoid every need for transport",
+          "To reduce spoilage in transit"
+        ],
+        "correct": 2,
+        "why": "Shorter journeys help perishable fruit reach the processing unit promptly."
+      }
+    ]
+  },
+  {
+    "book": "mh8-geo",
+    "chapter": 9,
+    "objective": "Convert map measurements into ground distances and compare scales.",
+    "concept": "A map reduces real distances so that a large place fits on a page. A verbal scale states the relationship in words. A representative fraction gives the relationship as a ratio. A graphic scale shows a measured bar which changes size with the map when the whole image is resized uniformly.",
+    "definition": "A representative fraction compares a distance on a map with the corresponding horizontal ground distance in the same units.",
+    "rule": "At scale 1 : N, ground distance = map distance × N. Convert centimetres to kilometres by dividing by 100,000.",
+    "example": "A map at 1 : 50,000 shows a road as 7 cm long. Multiply 7 by 50,000 to get 350,000 cm. Divide by 100,000 to find 3.5 km. A curved road needs a measurement along the bends to estimate its length.",
+    "tip": "Write the intermediate distance in centimetres before converting units. For a resized screen image use its graphic bar instead of an unadjusted printed ratio.",
+    "mistake": "1 : 10,000 is a larger scale than 1 : 100,000. One centimetre represents less land, so more detail can be shown.",
+    "recap": "Use matching units in the ratio and change to practical ground units at the end.",
+    "quiz": [
+      {
+        "question": "At 1 : 200,000, what ground distance does 3 cm represent?",
+        "options": [
+          "60 km",
+          "0.6 km",
+          "6 km"
+        ],
+        "correct": 2,
+        "why": "3 × 200,000 = 600,000 cm. Dividing by 100,000 gives 6 km."
+      },
+      {
+        "question": "Which scale shows a single school campus in greater detail on the same size sheet?",
+        "options": [
+          "1 : 1,000",
+          "1 : 50,000",
+          "1 : 500,000"
+        ],
+        "correct": 0,
+        "why": "The smaller denominator gives a larger fraction. One centimetre represents just 10 m at 1 : 1,000."
+      }
+    ]
+  },
+  {
+    "book": "mh8-geo",
+    "chapter": 10,
+    "objective": "Plan a supervised field visit and distinguish observations from explanations.",
+    "concept": "A field visit connects map information with direct observations. Start with a question that can be answered safely. Agree with the teacher on permitted sites, timing and recording methods. During the visit, use the same categories and observation period at each site. Afterwards, organise the results and explain their limits.",
+    "definition": "Primary data are observations collected directly for the investigation. Secondary data come from existing sources such as published maps and census tables.",
+    "rule": "Keep the comparison fair. When observation periods differ, calculate a rate by dividing the count by the time observed.",
+    "example": "A supervised group counts 24 cycles passing a school gate in 12 minutes and 15 passing a park in 5 minutes. The rates are 2 and 3 cycles per minute respectively. The park has the higher observed rate despite the smaller total. Another time of day may give different results.",
+    "tip": "Include the question, date, sketch map with direction, method, observations, conclusion and limitations. Use anonymous counts and avoid personal details.",
+    "mistake": "Seeing more people near one gate does not prove why they chose it. A proposed explanation needs evidence.",
+    "recap": "Ask a focused question, collect comparable evidence under supervision and limit your conclusions to what the data support.",
+    "quiz": [
+      {
+        "question": "Which is primary evidence for a study of trees in the school grounds?",
+        "options": [
+          "A count made by the group",
+          "A published state report",
+          "A textbook forest map"
+        ],
+        "correct": 0,
+        "why": "The group directly observed and recorded the count. The other sources already existed."
+      },
+      {
+        "question": "Why repeat a pedestrian count on another day?",
+        "options": [
+          "To check whether the pattern repeats",
+          "To guarantee the same result",
+          "To remove all possible errors"
+        ],
+        "correct": 0,
+        "why": "Repeating the count can reveal day-to-day differences. It cannot guarantee identical observations."
+      }
+    ]
+  }
+]

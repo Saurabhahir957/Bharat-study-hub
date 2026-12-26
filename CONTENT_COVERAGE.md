@@ -1,4 +1,4 @@
-# Content coverage · 2026-12-24
+# Content coverage · 2026-12-26
 
 The catalogue counts links. It does not count every document a destination may contain. Reachable means the live check returned a nonempty HTTP 200 response. The other statuses need manual confirmation. No record implies comprehensive syllabus coverage, recognition today, or independent teacher approval.
 
@@ -6,17 +6,21 @@ The catalogue counts links. It does not count every document a destination may c
 
 - 50 board directory entries. Portal checks include 28 Reachable, 2 Redirect, 18 Robots check inconclusive, 1 Restricted, 1 Pending.
 
-- 1458 publisher resource listings across 44 specific boards plus general and competitive resources. Checks include 62 Robots check inconclusive, 396 Reachable, 1 Redirect, 997 Not checked, 2 Pending.
+- 1485 publisher resource listings across 44 specific boards plus general and competitive resources. Checks include 62 Robots check inconclusive, 423 Reachable, 1 Redirect, 997 Not checked, 2 Pending.
 
-- 57 original lessons with one worked example, a written exercise and a formula or equation each. 128 original chapter MCQs also power the flashcards. 7 exam guides include 84 additional MCQs. Timed practice reuses these banks.
+- 57 standard reader lessons with one worked example, a written exercise and a formula or equation each. 128 original chapter MCQs also power the flashcards. 7 exam guides include 84 additional MCQs. Timed practice reuses these banks.
 
 - 34 lessons reference board-specific resources. Another 14 follow the chapter order of NCERT Class X Mathematics and 9 cover general revision. Educator sign-off remains pending for all.
 
 - 1272 references transcribed from official CBSE indexes include 137 curriculum references, 570 sample papers and 565 marking schemes. Individual availability is tracked separately.
 
-- 668 indexed contents entries across 61 books including 56 Balbharati editions, 4 NCERT indexes and a Tamil Nadu textbook. Entries include literary units and parallel media. Session applicability is unconfirmed.
+- 931 indexed contents entries across 73 books including 68 Balbharati editions, 4 NCERT indexes and a Tamil Nadu textbook. Entries include literary units and parallel media. Session applicability is unconfirmed.
 
-- 2 additional broken references suppressed. 158 distinct tagged subject labels including spelling and course variants. 57 printable mini papers reuse the chapter exercises.
+- 2 additional broken references suppressed. 160 distinct tagged subject labels including spelling and course variants. 57 printable mini papers reuse the chapter exercises.
+
+## Maharashtra study room
+
+66 Class 8 guides, 91 selected textbook solutions, 132 MCQs, 198 other interactive prompts and 132 written questions in 96 arrangements are tracked in MH_TRACKER.md. These are separate from the standard reader and exam counts below.
 
 ## Board coverage
 
@@ -27,7 +31,7 @@ Grade shortcuts are provisional. The grade, stream and language of an individual
 | CBSE | National | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12 | 1305 | 280 | 19 | English, Hindi |
 | CISCE | National | 10, 12 | 3 | 2 | 0 | English |
 | NIOS | National | 10, 12 | 4 | 3 | 0 | English, Hindi |
-| MSBSHSE | Maharashtra | 9, 10, 11, 12 | 59 | 59 | 15 | Marathi, Hindi, English, Urdu, Gujarati, Kannada, Telugu, Tamil, Bengali, Sindhi |
+| MSBSHSE | Maharashtra | 9, 10, 11, 12 | 86 | 86 | 15 | Marathi, Hindi, English, Urdu, Gujarati, Kannada, Telugu, Tamil, Bengali, Sindhi |
 | UPMSP | Uttar Pradesh | 9, 10, 11, 12 | 5 | 5 | 0 | Hindi |
 | BSEB | Bihar | 10, 12 | 4 | 4 | 0 | Hindi, English |
 | RBSE | Rajasthan | 10, 12 | 4 | 0 | 0 | Hindi |
@@ -140,6 +144,18 @@ Grade shortcuts are provisional. The grade, stream and language of an individual
 | ncert-biology · Biology · Class XII contents | 12 | English | 13 | 0 |
 | ncert-geography · Contemporary India II · Class X contents | 10 | English | 7 | 0 |
 | tn-maths · Mathematics · Standard 10 · DIKSHA edition | 10 | English | 8 | 0 |
+| mh8-math · Mathematics · Standard Eight | 8 | English | 17 | 17 |
+| mh8-science · General Science · Standard Eight | 8 | English | 19 | 19 |
+| mh8-geo · Geography · Standard Eight | 8 | English | 10 | 10 |
+| mh8-history · History and Civics · Standard Eight | 8 | English | 20 | 20 |
+| mh8-english · English Balbharati · Standard Eight | 8 | English | 18 | 0 |
+| mh-801020004 · गणित | 8 | Marathi | 17 | 0 |
+| mh-802020004 · गणित | 8 | Hindi | 17 | 0 |
+| mh-801020012 · सामान्य विज्ञान | 8 | Marathi | 19 | 0 |
+| mh-802020012 · सामान्य विज्ञान | 8 | Hindi | 19 | 0 |
+| mh-801020001 · मराठी बालभारती | 8 | Marathi | 21 | 0 |
+| mh-103030004 · Mathematics | 1 | English | 48 | 0 |
+| mh-203030004 · Mathematics | 2 | English | 38 | 0 |
 
 ## Class and subject coverage
 
@@ -209,20 +225,20 @@ Publisher filters indicate possible media in a collection, not availability of e
 
 | Medium | Publisher listings | Original lessons |
 | --- | --- | --- |
-| English | 119 | 55 |
-| Hindi | 75 | 1 |
-| Marathi | 7 | 1 |
-| Gujarati | 1 | 0 |
-| Bengali | 3 | 0 |
+| English | 131 | 55 |
+| Hindi | 79 | 1 |
+| Marathi | 12 | 1 |
+| Gujarati | 2 | 0 |
+| Bengali | 4 | 0 |
 | Tamil | 1 | 0 |
-| Telugu | 2 | 0 |
-| Kannada | 1 | 0 |
+| Telugu | 3 | 0 |
+| Kannada | 2 | 0 |
 | Malayalam | 0 | 0 |
 | Punjabi | 0 | 0 |
 | Odia | 0 | 0 |
 | Assamese | 0 | 0 |
-| Urdu | 2 | 0 |
-| Sindhi | 1 | 0 |
+| Urdu | 3 | 0 |
+| Sindhi | 2 | 0 |
 
 ## Exam practice
 
@@ -1700,3 +1716,30 @@ An absent cell means unknown or collection-wide. References are link-only. The s
 | ncert-first-flight | General | 10 | — | English | English | — | textbooks | Robots check inconclusive |
 | tn-maths | TN | 10 | 2019 | Mathematics | English | — | textbooks | Reachable |
 | ts-inter | TGBIE | 11, 12 | — | — | English | — | guides | Robots check inconclusive |
+| mh8-math | MSBSHSE | 8 | — | Mathematics | English | — | textbooks | Reachable |
+| mh8-science | MSBSHSE | 8 | — | General Science | English | — | textbooks | Reachable |
+| mh8-geo | MSBSHSE | 8 | — | Geography | English | — | textbooks | Reachable |
+| mh8-history | MSBSHSE | 8 | — | History and Civics | English | — | textbooks | Reachable |
+| mh8-english | MSBSHSE | 8 | — | English | English | — | textbooks | Reachable |
+| mh-801020004 | MSBSHSE | 8 | — | Mathematics | Marathi | — | textbooks | Reachable |
+| mh-802020004 | MSBSHSE | 8 | — | Mathematics | Hindi | — | textbooks | Reachable |
+| mh-801020012 | MSBSHSE | 8 | — | General Science | Marathi | — | textbooks | Reachable |
+| mh-802020012 | MSBSHSE | 8 | — | General Science | Hindi | — | textbooks | Reachable |
+| mh-801020011 | MSBSHSE | 8 | — | Geography | Marathi | — | textbooks | Reachable |
+| mh-802020011 | MSBSHSE | 8 | — | Geography | Hindi | — | textbooks | Reachable |
+| mh-801000584 | MSBSHSE | 8 | — | History and Civics | Marathi | — | textbooks | Reachable |
+| mh-802000584 | MSBSHSE | 8 | — | History and Civics | Hindi | — | textbooks | Reachable |
+| mh-801020001 | MSBSHSE | 8 | — | Marathi | Marathi | — | textbooks | Reachable |
+| mh-804020004 | MSBSHSE | 8 | — | Mathematics | Urdu | — | textbooks | Reachable |
+| mh-806020004 | MSBSHSE | 8 | — | Mathematics | Kannada | — | textbooks | Reachable |
+| mh-805020004 | MSBSHSE | 8 | — | Mathematics | Gujarati | — | textbooks | Reachable |
+| mh-807020004 | MSBSHSE | 8 | — | Mathematics | Sindhi | — | textbooks | Reachable |
+| mh-809020004 | MSBSHSE | 8 | — | Mathematics | Telugu | — | textbooks | Reachable |
+| mh-811020004 | MSBSHSE | 8 | — | Mathematics | Bengali | — | textbooks | Reachable |
+| mh-103030004 | MSBSHSE | 1 | — | Mathematics | English | — | textbooks | Reachable |
+| mh-203030004 | MSBSHSE | 2 | — | Mathematics | English | — | textbooks | Reachable |
+| mh-303020004 | MSBSHSE | 3 | — | Mathematics | English | — | textbooks | Reachable |
+| mh-403020004 | MSBSHSE | 4 | — | Mathematics | English | — | textbooks | Reachable |
+| mh-503020004 | MSBSHSE | 5 | — | Mathematics | English | — | textbooks | Reachable |
+| mh-603020004 | MSBSHSE | 6 | — | Mathematics | English | — | textbooks | Reachable |
+| mh-703020004 | MSBSHSE | 7 | — | Mathematics | English | — | textbooks | Reachable |

@@ -1,0 +1,529 @@
+[
+  {
+    "id": "mh8-geo-ch1",
+    "book": "mh8-geo",
+    "title": "Chapter 1 · Written check",
+    "chapters": [
+      1
+    ],
+    "minutes": 10,
+    "level": "Mixed",
+    "questions": [
+      {
+        "prompt": "A town lies at 75° E. When Indian Standard Time is noon, find the town’s local mean solar time. Use 82°30′ E as India’s standard meridian.",
+        "answer": "The town is 7.5° west of the standard meridian. Each degree corresponds to four minutes, so the town is 30 minutes behind. Its local mean solar time is 11:30 am.",
+        "marks": 2,
+        "rubric": "1 mark · Find a 30-minute difference. 1 mark · Subtract to obtain 11:30 am."
+      },
+      {
+        "prompt": "At the same instant the local mean solar time at 72° E is 9:20 am. What is it at 87° E? Why can Indian railway clocks at both places still agree?",
+        "answer": "The second location is 15° east, so its solar time is one hour ahead at 10:20 am. Railway clocks use a common standard time across India to keep timetables consistent.",
+        "marks": 2,
+        "rubric": "1 mark · 10:20 am from eastward difference. 1 mark · Common time standard."
+      }
+    ]
+  },
+  {
+    "id": "mh8-geo-ch2",
+    "book": "mh8-geo",
+    "title": "Chapter 2 · Written check",
+    "chapters": [
+      2
+    ],
+    "minutes": 10,
+    "level": "Mixed",
+    "questions": [
+      {
+        "prompt": "List the three main layers of Earth from the surface inward. On which layer do people live?",
+        "answer": "The layers are the crust, mantle and core, in that order. Continents form part of the crust, on which people live.",
+        "marks": 2,
+        "rubric": "1 mark · Correct sequence. 1 mark · Identify the crust."
+      },
+      {
+        "prompt": "A pupil claims that Earth’s entire core is liquid because the interior is very hot. Correct the claim and explain the role of pressure.",
+        "answer": "The outer core is liquid and the inner core is solid. Enormous pressure raises the melting temperature of the material in the inner core, allowing it to remain solid despite the heat.",
+        "marks": 2,
+        "rubric": "1 mark · Identify both physical states. 1 mark · Explain pressure and melting."
+      }
+    ]
+  },
+  {
+    "id": "mh8-geo-ch3",
+    "book": "mh8-geo",
+    "title": "Chapter 3 · Written check",
+    "chapters": [
+      3
+    ],
+    "minutes": 10,
+    "level": "Mixed",
+    "questions": [
+      {
+        "prompt": "A damp cloth dries slowly on a humid day. Explain why, assuming the same wind and temperature as on a dry day.",
+        "answer": "The surrounding air already contains much water vapour. The smaller difference between the vapour concentration near the wet cloth and that in the air slows net evaporation.",
+        "marks": 2,
+        "rubric": "1 mark · High vapour content. 1 mark · Reduced net evaporation."
+      },
+      {
+        "prompt": "Air moving up a hillside cools and a cloud forms. Explain the change in relative humidity before saturation and what happens at saturation if cooling continues.",
+        "answer": "As air cools without losing vapour, its relative humidity rises towards 100%. With further cooling, vapour condenses on tiny particles, producing many suspended droplets that form a cloud.",
+        "marks": 2,
+        "rubric": "1 mark · Rising relative humidity. 1 mark · Condensation into cloud droplets."
+      }
+    ]
+  },
+  {
+    "id": "mh8-geo-ch4",
+    "book": "mh8-geo",
+    "title": "Chapter 4 · Written check",
+    "chapters": [
+      4
+    ],
+    "minutes": 10,
+    "level": "Mixed",
+    "questions": [
+      {
+        "prompt": "A ship sails from a coast across a shallow, gently sloping seabed and then above a much steeper descent. Name both features in order.",
+        "answer": "First it crosses the continental shelf, the shallow submerged edge of the continent. It then passes over the continental slope, which descends towards the deep ocean.",
+        "marks": 2,
+        "rubric": "1 mark · Continental shelf. 1 mark · Continental slope."
+      },
+      {
+        "prompt": "Contrast an oceanic trench with a mid-ocean ridge by shape and by relative depth compared with the nearby ocean floor.",
+        "answer": "A trench is a long, narrow depression deeper than the surrounding seabed. A mid-ocean ridge is an extended undersea mountain chain whose crest is shallower than the adjoining ocean floor.",
+        "marks": 2,
+        "rubric": "1 mark · Trough versus mountain chain. 1 mark · Correct relative depths."
+      }
+    ]
+  },
+  {
+    "id": "mh8-geo-ch5",
+    "book": "mh8-geo",
+    "title": "Chapter 5 · Written check",
+    "chapters": [
+      5
+    ],
+    "minutes": 10,
+    "level": "Mixed",
+    "questions": [
+      {
+        "prompt": "How does the temperature of a warm ocean current compare with the surrounding water? Give one possible effect on a nearby coast.",
+        "answer": "The current carries water warmer than its surroundings. It can warm the air above it, making the nearby coast milder when winds blow from the sea.",
+        "marks": 2,
+        "rubric": "1 mark · Relative temperature. 1 mark · A plausible coastal effect."
+      },
+      {
+        "prompt": "A floating marker drifts south for several days while waves repeatedly lift and lower it. Which motion suggests a current? Explain how waves differ.",
+        "answer": "The sustained southward drift suggests a current transporting water. Waves mainly carry energy and can make a floating object rise and fall without carrying it the same distance as the wave travels.",
+        "marks": 2,
+        "rubric": "1 mark · Identify the persistent drift. 1 mark · Distinguish wave motion."
+      }
+    ]
+  },
+  {
+    "id": "mh8-geo-ch6",
+    "book": "mh8-geo",
+    "title": "Chapter 6 · Written check",
+    "chapters": [
+      6
+    ],
+    "minutes": 10,
+    "level": "Mixed",
+    "questions": [
+      {
+        "prompt": "A village converts part of its cropland into housing. Identify the change in land use and one likely effect on food production in that village.",
+        "answer": "Agricultural land becomes residential land. Less area remains for crops, so total output may fall if crop yields and other conditions stay the same.",
+        "marks": 2,
+        "rubric": "1 mark · Agricultural to residential. 1 mark · Explain an effect on output."
+      },
+      {
+        "prompt": "Why might a farmer grow rice on a flat, well-watered plain but maintain trees on a nearby steep slope?",
+        "answer": "Flat ground makes it easier to retain water for paddy cultivation. Tree roots help hold soil on steep land, reducing erosion by runoff.",
+        "marks": 2,
+        "rubric": "1 mark · Water retention for rice. 1 mark · Root support against erosion."
+      }
+    ]
+  },
+  {
+    "id": "mh8-geo-ch7",
+    "book": "mh8-geo",
+    "title": "Chapter 7 · Written check",
+    "chapters": [
+      7
+    ],
+    "minutes": 10,
+    "level": "Mixed",
+    "questions": [
+      {
+        "prompt": "A district covers 1,200 km² and has 360,000 residents. Calculate its population density and explain what your answer means.",
+        "answer": "Divide 360,000 by 1,200 to get 300 people per km². This is the average number per square kilometre across the district. Actual neighbourhood densities can differ.",
+        "marks": 2,
+        "rubric": "1 mark · 300 people per km². 1 mark · Interpret as an average."
+      },
+      {
+        "prompt": "A town begins the year with 25,000 people. During the year there are 400 births, 180 deaths, 250 arrivals and 300 departures. Find natural increase and final population.",
+        "answer": "Births minus deaths give a natural increase of 220. Net migration is 250 − 300 = −50. The final population is 25,000 + 220 − 50 = 25,170.",
+        "marks": 2,
+        "rubric": "1 mark · Natural increase of 220. 1 mark · Final population of 25,170."
+      }
+    ]
+  },
+  {
+    "id": "mh8-geo-ch8",
+    "book": "mh8-geo",
+    "title": "Chapter 8 · Written check",
+    "chapters": [
+      8
+    ],
+    "minutes": 10,
+    "level": "Mixed",
+    "questions": [
+      {
+        "prompt": "Why is sugar manufacturing called an agro-based industry? Why might a factory be near sugarcane farms?",
+        "answer": "The factory uses sugarcane, a crop, as its raw material. Nearby farms reduce the transport distance for bulky cane and help the mill process it soon after harvesting.",
+        "marks": 2,
+        "rubric": "1 mark · Crop as input. 1 mark · One valid location reason."
+      },
+      {
+        "prompt": "A workshop makes wooden chairs. Classify this industry by its main raw material and describe how transport links help at two stages.",
+        "answer": "Wood comes from trees, so this is a forest-based industry. Roads bring timber to the workshop and carry finished chairs to buyers.",
+        "marks": 2,
+        "rubric": "1 mark · Forest-based classification. 1 mark · Inbound and outbound transport."
+      }
+    ]
+  },
+  {
+    "id": "mh8-geo-ch9",
+    "book": "mh8-geo",
+    "title": "Chapter 9 · Written check",
+    "chapters": [
+      9
+    ],
+    "minutes": 10,
+    "level": "Mixed",
+    "questions": [
+      {
+        "prompt": "A map has a scale of 1 to 50,000. Two points are 6 cm apart on it. Calculate their straight-line ground distance in kilometres.",
+        "answer": "One centimetre represents 50,000 cm on the ground. Multiply by six to get 300,000 cm. Dividing by 100,000 converts the distance to 3 km.",
+        "marks": 2,
+        "rubric": "1 mark · 300,000 cm. 1 mark · 3 km."
+      },
+      {
+        "prompt": "On map A, 1 cm represents 2 km. On map B, 1 cm represents 5 km. Which is the larger-scale map? How long will a straight 20 km route appear on that map?",
+        "answer": "Map A shows a smaller ground distance per centimetre, so it has the larger scale. Divide 20 km by 2 km per centimetre to obtain 10 cm.",
+        "marks": 2,
+        "rubric": "1 mark · Select A with reason. 1 mark · 10 cm."
+      }
+    ]
+  },
+  {
+    "id": "mh8-geo-ch10",
+    "book": "mh8-geo",
+    "title": "Chapter 10 · Written check",
+    "chapters": [
+      10
+    ],
+    "minutes": 10,
+    "level": "Mixed",
+    "questions": [
+      {
+        "prompt": "Plan a class observation of traffic near school. Give one question the class can answer by counting and a safe way to record the observations.",
+        "answer": "Ask which type of vehicle passes most frequently in ten minutes. From a teacher-approved point away from traffic, use separate tally columns for buses, cars, bicycles and other vehicles during the same interval.",
+        "marks": 2,
+        "rubric": "1 mark · Measurable question. 1 mark · Safe, suitable recording method."
+      },
+      {
+        "prompt": "During a supervised market visit a group counts 12 vegetable-only stalls and 8 fruit-only stalls. What percentage of these stalls sell vegetables? Why would this result alone be weak evidence about all markets in the district?",
+        "answer": "There are 20 stalls in the count, and 12 ÷ 20 × 100 = 60%. One market on one day may not represent other markets or seasons. Comparable observations at more sites would improve the evidence.",
+        "marks": 2,
+        "rubric": "1 mark · 60%. 1 mark · Identify a sampling limitation."
+      }
+    ]
+  },
+  {
+    "id": "mh8-geo-unit1",
+    "book": "mh8-geo",
+    "title": "Unit review · Time, Earth and weather",
+    "chapters": [
+      1,
+      2,
+      3
+    ],
+    "minutes": 10,
+    "level": "Foundation",
+    "questions": [
+      {
+        "prompt": "A town lies at 75° E. When Indian Standard Time is noon, find the town’s local mean solar time. Use 82°30′ E as India’s standard meridian.",
+        "answer": "The town is 7.5° west of the standard meridian. Each degree corresponds to four minutes, so the town is 30 minutes behind. Its local mean solar time is 11:30 am.",
+        "marks": 2,
+        "rubric": "1 mark · Find a 30-minute difference. 1 mark · Subtract to obtain 11:30 am."
+      },
+      {
+        "prompt": "List the three main layers of Earth from the surface inward. On which layer do people live?",
+        "answer": "The layers are the crust, mantle and core, in that order. Continents form part of the crust, on which people live.",
+        "marks": 2,
+        "rubric": "1 mark · Correct sequence. 1 mark · Identify the crust."
+      },
+      {
+        "prompt": "A damp cloth dries slowly on a humid day. Explain why, assuming the same wind and temperature as on a dry day.",
+        "answer": "The surrounding air already contains much water vapour. The smaller difference between the vapour concentration near the wet cloth and that in the air slows net evaporation.",
+        "marks": 2,
+        "rubric": "1 mark · High vapour content. 1 mark · Reduced net evaporation."
+      }
+    ]
+  },
+  {
+    "id": "mh8-geo-unit4",
+    "book": "mh8-geo",
+    "title": "Unit review · Ocean geography",
+    "chapters": [
+      4,
+      5
+    ],
+    "minutes": 10,
+    "level": "Foundation",
+    "questions": [
+      {
+        "prompt": "A ship sails from a coast across a shallow, gently sloping seabed and then above a much steeper descent. Name both features in order.",
+        "answer": "First it crosses the continental shelf, the shallow submerged edge of the continent. It then passes over the continental slope, which descends towards the deep ocean.",
+        "marks": 2,
+        "rubric": "1 mark · Continental shelf. 1 mark · Continental slope."
+      },
+      {
+        "prompt": "How does the temperature of a warm ocean current compare with the surrounding water? Give one possible effect on a nearby coast.",
+        "answer": "The current carries water warmer than its surroundings. It can warm the air above it, making the nearby coast milder when winds blow from the sea.",
+        "marks": 2,
+        "rubric": "1 mark · Relative temperature. 1 mark · A plausible coastal effect."
+      }
+    ]
+  },
+  {
+    "id": "mh8-geo-unit6",
+    "book": "mh8-geo",
+    "title": "Unit review · Land, people and industry",
+    "chapters": [
+      6,
+      7,
+      8
+    ],
+    "minutes": 10,
+    "level": "Foundation",
+    "questions": [
+      {
+        "prompt": "A village converts part of its cropland into housing. Identify the change in land use and one likely effect on food production in that village.",
+        "answer": "Agricultural land becomes residential land. Less area remains for crops, so total output may fall if crop yields and other conditions stay the same.",
+        "marks": 2,
+        "rubric": "1 mark · Agricultural to residential. 1 mark · Explain an effect on output."
+      },
+      {
+        "prompt": "A district covers 1,200 km² and has 360,000 residents. Calculate its population density and explain what your answer means.",
+        "answer": "Divide 360,000 by 1,200 to get 300 people per km². This is the average number per square kilometre across the district. Actual neighbourhood densities can differ.",
+        "marks": 2,
+        "rubric": "1 mark · 300 people per km². 1 mark · Interpret as an average."
+      },
+      {
+        "prompt": "Why is sugar manufacturing called an agro-based industry? Why might a factory be near sugarcane farms?",
+        "answer": "The factory uses sugarcane, a crop, as its raw material. Nearby farms reduce the transport distance for bulky cane and help the mill process it soon after harvesting.",
+        "marks": 2,
+        "rubric": "1 mark · Crop as input. 1 mark · One valid location reason."
+      }
+    ]
+  },
+  {
+    "id": "mh8-geo-unit9",
+    "book": "mh8-geo",
+    "title": "Unit review · Maps and fieldwork",
+    "chapters": [
+      9,
+      10
+    ],
+    "minutes": 10,
+    "level": "Foundation",
+    "questions": [
+      {
+        "prompt": "A map has a scale of 1 to 50,000. Two points are 6 cm apart on it. Calculate their straight-line ground distance in kilometres.",
+        "answer": "One centimetre represents 50,000 cm on the ground. Multiply by six to get 300,000 cm. Dividing by 100,000 converts the distance to 3 km.",
+        "marks": 2,
+        "rubric": "1 mark · 300,000 cm. 1 mark · 3 km."
+      },
+      {
+        "prompt": "Plan a class observation of traffic near school. Give one question the class can answer by counting and a safe way to record the observations.",
+        "answer": "Ask which type of vehicle passes most frequently in ten minutes. From a teacher-approved point away from traffic, use separate tally columns for buses, cars, bicycles and other vehicles during the same interval.",
+        "marks": 2,
+        "rubric": "1 mark · Measurable question. 1 mark · Safe, suitable recording method."
+      }
+    ]
+  },
+  {
+    "id": "mh8-geo-first",
+    "book": "mh8-geo",
+    "title": "First term practice · Chapters 1–5",
+    "chapters": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "minutes": 15,
+    "level": "Foundation",
+    "questions": [
+      {
+        "prompt": "A town lies at 75° E. When Indian Standard Time is noon, find the town’s local mean solar time. Use 82°30′ E as India’s standard meridian.",
+        "answer": "The town is 7.5° west of the standard meridian. Each degree corresponds to four minutes, so the town is 30 minutes behind. Its local mean solar time is 11:30 am.",
+        "marks": 2,
+        "rubric": "1 mark · Find a 30-minute difference. 1 mark · Subtract to obtain 11:30 am."
+      },
+      {
+        "prompt": "List the three main layers of Earth from the surface inward. On which layer do people live?",
+        "answer": "The layers are the crust, mantle and core, in that order. Continents form part of the crust, on which people live.",
+        "marks": 2,
+        "rubric": "1 mark · Correct sequence. 1 mark · Identify the crust."
+      },
+      {
+        "prompt": "A damp cloth dries slowly on a humid day. Explain why, assuming the same wind and temperature as on a dry day.",
+        "answer": "The surrounding air already contains much water vapour. The smaller difference between the vapour concentration near the wet cloth and that in the air slows net evaporation.",
+        "marks": 2,
+        "rubric": "1 mark · High vapour content. 1 mark · Reduced net evaporation."
+      },
+      {
+        "prompt": "A ship sails from a coast across a shallow, gently sloping seabed and then above a much steeper descent. Name both features in order.",
+        "answer": "First it crosses the continental shelf, the shallow submerged edge of the continent. It then passes over the continental slope, which descends towards the deep ocean.",
+        "marks": 2,
+        "rubric": "1 mark · Continental shelf. 1 mark · Continental slope."
+      },
+      {
+        "prompt": "How does the temperature of a warm ocean current compare with the surrounding water? Give one possible effect on a nearby coast.",
+        "answer": "The current carries water warmer than its surroundings. It can warm the air above it, making the nearby coast milder when winds blow from the sea.",
+        "marks": 2,
+        "rubric": "1 mark · Relative temperature. 1 mark · A plausible coastal effect."
+      }
+    ]
+  },
+  {
+    "id": "mh8-geo-second",
+    "book": "mh8-geo",
+    "title": "Second term practice · Chapters 6–10",
+    "chapters": [
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "minutes": 15,
+    "level": "Foundation",
+    "questions": [
+      {
+        "prompt": "A village converts part of its cropland into housing. Identify the change in land use and one likely effect on food production in that village.",
+        "answer": "Agricultural land becomes residential land. Less area remains for crops, so total output may fall if crop yields and other conditions stay the same.",
+        "marks": 2,
+        "rubric": "1 mark · Agricultural to residential. 1 mark · Explain an effect on output."
+      },
+      {
+        "prompt": "A district covers 1,200 km² and has 360,000 residents. Calculate its population density and explain what your answer means.",
+        "answer": "Divide 360,000 by 1,200 to get 300 people per km². This is the average number per square kilometre across the district. Actual neighbourhood densities can differ.",
+        "marks": 2,
+        "rubric": "1 mark · 300 people per km². 1 mark · Interpret as an average."
+      },
+      {
+        "prompt": "Why is sugar manufacturing called an agro-based industry? Why might a factory be near sugarcane farms?",
+        "answer": "The factory uses sugarcane, a crop, as its raw material. Nearby farms reduce the transport distance for bulky cane and help the mill process it soon after harvesting.",
+        "marks": 2,
+        "rubric": "1 mark · Crop as input. 1 mark · One valid location reason."
+      },
+      {
+        "prompt": "A map has a scale of 1 to 50,000. Two points are 6 cm apart on it. Calculate their straight-line ground distance in kilometres.",
+        "answer": "One centimetre represents 50,000 cm on the ground. Multiply by six to get 300,000 cm. Dividing by 100,000 converts the distance to 3 km.",
+        "marks": 2,
+        "rubric": "1 mark · 300,000 cm. 1 mark · 3 km."
+      },
+      {
+        "prompt": "Plan a class observation of traffic near school. Give one question the class can answer by counting and a safe way to record the observations.",
+        "answer": "Ask which type of vehicle passes most frequently in ten minutes. From a teacher-approved point away from traffic, use separate tally columns for buses, cars, bicycles and other vehicles during the same interval.",
+        "marks": 2,
+        "rubric": "1 mark · Measurable question. 1 mark · Safe, suitable recording method."
+      }
+    ]
+  },
+  {
+    "id": "mh8-geo-model",
+    "book": "mh8-geo",
+    "title": "Whole-book model · All 10 chapters",
+    "chapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "minutes": 30,
+    "level": "Mixed",
+    "questions": [
+      {
+        "prompt": "At the same instant the local mean solar time at 72° E is 9:20 am. What is it at 87° E? Why can Indian railway clocks at both places still agree?",
+        "answer": "The second location is 15° east, so its solar time is one hour ahead at 10:20 am. Railway clocks use a common standard time across India to keep timetables consistent.",
+        "marks": 2,
+        "rubric": "1 mark · 10:20 am from eastward difference. 1 mark · Common time standard."
+      },
+      {
+        "prompt": "A pupil claims that Earth’s entire core is liquid because the interior is very hot. Correct the claim and explain the role of pressure.",
+        "answer": "The outer core is liquid and the inner core is solid. Enormous pressure raises the melting temperature of the material in the inner core, allowing it to remain solid despite the heat.",
+        "marks": 2,
+        "rubric": "1 mark · Identify both physical states. 1 mark · Explain pressure and melting."
+      },
+      {
+        "prompt": "Air moving up a hillside cools and a cloud forms. Explain the change in relative humidity before saturation and what happens at saturation if cooling continues.",
+        "answer": "As air cools without losing vapour, its relative humidity rises towards 100%. With further cooling, vapour condenses on tiny particles, producing many suspended droplets that form a cloud.",
+        "marks": 2,
+        "rubric": "1 mark · Rising relative humidity. 1 mark · Condensation into cloud droplets."
+      },
+      {
+        "prompt": "Contrast an oceanic trench with a mid-ocean ridge by shape and by relative depth compared with the nearby ocean floor.",
+        "answer": "A trench is a long, narrow depression deeper than the surrounding seabed. A mid-ocean ridge is an extended undersea mountain chain whose crest is shallower than the adjoining ocean floor.",
+        "marks": 2,
+        "rubric": "1 mark · Trough versus mountain chain. 1 mark · Correct relative depths."
+      },
+      {
+        "prompt": "A floating marker drifts south for several days while waves repeatedly lift and lower it. Which motion suggests a current? Explain how waves differ.",
+        "answer": "The sustained southward drift suggests a current transporting water. Waves mainly carry energy and can make a floating object rise and fall without carrying it the same distance as the wave travels.",
+        "marks": 2,
+        "rubric": "1 mark · Identify the persistent drift. 1 mark · Distinguish wave motion."
+      },
+      {
+        "prompt": "Why might a farmer grow rice on a flat, well-watered plain but maintain trees on a nearby steep slope?",
+        "answer": "Flat ground makes it easier to retain water for paddy cultivation. Tree roots help hold soil on steep land, reducing erosion by runoff.",
+        "marks": 2,
+        "rubric": "1 mark · Water retention for rice. 1 mark · Root support against erosion."
+      },
+      {
+        "prompt": "A town begins the year with 25,000 people. During the year there are 400 births, 180 deaths, 250 arrivals and 300 departures. Find natural increase and final population.",
+        "answer": "Births minus deaths give a natural increase of 220. Net migration is 250 − 300 = −50. The final population is 25,000 + 220 − 50 = 25,170.",
+        "marks": 2,
+        "rubric": "1 mark · Natural increase of 220. 1 mark · Final population of 25,170."
+      },
+      {
+        "prompt": "A workshop makes wooden chairs. Classify this industry by its main raw material and describe how transport links help at two stages.",
+        "answer": "Wood comes from trees, so this is a forest-based industry. Roads bring timber to the workshop and carry finished chairs to buyers.",
+        "marks": 2,
+        "rubric": "1 mark · Forest-based classification. 1 mark · Inbound and outbound transport."
+      },
+      {
+        "prompt": "On map A, 1 cm represents 2 km. On map B, 1 cm represents 5 km. Which is the larger-scale map? How long will a straight 20 km route appear on that map?",
+        "answer": "Map A shows a smaller ground distance per centimetre, so it has the larger scale. Divide 20 km by 2 km per centimetre to obtain 10 cm.",
+        "marks": 2,
+        "rubric": "1 mark · Select A with reason. 1 mark · 10 cm."
+      },
+      {
+        "prompt": "During a supervised market visit a group counts 12 vegetable-only stalls and 8 fruit-only stalls. What percentage of these stalls sell vegetables? Why would this result alone be weak evidence about all markets in the district?",
+        "answer": "There are 20 stalls in the count, and 12 ÷ 20 × 100 = 60%. One market on one day may not represent other markets or seasons. Comparable observations at more sites would improve the evidence.",
+        "marks": 2,
+        "rubric": "1 mark · 60%. 1 mark · Identify a sampling limitation."
+      }
+    ]
+  }
+]

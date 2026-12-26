@@ -1,3 +1,5 @@
+import {notes as mhNotes,summary as mhSummary} from './mh-records.mjs'
+import './mh-tracker.mjs'
 import fs from 'node:fs'
 const read = (t) => JSON.parse(fs.readFileSync('data/' + t + '.json', 'utf8'))
 const [boards, lessons, catalog, exams] = ['boards', 'lessons', 'resources', 'exams'].map((t) =>
@@ -53,7 +55,7 @@ const coverage = [
     '.',
   '- ' +
     lessons.length +
-    ' original lessons with one worked example, a written exercise and a formula or equation each. ' +
+    ' standard reader lessons with one worked example, a written exercise and a formula or equation each. ' +
     total(lessons) +
     ' original chapter MCQs also power the flashcards. ' +
     exams.length +
@@ -80,7 +82,7 @@ const coverage = [
     Object.values(read('chapters')).flat().length +
     ' indexed contents entries across ' +
     Object.keys(read('chapters')).length +
-    ' books including 56 Balbharati editions, 4 NCERT indexes and a Tamil Nadu textbook. Entries include literary units and parallel media. Session applicability is unconfirmed.',
+    ' books including ' + Object.keys(read('chapters')).filter(id=>id.startsWith('mh')).length + ' Balbharati editions, 4 NCERT indexes and a Tamil Nadu textbook. Entries include literary units and parallel media. Session applicability is unconfirmed.',
   '- ' +
     (catalog.length - sources.length) +
     ' additional broken references suppressed. ' +
@@ -88,7 +90,7 @@ const coverage = [
     ' distinct tagged subject labels including spelling and course variants. ' +
     lessons.length +
     ' printable mini papers reuse the chapter exercises.',
-  '## Board coverage',
+  '## Maharashtra study room', '' + mhSummary + ' are tracked in MH_TRACKER.md. These are separate from the standard reader and exam counts below.', '## Board coverage',
   'Grade shortcuts are provisional. The grade, stream and language of an individual listing take priority. A dash means no tagged content.',
   table(
     [
@@ -123,7 +125,7 @@ const coverage = [
         list(book.grades),
         list(book.languages),
         items.length,
-        lessons.filter((l) => l.source === id).length,
+        lessons.filter((l) => l.source === id).length + mhNotes.filter(n=>n.book===id).length,
       ]
     }),
   ),

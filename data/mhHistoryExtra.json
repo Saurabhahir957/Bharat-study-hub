@@ -1,0 +1,402 @@
+[
+  {
+    "book": "mh8-history",
+    "chapter": 1,
+    "statement": "An eyewitness can miss part of an event.",
+    "truth": true,
+    "explain": "The observer sees from a particular place and viewpoint.",
+    "blank": "Accounts passed on by speaking belong to ___ history.",
+    "answer": "oral",
+    "reason": "Oral history preserves spoken recollections.",
+    "pairs": [
+      [
+        "Coin",
+        "Material evidence"
+      ],
+      [
+        "Diary",
+        "Written evidence"
+      ]
+    ]
+  },
+  {
+    "book": "mh8-history",
+    "chapter": 2,
+    "statement": "Buxar occurred before Plassey.",
+    "truth": false,
+    "explain": "Buxar was in 1764, seven years after Plassey.",
+    "blank": "The Battle of Plassey took place in ___.",
+    "answer": "1757",
+    "reason": "The Company defeated Siraj ud-Daulah that year.",
+    "pairs": [
+      [
+        "Vasco da Gama",
+        "Voyage to Calicut in 1498"
+      ],
+      [
+        "East India Company",
+        "English charter in 1600"
+      ]
+    ]
+  },
+  {
+    "book": "mh8-history",
+    "chapter": 3,
+    "statement": "Every farmer benefited equally from commercial crops.",
+    "truth": false,
+    "explain": "Market prices, soil, credit and weather varied.",
+    "blank": "A sum collected by government on agricultural land was called land ___.",
+    "answer": "revenue",
+    "reason": "Land revenue was a major colonial income source.",
+    "pairs": [
+      [
+        "Cotton",
+        "Raw material for textiles"
+      ],
+      [
+        "Railway",
+        "Transport link"
+      ]
+    ]
+  },
+  {
+    "book": "mh8-history",
+    "chapter": 4,
+    "statement": "The cartridge issue was the only grievance.",
+    "truth": false,
+    "explain": "Annexation and service conditions had already caused resentment.",
+    "blank": "Rani Lakshmibai led resistance at ___.",
+    "answer": "Jhansi",
+    "reason": "She defended Jhansi during the uprising.",
+    "pairs": [
+      [
+        "Bahadur Shah Zafar",
+        "Delhi"
+      ],
+      [
+        "Nana Sahib",
+        "Kanpur"
+      ]
+    ]
+  },
+  {
+    "book": "mh8-history",
+    "chapter": 5,
+    "statement": "All reformers used identical methods.",
+    "truth": false,
+    "explain": "Some founded schools while others organised associations or pressed for legal reform.",
+    "blank": "The girls’ school at Bhide Wada opened in ___.",
+    "answer": "1848",
+    "reason": "The year marks an important step in girls’ education in Pune.",
+    "pairs": [
+      [
+        "Raja Ram Mohan Roy",
+        "Brahmo Samaj"
+      ],
+      [
+        "Jyotirao Phule",
+        "Satyashodhak Samaj"
+      ]
+    ]
+  },
+  {
+    "book": "mh8-history",
+    "chapter": 6,
+    "statement": "A boycott can be a form of political protest.",
+    "truth": true,
+    "explain": "People can collectively refuse to buy goods to express opposition.",
+    "blank": "The partition of Bengal that sparked the Swadeshi movement occurred in ___.",
+    "answer": "1905",
+    "reason": "The colonial decision prompted widespread protests.",
+    "pairs": [
+      [
+        "Petition",
+        "Written demand"
+      ],
+      [
+        "Boycott",
+        "Organised refusal"
+      ]
+    ]
+  },
+  {
+    "book": "mh8-history",
+    "chapter": 7,
+    "statement": "The Jallianwala Bagh massacre came after the 1920 launch.",
+    "truth": false,
+    "explain": "It took place in Amritsar in 1919.",
+    "blank": "Hand-spun, hand-woven cloth associated with this movement is called ___.",
+    "answer": "khadi",
+    "reason": "Khadi supported local production as people boycotted imported cloth.",
+    "pairs": [
+      [
+        "1919",
+        "Jallianwala Bagh massacre"
+      ],
+      [
+        "1922",
+        "Chauri Chaura incident"
+      ]
+    ]
+  },
+  {
+    "book": "mh8-history",
+    "chapter": 8,
+    "statement": "The Salt March began in 1930.",
+    "truth": true,
+    "explain": "It set out that March.",
+    "blank": "The march began at ___ Ashram.",
+    "answer": "Sabarmati",
+    "reason": "The ashram was near Ahmedabad.",
+    "pairs": [
+      [
+        "Dandi",
+        "Salt protest"
+      ],
+      [
+        "Lahore session",
+        "Purna Swaraj"
+      ]
+    ]
+  },
+  {
+    "book": "mh8-history",
+    "chapter": 9,
+    "statement": "Quit India leaders remained free throughout.",
+    "truth": false,
+    "explain": "Many were arrested soon after the resolution.",
+    "blank": "Quit India began in ___.",
+    "answer": "1942",
+    "reason": "The resolution came in August.",
+    "pairs": [
+      [
+        "Usha Mehta",
+        "Congress Radio"
+      ],
+      [
+        "Bose",
+        "INA"
+      ]
+    ]
+  },
+  {
+    "book": "mh8-history",
+    "chapter": 10,
+    "statement": "Revolutionaries also wrote political essays.",
+    "truth": true,
+    "explain": "Bhagat Singh wrote about society and politics.",
+    "blank": "Bhagat Singh, Rajguru and Sukhdev were executed in ___.",
+    "answer": "1931",
+    "reason": "They died on 23 March.",
+    "pairs": [
+      [
+        "Surya Sen",
+        "Chittagong"
+      ],
+      [
+        "Ram Prasad Bismil",
+        "Kakori"
+      ]
+    ]
+  },
+  {
+    "book": "mh8-history",
+    "chapter": 11,
+    "statement": "Mahad occurred after independence.",
+    "truth": false,
+    "explain": "The campaign took place in 1927.",
+    "blank": "The town associated with Chavdar Tank is ___.",
+    "answer": "Mahad",
+    "reason": "Ambedkar led the action there.",
+    "pairs": [
+      [
+        "Mahad",
+        "Public water"
+      ],
+      [
+        "Kalaram Temple movement",
+        "Temple entry"
+      ]
+    ]
+  },
+  {
+    "book": "mh8-history",
+    "chapter": 12,
+    "statement": "India became a republic in 1947.",
+    "truth": false,
+    "explain": "The Constitution came into effect in 1950.",
+    "blank": "India gained independence on 15 August ___.",
+    "answer": "1947",
+    "reason": "Power transferred that August.",
+    "pairs": [
+      [
+        "1946",
+        "Cabinet Mission"
+      ],
+      [
+        "1947",
+        "Independence"
+      ]
+    ]
+  },
+  {
+    "book": "mh8-history",
+    "chapter": 13,
+    "statement": "All territories integrated in August 1947.",
+    "truth": false,
+    "explain": "Goa joined much later.",
+    "blank": "Goa was liberated in ___.",
+    "answer": "1961",
+    "reason": "Portuguese rule ended that December.",
+    "pairs": [
+      [
+        "Hyderabad",
+        "Princely state"
+      ],
+      [
+        "Goa",
+        "Portuguese territory"
+      ]
+    ]
+  },
+  {
+    "book": "mh8-history",
+    "chapter": 14,
+    "statement": "Maharashtra formed in 1950.",
+    "truth": false,
+    "explain": "It formed ten years later.",
+    "blank": "Maharashtra Day falls on 1 ___.",
+    "answer": "May",
+    "reason": "The state began on 1 May 1960.",
+    "pairs": [
+      [
+        "1960",
+        "State formation"
+      ],
+      [
+        "1947",
+        "National independence"
+      ]
+    ]
+  },
+  {
+    "book": "mh8-history",
+    "chapter": 15,
+    "statement": "Coalitions can govern.",
+    "truth": true,
+    "explain": "Several parties can together hold a majority.",
+    "blank": "An alliance forming a joint government is a ___.",
+    "answer": "coalition",
+    "reason": "Parties cooperate to govern.",
+    "pairs": [
+      [
+        "Voters",
+        "Choose representatives"
+      ],
+      [
+        "Ministers",
+        "Explain policy"
+      ]
+    ]
+  },
+  {
+    "book": "mh8-history",
+    "chapter": 16,
+    "statement": "Rajya Sabha is permanent.",
+    "truth": true,
+    "explain": "Members retire in stages.",
+    "blank": "A proposed law is a ___.",
+    "answer": "bill",
+    "reason": "It awaits legislative approval.",
+    "pairs": [
+      [
+        "Lok Sabha",
+        "House of the People"
+      ],
+      [
+        "Rajya Sabha",
+        "Council of States"
+      ]
+    ]
+  },
+  {
+    "book": "mh8-history",
+    "chapter": 17,
+    "statement": "Union ministers answer collectively to Lok Sabha.",
+    "truth": true,
+    "explain": "Confidence there is essential.",
+    "blank": "The constitutional head of India is the ___.",
+    "answer": "President",
+    "reason": "Executive actions formally use this office’s name.",
+    "pairs": [
+      [
+        "Prime Minister",
+        "Leads ministry"
+      ],
+      [
+        "Speaker",
+        "Presides over Lok Sabha"
+      ]
+    ]
+  },
+  {
+    "book": "mh8-history",
+    "chapter": 18,
+    "statement": "Judges should follow political instructions.",
+    "truth": false,
+    "explain": "Independent judgment protects fairness.",
+    "blank": "A request for higher court reconsideration is an ___.",
+    "answer": "appeal",
+    "reason": "Appeals follow procedural rules.",
+    "pairs": [
+      [
+        "Civil case",
+        "Contract dispute"
+      ],
+      [
+        "Criminal case",
+        "Theft prosecution"
+      ]
+    ]
+  },
+  {
+    "book": "mh8-history",
+    "chapter": 19,
+    "statement": "All states have two houses.",
+    "truth": false,
+    "explain": "Many have only an Assembly.",
+    "blank": "Maharashtra has ___ legislative houses. Give a numeral.",
+    "answer": "2",
+    "reason": "It has an Assembly and Council.",
+    "pairs": [
+      [
+        "MLA",
+        "Assembly member"
+      ],
+      [
+        "MLC",
+        "Council member"
+      ]
+    ]
+  },
+  {
+    "book": "mh8-history",
+    "chapter": 20,
+    "statement": "Officials should favour relatives.",
+    "truth": false,
+    "explain": "Equal treatment requires impartiality.",
+    "blank": "Fair treatment without favour is called ___.",
+    "answer": "impartiality",
+    "reason": "Personal ties must not influence decisions.",
+    "pairs": [
+      [
+        "Minister",
+        "Political executive"
+      ],
+      [
+        "Civil servant",
+        "Permanent executive"
+      ]
+    ]
+  }
+]

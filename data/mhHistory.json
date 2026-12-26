@@ -1,0 +1,682 @@
+[
+  {
+    "book": "mh8-history",
+    "chapter": 1,
+    "objective": "Test a claim against more than one source",
+    "concept": "A photograph fixes one view at a particular instant. A letter can tell us why its writer went there. Neither alone tells us what everyone thought. Establish when, where and by whom each record was made before comparing their accounts.",
+    "definition": "Corroboration means checking a claim against independent evidence.",
+    "rule": "Ask who made it, for whom and for what purpose.",
+    "example": "A newspaper describes a market as closed. A dated photograph shows a few shops open. Check whether both show the same street and hour before deciding they disagree.",
+    "tip": "Give a strength and a limit of each source.",
+    "mistake": "Two papers repeating one report supply just one original account.",
+    "recap": "Evidence needs context and cross-checking.",
+    "quiz": [
+      {
+        "question": "Which item best records a speaker’s tone?",
+        "options": [
+          "Audio recording",
+          "Typed summary",
+          "Poster"
+        ],
+        "correct": 0,
+        "why": "A recording preserves pauses and emphasis."
+      },
+      {
+        "question": "Which detail helps date a letter?",
+        "options": [
+          "The number of pages",
+          "Its postmark",
+          "The writer’s favourite colour"
+        ],
+        "correct": 1,
+        "why": "A postmark records when the postal service processed it."
+      }
+    ]
+  },
+  {
+    "book": "mh8-history",
+    "chapter": 2,
+    "objective": "Explain how overseas traders gained political power",
+    "concept": "European trading companies competed for Indian textiles and spices. Some obtained permission to build trading posts. The English East India Company later used alliances, military victories and revenue rights to expand control. Revenue helped pay its army, which increased its influence in further disputes.",
+    "definition": "A trading monopoly gives exclusive rights to trade within a defined scope.",
+    "rule": "Follow the change from trade to revenue collection.",
+    "example": "A trader buying cloth needs money to pay weavers. A company collecting taxes in Bengal could use local revenue for purchases and military expenses. That changed its bargaining power.",
+    "tip": "Place Plassey in 1757 before Buxar in 1764.",
+    "mistake": "European arrival did not begin India’s overseas trade. Indian Ocean trade was already extensive.",
+    "recap": "Control of revenue helped turn commercial influence into political power.",
+    "quiz": [
+      {
+        "question": "Which goods drew European buyers to Indian weavers?",
+        "options": [
+          "Petrol",
+          "Cotton textiles",
+          "Railway engines"
+        ],
+        "correct": 1,
+        "why": "Indian woven and printed fabrics found overseas markets."
+      },
+      {
+        "question": "What made Diwani rights valuable to the Company?",
+        "options": [
+          "Universal voting rights",
+          "Ownership of all ports",
+          "Access to revenue"
+        ],
+        "correct": 2,
+        "why": "They authorised revenue collection in Bengal, Bihar and Orissa."
+      }
+    ]
+  },
+  {
+    "book": "mh8-history",
+    "chapter": 3,
+    "objective": "Trace how colonial policies affected different livelihoods",
+    "concept": "Land revenue demands put pressure on many cultivators. Where payments had to be made in cash, farmers might sell produce quickly or borrow after a poor harvest. Meanwhile cheaper imported mill cloth challenged handloom producers. Families experienced these changes differently across regions.",
+    "definition": "A cash crop is grown mainly for sale.",
+    "rule": "Connect the policy to a change in household choices.",
+    "example": "A household owes ₹40 in a hypothetical season but earns only ₹25 from sales. Borrowing the ₹15 gap creates a future interest cost. A fixed demand can therefore deepen debt after poor rains.",
+    "tip": "Explain the link between cash payments and debt.",
+    "mistake": "Railways served colonial commerce and also connected Indians travelling and exchanging ideas.",
+    "recap": "Changes in land, trade and transport had unequal effects.",
+    "quiz": [
+      {
+        "question": "Who faced competition from imported cloth?",
+        "options": [
+          "Postmasters",
+          "Court clerks",
+          "Handloom weavers"
+        ],
+        "correct": 2,
+        "why": "Imported textiles competed with locally woven cloth."
+      },
+      {
+        "question": "Which system dealt directly with individual cultivators for assessment?",
+        "options": [
+          "Ryotwari",
+          "Permanent Settlement through zamindars",
+          "Subsidiary alliance"
+        ],
+        "correct": 0,
+        "why": "Ryot means cultivator and the settlement assessed cultivators directly."
+      }
+    ]
+  },
+  {
+    "book": "mh8-history",
+    "chapter": 4,
+    "objective": "Separate the immediate trigger of 1857 from deeper causes",
+    "concept": "Annexations angered displaced rulers, high demands affected cultivators and sepoys had service grievances. Reports that cartridges were greased with cow and pig fat offended religious beliefs. The outbreak at Meerut in May spread to Delhi and several other centres, with different groups pursuing different aims.",
+    "definition": "A sepoy was an Indian soldier in a colonial army.",
+    "rule": "An immediate trigger explains timing. Long-term causes explain wider discontent.",
+    "example": "A timeline beginning with annexation of Awadh in 1856 and then Meerut in 1857 shows that political anger preceded the cartridge controversy.",
+    "tip": "Match each leader with a centre of resistance.",
+    "mistake": "Resistance varied by region. There was no single uniform response across India.",
+    "recap": "The uprising had military, political and economic roots.",
+    "quiz": [
+      {
+        "question": "Where did the major May uprising begin?",
+        "options": [
+          "Meerut",
+          "Surat",
+          "Kochi"
+        ],
+        "correct": 0,
+        "why": "Sepoys at Meerut rose on 10 May 1857 and many headed towards Delhi."
+      },
+      {
+        "question": "What changed in 1858?",
+        "options": [
+          "India became independent",
+          "Rule passed to the British Crown",
+          "The Congress was founded"
+        ],
+        "correct": 1,
+        "why": "The British government took over administration from the Company."
+      }
+    ]
+  },
+  {
+    "book": "mh8-history",
+    "chapter": 5,
+    "objective": "Explain how education challenged exclusion",
+    "concept": "Restricted access to schools limited opportunities for girls and oppressed communities. Savitribai and Jyotirao Phule opened a girls’ school in Pune in 1848. Reformers also organised associations, wrote for wider audiences and questioned customs that restricted dignity and choice.",
+    "definition": "Social reform is organised work to change unfair practices and institutions.",
+    "rule": "Identify the barrier, the action taken and the opportunity it created.",
+    "example": "Imagine a school opening nearby but refusing girls admission. Distance is no longer the main obstacle. Changing admission rules and supporting girls in class address the actual barrier.",
+    "tip": "Use a named reform initiative to support each point.",
+    "mistake": "A legal change can precede changes in everyday attitudes by many years.",
+    "recap": "Reform joined ideas about equality to concrete institutions.",
+    "quiz": [
+      {
+        "question": "In which city did the Phules open their 1848 girls’ school?",
+        "options": [
+          "Nagpur",
+          "Pune",
+          "Nashik"
+        ],
+        "correct": 1,
+        "why": "Their Bhide Wada school was in Pune."
+      },
+      {
+        "question": "What was a central aim of Satyashodhak Samaj?",
+        "options": [
+          "Expanding Company trade",
+          "Collecting land taxes",
+          "Challenging caste inequality"
+        ],
+        "correct": 2,
+        "why": "Jyotirao Phule founded it to challenge inequality and promote social justice."
+      }
+    ]
+  },
+  {
+    "book": "mh8-history",
+    "chapter": 6,
+    "objective": "Explain why regional political concerns grew into national campaigns",
+    "concept": "Newspapers, associations and travel helped people compare grievances across provinces. The Indian National Congress held its first session in Bombay in 1885. Early leaders used petitions and debate to seek representation. Opposition to the partition of Bengal in 1905 broadened the use of boycott and Swadeshi.",
+    "definition": "Swadeshi encouraged the use of goods made in India.",
+    "rule": "Separate a political demand from the method used to voice it.",
+    "example": "A group requests an elected voice in decisions. A petition states that demand. Buying locally woven cloth supports domestic producers and gives consumers another way to participate.",
+    "tip": "Use 1885 and 1905 to explain changes in methods.",
+    "mistake": "Early petitions and later mass action belonged to different phases of a growing movement.",
+    "recap": "Associations linked local grievances and widened participation.",
+    "quiz": [
+      {
+        "question": "What was the first Congress session’s location?",
+        "options": [
+          "Lahore",
+          "London",
+          "Bombay"
+        ],
+        "correct": 2,
+        "why": "Delegates met in Bombay, now Mumbai, in December 1885."
+      },
+      {
+        "question": "Which action illustrates Swadeshi?",
+        "options": [
+          "Choosing Indian-made cloth",
+          "Collecting colonial taxes",
+          "Annexing a kingdom"
+        ],
+        "correct": 0,
+        "why": "Choosing domestic products supported local production."
+      }
+    ]
+  },
+  {
+    "book": "mh8-history",
+    "chapter": 7,
+    "objective": "Describe how withdrawing cooperation became a form of protest",
+    "concept": "The Rowlatt Act and the Jallianwala Bagh massacre in 1919 deepened anger. Gandhi linked the Non-Co-operation campaign with Khilafat concerns. From 1920, many participants gave up titles, left government institutions or rejected foreign cloth. National schools and khadi offered alternatives.",
+    "definition": "Non-co-operation means deliberately withdrawing support from institutions or practices.",
+    "rule": "Name the institution avoided and the alternative built.",
+    "example": "A student leaving a government school risks losing study time. A national school makes sustained participation more practical. This explains why constructive work mattered alongside boycott.",
+    "tip": "Explain why Gandhi called off the movement after violence at Chauri Chaura in 1922.",
+    "mistake": "The Dandi March belongs to the later Civil Disobedience campaign.",
+    "recap": "Peaceful withdrawal depended on discipline and alternatives.",
+    "quiz": [
+      {
+        "question": "Which example best shows non-co-operation?",
+        "options": [
+          "Returning a colonial title",
+          "Accepting a new honour",
+          "Running a government office as usual"
+        ],
+        "correct": 0,
+        "why": "Returning an honour publicly withdrew recognition."
+      },
+      {
+        "question": "Why was the movement suspended in 1922?",
+        "options": [
+          "The Cabinet Mission arrived",
+          "Violence at Chauri Chaura",
+          "The Constitution took effect"
+        ],
+        "correct": 1,
+        "why": "Gandhi saw violence as incompatible with the movement’s nonviolent method."
+      }
+    ]
+  },
+  {
+    "book": "mh8-history",
+    "chapter": 8,
+    "objective": "Explain the choice of salt in 1930",
+    "concept": "Salt was needed in rich and poor households alike. Colonial restrictions on making it made government power visible in daily life. Gandhi marched from Sabarmati to Dandi and broke the salt law in April 1930.",
+    "definition": "Civil disobedience openly breaks a law considered unjust through peaceful action.",
+    "rule": "Identify the law and the act of defiance.",
+    "example": "Refusing an honour withdraws cooperation. Making salt against the law goes further by directly challenging a rule.",
+    "tip": "Mention why ordinary households understood this protest.",
+    "mistake": "The march began in March and the law was broken in April.",
+    "recap": "A daily necessity became a shared symbol.",
+    "quiz": [
+      {
+        "question": "Where did Gandhi break the salt law?",
+        "options": [
+          "Delhi",
+          "Dandi",
+          "Meerut"
+        ],
+        "correct": 1,
+        "why": "Dandi lies on the Gujarat coast."
+      },
+      {
+        "question": "Which demand did the Lahore Congress adopt in 1929?",
+        "options": [
+          "Separate salt markets",
+          "Company rule",
+          "Complete independence"
+        ],
+        "correct": 2,
+        "why": "Purna Swaraj meant complete independence."
+      }
+    ]
+  },
+  {
+    "book": "mh8-history",
+    "chapter": 9,
+    "objective": "Compare two paths to independence during wartime",
+    "concept": "After the Cripps Mission failed in 1942, Congress launched Quit India. Arrests disrupted central leadership, so local groups took initiative. Abroad, Subhas Chandra Bose led the Indian National Army against British rule.",
+    "definition": "Underground activity is political work kept secret to avoid arrest.",
+    "rule": "Distinguish action inside India from campaigns abroad.",
+    "example": "When newspapers faced controls, a clandestine radio broadcast could spread movement news beyond one neighbourhood.",
+    "tip": "Connect Usha Mehta with Congress Radio.",
+    "mistake": "Bose led the INA after its initial formation.",
+    "recap": "Wartime resistance took several forms.",
+    "quiz": [
+      {
+        "question": "Which city hosted the August resolution?",
+        "options": [
+          "Dandi",
+          "Chennai",
+          "Bombay"
+        ],
+        "correct": 2,
+        "why": "Congress adopted Quit India in Bombay."
+      },
+      {
+        "question": "Who led the INA from 1943?",
+        "options": [
+          "Subhas Chandra Bose",
+          "Gokhale",
+          "Tilak"
+        ],
+        "correct": 0,
+        "why": "Bose reorganised the force abroad."
+      }
+    ]
+  },
+  {
+    "book": "mh8-history",
+    "chapter": 10,
+    "objective": "Distinguish revolutionary aims from methods",
+    "concept": "Some groups believed armed resistance would weaken colonial authority. Others in the freedom struggle stressed nonviolence. Revolutionary organisations also circulated political ideas through writings and used trials to reach wider audiences.",
+    "definition": "A revolutionary seeks fundamental political or social change.",
+    "rule": "Compare goals and methods separately.",
+    "example": "A newspaper account of a trial may reach readers far beyond the courtroom. Compare it with the accused person’s own statement.",
+    "tip": "Identify the organisation and period.",
+    "mistake": "One group cannot represent every revolutionary.",
+    "recap": "Resistance included political communication.",
+    "quiz": [
+      {
+        "question": "Who belonged to the HSRA?",
+        "options": [
+          "Bhagat Singh",
+          "Lord Curzon",
+          "Wavell"
+        ],
+        "correct": 0,
+        "why": "Singh worked with this revolutionary organisation."
+      },
+      {
+        "question": "Which event occurred in 1925?",
+        "options": [
+          "Salt March",
+          "Kakori train action",
+          "Quit India"
+        ],
+        "correct": 1,
+        "why": "Kakori preceded both mass campaigns."
+      }
+    ]
+  },
+  {
+    "book": "mh8-history",
+    "chapter": 11,
+    "objective": "Identify barriers to equal citizenship",
+    "concept": "At Mahad in 1927, Dr B. R. Ambedkar led a movement for access to public water. Exclusion from common facilities made everyday life unequal. Collective action challenged the practice publicly.",
+    "definition": "Equality involves equal dignity and access to rights.",
+    "rule": "Connect a right to the obstacle preventing its use.",
+    "example": "If one group cannot use a public tap, a rule calling it public has little effect without enforcement.",
+    "tip": "Discuss access as well as written rules.",
+    "mistake": "Political independence alone could not erase social exclusion.",
+    "recap": "Rights need practical protection.",
+    "quiz": [
+      {
+        "question": "Which resource was central at Mahad?",
+        "options": [
+          "Salt",
+          "Water",
+          "Coal"
+        ],
+        "correct": 1,
+        "why": "The campaign concerned Chavdar Tank."
+      },
+      {
+        "question": "Which article abolishes untouchability?",
+        "options": [
+          "1",
+          "352",
+          "17"
+        ],
+        "correct": 2,
+        "why": "Article 17 expressly abolishes it."
+      }
+    ]
+  },
+  {
+    "book": "mh8-history",
+    "chapter": 12,
+    "objective": "Explain why independence and Partition must be studied together",
+    "concept": "Negotiations over the transfer of power took place amid communal tensions. In 1947 British India was partitioned into India and Pakistan. Independence brought self-government while violence and displacement disrupted millions of lives.",
+    "definition": "Partition means division of a territory into separate political units.",
+    "rule": "Consider national decisions and personal experiences.",
+    "example": "A boundary map shows divided districts. A family’s account explains what leaving a home meant. Each answers a different question.",
+    "tip": "Distinguish 1947 from Republic Day in 1950.",
+    "mistake": "Independence and adoption of the Constitution had different dates.",
+    "recap": "Freedom coincided with mass displacement.",
+    "quiz": [
+      {
+        "question": "Which mission arrived in 1946?",
+        "options": [
+          "Cripps Mission",
+          "Simon Commission",
+          "Cabinet Mission"
+        ],
+        "correct": 2,
+        "why": "It proposed arrangements for a constitutional settlement."
+      },
+      {
+        "question": "Which province was partitioned in 1947?",
+        "options": [
+          "Punjab",
+          "Madras",
+          "Bombay"
+        ],
+        "correct": 0,
+        "why": "Punjab was divided between the two countries."
+      }
+    ]
+  },
+  {
+    "book": "mh8-history",
+    "chapter": 13,
+    "objective": "Explain why territorial integration continued after 1947",
+    "concept": "Princely states had different arrangements from British provinces. Patel and V. P. Menon worked on their integration. Some territories remained under European control after independence, including Portuguese Goa until 1961.",
+    "definition": "Accession is a formal act of joining a political union.",
+    "rule": "Distinguish princely states from European possessions.",
+    "example": "Place Hyderabad in 1948 and Goa in 1961 on a timeline. Both joined India after 1947 under different circumstances.",
+    "tip": "Identify the previous authority.",
+    "mistake": "Goa was a Portuguese possession, not a princely state.",
+    "recap": "Integration took several stages.",
+    "quiz": [
+      {
+        "question": "Which leader helped integrate princely states?",
+        "options": [
+          "Vallabhbhai Patel",
+          "Lord Curzon",
+          "Dalhousie"
+        ],
+        "correct": 0,
+        "why": "Patel headed the States Department."
+      },
+      {
+        "question": "Which territory was French?",
+        "options": [
+          "Goa",
+          "Puducherry",
+          "Diu"
+        ],
+        "correct": 1,
+        "why": "Puducherry was a French settlement."
+      }
+    ]
+  },
+  {
+    "book": "mh8-history",
+    "chapter": 14,
+    "objective": "Describe the Samyukta Maharashtra movement",
+    "concept": "Language became a major issue in reorganising states. Campaigners sought a Marathi-speaking state including Mumbai. In 1960 the bilingual Bombay State was divided into Maharashtra and Gujarat.",
+    "definition": "Linguistic reorganisation uses language as a major consideration in drawing boundaries.",
+    "rule": "Follow demand, public action and legislation.",
+    "example": "An old school certificate may say Bombay State even for a town now in Maharashtra. Compare its date with the reorganisation.",
+    "tip": "Remember Maharashtra Day on 1 May.",
+    "mistake": "Bombay State covered much more than Bombay city.",
+    "recap": "State formation followed sustained public action.",
+    "quiz": [
+      {
+        "question": "Which city was central to the demand?",
+        "options": [
+          "Panaji",
+          "Mumbai",
+          "Jaipur"
+        ],
+        "correct": 1,
+        "why": "Campaigners wanted Mumbai included."
+      },
+      {
+        "question": "Who became Maharashtra’s first Chief Minister?",
+        "options": [
+          "Nehru",
+          "Patel",
+          "Yashwantrao Chavan"
+        ],
+        "correct": 2,
+        "why": "Chavan took office in 1960."
+      }
+    ]
+  },
+  {
+    "book": "mh8-history",
+    "chapter": 15,
+    "objective": "Explain ministerial responsibility",
+    "concept": "In a parliamentary system the ministry must retain support in the elected lower house. Members question ministers about decisions and expenditure.",
+    "definition": "Collective responsibility means ministers answer together for government policy.",
+    "rule": "Follow the chain from voters to representatives to ministers.",
+    "example": "A coalition of parties can command a majority even if no party alone wins half the seats.",
+    "tip": "Identify the house deciding confidence.",
+    "mistake": "Largest party and majority are different ideas.",
+    "recap": "Confidence sustains a ministry.",
+    "quiz": [
+      {
+        "question": "Who elects Lok Sabha representatives?",
+        "options": [
+          "Judges",
+          "Governors",
+          "Voters"
+        ],
+        "correct": 2,
+        "why": "Citizens vote in constituencies."
+      },
+      {
+        "question": "What tests majority support?",
+        "options": [
+          "Confidence vote",
+          "Court holiday",
+          "Census"
+        ],
+        "correct": 0,
+        "why": "Members vote on support."
+      }
+    ]
+  },
+  {
+    "book": "mh8-history",
+    "chapter": 16,
+    "objective": "Identify Parliament’s parts",
+    "concept": "Parliament comprises the President, Lok Sabha and Rajya Sabha. Members debate laws and scrutinise government. Rajya Sabha gives states representation at Union level.",
+    "definition": "A bill is a proposed law.",
+    "rule": "Ordinary bills normally need agreement of both houses and presidential assent.",
+    "example": "A proposal can change after debate. Compare the original bill with the final Act.",
+    "tip": "Include the President when listing Parliament’s parts.",
+    "mistake": "Rajya Sabha continues when Lok Sabha dissolves.",
+    "recap": "Parliament legislates and scrutinises.",
+    "quiz": [
+      {
+        "question": "Which house is directly elected?",
+        "options": [
+          "Lok Sabha",
+          "Rajya Sabha",
+          "Neither"
+        ],
+        "correct": 0,
+        "why": "Voters elect Lok Sabha members."
+      },
+      {
+        "question": "Who chairs Rajya Sabha by office?",
+        "options": [
+          "Prime Minister",
+          "Vice-President",
+          "Governor"
+        ],
+        "correct": 1,
+        "why": "The Vice-President is its ex officio Chairman."
+      }
+    ]
+  },
+  {
+    "book": "mh8-history",
+    "chapter": 17,
+    "objective": "Distinguish executive offices",
+    "concept": "The President is constitutional head. The Council of Ministers headed by the Prime Minister advises the President and directs government policy.",
+    "definition": "Executive functions include carrying out laws.",
+    "rule": "Separate formal appointment from political support.",
+    "example": "The President appoints a Prime Minister who must command Lok Sabha confidence.",
+    "tip": "Explain the role of advice.",
+    "mistake": "The President does not independently decide routine government policy.",
+    "recap": "The ministry answers to Lok Sabha.",
+    "quiz": [
+      {
+        "question": "Who leads Union ministers?",
+        "options": [
+          "Governor",
+          "Prime Minister",
+          "Speaker"
+        ],
+        "correct": 1,
+        "why": "The Prime Minister coordinates their work."
+      },
+      {
+        "question": "Who appoints Union ministers on prime ministerial advice?",
+        "options": [
+          "Chief Justice",
+          "Mayor",
+          "President"
+        ],
+        "correct": 2,
+        "why": "The Constitution assigns appointment to the President."
+      }
+    ]
+  },
+  {
+    "book": "mh8-history",
+    "chapter": 18,
+    "objective": "Trace how courts protect rights",
+    "concept": "Courts resolve disputes and interpret laws. Independent judges assess evidence and apply law. Higher courts may review decisions under appeal rules.",
+    "definition": "An appeal requests review by a higher court.",
+    "rule": "Judicial review examines whether government action conforms to the Constitution.",
+    "example": "A property dispute can go before a civil court. An eligible appeal may challenge the decision.",
+    "tip": "Distinguish appeals from new complaints.",
+    "mistake": "Every dispute need not begin at the Supreme Court.",
+    "recap": "Independent courts uphold legal limits.",
+    "quiz": [
+      {
+        "question": "Which court heads India’s judiciary?",
+        "options": [
+          "District Court",
+          "Family Court",
+          "Supreme Court"
+        ],
+        "correct": 2,
+        "why": "It is the apex court."
+      },
+      {
+        "question": "Which case is generally civil?",
+        "options": [
+          "Ownership dispute",
+          "Theft prosecution",
+          "Robbery prosecution"
+        ],
+        "correct": 0,
+        "why": "Ownership concerns private rights."
+      }
+    ]
+  },
+  {
+    "book": "mh8-history",
+    "chapter": 19,
+    "objective": "Describe Maharashtra’s government",
+    "concept": "Maharashtra has a Governor, a ministry headed by the Chief Minister and a legislature with two houses. Ministers answer collectively to the Assembly.",
+    "definition": "Bicameral means having two legislative houses.",
+    "rule": "Compare state and Union offices by function.",
+    "example": "An MLA can question a minister about delays in a state road project. The department supplies information.",
+    "tip": "Name the Assembly and Council separately.",
+    "mistake": "Only some states have Legislative Councils.",
+    "recap": "Assembly confidence sustains the ministry.",
+    "quiz": [
+      {
+        "question": "Who heads state ministers?",
+        "options": [
+          "Chief Minister",
+          "President",
+          "Mayor"
+        ],
+        "correct": 0,
+        "why": "The Chief Minister leads the ministry."
+      },
+      {
+        "question": "Who appoints the Chief Minister?",
+        "options": [
+          "Speaker",
+          "Governor",
+          "Collector"
+        ],
+        "correct": 1,
+        "why": "The Governor makes the appointment."
+      }
+    ]
+  },
+  {
+    "book": "mh8-history",
+    "chapter": 20,
+    "objective": "Explain administrative continuity",
+    "concept": "Civil servants advise ministers and carry out lawful decisions. Records and procedures help public services continue when governments change.",
+    "definition": "Bureaucracy is the organised body of administrative officials.",
+    "rule": "Separate policy decisions from implementation.",
+    "example": "A scholarship office checks eligibility, records decisions and processes payments under published rules. Records help resolve complaints.",
+    "tip": "Explain impartiality with an example.",
+    "mistake": "Officials must apply rules fairly even to acquaintances.",
+    "recap": "Public services depend on accountable administration.",
+    "quiz": [
+      {
+        "question": "Which task is administrative?",
+        "options": [
+          "Electing MPs",
+          "Checking applications",
+          "Passing a court verdict"
+        ],
+        "correct": 1,
+        "why": "Officials apply eligibility rules."
+      },
+      {
+        "question": "What promotes accountability?",
+        "options": [
+          "Favouritism",
+          "Secret exceptions",
+          "Recorded reasons"
+        ],
+        "correct": 2,
+        "why": "Records allow review."
+      }
+    ]
+  }
+]

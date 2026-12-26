@@ -1,0 +1,514 @@
+[
+  {
+    "book": "mh8-science",
+    "chapter": 1,
+    "exercise": "Exercises",
+    "question": "4 (c)",
+    "prompt": "How does an amoeba move?",
+    "answer": "An amoeba can move using pseudopodia.",
+    "steps": [
+      "A pseudopodium is a temporary projection of the cell.",
+      "As the cell extends a projection, its contents flow into it, moving the cell forward."
+    ],
+    "source": "https://ebooks.ebalbharati.in/pdfs/803020012.pdf#page=15"
+  },
+  {
+    "book": "mh8-science",
+    "chapter": 1,
+    "exercise": "Exercises",
+    "question": "5 (c)",
+    "prompt": "How do fungi feed?",
+    "answer": "Fungi absorb dissolved nutrients from their surroundings.",
+    "steps": [
+      "Fungi cannot make sugars by photosynthesis. Many release enzymes that digest food outside their cells.",
+      "They absorb smaller molecules. Some obtain them from dead matter and act as decomposers, while others live with or on other organisms."
+    ],
+    "source": "https://ebooks.ebalbharati.in/pdfs/803020012.pdf#page=15"
+  },
+  {
+    "book": "mh8-science",
+    "chapter": 2,
+    "exercise": "Exercises",
+    "question": "7 (a)",
+    "prompt": "Why does a balanced diet matter?",
+    "answer": "It supplies energy, building material and nutrients that support normal body functions.",
+    "steps": [
+      "Carbohydrates and fats provide energy. Proteins help growth and tissue repair.",
+      "Vitamins and minerals have specific jobs. For example, iron is needed to make haemoglobin. Eating enough calories alone does not ensure enough iron."
+    ],
+    "source": "https://ebooks.ebalbharati.in/pdfs/803020012.pdf#page=23"
+  },
+  {
+    "book": "mh8-science",
+    "chapter": 2,
+    "exercise": "Exercises",
+    "question": "8 (d)",
+    "prompt": "Give examples of inherited conditions.",
+    "answer": "Examples include sickle cell disease and haemophilia A.",
+    "steps": [
+      "Genes carry instructions passed from parents to children.",
+      "Changes in these instructions can alter a protein, affecting red blood cells in sickle cell disease or blood clotting in haemophilia A."
+    ],
+    "source": "https://ebooks.ebalbharati.in/pdfs/803020012.pdf#page=23"
+  },
+  {
+    "book": "mh8-science",
+    "chapter": 3,
+    "exercise": "Exercises",
+    "question": "6",
+    "prompt": "Find the metal’s relative density.",
+    "answer": "10.8, with no units",
+    "steps": [
+      "Write both densities in kg/m³. The metal is 10,800 and the reference water is 1,000.",
+      "Divide 10,800 by 1,000 to get 10.8. The units cancel in this ratio."
+    ],
+    "source": "https://ebooks.ebalbharati.in/pdfs/803020012.pdf#page=32"
+  },
+  {
+    "book": "mh8-science",
+    "chapter": 3,
+    "exercise": "Exercises",
+    "question": "7",
+    "prompt": "Will the 50 g object float?",
+    "answer": "It sinks in water.",
+    "steps": [
+      "Divide mass by volume to obtain 50 ÷ 20 = 2.5 g/cm³.",
+      "This exceeds the water density of 1 g/cm³. Even when fully immersed it displaces just 20 g of water, less than its mass."
+    ],
+    "source": "https://ebooks.ebalbharati.in/pdfs/803020012.pdf#page=32"
+  },
+  {
+    "book": "mh8-science",
+    "chapter": 3,
+    "exercise": "Exercises",
+    "question": "8",
+    "prompt": "Predict the sealed box’s behaviour and displacement.",
+    "answer": "It sinks and displaces 350 g of water when submerged.",
+    "steps": [
+      "Its mean density is 500 ÷ 350 ≈ 1.43 g/cm³, greater than water’s density.",
+      "A fully submerged box displaces its external volume of 350 cm³. Multiplying by 1 g/cm³ gives 350 g."
+    ],
+    "source": "https://ebooks.ebalbharati.in/pdfs/803020012.pdf#page=32"
+  },
+  {
+    "book": "mh8-science",
+    "chapter": 4,
+    "exercise": "Exercises",
+    "question": "1 (d)",
+    "prompt": "Find the voltage of the three-cell battery.",
+    "answer": "4.5 V for cells connected in series in the same direction.",
+    "steps": [
+      "Each cell gives a potential rise of 1.5 V.",
+      "The rises add to 1.5 + 1.5 + 1.5 = 4.5 V. The direction matters because reversing a cell reverses its contribution."
+    ],
+    "source": "https://ebooks.ebalbharati.in/pdfs/803020012.pdf#page=37"
+  },
+  {
+    "book": "mh8-science",
+    "chapter": 4,
+    "exercise": "Exercises",
+    "question": "1 (e)",
+    "prompt": "What forms around a current-carrying wire?",
+    "answer": "A magnetic field.",
+    "steps": [
+      "Moving electric charges produce a magnetic field.",
+      "For a long straight wire, field lines form circles around the wire. Reversing the current reverses their direction."
+    ],
+    "source": "https://ebooks.ebalbharati.in/pdfs/803020012.pdf#page=37"
+  },
+  {
+    "book": "mh8-science",
+    "chapter": 5,
+    "exercise": "Exercises",
+    "question": "5 (e)",
+    "prompt": "Find iron’s valency in Fe₂O₃.",
+    "answer": "3",
+    "steps": [
+      "Each oxygen has valency 2, so three oxygen atoms require 3 × 2 = 6 combining units.",
+      "Two iron atoms share this requirement, giving 6 ÷ 2 = 3 per iron atom in this compound."
+    ],
+    "source": "https://ebooks.ebalbharati.in/pdfs/803020012.pdf#page=48"
+  },
+  {
+    "book": "mh8-science",
+    "chapter": 5,
+    "exercise": "Exercises",
+    "question": "7",
+    "prompt": "Read the symbols for sodium, carbon and chlorine.",
+    "answer": "Sodium has 12 neutrons, carbon has mass number 14 and chlorine has 17 protons.",
+    "steps": [
+      "The upper number counts protons plus neutrons. The lower number counts protons.",
+      "For sodium, subtract 11 from 23. For carbon, read the upper number 14. For chlorine, read the lower number 17."
+    ],
+    "source": "https://ebooks.ebalbharati.in/pdfs/803020012.pdf#page=48"
+  },
+  {
+    "book": "mh8-science",
+    "chapter": 6,
+    "exercise": "Exercises",
+    "question": "1 (b)",
+    "prompt": "Which property explains why solids keep their volume under ordinary pressure?",
+    "answer": "Option ii, incompressibility.",
+    "steps": [
+      "The particles of most solids sit close together.",
+      "With little space between particles, moderate pressure produces only a tiny change in volume. A solid may still change shape."
+    ],
+    "source": "https://ebooks.ebalbharati.in/pdfs/803020012.pdf#page=57"
+  },
+  {
+    "book": "mh8-science",
+    "chapter": 6,
+    "exercise": "Exercises",
+    "question": "3 (b)",
+    "prompt": "Identify the roles of copper and zinc in the given alloy.",
+    "answer": "Copper is the solvent, zinc the solute and brass the solid solution.",
+    "steps": [
+      "In this example, treat the homogeneous alloy as a solid solution.",
+      "Copper accounts for 70% and forms the major component. The smaller 30% share belongs to zinc."
+    ],
+    "source": "https://ebooks.ebalbharati.in/pdfs/803020012.pdf#page=57"
+  },
+  {
+    "book": "mh8-science",
+    "chapter": 7,
+    "exercise": "Exercises",
+    "question": "1",
+    "prompt": "Connect five metallic properties with everyday uses.",
+    "answer": "i. Wire, ii. foil, iii. cooking pan, iv. power cable, v. bell",
+    "steps": [
+      "Ductility lets a metal stretch into a wire. Malleability lets it flatten into sheets such as aluminium foil.",
+      "A pan needs good heat conduction. A cable needs good electrical conduction.",
+      "A bell rings when struck, illustrating sonority."
+    ],
+    "source": "https://ebooks.ebalbharati.in/pdfs/803020012.pdf#page=63"
+  },
+  {
+    "book": "mh8-science",
+    "chapter": 7,
+    "exercise": "Exercises",
+    "question": "2 (a)",
+    "prompt": "Which item differs by its material class?",
+    "answer": "Diamond.",
+    "steps": [
+      "Gold, silver and iron are metallic elements.",
+      "Diamond consists of carbon atoms. Carbon is a nonmetal even though diamond is hard and shiny."
+    ],
+    "source": "https://ebooks.ebalbharati.in/pdfs/803020012.pdf#page=63"
+  },
+  {
+    "book": "mh8-science",
+    "chapter": 8,
+    "exercise": "Exercises",
+    "question": "5 (c)",
+    "prompt": "Explain acid rain.",
+    "answer": "Rain with unusually high acidity, often due to sulphur and nitrogen oxides in air.",
+    "steps": [
+      "These oxides can react with water and oxygen in the atmosphere to form sulphuric and nitric acids.",
+      "Rain carries the acids to the ground. This can lower lake pH and damage limestone structures."
+    ],
+    "source": "https://ebooks.ebalbharati.in/pdfs/803020012.pdf#page=71"
+  },
+  {
+    "book": "mh8-science",
+    "chapter": 8,
+    "exercise": "Exercises",
+    "question": "6 (e)",
+    "prompt": "How is the greenhouse effect related to global warming?",
+    "answer": "More greenhouse gases strengthen a natural warming effect.",
+    "steps": [
+      "Sunlight warms Earth’s surface, which emits infrared radiation. Greenhouse gases absorb and re-emit some of this energy.",
+      "Adding gases such as carbon dioxide slows heat loss to space at a given temperature. Average surface temperature rises until the energy flows balance again."
+    ],
+    "source": "https://ebooks.ebalbharati.in/pdfs/803020012.pdf#page=71"
+  },
+  {
+    "book": "mh8-science",
+    "chapter": 9,
+    "exercise": "Exercises",
+    "question": "2 (c)",
+    "prompt": "Why should people avoid lifts during earthquakes?",
+    "answer": "A lift may stop between floors and trap its passengers.",
+    "steps": [
+      "Shaking can damage guide rails or interrupt power.",
+      "During shaking, drop, cover and hold on. Once shaking stops, follow local evacuation instructions and use safe stairs if directed."
+    ],
+    "source": "https://ebooks.ebalbharati.in/pdfs/803020012.pdf#page=76"
+  },
+  {
+    "book": "mh8-science",
+    "chapter": 9,
+    "exercise": "Exercises",
+    "question": "3",
+    "prompt": "How can crowds delay earthquake relief?",
+    "answer": "Crowds can block rescue routes and create further danger.",
+    "steps": [
+      "An ambulance needs space to approach and turn. People gathering near debris can obstruct access to injured residents.",
+      "Unstable walls may fall during aftershocks. Keeping routes clear helps trained rescuers work safely."
+    ],
+    "source": "https://ebooks.ebalbharati.in/pdfs/803020012.pdf#page=76"
+  },
+  {
+    "book": "mh8-science",
+    "chapter": 10,
+    "exercise": "Exercises",
+    "question": "4 (a)",
+    "prompt": "Describe the plasma membrane’s role.",
+    "answer": "It separates the cell from its environment and controls exchange.",
+    "steps": [
+      "The membrane forms a flexible boundary around cell contents.",
+      "Its selective permeability lets some materials move more easily than others, helping keep internal conditions stable."
+    ],
+    "source": "https://ebooks.ebalbharati.in/pdfs/803020012.pdf#page=84"
+  },
+  {
+    "book": "mh8-science",
+    "chapter": 10,
+    "exercise": "Exercises",
+    "question": "5",
+    "prompt": "Match each colour to its pigment.",
+    "answer": "a–4, b–1, c–2, d–3",
+    "steps": [
+      "Lycopene gives ripe red tomatoes their colour. Chlorophyll makes leaves appear green.",
+      "Carotene gives carrots their orange colour. Anthocyanins can produce violet shades in flowers."
+    ],
+    "source": "https://ebooks.ebalbharati.in/pdfs/803020012.pdf#page=84"
+  },
+  {
+    "book": "mh8-science",
+    "chapter": 11,
+    "exercise": "Exercises",
+    "question": "8 (fill in the blanks)",
+    "prompt": "Identify the five terms for blood and breathing.",
+    "answer": "a. Haemoglobin  b. Diaphragm  c. Involuntary  d. Alkaline  e. Red bone marrow",
+    "steps": [
+      "Haemoglobin in red blood cells carries oxygen. The diaphragm separates the chest and abdominal cavities.",
+      "Heart muscle contracts without conscious control. Normal blood pH is slightly above 7. New red blood cells form in red bone marrow."
+    ],
+    "source": "https://ebooks.ebalbharati.in/pdfs/803020012.pdf#page=92"
+  },
+  {
+    "book": "mh8-science",
+    "chapter": 12,
+    "exercise": "Exercises",
+    "question": "5 (a)",
+    "prompt": "Distinguish an acid from a base in water.",
+    "answer": "Acids increase hydronium ion concentration. Bases increase hydroxide ion concentration.",
+    "steps": [
+      "At room temperature an acidic solution has pH below 7 and a basic one has pH above 7.",
+      "Acids turn blue litmus red. Bases turn red litmus blue."
+    ],
+    "source": "https://ebooks.ebalbharati.in/pdfs/803020012.pdf#page=98"
+  },
+  {
+    "book": "mh8-science",
+    "chapter": 12,
+    "exercise": "Exercises",
+    "question": "8 (d)",
+    "prompt": "Are all salts neutral in water?",
+    "answer": "A salt solution can be neutral, acidic or basic.",
+    "steps": [
+      "Sodium chloride in pure water gives an approximately neutral solution.",
+      "Sodium carbonate gives a basic solution because carbonate ions react with water to form hydroxide ions. This counterexample disproves the claim."
+    ],
+    "source": "https://ebooks.ebalbharati.in/pdfs/803020012.pdf#page=98"
+  },
+  {
+    "book": "mh8-science",
+    "chapter": 13,
+    "exercise": "Exercises",
+    "question": "2 (a)",
+    "prompt": "Why is respiration a chemical change?",
+    "answer": "Glucose + oxygen → carbon dioxide + water, with energy released.",
+    "steps": [
+      "During aerobic respiration, atoms from glucose and oxygen rearrange.",
+      "The products have different chemical properties from the starting substances. Formation of new substances identifies a chemical change."
+    ],
+    "source": "https://ebooks.ebalbharati.in/pdfs/803020012.pdf#page=104"
+  },
+  {
+    "book": "mh8-science",
+    "chapter": 13,
+    "exercise": "Exercises",
+    "question": "4 (a)",
+    "prompt": "Show how sodium chloride forms.",
+    "answer": "Na (2,8,1) → Na⁺ (2,8) and Cl (2,8,7) → Cl⁻ (2,8,8)",
+    "steps": [
+      "One electron transfers from a sodium atom to a chlorine atom. Sodium becomes positive and chlorine becomes negative.",
+      "The opposite ions attract. Each charge has magnitude one, so their neutral ratio is one to one, giving NaCl."
+    ],
+    "source": "https://ebooks.ebalbharati.in/pdfs/803020012.pdf#page=104"
+  },
+  {
+    "book": "mh8-science",
+    "chapter": 14,
+    "exercise": "Exercises",
+    "question": "4 (a)",
+    "prompt": "When is the Fahrenheit reading double the Celsius reading?",
+    "answer": "320 °F, equivalent to 160 °C",
+    "steps": [
+      "Use F = 9C/5 + 32 and set F = 2C.",
+      "Subtract 9C/5 from both sides to get C/5 = 32, hence C = 160.",
+      "Double this to find F = 320."
+    ],
+    "source": "https://ebooks.ebalbharati.in/pdfs/803020012.pdf#page=113"
+  },
+  {
+    "book": "mh8-science",
+    "chapter": 14,
+    "exercise": "Exercises",
+    "question": "4 (d)",
+    "prompt": "Compare the masses at equal temperature change.",
+    "answer": "The mass of B is 2m.",
+    "steps": [
+      "Heat gained equals mass × specific heat × temperature change.",
+      "Divide B’s heat by A’s. The same temperature change cancels, giving 4 = (mass of B ÷ m) × 2.",
+      "Dividing by 2 gives mass of B = 2m."
+    ],
+    "source": "https://ebooks.ebalbharati.in/pdfs/803020012.pdf#page=113"
+  },
+  {
+    "book": "mh8-science",
+    "chapter": 15,
+    "exercise": "Exercises",
+    "question": "2 (b)",
+    "prompt": "Why can astronauts on the Moon not hear one another directly?",
+    "answer": "The Moon has no atmosphere dense enough to carry speech between them.",
+    "steps": [
+      "Sound needs particles to transmit vibrations. There are too few particles between the astronauts.",
+      "Radio signals can travel through a vacuum. A receiver can convert them back into sound inside a helmet."
+    ],
+    "source": "https://ebooks.ebalbharati.in/pdfs/803020012.pdf#page=119"
+  },
+  {
+    "book": "mh8-science",
+    "chapter": 15,
+    "exercise": "Exercises",
+    "question": "2 (c)",
+    "prompt": "Must air travel with a sound wave?",
+    "answer": "No. A wave carries energy while air particles oscillate locally.",
+    "steps": [
+      "Each air particle moves back and forth around its usual position, affecting nearby particles.",
+      "Regions of high and low pressure move onward. The same particles do not have to cross the room."
+    ],
+    "source": "https://ebooks.ebalbharati.in/pdfs/803020012.pdf#page=119"
+  },
+  {
+    "book": "mh8-science",
+    "chapter": 16,
+    "exercise": "Exercises",
+    "question": "7 (a)",
+    "prompt": "Find both angles for a ray making 40° with a mirror.",
+    "answer": "Incidence 50°, reflection 50°",
+    "steps": [
+      "Draw a normal perpendicular to the surface at the point of incidence.",
+      "The incident angle is measured from this normal, giving 90° − 40° = 50°.",
+      "By the law of reflection the reflected ray makes the same angle with the normal."
+    ],
+    "source": "https://ebooks.ebalbharati.in/pdfs/803020012.pdf#page=125"
+  },
+  {
+    "book": "mh8-science",
+    "chapter": 16,
+    "exercise": "Exercises",
+    "question": "7 (b)",
+    "prompt": "Recover the angle of incidence from a reflected ray 23° above the mirror.",
+    "answer": "67°",
+    "steps": [
+      "The mirror and its normal form a right angle. The ray splits it into 23° and 67°.",
+      "The reflection angle is therefore 67°. The incident angle must equal it."
+    ],
+    "source": "https://ebooks.ebalbharati.in/pdfs/803020012.pdf#page=125"
+  },
+  {
+    "book": "mh8-science",
+    "chapter": 17,
+    "exercise": "Exercises",
+    "question": "5 (a) 3",
+    "prompt": "Describe the impact of discarded thermocol and suggest remedies.",
+    "answer": "Expanded polystyrene creates persistent litter. Reduce its use and separate it for appropriate collection.",
+    "steps": [
+      "Light pieces blow away easily and fragment into small particles that wildlife may swallow.",
+      "Burning it releases harmful smoke. Choose reusable packaging and use an authorised collection service that accepts this material."
+    ],
+    "source": "https://ebooks.ebalbharati.in/pdfs/803020012.pdf#page=131"
+  },
+  {
+    "book": "mh8-science",
+    "chapter": 17,
+    "exercise": "Exercises",
+    "question": "5 (b)",
+    "prompt": "How can students reduce long-lasting plastic waste?",
+    "answer": "Prevent waste first, then reuse and sort what remains.",
+    "steps": [
+      "A refillable bottle and a lunchbox replace many single-use packets and cups.",
+      "Separate accepted plastics from food waste for local collection. Keep plastic out of drains and never burn it.",
+      "Compare weekly waste counts before and after a school campaign to check progress."
+    ],
+    "source": "https://ebooks.ebalbharati.in/pdfs/803020012.pdf#page=131"
+  },
+  {
+    "book": "mh8-science",
+    "chapter": 18,
+    "exercise": "Exercises",
+    "question": "1 (b)",
+    "prompt": "Classify the river, pond and ocean examples.",
+    "answer": "Aquatic ecosystems.",
+    "steps": [
+      "Water is the main environment in all three cases.",
+      "Flowing freshwater, standing freshwater and salty seawater support different communities, but each is water-based."
+    ],
+    "source": "https://ebooks.ebalbharati.in/pdfs/803020012.pdf#page=138"
+  },
+  {
+    "book": "mh8-science",
+    "chapter": 18,
+    "exercise": "Exercises",
+    "question": "2",
+    "prompt": "Match the four producers to habitats.",
+    "answer": "a–4, b–3, c–2, d–1",
+    "steps": [
+      "Cacti suit dry deserts. Aquatic plants live in water.",
+      "Mangroves tolerate tidal creeks. Pine trees form forests in suitable climates."
+    ],
+    "source": "https://ebooks.ebalbharati.in/pdfs/803020012.pdf#page=138"
+  },
+  {
+    "book": "mh8-science",
+    "chapter": 19,
+    "exercise": "Exercises",
+    "question": "3 (a)",
+    "prompt": "How does a star begin?",
+    "answer": "Gravity gathers gas into a hot, dense centre where sustained hydrogen fusion can begin.",
+    "steps": [
+      "A dense part of a cold gas and dust cloud contracts under gravity. Falling material heats the young protostar.",
+      "With enough mass, core temperature and pressure become high enough for hydrogen nuclei to fuse. This releases energy and powers the star."
+    ],
+    "source": "https://ebooks.ebalbharati.in/pdfs/803020012.pdf#page=144"
+  },
+  {
+    "book": "mh8-science",
+    "chapter": 19,
+    "exercise": "Exercises",
+    "question": "3 (c)",
+    "prompt": "Name the three main stellar remnants.",
+    "answer": "White dwarf, neutron star and black hole.",
+    "steps": [
+      "A star like the Sun sheds outer layers and leaves a dense white dwarf.",
+      "The core of a much more massive star can collapse into a neutron star. A sufficiently massive collapsing core forms a black hole."
+    ],
+    "source": "https://ebooks.ebalbharati.in/pdfs/803020012.pdf#page=144"
+  },
+  {
+    "book": "mh8-science",
+    "chapter": 19,
+    "exercise": "Exercises",
+    "question": "3 (d)",
+    "prompt": "Explain the name black hole.",
+    "answer": "Light from inside its event horizon cannot escape to a distant observer.",
+    "steps": [
+      "The event horizon is a boundary beyond which no outward signal can reach us.",
+      "Hot matter outside the horizon can still shine. This does not mean light is escaping from inside."
+    ],
+    "source": "https://ebooks.ebalbharati.in/pdfs/803020012.pdf#page=144"
+  }
+]

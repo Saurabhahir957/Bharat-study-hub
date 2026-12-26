@@ -63,12 +63,22 @@ console.log(
   mh8.flatMap((b) => b.units).length,
   'Class 8 entries',
 )
-const notes = [...data('mhMath'), ...data('mhScience')],
-  extra = data('mhExtra')
+import {notes, extras as extra, papers, subjects,solutions} from '../scripts/mh-records.mjs'
 const key = (x) => x.book + '/' + x.chapter
-const expectedKeys = ['mh8-math', 'mh8-science'].flatMap((id) =>
+const expectedKeys = subjects.flatMap((id) =>
   numbers(byId[id].units.length).map((n) => id + '/' + n),
 )
+distinct(solutions.map(x=>key(x)+'/'+x.exercise+'/'+x.question))
+for(const x of solutions){
+ text(x.question,x.prompt,x.answer,x.exercise,...x.steps)
+ assert(x.steps.length>=2 && expectedKeys.includes(key(x)))
+ const url=new URL(x.source)
+ assert.match(url.hash,/^#page=[1-9]\d*$/)
+ url.hash=''
+ assert.equal(url.href,byId[x.book].url)
+}
+for(const k of expectedKeys.filter(k=>/^mh8-(science|math)\//.test(k)))assert(solutions.some(x=>key(x)===k),k)
+console.log('PASS selected solution mapping',solutions.length)
 const exercise = data('mh8solutions')
 distinct(exercise.map((x) => key(x) + '/' + x.exercise + '/' + x.question))
 for (const x of exercise) {
@@ -276,7 +286,7 @@ for (const [ch, s] of [
 ])
   assert.equal(parseFloat(science(ch).replaceAll(',', '')), s)
 console.log('PASS', notes.length, 'notes,', mcq.length, 'MCQs,', extra.length * 3, 'mixed quiz items')
-const papers = data('mhPapers')
+
 distinct(papers.map((p) => p.id))
 const singles = papers.filter((p) => p.chapters.length === 1)
 const bank = singles.flatMap((p) => p.questions)
@@ -303,7 +313,7 @@ for (const p of papers) {
     }
   }
 }
-for (const id of ['mh8-math', 'mh8-science']) {
+for (const id of subjects) {
   const group = papers.filter((p) => p.book === id)
   for (const pattern of [/-unit\d+$/, /-(first|second)$/, /-model$/]) {
     const sequence = group.filter((p) => pattern.test(p.id)).flatMap((p) => p.chapters)
