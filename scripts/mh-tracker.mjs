@@ -1,6 +1,6 @@
 import fs from 'node:fs'
 const load = (key) => JSON.parse(fs.readFileSync('data/' + key + '.json'))
-import { notes, solutions, extras, papers, summary } from './mh-records.mjs'
+import { notes, solutions, extras, papers, summary, regionalCoverage } from './mh-records.mjs'
 const checks = load('checks'),
   chapters = load('chapters'),
   lessons = load('lessons')
@@ -90,3 +90,5 @@ for (const b of books.sort((a, b) => a.grades[0] - b.grades[0])) {
   })
 }
 fs.writeFileSync('MH_TRACKER.md', rows.join('\n') + '\n')
+
+fs.writeFileSync('data/mhRegionalCoverage.json', JSON.stringify(regionalCoverage, null, 2) + '\n')

@@ -2,11 +2,11 @@ import { useState, useEffect } from 'react'
 import { Copy, Printer } from 'lucide-react'
 import type { Exercise, Note, Paper } from './mhTypes'
 import { useLocal } from './ui'
-import MHQuiz, { type Extra } from './MHQuiz'
+import MHQuiz, { isMarathi, type Extra } from './MHQuiz'
 import { Diagram } from './MHArt'
 import { loadUnit } from './mhLoad'
-function CopyText({ value }: { value: string }) {
-  const [msg, set] = useState('Copy')
+function CopyText({ value, mr }: { value: string; mr: boolean }) {
+  const [msg, set] = useState<'copy' | 'copied' | 'manual'>('copy')
   return (
     <>
       <button
@@ -14,26 +14,41 @@ function CopyText({ value }: { value: string }) {
         onClick={async () => {
           try {
             await navigator.clipboard.writeText(value)
-            set('Copied')
+            set('copied')
           } catch {
-            set('Select text below')
+            set('manual')
           }
         }}
       >
         <Copy size={15} />
-        {msg}
+        {msg === 'copied'
+          ? mr
+            ? 'प्रत घेतली'
+            : 'Copied'
+          : msg === 'manual'
+            ? mr
+              ? 'खालील मजकूर निवडा'
+              : 'Select text below'
+            : mr
+              ? 'प्रत घ्या'
+              : 'Copy'}
       </button>
-      {msg.startsWith('Select') && (
-        <textarea aria-label="Text to copy" readOnly onFocus={(e) => e.target.select()} value={value} />
+      {msg === 'manual' && (
+        <textarea
+          aria-label={mr ? 'प्रत घ्यायचा मजकूर' : 'Text to copy'}
+          readOnly
+          onFocus={(e) => e.target.select()}
+          value={value}
+        />
       )}
     </>
   )
 }
-function Print() {
+function Print({ mr }: { mr: boolean }) {
   return (
     <button className="outline" onClick={() => window.print()}>
       <Printer size={16} />
-      Print / PDF
+      {mr ? 'छापा / PDF' : 'Print / PDF'}
     </button>
   )
 }
@@ -49,12 +64,13 @@ export function Papers({ papers }: { papers: Paper[] }) {
   const [id, set] = useState(papers[0]?.id)
   const paper = papers.find((p) => p.id === id) ?? papers[0]
   const [key, show] = useState(false)
+  const mr = isMarathi(paper?.book)
   if (!paper) return <p>No independent papers for this edition yet.</p>
   return (
-    <article className="mhread">
+    <article className="mhread" lang={mr ? 'mr' : 'en'}>
       <div className="mhbar">
         <label>
-          Choose a paper
+          {mr ? 'प्रश्नपत्रिका निवडा' : 'Choose a paper'}
           <select
             value={paper.id}
             onChange={(e) => {
@@ -69,14 +85,19 @@ export function Papers({ papers }: { papers: Paper[] }) {
             ))}
           </select>
         </label>
-        <Print />
+        <Print mr={mr} />
       </div>
       <h3>{paper.title}</h3>
       <p>
-        Independent practice · {paper.level} · {paper.minutes} min ·{' '}
-        {paper.questions.reduce((sum, q) => sum + q.marks, 0)} marks
+        {mr ? 'स्वतंत्र सराव' : 'Independent practice'} · {paper.level} · {paper.minutes}{' '}
+        {mr ? 'मिनिटे' : 'min'} · {paper.questions.reduce((sum, q) => sum + q.marks, 0)}{' '}
+        {mr ? 'गुण' : 'marks'}
       </p>
-      <p>Contents entries {paper.chapters.join(', ')}. Suggested timing and marks are our own.</p>
+      <p>
+        {mr
+          ? `प्रकरणे ${paper.chapters.join(', ')}. वेळ व गुणांचा आराखडा आम्ही सरावासाठी सुचवला आहे.`
+          : `Contents entries ${paper.chapters.join(', ')}. Suggested timing and marks are our own.`}
+      </p>
       {paper.questions.map((q, i) => (
         <div key={i} className="mhquestion">
           <b>{i + 1}. </b>
@@ -84,25 +105,33 @@ export function Papers({ papers }: { papers: Paper[] }) {
         </div>
       ))}
       <button className="btn" aria-expanded={key} onClick={() => show(!key)}>
-        {key ? 'Hide' : 'Show'} marking key
+        {mr
+          ? key
+            ? 'उत्तरपत्रिका लपवा'
+            : 'उत्तरपत्रिका दाखवा'
+          : key
+            ? 'Hide marking key'
+            : 'Show marking key'}
       </button>
       {key && (
         <section>
-          <h3>Answers and marking</h3>
+          <h3>{mr ? 'उत्तरे व गुणदान' : 'Answers and marking'}</h3>
           {paper.questions.map((q, i) => (
             <Box key={i} kind="good" title={String(i + 1) + '. ' + q.answer} text={q.rubric} />
           ))}
         </section>
       )}
       <p className="muted">
-        Print with the key open to include the answers.{' '}
+        {mr
+          ? 'उत्तरांसह छापण्यासाठी उत्तरपत्रिका उघडी ठेवा.'
+          : 'Print with the key open to include the answers.'}{' '}
         <a
           className="inline-link"
           target="_blank"
           rel="noreferrer"
           href="https://www.maa.ac.in/index.php?tcf=squestion_suchanapatra"
         >
-          MSCERT assessment resources ↗
+          {mr ? 'MSCERT मूल्यमापन साहित्य ↗' : 'MSCERT assessment resources ↗'}
         </a>
       </p>
     </article>
@@ -121,24 +150,27 @@ export function Reading({
 }) {
   const [size, resize] = useLocal('mh-size', 18)
   const [open, set] = useState(false)
+  const mr = isMarathi(note?.book ?? items[0]?.book)
   if (mode === 'Quiz' && note) return <MHQuiz note={note} more={extra} />
   if (mode === 'Solutions' && !items.length) return <p>Answers for this chapter are pending.</p>
   if (mode === 'Solutions')
     return (
-      <article className="mhread">
+      <article className="mhread" lang={mr ? 'mr' : 'en'}>
         <div className="mhbar">
           <button className="outline" onClick={() => set(!open)}>
-            {open ? 'Collapse' : 'Expand'} all
+            {mr ? (open ? 'सर्व बंद करा' : 'सर्व उघडा') : open ? 'Collapse all' : 'Expand all'}
           </button>
-          <Print />
+          <Print mr={mr} />
         </div>
         <p>
-          Selected exercises · Open answers before printing. Use the page link for the original question.
+          {mr
+            ? 'निवडक उदाहरणे · छापण्यापूर्वी उत्तरे उघडा. मूळ प्रश्न पाहण्यासाठी पाठ्यपुस्तकाचे पान उघडा.'
+            : 'Selected exercises · Open answers before printing. Use the page link for the original question.'}
         </p>
         {items.map((x, i) => (
           <details key={String(open) + i} open={open} className="mhsolution">
             <summary>
-              {x.exercise} · Q {x.question}
+              {x.exercise} · {mr ? 'प्र.' : 'Q'} {x.question}
               <span>{x.prompt}</span>
             </summary>
             <ol>
@@ -146,11 +178,11 @@ export function Reading({
                 <li key={j}>{s}</li>
               ))}
             </ol>
-            <Box kind="good" title="Answer" text={x.answer} />
+            <Box kind="good" title={mr ? 'उत्तर' : 'Answer'} text={x.answer} />
             <div className="mhbar">
-              <CopyText value={[x.prompt, ...x.steps, x.answer].join('\n')} />
+              <CopyText mr={mr} value={[x.prompt, ...x.steps, x.answer].join('\n')} />
               <a href={x.source} target="_blank" rel="noreferrer" className="inline-link">
-                Textbook page ↗
+                {mr ? 'पाठ्यपुस्तकाचे पान ↗' : 'Textbook page ↗'}
               </a>
             </div>
           </details>
@@ -162,12 +194,12 @@ export function Reading({
       <p>Original notes are pending for this chapter. Use the publisher PDF to read the textbook.</p>
     )
   return (
-    <article className="mhread" style={{ fontSize: size }}>
+    <article className="mhread" lang={mr ? 'mr' : 'en'} style={{ fontSize: size }}>
       <div className="mhbar">
         <button
           className="outline"
           disabled={size <= 16}
-          aria-label="A− Smaller text"
+          aria-label={mr ? 'A− अक्षरे लहान करा' : 'A− Smaller text'}
           onClick={() => resize(size - 2)}
         >
           A−
@@ -175,12 +207,13 @@ export function Reading({
         <button
           className="outline"
           disabled={size >= 26}
-          aria-label="A+ Larger text"
+          aria-label={mr ? 'A+ अक्षरे मोठी करा' : 'A+ Larger text'}
           onClick={() => resize(size + 2)}
         >
           A+
         </button>
         <CopyText
+          mr={mr}
           value={[
             note.objective,
             note.concept,
@@ -192,7 +225,7 @@ export function Reading({
             note.recap,
           ].join('\n\n')}
         />
-        <Print />
+        <Print mr={mr} />
       </div>
       {note.book === 'mh8-english' && (
         <p className="muted">
@@ -201,18 +234,18 @@ export function Reading({
       )}
       <h3>{note.objective}</h3>
       <p>{note.concept}</p>
-      <Box kind="concept" title="Key concept" text={note.definition} />
+      <Box kind="concept" title={mr ? 'मुख्य संकल्पना' : 'Key concept'} text={note.definition} />
       <Box
         kind="formula"
-        title={note.book === 'mh8-math' ? 'Rule & formula' : 'Remember'}
+        title={mr ? 'नियम व सूत्र' : note.book === 'mh8-math' ? 'Rule & formula' : 'Remember'}
         text={note.rule}
       />
       <Diagram book={note.book} chapter={note.chapter} />
-      <h3>Worked example</h3>
+      <h3>{mr ? 'सोडवलेले उदाहरण' : 'Worked example'}</h3>
       <p>{note.example}</p>
-      <Box kind="tip" title="Exam tip" text={note.tip} />
-      <Box kind="mistake" title="Common mistake" text={note.mistake} />
-      <h3>Quick revision</h3>
+      <Box kind="tip" title={mr ? 'परीक्षेसाठी सूचना' : 'Exam tip'} text={note.tip} />
+      <Box kind="mistake" title={mr ? 'नेहमी होणारी चूक' : 'Common mistake'} text={note.mistake} />
+      <h3>{mr ? 'झटपट उजळणी' : 'Quick revision'}</h3>
       <p>{note.recap}</p>
     </article>
   )
@@ -233,6 +266,20 @@ export default function Study({ book, chapter, mode }: { book: string; chapter: 
       active = false
     }
   }, [book, chapter, mode])
+  if (isMarathi(book)) {
+    if (failed)
+      return (
+        <p role="alert" lang="mr">
+          विभाग उघडता आला नाही. इंटरनेट जोडणी तपासून पान पुन्हा उघडा.
+        </p>
+      )
+    if (!unit)
+      return (
+        <p role="status" lang="mr">
+          अभ्यास साहित्य उघडत आहे…
+        </p>
+      )
+  }
   if (failed) return <p role="alert">Unable to load this section. Check your connection and reload.</p>
   if (!unit) return <p role="status">Loading {mode.toLowerCase()}…</p>
   return mode === 'Papers' ? <Papers papers={unit.papers} /> : <Reading {...unit} mode={mode} />

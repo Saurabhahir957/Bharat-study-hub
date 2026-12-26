@@ -1,5 +1,12 @@
 # Changelog
 
+## Class 8 Marathi study materials
+
+- Added learning guides, selected solutions, quiz activities and printable papers for Marathi-medium mathematics chapters 1–8.
+- Indexed 30 additional Marathi geography, history and civics entries from the respective official editions.
+- Added localized reading and quiz controls, Devanagari digit input, and chapter-specific coverage indicators.
+- Documented publisher imprints and rollout evidence. Current 2026–27 textbook prescriptions still require confirmation.
+
 ## GitHub migration
 
 - Published the complete verified source and Git history to the owner-approved public main branch. Preserved the in-progress Maharashtra documentation.

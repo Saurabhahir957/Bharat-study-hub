@@ -63,13 +63,25 @@ console.log(
   mh8.flatMap((b) => b.units).length,
   'Class 8 entries',
 )
-import { notes, extras as extra, papers, subjects, solutions } from '../scripts/mh-records.mjs'
+import {
+  notes,
+  extras as extra,
+  papers,
+  subjects,
+  solutions,
+  regionalCoverage,
+} from '../scripts/mh-records.mjs'
 const key = (x) => x.book + '/' + x.chapter
+assert.deepEqual(
+  data('mhRegionalCoverage'),
+  regionalCoverage,
+  'Regenerate coverage after each content change',
+)
 const expectedKeys = subjects.flatMap((id) => numbers(byId[id].units.length).map((n) => id + '/' + n))
 distinct(solutions.map((x) => key(x) + '/' + x.exercise + '/' + x.question))
 for (const x of solutions) {
   text(x.question, x.prompt, x.answer, x.exercise, ...x.steps)
-  assert(x.steps.length >= 2 && expectedKeys.includes(key(x)))
+  assert(x.steps.length >= 2 && byId[x.book]?.units[x.chapter - 1])
   const url = new URL(x.source)
   assert.match(url.hash, /^#page=[1-9]\d*$/)
   url.hash = ''
@@ -154,6 +166,7 @@ for (const group of [notes, extra]) {
     )
 }
 for (const n of notes) {
+  assert(Number.isInteger(n.chapter) && byId[n.book]?.units[n.chapter - 1], key(n))
   text(n.objective, n.concept, n.definition, n.rule, n.example, n.tip, n.mistake, n.recap)
   assert(n.quiz.length >= 2)
   for (const q of n.quiz) {
@@ -170,6 +183,10 @@ for (const n of notes) {
 const mcq = notes.flatMap((n) => n.quiz)
 distinct(mcq.map((q) => q.question))
 for (const x of extra) {
+  assert(
+    notes.some((n) => key(n) === key(x)),
+    key(x),
+  )
   assert.equal(typeof x.truth, 'boolean')
   text(x.statement, x.explain, x.blank, x.answer, x.reason, ...x.pairs.flat())
   assert(x.blank.includes('___'))
@@ -308,7 +325,11 @@ for (const p of papers) {
   for (const [i, q] of p.questions.entries()) {
     text(q.prompt, q.answer, q.rubric)
     assert.equal(q.marks, 2)
-    assert.equal(q.rubric.match(/1 mark · /g)?.length, 2, q.prompt)
+    assert.equal(
+      q.rubric.match(p.book === 'mh-801020004' ? /[1१] गुण · /g : /1 mark · /g)?.length,
+      2,
+      q.prompt,
+    )
     if (!single) {
       const original = singles.find((s) => s.book === p.book && s.chapters[0] === p.chapters[i])
       assert.deepEqual(q, original.questions[p.id.endsWith('-model') ? 1 : 0], p.id)

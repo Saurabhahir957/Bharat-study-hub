@@ -63,3 +63,11 @@ The local checks did not certify board recognition, publisher rights or the accu
 - Formatting and syntax checks passed. The isolated production build passed TypeScript and rendered 167 routes plus the custom 404. The inventory check passed for 331 files in the running build.
 - Class 8 content, CLI validation, local PostgreSQL roles, the private editor, public-mode SEO and dependency auditing passed. npm audit reported zero known vulnerabilities. Publisher reachability uses the verified audit cache from this Maharashtra release.
 - GitHub authenticated a push dry run to an initially empty public repository. The dry run sent no project files. External preview gateway access from the owner's device remains unverified.
+
+## Marathi Class 8 continuation
+
+The staged TypeScript and production build passed with 167 routes plus 404. Formatting, syntax, coverage and content checks passed. The existing 27-edition audit cache remained valid for the added contents entries.
+
+The Class 8 inventory now indexes 207 entries. The content suite checked 92 guides, 157 selected answers, 184 MCQs, 276 other interactive items and 129 arrangements using 184 distinct written questions. The independent Marathi data checks recomputed selected answers, validated edition-specific page links and checked paper scoring.
+
+`node tests/mh-marathi.mjs` passed against the staged build. Chromium verified notes, solutions, marking keys, language attributes, Devanagari digit input, a 5/5 score after refresh, the chapter 9 textbook-only state and both newly indexed Marathi books. No overflow or browser errors were observed in the tested sections at 320, 375 or 1,440 pixels. Current session applicability and Marathi educator review remain pending.

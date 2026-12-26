@@ -16,10 +16,10 @@ import {
 import { sources, chapters, lessons, grades, uniq } from './catalog'
 import { useLocal } from './ui'
 import { Cover } from './MHArt'
+import { hasGuide, hasPapers, hasAnswers } from './mhLoad'
 import './maharashtra.css'
 const Study = lazy(() => import('./MHReading'))
 const room = (grade: number) => '/class/' + grade + '?board=MSBSHSE'
-import { hasGuide, hasPapers, hasAnswers } from './mhLoad'
 export default function Maharashtra({ grade }: { grade: number }) {
   const books = sources.filter(
     (r) =>
@@ -48,13 +48,13 @@ export default function Maharashtra({ grade }: { grade: number }) {
   const units = chapters[book?.id || ''] || []
   const n = units[selection.n - 1] ? selection.n : 0
   const key = selection.id + ':' + n
-  const guided = hasGuide(selection.id)
+  const guided = hasGuide(selection.id, n)
   const modes = guided
     ? [
         'Notes',
-        ...(hasAnswers(selection.id) ? ['Solutions'] : []),
+        ...(hasAnswers(selection.id, n) ? ['Solutions'] : []),
         'Quiz',
-        ...(hasPapers(selection.id) ? ['Papers'] : []),
+        ...(hasPapers(selection.id, n) ? ['Papers'] : []),
       ]
     : ['Textbook']
   const mode = modes.includes(selection.mode) ? selection.mode : modes[0]
@@ -100,7 +100,13 @@ export default function Maharashtra({ grade }: { grade: number }) {
             {u.title}
             <small>
               {!book && books.find((b) => b.id === id)?.subject + ' · '}
-              {hasGuide(id) ? 'Notes · Quiz · Papers' : original ? 'Open lesson' : 'Textbook only'}
+              {hasGuide(id, i + 1)
+                ? hasPapers(id, i + 1)
+                  ? 'Notes · Quiz · Papers'
+                  : 'Notes · Quiz'
+                : original
+                  ? 'Open lesson'
+                  : 'Textbook only'}
             </small>
           </span>
           {done.includes(code) && <CheckCircle2 aria-label="Completed" size={18} />}
@@ -246,6 +252,9 @@ export default function Maharashtra({ grade }: { grade: number }) {
                   {visible.map((b) => {
                     const count = chapters[b.id]?.length || 0
                     const learned = lessons.filter((l) => l.source === b.id).length
+                    const guidedChapters = (chapters[b.id] || []).filter((_, i) =>
+                      hasGuide(b.id, i + 1),
+                    ).length
                     return (
                       <button className="mhcard" key={b.id} onClick={() => open(b.id)}>
                         <div className="mhportrait">
@@ -256,8 +265,10 @@ export default function Maharashtra({ grade }: { grade: number }) {
                           {count
                             ? count + (b.id === 'mh8-english' ? ' lessons' : ' chapters')
                             : 'Textbook PDF'}
-                          {hasGuide(b.id)
-                            ? ' · Notes & quizzes'
+                          {guidedChapters
+                            ? guidedChapters === count
+                              ? ' · Notes & quizzes'
+                              : ' · ' + guidedChapters + ' with notes & quizzes'
                             : learned
                               ? ' · ' + learned + ' lessons'
                               : ''}
@@ -346,7 +357,9 @@ export default function Maharashtra({ grade }: { grade: number }) {
                   {focused ? 'Exit reading' : 'Reading mode'}
                 </button>
               </div>
-              <h2 dir="auto">{units[n - 1].title}</h2>
+              <h2 dir="auto" lang={medium === 'Marathi' ? 'mr' : medium === 'Hindi' ? 'hi' : undefined}>
+                {units[n - 1].title}
+              </h2>
               {guided ? (
                 <>
                   <div className="mhtabs">

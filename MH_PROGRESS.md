@@ -11,3 +11,9 @@ The chapter key combines edition ID and one-based contents position. No match tr
 - Study rooms are available at /class/8 and /class/N?board=MSBSHSE for N from 1 to 12. The general directory remains available through /class/8?library=1. Larger practice datasets load when a section is opened. Bookmarks, completion and quiz answers stay in this browser. New room bookmarks are accessible from Saved inside each class. These rooms require a network connection on first access. Older saved-reader functionality is unchanged.
 - Review sources in SOURCES.md, docs/mhAssessment.md, docs/mhReview.md and MH_TRACKER.md. The publisher library lists a 2026 catalogue and the [bureau](https://ebalbharati.in/main/PublicHome.aspx) describes 2026–27 orders. Neither establishes that every linked PDF is prescribed for that session.
 - No grade is signed off. The remaining work includes verifying official yearly prescriptions, matching every exercise and page, regional-medium guides and translations, authorised past papers, complete subject/stream coverage, diagrams for uncovered units, and educator and physical-device review.
+
+## Marathi Class 8 continuation
+
+The original project and Git history are on the authorized public GitHub main branch. Added 10 Marathi geography and 20 Marathi history and civics entries based on the linked publisher indexes. The Class 8 directory records 207 entries across checked indices.
+
+Marathi Mathematics edition 801020004 has original study materials for chapters 1–8. Each chapter has a guide, a selected textbook exercise answer, five interactive questions and a printable paper with two written questions and suggested marking. The Marathi reading and quiz controls identify their language, and numeric quiz answers accept Devanagari digits. Chapters 9–17 remain textbook-only. Marathi classroom and educator review are pending. For dated publisher and programme evidence, see [Class 8 session review](docs/mhClass8Session.md).

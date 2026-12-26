@@ -122,8 +122,19 @@
     "grade": 8,
     "medium": "Marathi",
     "url": "https://books.ebalbharati.in/pdfs/801020011.pdf",
-    "units": [],
-    "evidence": "26 Dec 2026 · Balbharati PDF responded (HTTP 200 and PDF signature). Title checked against publisher index. Current prescription unconfirmed."
+    "units": [
+      "स्थानिक वेळ व प्रमाण वेळ",
+      "पृथ्वीचे अंतरंग",
+      "आर्द्रता व ढग",
+      "सागरतळरचना",
+      "सागरी प्रवाह",
+      "भूमी उपयोजन",
+      "लोकसंख्या",
+      "उद्योग",
+      "नकाशाप्रमाण",
+      "क्षेत्रभेट"
+    ],
+    "evidence": "26 Dec 2026 · Balbharati PDF responded (HTTP 200 and PDF signature). Checked Marathi contents on PDF page 10, lessons 1–10. Appendix and activity page excluded. Current prescription unconfirmed."
   },
   {
     "id": "mh-802020011",
@@ -142,8 +153,29 @@
     "grade": 8,
     "medium": "Marathi",
     "url": "https://books.ebalbharati.in/pdfs/801000584.pdf",
-    "units": [],
-    "evidence": "26 Dec 2026 · Balbharati PDF responded (HTTP 200 and PDF signature). Book code and medium matched to National Digital Library of India catalogue (2022). Current prescription unconfirmed."
+    "units": [
+      "इतिहासाची साधने",
+      "युरोप आणि भारत",
+      "ब्रिटिश सत्तेचे परिणाम",
+      "१८५७ चा स्वातंत्र्यलढा",
+      "सामाजिक व धार्मिक प्रबोधन",
+      "स्वातंत्र्य चळवळीच्या युगास प्रारंभ",
+      "असहकार चळवळ",
+      "सविनय कायदेभंग चळवळ",
+      "स्वातंत्र्यलढ्याचे अंतिम पर्व",
+      "सशस्त्र क्रांतिकारी चळवळ",
+      "समतेचा लढा",
+      "स्वातंत्र्यप्राप्ती",
+      "स्वातंत्र्यलढ्याची परिपूर्ती",
+      "महाराष्ट्र राज्याची निर्मिती",
+      "नागरिकशास्त्र १ · संसदीय शासन पद्धतीची ओळख",
+      "नागरिकशास्त्र २ · भारताची संसद",
+      "नागरिकशास्त्र ३ · केंद्रीय कार्यकारी मंडळ",
+      "नागरिकशास्त्र ४ · भारतातील न्यायव्यवस्था",
+      "नागरिकशास्त्र ५ · राज्यशासन",
+      "नागरिकशास्त्र ६ · नोकरशाही"
+    ],
+    "evidence": "26 Dec 2026 · Balbharati PDF responded (HTTP 200 and PDF signature). Checked Marathi History contents 1–14 on PDF page 9 and Civics contents 1–6 on PDF page 76 (printed page 66). Current prescription unconfirmed."
   },
   {
     "id": "mh-802000584",

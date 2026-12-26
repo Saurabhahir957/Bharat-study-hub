@@ -2,6 +2,11 @@
 
 [Edition and chapter tracker](MH_TRACKER.md) · [Progress](MH_PROGRESS.md)
 
+- [x] Compare six Class 8 publisher imprints and the state's published rollout schedule. Record what remains unconfirmed in [Class 8 session evidence](docs/mhClass8Session.md).
+- [x] Index the official Marathi geography, history and civics books. Add eight Marathi-medium maths chapters with lessons, exercises, quizzes and papers.
+- [ ] Extend Marathi mathematics study materials to chapters 9–17 and review the first eight with an educator. Continue other Marathi subjects and the remaining regional-medium indexes.
+
+
 1. Confirm session-specific book lists, compulsory subjects, options and language choices with Balbharati and MSCERT. Tick off each edition independently.
 2. Review every selected answer and page anchor, the new diagrams and all marking keys with a Maharashtra educator. Add remaining exercises. Verify official previous papers and class-specific assessment circulars before claiming exam alignment.
 3. Complete the other ten Class 8 contents lists and commission verified regional-language lessons. English-medium notes cannot substitute for local-language materials.

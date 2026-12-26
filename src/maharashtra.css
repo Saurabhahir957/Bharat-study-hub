@@ -276,7 +276,7 @@
   --accent: #118347;
 }
 .mhbox.tip {
-  --accent: #db9700;
+  --accent: #c66b13;
 }
 .mhbox.tip strong {
   color: var(--ink);

@@ -1,7 +1,8 @@
 import type { Note, Paper, Exercise } from './mhTypes'
 import type { Extra } from './MHQuiz'
+import regionalCoverage from '../data/mhRegionalCoverage.json'
 const files = import.meta.glob(
-  '../data/mh{Math,Science,Geo,English,History,8solutions,ScienceSolutions,GeoSolutions,HistorySolutions,EnglishSolutions,Extra,GeoExtra,EnglishExtra,HistoryExtra,Papers,GeoPapers,EnglishPapers,HistoryPapers}.json',
+  '../data/mh{Math,Science,Geo,English,History,8solutions,ScienceSolutions,GeoSolutions,HistorySolutions,EnglishSolutions,Extra,GeoExtra,EnglishExtra,HistoryExtra,Papers,GeoPapers,EnglishPapers,HistoryPapers,MarathiMath,MarathiMathExtra,MarathiMathPapers,MarathiMathSolutions}.json',
   { import: 'default' },
 )
 const subjects: Record<string, string> = {
@@ -10,14 +11,24 @@ const subjects: Record<string, string> = {
   'mh8-geo': 'Geo',
   'mh8-history': 'History',
   'mh8-english': 'English',
+  'mh-801020004': 'MarathiMath',
 }
 const has = (suffix: string) => !!files['../data/mh' + suffix + '.json']
-export const hasGuide = (id: string) => !!subjects[id] && has(subjects[id])
+type Section = 'notes' | 'papers' | 'solutions'
+function available(id: string, section: Section, chapter?: number) {
+  const coverage: Partial<Record<string, Record<Section, number[]>>> = regionalCoverage
+  const list = coverage[id]?.[section]
+  return list ? (chapter === undefined ? list.length > 0 : list.includes(chapter)) : true
+}
+export const hasGuide = (id: string, chapter?: number) =>
+  !!subjects[id] && has(subjects[id]) && available(id, 'notes', chapter)
 const shared = (id: string) => id === 'mh8-math' || id === 'mh8-science'
 const paperFile = (id: string) => (shared(id) ? '' : subjects[id]) + 'Papers'
-export const hasPapers = (id: string) => has(paperFile(id))
-export const hasAnswers = (id: string) =>
-  has(id === 'mh8-math' ? '8solutions' : subjects[id] + 'Solutions')
+export const hasPapers = (id: string, chapter?: number) =>
+  has(paperFile(id)) && available(id, 'papers', chapter)
+export const hasAnswers = (id: string, chapter?: number) =>
+  has(id === 'mh8-math' ? '8solutions' : subjects[id] + 'Solutions') &&
+  available(id, 'solutions', chapter)
 async function read<T>(name: string): Promise<T[]> {
   const get = files['../data/mh' + name + '.json']
   return get ? ((await get()) as T[]) : []

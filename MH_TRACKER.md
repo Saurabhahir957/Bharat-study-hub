@@ -1,6 +1,6 @@
 # Maharashtra coverage by class and edition
 
-84 Class 8 guides, 149 selected textbook solutions, 168 MCQs, 252 other interactive prompts and 168 written questions in 121 arrangements.
+92 Class 8 guides, 157 selected textbook solutions, 184 MCQs, 276 other interactive prompts and 184 written questions in 129 arrangements.
 
 Each row records a published edition or one contents heading. A dash means no recorded material. Source status refers to the PDF response at the recorded date. Neither a publication date nor an HTTP check establishes a prescribed academic session. Session, translation, official assessment pattern and educator review remain pending throughout.
 
@@ -15,7 +15,7 @@ Testing distinguishes structured Class 8 records from the earlier reader and fro
 | 5 | 1 | 0 | 0 | 0 | 0 |
 | 6 | 1 | 0 | 0 | 0 | 0 |
 | 7 | 1 | 0 | 0 | 0 | 0 |
-| 8 | 20 | 177 | 84 | 0 | 149 |
+| 8 | 20 | 207 | 92 | 0 | 157 |
 | 9 | 6 | 76 | 0 | 2 | 0 |
 | 10 | 13 | 141 | 0 | 5 | 0 |
 | 11 | 16 | 185 | 0 | 4 | 0 |
@@ -276,14 +276,14 @@ Contents pending. No chapter coverage confirmed.
 
 | Entry | Title | Solutions | Notes | Concepts | Written prompts | MCQs | Other quiz tasks | Papers | Test scope |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | परिमेय व अपरिमेय संख्या | — | — | — | — | — | — | — | Index only |
-| 2 | समांतर रेषा व छेदिका | — | — | — | — | — | — | — | Index only |
-| 3 | घातांक व घनमूळ | — | — | — | — | — | — | — | Index only |
-| 4 | त्रिकोणाचे शिरोलंब व मध्यगा | — | — | — | — | — | — | — | Index only |
-| 5 | विस्तार सूत्रे | — | — | — | — | — | — | — | Index only |
-| 6 | बैजिक राशींचे अवयव | — | — | — | — | — | — | — | Index only |
-| 7 | चलन | — | — | — | — | — | — | — | Index only |
-| 8 | चौकोन रचना व चौकोनाचे प्रकार | — | — | — | — | — | — | — | Index only |
+| 1 | परिमेय व अपरिमेय संख्या | 1 | Draft | Draft | 2 | 2 | 3 | 1 | Data checks |
+| 2 | समांतर रेषा व छेदिका | 1 | Draft | Draft | 2 | 2 | 3 | 1 | Data checks |
+| 3 | घातांक व घनमूळ | 1 | Draft | Draft | 2 | 2 | 3 | 1 | Data checks |
+| 4 | त्रिकोणाचे शिरोलंब व मध्यगा | 1 | Draft | Draft | 2 | 2 | 3 | 1 | Data checks |
+| 5 | विस्तार सूत्रे | 1 | Draft | Draft | 2 | 2 | 3 | 1 | Data checks |
+| 6 | बैजिक राशींचे अवयव | 1 | Draft | Draft | 2 | 2 | 3 | 1 | Data checks |
+| 7 | चलन | 1 | Draft | Draft | 2 | 2 | 3 | 1 | Data checks |
+| 8 | चौकोन रचना व चौकोनाचे प्रकार | 1 | Draft | Draft | 2 | 2 | 3 | 1 | Data checks |
 | 9 | सूट व कमिशन | — | — | — | — | — | — | — | Index only |
 | 10 | बहुपदींचा भागाकार | — | — | — | — | — | — | — | Index only |
 | 11 | सांख्यिकी | — | — | — | — | — | — | — | Index only |
@@ -374,7 +374,18 @@ Contents pending. No chapter coverage confirmed.
 
 [Balbharati textbook](https://books.ebalbharati.in/pdfs/801020011.pdf) · mh-801020011 · Stream unspecified · Reachable 2026-12-26
 
-Contents pending. No chapter coverage confirmed.
+| Entry | Title | Solutions | Notes | Concepts | Written prompts | MCQs | Other quiz tasks | Papers | Test scope |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | स्थानिक वेळ व प्रमाण वेळ | — | — | — | — | — | — | — | Index only |
+| 2 | पृथ्वीचे अंतरंग | — | — | — | — | — | — | — | Index only |
+| 3 | आर्द्रता व ढग | — | — | — | — | — | — | — | Index only |
+| 4 | सागरतळरचना | — | — | — | — | — | — | — | Index only |
+| 5 | सागरी प्रवाह | — | — | — | — | — | — | — | Index only |
+| 6 | भूमी उपयोजन | — | — | — | — | — | — | — | Index only |
+| 7 | लोकसंख्या | — | — | — | — | — | — | — | Index only |
+| 8 | उद्योग | — | — | — | — | — | — | — | Index only |
+| 9 | नकाशाप्रमाण | — | — | — | — | — | — | — | Index only |
+| 10 | क्षेत्रभेट | — | — | — | — | — | — | — | Index only |
 
 ## Class 8 · भूगोल · Hindi
 
@@ -386,7 +397,28 @@ Contents pending. No chapter coverage confirmed.
 
 [Balbharati textbook](https://books.ebalbharati.in/pdfs/801000584.pdf) · mh-801000584 · Stream unspecified · Reachable 2026-12-26
 
-Contents pending. No chapter coverage confirmed.
+| Entry | Title | Solutions | Notes | Concepts | Written prompts | MCQs | Other quiz tasks | Papers | Test scope |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | इतिहासाची साधने | — | — | — | — | — | — | — | Index only |
+| 2 | युरोप आणि भारत | — | — | — | — | — | — | — | Index only |
+| 3 | ब्रिटिश सत्तेचे परिणाम | — | — | — | — | — | — | — | Index only |
+| 4 | १८५७ चा स्वातंत्र्यलढा | — | — | — | — | — | — | — | Index only |
+| 5 | सामाजिक व धार्मिक प्रबोधन | — | — | — | — | — | — | — | Index only |
+| 6 | स्वातंत्र्य चळवळीच्या युगास प्रारंभ | — | — | — | — | — | — | — | Index only |
+| 7 | असहकार चळवळ | — | — | — | — | — | — | — | Index only |
+| 8 | सविनय कायदेभंग चळवळ | — | — | — | — | — | — | — | Index only |
+| 9 | स्वातंत्र्यलढ्याचे अंतिम पर्व | — | — | — | — | — | — | — | Index only |
+| 10 | सशस्त्र क्रांतिकारी चळवळ | — | — | — | — | — | — | — | Index only |
+| 11 | समतेचा लढा | — | — | — | — | — | — | — | Index only |
+| 12 | स्वातंत्र्यप्राप्ती | — | — | — | — | — | — | — | Index only |
+| 13 | स्वातंत्र्यलढ्याची परिपूर्ती | — | — | — | — | — | — | — | Index only |
+| 14 | महाराष्ट्र राज्याची निर्मिती | — | — | — | — | — | — | — | Index only |
+| 15 | नागरिकशास्त्र १ · संसदीय शासन पद्धतीची ओळख | — | — | — | — | — | — | — | Index only |
+| 16 | नागरिकशास्त्र २ · भारताची संसद | — | — | — | — | — | — | — | Index only |
+| 17 | नागरिकशास्त्र ३ · केंद्रीय कार्यकारी मंडळ | — | — | — | — | — | — | — | Index only |
+| 18 | नागरिकशास्त्र ४ · भारतातील न्यायव्यवस्था | — | — | — | — | — | — | — | Index only |
+| 19 | नागरिकशास्त्र ५ · राज्यशासन | — | — | — | — | — | — | — | Index only |
+| 20 | नागरिकशास्त्र ६ · नोकरशाही | — | — | — | — | — | — | — | Index only |
 
 ## Class 8 · इतिहास एवं नागरिकशास्त्र · Hindi
 

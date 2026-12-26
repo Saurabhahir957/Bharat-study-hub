@@ -6,7 +6,7 @@
 | Repository | Public main is published and tracks origin. See HANDOVER.md for verification |
 | Preview | Existing Cloud port 3000. See DEPLOYMENT_GUIDE.md for staging and rollback |
 | Focus | Maharashtra State Board. Other boards are outside the current content scope |
-| Class 8 | Five English-medium editions have 84 structured guides and 149 selected solutions or reading responses. The bank has 420 interactive items, 168 written prompts and 121 printable arrangements |
+| Class 8 | Five English-medium editions have 84 structured guides and 149 selected solutions or reading responses. Eight Marathi mathematics chapters add notes, eight selected answers, 40 interactive items and eight printable chapter papers. The combined Class 8 library now has 92 guides, 157 selected answers, 460 interactive items, 184 written prompts and 129 printable arrangements |
 | Source evidence | 27 added Balbharati PDF links returned HTTP 200 with PDF signatures at the 26 December check |
 | Verification | Session applicability and educator review remain open. See MH_TRACKER.md and TEST_REPORT.md |
 | Other Maharashtra classes | Reachable in the class picker. Coverage varies by edition, subject, stream and medium |
