@@ -6,3 +6,8 @@ dist/
 !.env.example
 reports-private/
 *.log
+playwright-report/
+test-results/
+coverage/
+*.local
+.DS_Store

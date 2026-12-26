@@ -26,18 +26,18 @@ const see = async (text) => page.getByText(text, { exact: false }).first().waitF
 try {
   await go('/')
   await page.getByRole('searchbox').fill('Partition Values')
-  await page.locator('.suggest a').filter({hasText:'Partition Values'}).first().click()
+  await page.locator('.suggest a').filter({ hasText: 'Partition Values' }).first().click()
   await see('Partition Values')
   await go('/ncert-class-10-maths')
-  assert.equal(await page.locator('a.row[href^="/learn/ncert-"]').count(),14)
+  assert.equal(await page.locator('a.row[href^="/learn/ncert-"]').count(), 14)
   await page.locator('a.row[href="/learn/ncert-coordinates"]').click()
   await page.locator('.katex').first().waitFor()
-  await page.evaluate(()=>document.fonts.ready)
+  await page.evaluate(() => document.fonts.ready)
   await click('Mark complete')
   await go('/ncert-class-10-maths')
   await see('1 / 14')
   await page.locator('a[href^="/practicepapers"]').first().click()
-  await page.waitForFunction(()=>document.querySelectorAll('.sheets section').length===14)
+  await page.waitForFunction(() => document.querySelectorAll('.sheets section').length === 14)
   await go('/flashcards?lesson=ncert-quadratics')
   await see('1 / 3')
   await go('/flashcards?lesson=mh-quadratic')
@@ -116,7 +116,9 @@ try {
   await see('निःशुल्क')
   await go('/search?language=English')
   // The search route applies URL facets after rendering the language-specific UI.
-  await page.waitForFunction(()=>document.querySelector('select[aria-label="माध्यम"]')?.value==='English')
+  await page.waitForFunction(
+    () => document.querySelector('select[aria-label="माध्यम"]')?.value === 'English',
+  )
   assert.equal(await page.getByLabel('माध्यम', { exact: true }).inputValue(), 'English')
   await click('हिन्दी · भाषा और माध्यम')
   await click('मराठी')

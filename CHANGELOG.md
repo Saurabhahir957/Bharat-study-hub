@@ -1,0 +1,22 @@
+# Changelog
+
+## GitHub migration checkpoint
+
+- Preserved complete local Git history, project data and the in-progress Maharashtra documentation.
+- Added shared agent instructions, project status, a handover and an environment example.
+- Added a dependency-free formatting and syntax check using the installed formatter and system runtimes.
+- Updated the regression runner to wait for the DOM and application readiness. Slow ancillary resources no longer block navigation until the entire load event.
+
+## Maharashtra learning rooms · 26 December 2026
+
+- Added Maharashtra navigation for Classes 1–12 with edition-specific textbook and subject selection.
+- Verified responses from 27 new Balbharati PDF links. Mapped 177 Class 8 contents entries and 86 additional entries for Classes 1 and 2.
+- Added 84 English-medium Class 8 guides, 149 selected solutions or reading responses, 420 quiz items, 168 short written prompts, and 121 printable arrangements.
+- Added 32 diagram placements, responsive reading, answer expansion, bookmarks, local quiz progress, and a chapter review tracker.
+- Added a staged build command to keep the previous preview files available while compiling.
+
+## National library foundation · 23–24 December 2026
+
+- Built the local-first study platform and expanded it to 167 routes, 50 directory entries and a searchable publisher catalogue.
+- Added independent school lessons, examination practice, language controls, study tools and offline reading.
+- Added offline editorial tools, optional database policies, and original-content print exports.

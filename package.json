@@ -8,6 +8,7 @@
   },
   "scripts": {
     "dev": "vite",
+    "lint": "prettier --check 'src/**/*.{ts,tsx,css}' 'scripts/*.{js,mjs}' 'tests/*.mjs' vite.config.ts && sh scripts/check-syntax.sh",
     "typecheck": "tsc --noEmit",
     "build": "node scripts/admin.mjs validate && npm run typecheck && vite build && vite build --ssr src/prerender.tsx --outDir .build && node .build/prerender.js",
     "start": "node scripts/server.mjs",

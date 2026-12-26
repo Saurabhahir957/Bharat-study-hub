@@ -44,12 +44,13 @@ const ctx = await browser.newContext({ viewport: { width: 1280, height: 840 }, r
 const p = await ctx.newPage(),
   errors = []
 p.setDefaultTimeout(20000)
+p.setDefaultNavigationTimeout(60000)
 p.on('pageerror', (e) => errors.push(String(e)))
 p.on('console', (m) => {
   if (m.type() === 'error') errors.push(m.text().slice(0, 280))
 })
 const go = async (path) => {
-  await p.goto(url + path)
+  await p.goto(url + path, { waitUntil: 'domcontentloaded' })
   await p.locator('html[data-ready=true]').waitFor()
   await p.waitForTimeout(120)
 }
