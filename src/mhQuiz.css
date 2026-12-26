@@ -1,0 +1,95 @@
+.mhq {
+  overflow-wrap: anywhere;
+  margin-block: 1.4rem;
+  color: var(--ink);
+}
+.mhq h3 {
+  font-weight: 800;
+  font-size: 1.22em;
+}
+.mhq progress {
+  display: block;
+  width: 100%;
+  height: 0.65rem;
+  accent-color: var(--primary);
+  margin: 0.6rem 0 1rem;
+}
+.mhq fieldset {
+  min-inline-size: 0;
+  padding: 0 0 1rem;
+  margin-block: 1rem;
+  border-bottom: 1px solid var(--line);
+  break-inside: avoid;
+}
+.mhq legend {
+  display: block;
+  padding: 0.45rem 0;
+  max-width: 100%;
+  font-weight: 650;
+}
+.mhq legend small {
+  display: block;
+  color: var(--action);
+  font-weight: 700;
+}
+.mhq .mhqChoices,
+.mhq form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  align-items: end;
+}
+.mhq label {
+  display: grid;
+  gap: 0.2rem;
+  flex: 1 1 100%;
+  color: var(--text);
+}
+.mhq button:not(.btn),
+.mhq input,
+.mhq select {
+  min-height: 44px;
+  max-width: 100%;
+  white-space: normal;
+  text-align: left;
+  color: var(--ink);
+  background: var(--paper);
+  border: 1px solid var(--input);
+  border-radius: 12px;
+  padding: 0.6rem 0.8rem;
+  font: inherit;
+}
+.mhq button:not(.btn):hover {
+  background: var(--tint);
+  border-color: var(--action);
+}
+.mhq .mhqRight,
+.mhq .mhqWrong {
+  padding: 0.8rem;
+  border-left: 4px solid;
+  border-radius: 8px;
+  margin-block: 0.4rem;
+}
+.mhq .mhqRight {
+  background: #e4f8ec;
+  color: #095433;
+}
+.mhq .mhqWrong {
+  background: #ffefed;
+  color: #912819;
+}
+.dark .mhq .mhqRight {
+  background: #10352b;
+  color: #adf4cd;
+}
+.dark .mhq .mhqWrong {
+  background: #442029;
+  color: #ffbfba;
+}
+@media print {
+  .mhq button,
+  .mhq input,
+  .mhq select {
+    display: none;
+  }
+}

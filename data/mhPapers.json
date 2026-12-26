@@ -1,0 +1,1776 @@
+[
+  {
+    "id": "mh8-math-ch1",
+    "book": "mh8-math",
+    "title": "Chapter 1 · Written check",
+    "chapters": [
+      1
+    ],
+    "minutes": 10,
+    "level": "Mixed",
+    "questions": [
+      {
+        "prompt": "Write 0.272727… as a fraction and explain its classification.",
+        "answer": "Let x be the decimal. Subtract x from 100x to obtain 99x = 27. Thus x = 3/11, a ratio of integers with a nonzero denominator, so it is rational.",
+        "marks": 2,
+        "rubric": "1 mark · Obtain 99x = 27. 1 mark · Give the fraction and classification."
+      },
+      {
+        "prompt": "Which of √49 and √50 is irrational? Place the irrational number between consecutive integers.",
+        "answer": "√49 = 7 is rational. As 50 is a non-square positive integer, √50 is irrational. Since 49 < 50 < 64, it lies between 7 and 8.",
+        "marks": 2,
+        "rubric": "1 mark · Identify √50 with reason. 1 mark · Bounds 7 and 8."
+      }
+    ]
+  },
+  {
+    "id": "mh8-math-ch2",
+    "book": "mh8-math",
+    "title": "Chapter 2 · Written check",
+    "chapters": [
+      2
+    ],
+    "minutes": 10,
+    "level": "Mixed",
+    "questions": [
+      {
+        "prompt": "A transversal cuts two parallel roads. An interior angle is 68°. Find the alternate interior angle and the interior angle on the same side at the second crossing.",
+        "answer": "Alternate angles are equal, so the first is 68°. Same-side interior angles sum to 180°, so the second is 112°.",
+        "marks": 2,
+        "rubric": "1 mark · 68° by alternate angles. 1 mark · 112° by supplementary angles."
+      },
+      {
+        "prompt": "Two parallel lines make corresponding angles of (3x + 5)° and 80° with a transversal. Find x and the angle forming a linear pair with 80°.",
+        "answer": "Equal corresponding angles give 3x + 5 = 80, hence x = 25. A linear pair totals 180°, so the other angle is 100°.",
+        "marks": 2,
+        "rubric": "1 mark · x = 25. 1 mark · 100°."
+      }
+    ]
+  },
+  {
+    "id": "mh8-math-ch3",
+    "book": "mh8-math",
+    "title": "Chapter 3 · Written check",
+    "chapters": [
+      3
+    ],
+    "minutes": 10,
+    "level": "Mixed",
+    "questions": [
+      {
+        "prompt": "A cube has volume 1,728 cm³. Find its edge and verify by multiplication.",
+        "answer": "The edge is ∛1728 = 12 cm. Indeed 12 × 12 × 12 = 144 × 12 = 1,728.",
+        "marks": 2,
+        "rubric": "1 mark · 12 cm. 1 mark · Verify by cubing."
+      },
+      {
+        "prompt": "Simplify (2⁵ × 2³) ÷ 2⁶ using the laws of indices and give the numerical value.",
+        "answer": "For the common base add the exponents on multiplication and subtract on division. The exponent is 5 + 3 − 6 = 2, giving 2² = 4.",
+        "marks": 2,
+        "rubric": "1 mark · Exponent 2 using both laws. 1 mark · Value 4."
+      }
+    ]
+  },
+  {
+    "id": "mh8-math-ch4",
+    "book": "mh8-math",
+    "title": "Chapter 4 · Written check",
+    "chapters": [
+      4
+    ],
+    "minutes": 10,
+    "level": "Mixed",
+    "questions": [
+      {
+        "prompt": "In triangle ABC, D is the midpoint of BC and AE is perpendicular to BC. Name the median and altitude with reasons.",
+        "answer": "AD is the median because it joins A to the midpoint. AE is the altitude because it meets the base at a right angle.",
+        "marks": 2,
+        "rubric": "1 mark · AD with reason. 1 mark · AE with reason."
+      },
+      {
+        "prompt": "G is the centroid on median AM of length 18 cm in triangle ABC. Find AG and GM.",
+        "answer": "From vertex A the centroid divides the median in ratio 2 to 1. Each third measures 6 cm, so AG = 12 cm and GM = 6 cm.",
+        "marks": 2,
+        "rubric": "1 mark · Correct ratio and order. 1 mark · Both lengths."
+      }
+    ]
+  },
+  {
+    "id": "mh8-math-ch5",
+    "book": "mh8-math",
+    "title": "Chapter 5 · Written check",
+    "chapters": [
+      5
+    ],
+    "minutes": 10,
+    "level": "Mixed",
+    "questions": [
+      {
+        "prompt": "Use a square identity to calculate 98² without long multiplication.",
+        "answer": "Write 98 as 100 − 2. Its square equals 10,000 − 400 + 4 = 9,604.",
+        "marks": 2,
+        "rubric": "1 mark · Expand the square correctly. 1 mark · 9,604."
+      },
+      {
+        "prompt": "A square courtyard has side (x + 4) m. Expand its area and find the increase over a square of side x m.",
+        "answer": "The area is (x + 4)² = x² + 8x + 16 square metres. Subtracting x² leaves an increase of 8x + 16 square metres.",
+        "marks": 2,
+        "rubric": "1 mark · Correct trinomial. 1 mark · Increase 8x + 16."
+      }
+    ]
+  },
+  {
+    "id": "mh8-math-ch6",
+    "book": "mh8-math",
+    "title": "Chapter 6 · Written check",
+    "chapters": [
+      6
+    ],
+    "minutes": 10,
+    "level": "Mixed",
+    "questions": [
+      {
+        "prompt": "Factorise 12x² − 27 completely over the integers.",
+        "answer": "Take out the common factor 3 to obtain 3(4x² − 9). The remaining difference of squares gives 3(2x − 3)(2x + 3).",
+        "marks": 2,
+        "rubric": "1 mark · Common factor 3. 1 mark · Both linear factors."
+      },
+      {
+        "prompt": "Factorise x² + 9x + 20 and check your result.",
+        "answer": "The numbers 4 and 5 have sum 9 and product 20. Expanding (x + 4)(x + 5) gives x² + 5x + 4x + 20, as required.",
+        "marks": 2,
+        "rubric": "1 mark · Factors x + 4 and x + 5. 1 mark · Expansion check."
+      }
+    ]
+  },
+  {
+    "id": "mh8-math-ch7",
+    "book": "mh8-math",
+    "title": "Chapter 7 · Written check",
+    "chapters": [
+      7
+    ],
+    "minutes": 10,
+    "level": "Mixed",
+    "questions": [
+      {
+        "prompt": "Five identical taps fill a pool in 12 hours. How long would eight take together, assuming constant rates and no leaks?",
+        "answer": "The number of taps varies inversely with the time. The total work is 5 × 12 = 60 tap-hours. With eight taps this takes 60 ÷ 8 = 7.5 hours.",
+        "marks": 2,
+        "rubric": "1 mark · Set up a constant product. 1 mark · 7 hours 30 minutes."
+      },
+      {
+        "prompt": "At a constant price per metre, 3 m of fabric cost ₹225. What will 7 m cost? Name the variation.",
+        "answer": "Cost and length vary directly. The unit price is 225 ÷ 3 = ₹75 per metre. Seven metres cost 7 × 75 = ₹525.",
+        "marks": 2,
+        "rubric": "1 mark · Direct variation. 1 mark · ₹525."
+      }
+    ]
+  },
+  {
+    "id": "mh8-math-ch8",
+    "book": "mh8-math",
+    "title": "Chapter 8 · Written check",
+    "chapters": [
+      8
+    ],
+    "minutes": 10,
+    "level": "Mixed",
+    "questions": [
+      {
+        "prompt": "A parallelogram has equal diagonals but unequal adjacent sides. Name its most specific type and explain why it cannot be a square.",
+        "answer": "A parallelogram with equal diagonals is a rectangle. Its unequal adjacent sides rule out a square, which has four equal sides.",
+        "marks": 2,
+        "rubric": "1 mark · Rectangle from diagonal property. 1 mark · Exclude square with reason."
+      },
+      {
+        "prompt": "Give the first two construction stages for quadrilateral ABCD with AC = 6 cm, AB = 4 cm, BC = 5 cm, AD = 5 cm and CD = 4 cm. B and D lie on opposite sides of AC.",
+        "answer": "Draw AC of length 6 cm. Locate B where arcs of radii 4 cm from A and 5 cm from C meet. On the other side locate D with radii 5 cm from A and 4 cm from C, then join the sides.",
+        "marks": 2,
+        "rubric": "1 mark · AC and correct placement of B. 1 mark · Correct placement of D and joining."
+      }
+    ]
+  },
+  {
+    "id": "mh8-math-ch9",
+    "book": "mh8-math",
+    "title": "Chapter 9 · Written check",
+    "chapters": [
+      9
+    ],
+    "minutes": 10,
+    "level": "Mixed",
+    "questions": [
+      {
+        "prompt": "A backpack marked ₹850 has a 12% discount. Find the saving and price paid.",
+        "answer": "The saving is 850 × 12/100 = ₹102. Subtracting this from the marked price gives ₹748.",
+        "marks": 2,
+        "rubric": "1 mark · ₹102. 1 mark · ₹748."
+      },
+      {
+        "prompt": "An artist sells a painting for ₹4,500 through a gallery. The gallery keeps 8% commission. How much does each receive?",
+        "answer": "Commission equals 4,500 × 8/100 = ₹360. The artist receives 4,500 − 360 = ₹4,140.",
+        "marks": 2,
+        "rubric": "1 mark · ₹360 gallery. 1 mark · ₹4,140 artist."
+      }
+    ]
+  },
+  {
+    "id": "mh8-math-ch10",
+    "book": "mh8-math",
+    "title": "Chapter 10 · Written check",
+    "chapters": [
+      10
+    ],
+    "minutes": 10,
+    "level": "Mixed",
+    "questions": [
+      {
+        "prompt": "Divide x² + 5x + 8 by x + 2 and show the remainder.",
+        "answer": "Subtract x(x + 2), leaving 3x + 8. Subtract 3(x + 2), leaving 2. The quotient is x + 3 and the remainder is 2.",
+        "marks": 2,
+        "rubric": "1 mark · Quotient x + 3. 1 mark · Remainder 2."
+      },
+      {
+        "prompt": "Find the quotient when 6x³ − 9x² + 12x is divided by 3x. Verify by multiplication.",
+        "answer": "Divide each term by 3x to get 2x² − 3x + 4. Multiplying back by 3x gives 6x³ − 9x² + 12x.",
+        "marks": 2,
+        "rubric": "1 mark · Correct quotient. 1 mark · Multiplication check."
+      }
+    ]
+  },
+  {
+    "id": "mh8-math-ch11",
+    "book": "mh8-math",
+    "title": "Chapter 11 · Written check",
+    "chapters": [
+      11
+    ],
+    "minutes": 10,
+    "level": "Mixed",
+    "questions": [
+      {
+        "prompt": "For the scores 6, 8, 6, 10, 5 find the mean and mode.",
+        "answer": "The five scores total 35, giving a mean of 35/5 = 7. The most frequent score is 6, appearing twice.",
+        "marks": 2,
+        "rubric": "1 mark · Mean 7. 1 mark · Mode 6."
+      },
+      {
+        "prompt": "A survey of 60 pupils found that 15 walk to school. Find the percentage and the central angle of their sector in a pie chart.",
+        "answer": "The fraction is 15/60 = 1/4. This is 25% and takes 360° ÷ 4 = 90° of the chart.",
+        "marks": 2,
+        "rubric": "1 mark · 25%. 1 mark · 90°."
+      }
+    ]
+  },
+  {
+    "id": "mh8-math-ch12",
+    "book": "mh8-math",
+    "title": "Chapter 12 · Written check",
+    "chapters": [
+      12
+    ],
+    "minutes": 10,
+    "level": "Mixed",
+    "questions": [
+      {
+        "prompt": "Solve 3(y − 2) = 21 and check your answer.",
+        "answer": "Divide by 3 to obtain y − 2 = 7, so y = 9. Substitution gives 3(9 − 2) = 21.",
+        "marks": 2,
+        "rubric": "1 mark · Solve for y. 1 mark · Check using the original equation."
+      },
+      {
+        "prompt": "An adult ticket costs ₹30 more than a child ticket. Together one of each costs ₹190. Find both prices using an equation.",
+        "answer": "Let a child ticket cost x rupees. Then x + x + 30 = 190, so 2x = 160. A child pays ₹80 and an adult ₹110.",
+        "marks": 2,
+        "rubric": "1 mark · Valid equation. 1 mark · Both prices."
+      }
+    ]
+  },
+  {
+    "id": "mh8-math-ch13",
+    "book": "mh8-math",
+    "title": "Chapter 13 · Written check",
+    "chapters": [
+      13
+    ],
+    "minutes": 10,
+    "level": "Mixed",
+    "questions": [
+      {
+        "prompt": "AB = PQ, AC = PR and ∠A = ∠P in triangles ABC and PQR. State a congruence test and identify the side corresponding to BC.",
+        "answer": "The equal angles lie between the two equal side pairs. SAS gives ABC congruent to PQR. B pairs with Q and C with R, so BC corresponds to QR.",
+        "marks": 2,
+        "rubric": "1 mark · SAS with included angle. 1 mark · QR."
+      },
+      {
+        "prompt": "Two right triangles have equal hypotenuses and an equal pair of corresponding legs. Why are they congruent? Would equal angles alone suffice?",
+        "answer": "The right angle, hypotenuse and one side satisfy RHS. Angles alone give only the shape. For example, sides 3, 4, 5 and 6, 8, 10 give different sizes with the same angles.",
+        "marks": 2,
+        "rubric": "1 mark · RHS. 1 mark · No with valid explanation."
+      }
+    ]
+  },
+  {
+    "id": "mh8-math-ch14",
+    "book": "mh8-math",
+    "title": "Chapter 14 · Written check",
+    "chapters": [
+      14
+    ],
+    "minutes": 10,
+    "level": "Mixed",
+    "questions": [
+      {
+        "prompt": "A savings account holds ₹2,000 at 5% compounded annually. Calculate the balances after one year and two years with no withdrawals.",
+        "answer": "After year one the balance is 2,000 × 1.05 = ₹2,100. In year two the interest is ₹105 on the new balance, giving ₹2,205.",
+        "marks": 2,
+        "rubric": "1 mark · ₹2,100. 1 mark · ₹2,205."
+      },
+      {
+        "prompt": "Compare simple and annually compounded interest on ₹5,000 at 10% for two years.",
+        "answer": "Simple interest is 5,000 × 0.10 × 2 = ₹1,000. Compound interest is 5,000 × 1.1² − 5,000 = ₹1,050, which is ₹50 more.",
+        "marks": 2,
+        "rubric": "1 mark · Simple interest. 1 mark · Compound interest and difference."
+      }
+    ]
+  },
+  {
+    "id": "mh8-math-ch15",
+    "book": "mh8-math",
+    "title": "Chapter 15 · Written check",
+    "chapters": [
+      15
+    ],
+    "minutes": 10,
+    "level": "Mixed",
+    "questions": [
+      {
+        "prompt": "A trapezium has parallel sides 11 m and 17 m, with perpendicular distance 6 m. Find its area.",
+        "answer": "Use half the sum of the parallel lengths times the height. This gives (11 + 17) × 6 ÷ 2 = 84 m².",
+        "marks": 2,
+        "rubric": "1 mark · Use the perpendicular height in the area rule. 1 mark · 84 m²."
+      },
+      {
+        "prompt": "A 12 m by 9 m garden contains a circular pond of radius 3.5 m. Find the planted area if the rest is planted. Use π = 22/7.",
+        "answer": "The pond covers (22/7) × 3.5² = 38.5 m². The rectangle covers 108 m², leaving 69.5 m².",
+        "marks": 2,
+        "rubric": "1 mark · Pond area. 1 mark · 69.5 m² remaining."
+      }
+    ]
+  },
+  {
+    "id": "mh8-math-ch16",
+    "book": "mh8-math",
+    "title": "Chapter 16 · Written check",
+    "chapters": [
+      16
+    ],
+    "minutes": 10,
+    "level": "Mixed",
+    "questions": [
+      {
+        "prompt": "A closed cube has edge 5 cm. Find its total surface area and volume.",
+        "answer": "Each of six faces has area 25 cm², giving 150 cm². The volume is 5 × 5 × 5 = 125 cm³.",
+        "marks": 2,
+        "rubric": "1 mark · 150 cm². 1 mark · 125 cm³."
+      },
+      {
+        "prompt": "A tank has internal dimensions 80 cm by 50 cm by 40 cm. What volume in litres fills three quarters of it?",
+        "answer": "The full volume is 160,000 cm³, or 160 L because 1 L = 1,000 cm³. Three quarters of this is 120 L.",
+        "marks": 2,
+        "rubric": "1 mark · Full volume with units. 1 mark · 120 L."
+      }
+    ]
+  },
+  {
+    "id": "mh8-math-ch17",
+    "book": "mh8-math",
+    "title": "Chapter 17 · Written check",
+    "chapters": [
+      17
+    ],
+    "minutes": 10,
+    "level": "Mixed",
+    "questions": [
+      {
+        "prompt": "A radius of 13 cm forms the hypotenuse of a right triangle with the 5 cm perpendicular from the centre to a chord. Find the chord length.",
+        "answer": "The perpendicular bisects the chord. Half the chord measures √(13² − 5²) = 12 cm, so its full length is 24 cm.",
+        "marks": 2,
+        "rubric": "1 mark · Find the half-length. 1 mark · Double it to obtain 24 cm."
+      },
+      {
+        "prompt": "A chord AB subtends 110° at the centre. Give the measures in degrees of the minor and major arcs AB.",
+        "answer": "The minor arc has the central angle measure 110°. A full turn totals 360°, so the major arc measures 360° − 110° = 250°.",
+        "marks": 2,
+        "rubric": "1 mark · 110°. 1 mark · 250°."
+      }
+    ]
+  },
+  {
+    "id": "mh8-math-unit1",
+    "book": "mh8-math",
+    "title": "Unit review · Chapters 1–5",
+    "chapters": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "minutes": 15,
+    "level": "Foundation",
+    "questions": [
+      {
+        "prompt": "Write 0.272727… as a fraction and explain its classification.",
+        "answer": "Let x be the decimal. Subtract x from 100x to obtain 99x = 27. Thus x = 3/11, a ratio of integers with a nonzero denominator, so it is rational.",
+        "marks": 2,
+        "rubric": "1 mark · Obtain 99x = 27. 1 mark · Give the fraction and classification."
+      },
+      {
+        "prompt": "A transversal cuts two parallel roads. An interior angle is 68°. Find the alternate interior angle and the interior angle on the same side at the second crossing.",
+        "answer": "Alternate angles are equal, so the first is 68°. Same-side interior angles sum to 180°, so the second is 112°.",
+        "marks": 2,
+        "rubric": "1 mark · 68° by alternate angles. 1 mark · 112° by supplementary angles."
+      },
+      {
+        "prompt": "A cube has volume 1,728 cm³. Find its edge and verify by multiplication.",
+        "answer": "The edge is ∛1728 = 12 cm. Indeed 12 × 12 × 12 = 144 × 12 = 1,728.",
+        "marks": 2,
+        "rubric": "1 mark · 12 cm. 1 mark · Verify by cubing."
+      },
+      {
+        "prompt": "In triangle ABC, D is the midpoint of BC and AE is perpendicular to BC. Name the median and altitude with reasons.",
+        "answer": "AD is the median because it joins A to the midpoint. AE is the altitude because it meets the base at a right angle.",
+        "marks": 2,
+        "rubric": "1 mark · AD with reason. 1 mark · AE with reason."
+      },
+      {
+        "prompt": "Use a square identity to calculate 98² without long multiplication.",
+        "answer": "Write 98 as 100 − 2. Its square equals 10,000 − 400 + 4 = 9,604.",
+        "marks": 2,
+        "rubric": "1 mark · Expand the square correctly. 1 mark · 9,604."
+      }
+    ]
+  },
+  {
+    "id": "mh8-math-unit6",
+    "book": "mh8-math",
+    "title": "Unit review · Chapters 6–10",
+    "chapters": [
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "minutes": 15,
+    "level": "Foundation",
+    "questions": [
+      {
+        "prompt": "Factorise 12x² − 27 completely over the integers.",
+        "answer": "Take out the common factor 3 to obtain 3(4x² − 9). The remaining difference of squares gives 3(2x − 3)(2x + 3).",
+        "marks": 2,
+        "rubric": "1 mark · Common factor 3. 1 mark · Both linear factors."
+      },
+      {
+        "prompt": "Five identical taps fill a pool in 12 hours. How long would eight take together, assuming constant rates and no leaks?",
+        "answer": "The number of taps varies inversely with the time. The total work is 5 × 12 = 60 tap-hours. With eight taps this takes 60 ÷ 8 = 7.5 hours.",
+        "marks": 2,
+        "rubric": "1 mark · Set up a constant product. 1 mark · 7 hours 30 minutes."
+      },
+      {
+        "prompt": "A parallelogram has equal diagonals but unequal adjacent sides. Name its most specific type and explain why it cannot be a square.",
+        "answer": "A parallelogram with equal diagonals is a rectangle. Its unequal adjacent sides rule out a square, which has four equal sides.",
+        "marks": 2,
+        "rubric": "1 mark · Rectangle from diagonal property. 1 mark · Exclude square with reason."
+      },
+      {
+        "prompt": "A backpack marked ₹850 has a 12% discount. Find the saving and price paid.",
+        "answer": "The saving is 850 × 12/100 = ₹102. Subtracting this from the marked price gives ₹748.",
+        "marks": 2,
+        "rubric": "1 mark · ₹102. 1 mark · ₹748."
+      },
+      {
+        "prompt": "Divide x² + 5x + 8 by x + 2 and show the remainder.",
+        "answer": "Subtract x(x + 2), leaving 3x + 8. Subtract 3(x + 2), leaving 2. The quotient is x + 3 and the remainder is 2.",
+        "marks": 2,
+        "rubric": "1 mark · Quotient x + 3. 1 mark · Remainder 2."
+      }
+    ]
+  },
+  {
+    "id": "mh8-math-unit11",
+    "book": "mh8-math",
+    "title": "Unit review · Chapters 11–15",
+    "chapters": [
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "minutes": 15,
+    "level": "Foundation",
+    "questions": [
+      {
+        "prompt": "For the scores 6, 8, 6, 10, 5 find the mean and mode.",
+        "answer": "The five scores total 35, giving a mean of 35/5 = 7. The most frequent score is 6, appearing twice.",
+        "marks": 2,
+        "rubric": "1 mark · Mean 7. 1 mark · Mode 6."
+      },
+      {
+        "prompt": "Solve 3(y − 2) = 21 and check your answer.",
+        "answer": "Divide by 3 to obtain y − 2 = 7, so y = 9. Substitution gives 3(9 − 2) = 21.",
+        "marks": 2,
+        "rubric": "1 mark · Solve for y. 1 mark · Check using the original equation."
+      },
+      {
+        "prompt": "AB = PQ, AC = PR and ∠A = ∠P in triangles ABC and PQR. State a congruence test and identify the side corresponding to BC.",
+        "answer": "The equal angles lie between the two equal side pairs. SAS gives ABC congruent to PQR. B pairs with Q and C with R, so BC corresponds to QR.",
+        "marks": 2,
+        "rubric": "1 mark · SAS with included angle. 1 mark · QR."
+      },
+      {
+        "prompt": "A savings account holds ₹2,000 at 5% compounded annually. Calculate the balances after one year and two years with no withdrawals.",
+        "answer": "After year one the balance is 2,000 × 1.05 = ₹2,100. In year two the interest is ₹105 on the new balance, giving ₹2,205.",
+        "marks": 2,
+        "rubric": "1 mark · ₹2,100. 1 mark · ₹2,205."
+      },
+      {
+        "prompt": "A trapezium has parallel sides 11 m and 17 m, with perpendicular distance 6 m. Find its area.",
+        "answer": "Use half the sum of the parallel lengths times the height. This gives (11 + 17) × 6 ÷ 2 = 84 m².",
+        "marks": 2,
+        "rubric": "1 mark · Use the perpendicular height in the area rule. 1 mark · 84 m²."
+      }
+    ]
+  },
+  {
+    "id": "mh8-math-unit16",
+    "book": "mh8-math",
+    "title": "Unit review · Chapters 16–17",
+    "chapters": [
+      16,
+      17
+    ],
+    "minutes": 10,
+    "level": "Foundation",
+    "questions": [
+      {
+        "prompt": "A closed cube has edge 5 cm. Find its total surface area and volume.",
+        "answer": "Each of six faces has area 25 cm², giving 150 cm². The volume is 5 × 5 × 5 = 125 cm³.",
+        "marks": 2,
+        "rubric": "1 mark · 150 cm². 1 mark · 125 cm³."
+      },
+      {
+        "prompt": "A radius of 13 cm forms the hypotenuse of a right triangle with the 5 cm perpendicular from the centre to a chord. Find the chord length.",
+        "answer": "The perpendicular bisects the chord. Half the chord measures √(13² − 5²) = 12 cm, so its full length is 24 cm.",
+        "marks": 2,
+        "rubric": "1 mark · Find the half-length. 1 mark · Double it to obtain 24 cm."
+      }
+    ]
+  },
+  {
+    "id": "mh8-math-first",
+    "book": "mh8-math",
+    "title": "First term practice · Chapters 1–8",
+    "chapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "minutes": 25,
+    "level": "Foundation",
+    "questions": [
+      {
+        "prompt": "Write 0.272727… as a fraction and explain its classification.",
+        "answer": "Let x be the decimal. Subtract x from 100x to obtain 99x = 27. Thus x = 3/11, a ratio of integers with a nonzero denominator, so it is rational.",
+        "marks": 2,
+        "rubric": "1 mark · Obtain 99x = 27. 1 mark · Give the fraction and classification."
+      },
+      {
+        "prompt": "A transversal cuts two parallel roads. An interior angle is 68°. Find the alternate interior angle and the interior angle on the same side at the second crossing.",
+        "answer": "Alternate angles are equal, so the first is 68°. Same-side interior angles sum to 180°, so the second is 112°.",
+        "marks": 2,
+        "rubric": "1 mark · 68° by alternate angles. 1 mark · 112° by supplementary angles."
+      },
+      {
+        "prompt": "A cube has volume 1,728 cm³. Find its edge and verify by multiplication.",
+        "answer": "The edge is ∛1728 = 12 cm. Indeed 12 × 12 × 12 = 144 × 12 = 1,728.",
+        "marks": 2,
+        "rubric": "1 mark · 12 cm. 1 mark · Verify by cubing."
+      },
+      {
+        "prompt": "In triangle ABC, D is the midpoint of BC and AE is perpendicular to BC. Name the median and altitude with reasons.",
+        "answer": "AD is the median because it joins A to the midpoint. AE is the altitude because it meets the base at a right angle.",
+        "marks": 2,
+        "rubric": "1 mark · AD with reason. 1 mark · AE with reason."
+      },
+      {
+        "prompt": "Use a square identity to calculate 98² without long multiplication.",
+        "answer": "Write 98 as 100 − 2. Its square equals 10,000 − 400 + 4 = 9,604.",
+        "marks": 2,
+        "rubric": "1 mark · Expand the square correctly. 1 mark · 9,604."
+      },
+      {
+        "prompt": "Factorise 12x² − 27 completely over the integers.",
+        "answer": "Take out the common factor 3 to obtain 3(4x² − 9). The remaining difference of squares gives 3(2x − 3)(2x + 3).",
+        "marks": 2,
+        "rubric": "1 mark · Common factor 3. 1 mark · Both linear factors."
+      },
+      {
+        "prompt": "Five identical taps fill a pool in 12 hours. How long would eight take together, assuming constant rates and no leaks?",
+        "answer": "The number of taps varies inversely with the time. The total work is 5 × 12 = 60 tap-hours. With eight taps this takes 60 ÷ 8 = 7.5 hours.",
+        "marks": 2,
+        "rubric": "1 mark · Set up a constant product. 1 mark · 7 hours 30 minutes."
+      },
+      {
+        "prompt": "A parallelogram has equal diagonals but unequal adjacent sides. Name its most specific type and explain why it cannot be a square.",
+        "answer": "A parallelogram with equal diagonals is a rectangle. Its unequal adjacent sides rule out a square, which has four equal sides.",
+        "marks": 2,
+        "rubric": "1 mark · Rectangle from diagonal property. 1 mark · Exclude square with reason."
+      }
+    ]
+  },
+  {
+    "id": "mh8-math-second",
+    "book": "mh8-math",
+    "title": "Second term practice · Chapters 9–17",
+    "chapters": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+    ],
+    "minutes": 30,
+    "level": "Foundation",
+    "questions": [
+      {
+        "prompt": "A backpack marked ₹850 has a 12% discount. Find the saving and price paid.",
+        "answer": "The saving is 850 × 12/100 = ₹102. Subtracting this from the marked price gives ₹748.",
+        "marks": 2,
+        "rubric": "1 mark · ₹102. 1 mark · ₹748."
+      },
+      {
+        "prompt": "Divide x² + 5x + 8 by x + 2 and show the remainder.",
+        "answer": "Subtract x(x + 2), leaving 3x + 8. Subtract 3(x + 2), leaving 2. The quotient is x + 3 and the remainder is 2.",
+        "marks": 2,
+        "rubric": "1 mark · Quotient x + 3. 1 mark · Remainder 2."
+      },
+      {
+        "prompt": "For the scores 6, 8, 6, 10, 5 find the mean and mode.",
+        "answer": "The five scores total 35, giving a mean of 35/5 = 7. The most frequent score is 6, appearing twice.",
+        "marks": 2,
+        "rubric": "1 mark · Mean 7. 1 mark · Mode 6."
+      },
+      {
+        "prompt": "Solve 3(y − 2) = 21 and check your answer.",
+        "answer": "Divide by 3 to obtain y − 2 = 7, so y = 9. Substitution gives 3(9 − 2) = 21.",
+        "marks": 2,
+        "rubric": "1 mark · Solve for y. 1 mark · Check using the original equation."
+      },
+      {
+        "prompt": "AB = PQ, AC = PR and ∠A = ∠P in triangles ABC and PQR. State a congruence test and identify the side corresponding to BC.",
+        "answer": "The equal angles lie between the two equal side pairs. SAS gives ABC congruent to PQR. B pairs with Q and C with R, so BC corresponds to QR.",
+        "marks": 2,
+        "rubric": "1 mark · SAS with included angle. 1 mark · QR."
+      },
+      {
+        "prompt": "A savings account holds ₹2,000 at 5% compounded annually. Calculate the balances after one year and two years with no withdrawals.",
+        "answer": "After year one the balance is 2,000 × 1.05 = ₹2,100. In year two the interest is ₹105 on the new balance, giving ₹2,205.",
+        "marks": 2,
+        "rubric": "1 mark · ₹2,100. 1 mark · ₹2,205."
+      },
+      {
+        "prompt": "A trapezium has parallel sides 11 m and 17 m, with perpendicular distance 6 m. Find its area.",
+        "answer": "Use half the sum of the parallel lengths times the height. This gives (11 + 17) × 6 ÷ 2 = 84 m².",
+        "marks": 2,
+        "rubric": "1 mark · Use the perpendicular height in the area rule. 1 mark · 84 m²."
+      },
+      {
+        "prompt": "A closed cube has edge 5 cm. Find its total surface area and volume.",
+        "answer": "Each of six faces has area 25 cm², giving 150 cm². The volume is 5 × 5 × 5 = 125 cm³.",
+        "marks": 2,
+        "rubric": "1 mark · 150 cm². 1 mark · 125 cm³."
+      },
+      {
+        "prompt": "A radius of 13 cm forms the hypotenuse of a right triangle with the 5 cm perpendicular from the centre to a chord. Find the chord length.",
+        "answer": "The perpendicular bisects the chord. Half the chord measures √(13² − 5²) = 12 cm, so its full length is 24 cm.",
+        "marks": 2,
+        "rubric": "1 mark · Find the half-length. 1 mark · Double it to obtain 24 cm."
+      }
+    ]
+  },
+  {
+    "id": "mh8-math-model",
+    "book": "mh8-math",
+    "title": "Whole-book model · All 17 chapters",
+    "chapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+    ],
+    "minutes": 55,
+    "level": "Mixed",
+    "questions": [
+      {
+        "prompt": "Which of √49 and √50 is irrational? Place the irrational number between consecutive integers.",
+        "answer": "√49 = 7 is rational. As 50 is a non-square positive integer, √50 is irrational. Since 49 < 50 < 64, it lies between 7 and 8.",
+        "marks": 2,
+        "rubric": "1 mark · Identify √50 with reason. 1 mark · Bounds 7 and 8."
+      },
+      {
+        "prompt": "Two parallel lines make corresponding angles of (3x + 5)° and 80° with a transversal. Find x and the angle forming a linear pair with 80°.",
+        "answer": "Equal corresponding angles give 3x + 5 = 80, hence x = 25. A linear pair totals 180°, so the other angle is 100°.",
+        "marks": 2,
+        "rubric": "1 mark · x = 25. 1 mark · 100°."
+      },
+      {
+        "prompt": "Simplify (2⁵ × 2³) ÷ 2⁶ using the laws of indices and give the numerical value.",
+        "answer": "For the common base add the exponents on multiplication and subtract on division. The exponent is 5 + 3 − 6 = 2, giving 2² = 4.",
+        "marks": 2,
+        "rubric": "1 mark · Exponent 2 using both laws. 1 mark · Value 4."
+      },
+      {
+        "prompt": "G is the centroid on median AM of length 18 cm in triangle ABC. Find AG and GM.",
+        "answer": "From vertex A the centroid divides the median in ratio 2 to 1. Each third measures 6 cm, so AG = 12 cm and GM = 6 cm.",
+        "marks": 2,
+        "rubric": "1 mark · Correct ratio and order. 1 mark · Both lengths."
+      },
+      {
+        "prompt": "A square courtyard has side (x + 4) m. Expand its area and find the increase over a square of side x m.",
+        "answer": "The area is (x + 4)² = x² + 8x + 16 square metres. Subtracting x² leaves an increase of 8x + 16 square metres.",
+        "marks": 2,
+        "rubric": "1 mark · Correct trinomial. 1 mark · Increase 8x + 16."
+      },
+      {
+        "prompt": "Factorise x² + 9x + 20 and check your result.",
+        "answer": "The numbers 4 and 5 have sum 9 and product 20. Expanding (x + 4)(x + 5) gives x² + 5x + 4x + 20, as required.",
+        "marks": 2,
+        "rubric": "1 mark · Factors x + 4 and x + 5. 1 mark · Expansion check."
+      },
+      {
+        "prompt": "At a constant price per metre, 3 m of fabric cost ₹225. What will 7 m cost? Name the variation.",
+        "answer": "Cost and length vary directly. The unit price is 225 ÷ 3 = ₹75 per metre. Seven metres cost 7 × 75 = ₹525.",
+        "marks": 2,
+        "rubric": "1 mark · Direct variation. 1 mark · ₹525."
+      },
+      {
+        "prompt": "Give the first two construction stages for quadrilateral ABCD with AC = 6 cm, AB = 4 cm, BC = 5 cm, AD = 5 cm and CD = 4 cm. B and D lie on opposite sides of AC.",
+        "answer": "Draw AC of length 6 cm. Locate B where arcs of radii 4 cm from A and 5 cm from C meet. On the other side locate D with radii 5 cm from A and 4 cm from C, then join the sides.",
+        "marks": 2,
+        "rubric": "1 mark · AC and correct placement of B. 1 mark · Correct placement of D and joining."
+      },
+      {
+        "prompt": "An artist sells a painting for ₹4,500 through a gallery. The gallery keeps 8% commission. How much does each receive?",
+        "answer": "Commission equals 4,500 × 8/100 = ₹360. The artist receives 4,500 − 360 = ₹4,140.",
+        "marks": 2,
+        "rubric": "1 mark · ₹360 gallery. 1 mark · ₹4,140 artist."
+      },
+      {
+        "prompt": "Find the quotient when 6x³ − 9x² + 12x is divided by 3x. Verify by multiplication.",
+        "answer": "Divide each term by 3x to get 2x² − 3x + 4. Multiplying back by 3x gives 6x³ − 9x² + 12x.",
+        "marks": 2,
+        "rubric": "1 mark · Correct quotient. 1 mark · Multiplication check."
+      },
+      {
+        "prompt": "A survey of 60 pupils found that 15 walk to school. Find the percentage and the central angle of their sector in a pie chart.",
+        "answer": "The fraction is 15/60 = 1/4. This is 25% and takes 360° ÷ 4 = 90° of the chart.",
+        "marks": 2,
+        "rubric": "1 mark · 25%. 1 mark · 90°."
+      },
+      {
+        "prompt": "An adult ticket costs ₹30 more than a child ticket. Together one of each costs ₹190. Find both prices using an equation.",
+        "answer": "Let a child ticket cost x rupees. Then x + x + 30 = 190, so 2x = 160. A child pays ₹80 and an adult ₹110.",
+        "marks": 2,
+        "rubric": "1 mark · Valid equation. 1 mark · Both prices."
+      },
+      {
+        "prompt": "Two right triangles have equal hypotenuses and an equal pair of corresponding legs. Why are they congruent? Would equal angles alone suffice?",
+        "answer": "The right angle, hypotenuse and one side satisfy RHS. Angles alone give only the shape. For example, sides 3, 4, 5 and 6, 8, 10 give different sizes with the same angles.",
+        "marks": 2,
+        "rubric": "1 mark · RHS. 1 mark · No with valid explanation."
+      },
+      {
+        "prompt": "Compare simple and annually compounded interest on ₹5,000 at 10% for two years.",
+        "answer": "Simple interest is 5,000 × 0.10 × 2 = ₹1,000. Compound interest is 5,000 × 1.1² − 5,000 = ₹1,050, which is ₹50 more.",
+        "marks": 2,
+        "rubric": "1 mark · Simple interest. 1 mark · Compound interest and difference."
+      },
+      {
+        "prompt": "A 12 m by 9 m garden contains a circular pond of radius 3.5 m. Find the planted area if the rest is planted. Use π = 22/7.",
+        "answer": "The pond covers (22/7) × 3.5² = 38.5 m². The rectangle covers 108 m², leaving 69.5 m².",
+        "marks": 2,
+        "rubric": "1 mark · Pond area. 1 mark · 69.5 m² remaining."
+      },
+      {
+        "prompt": "A tank has internal dimensions 80 cm by 50 cm by 40 cm. What volume in litres fills three quarters of it?",
+        "answer": "The full volume is 160,000 cm³, or 160 L because 1 L = 1,000 cm³. Three quarters of this is 120 L.",
+        "marks": 2,
+        "rubric": "1 mark · Full volume with units. 1 mark · 120 L."
+      },
+      {
+        "prompt": "A chord AB subtends 110° at the centre. Give the measures in degrees of the minor and major arcs AB.",
+        "answer": "The minor arc has the central angle measure 110°. A full turn totals 360°, so the major arc measures 360° − 110° = 250°.",
+        "marks": 2,
+        "rubric": "1 mark · 110°. 1 mark · 250°."
+      }
+    ]
+  },
+  {
+    "id": "mh8-science-ch1",
+    "book": "mh8-science",
+    "title": "Chapter 1 · Written check",
+    "chapters": [
+      1
+    ],
+    "minutes": 10,
+    "level": "Mixed",
+    "questions": [
+      {
+        "prompt": "How does a bacterium differ from a yeast cell in classification and nuclear structure?",
+        "answer": "A bacterium is a prokaryote without a membrane-bound nucleus. Yeast is a fungus with a membrane-bound nucleus.",
+        "marks": 2,
+        "rubric": "1 mark · Classify both. 1 mark · Contrast nuclei."
+      },
+      {
+        "prompt": "Why is a virus unlike a free-living single-celled organism? Give two differences.",
+        "answer": "Viruses lack cellular organisation and depend on a host cell to reproduce. A free-living cell has cellular machinery and can reproduce independently.",
+        "marks": 2,
+        "rubric": "1 mark · Organisation. 1 mark · Host dependence."
+      }
+    ]
+  },
+  {
+    "id": "mh8-science-ch2",
+    "book": "mh8-science",
+    "title": "Chapter 2 · Written check",
+    "chapters": [
+      2
+    ],
+    "minutes": 10,
+    "level": "Mixed",
+    "questions": [
+      {
+        "prompt": "Distinguish a communicable disease from a deficiency disease with examples.",
+        "answer": "A communicable disease such as influenza can spread between people. A deficiency disease such as scurvy results from insufficient nutrients, in this case vitamin C.",
+        "marks": 2,
+        "rubric": "1 mark · Spread and example. 1 mark · Deficiency and example."
+      },
+      {
+        "prompt": "Why can two pupils exposed to the same infection have different outcomes?",
+        "answer": "Previous immunity can help one respond more quickly. Differences in general health or the amount of exposure can also affect whether illness develops.",
+        "marks": 2,
+        "rubric": "1 mark · Immunity. 1 mark · Second reasonable factor."
+      }
+    ]
+  },
+  {
+    "id": "mh8-science-ch3",
+    "book": "mh8-science",
+    "title": "Chapter 3 · Written check",
+    "chapters": [
+      3
+    ],
+    "minutes": 10,
+    "level": "Mixed",
+    "questions": [
+      {
+        "prompt": "A crate presses normally with 200 N on 0.5 m². What pressure does it exert? What if the area doubles?",
+        "answer": "Pressure is force divided by area, so 200/0.5 = 400 Pa. With 1 m² the same force gives 200 Pa.",
+        "marks": 2,
+        "rubric": "1 mark · 400 Pa. 1 mark · 200 Pa."
+      },
+      {
+        "prompt": "Why do broad straps feel more comfortable on a heavy bag?",
+        "answer": "The weight is unchanged, but a wider strap distributes the force over more area. Pressure falls because pressure equals force divided by area.",
+        "marks": 2,
+        "rubric": "1 mark · Greater area. 1 mark · Reduced pressure."
+      }
+    ]
+  },
+  {
+    "id": "mh8-science-ch4",
+    "book": "mh8-science",
+    "title": "Chapter 4 · Written check",
+    "chapters": [
+      4
+    ],
+    "minutes": 10,
+    "level": "Mixed",
+    "questions": [
+      {
+        "prompt": "Why does a compass turn near a current-carrying wire? What changes when the current reverses?",
+        "answer": "The current creates a magnetic field which affects the needle. Reversing current reverses this field and the direction of its effect on the needle.",
+        "marks": 2,
+        "rubric": "1 mark · Field. 1 mark · Reversal."
+      },
+      {
+        "prompt": "Explain why an electromagnet can be useful for sorting scrap iron.",
+        "answer": "Current through the coil produces a magnetic field that attracts iron. Switching off the current greatly reduces the attraction so the scrap can be released.",
+        "marks": 2,
+        "rubric": "1 mark · Pickup. 1 mark · Release."
+      }
+    ]
+  },
+  {
+    "id": "mh8-science-ch5",
+    "book": "mh8-science",
+    "title": "Chapter 5 · Written check",
+    "chapters": [
+      5
+    ],
+    "minutes": 10,
+    "level": "Mixed",
+    "questions": [
+      {
+        "prompt": "A neutral atom has 8 protons and 10 neutrons. Find its electron count and mass number.",
+        "answer": "Neutrality requires 8 electrons to balance 8 protons. The mass number counts protons and neutrons, giving 18.",
+        "marks": 2,
+        "rubric": "1 mark · 8 electrons. 1 mark · 18."
+      },
+      {
+        "prompt": "Two atoms have 6 protons each but 6 and 8 neutrons respectively. Compare their atomic and mass numbers.",
+        "answer": "Both atomic numbers are 6. Adding the neutrons gives mass numbers 12 and 14. These are isotopes of carbon.",
+        "marks": 2,
+        "rubric": "1 mark · Same atomic number. 1 mark · Both masses."
+      }
+    ]
+  },
+  {
+    "id": "mh8-science-ch6",
+    "book": "mh8-science",
+    "title": "Chapter 6 · Written check",
+    "chapters": [
+      6
+    ],
+    "minutes": 10,
+    "level": "Mixed",
+    "questions": [
+      {
+        "prompt": "Explain why air is a mixture while pure water is a compound.",
+        "answer": "Air contains gases in variable proportions. Water has chemically bonded hydrogen and oxygen in a fixed atomic ratio of two to one.",
+        "marks": 2,
+        "rubric": "1 mark · Variable composition. 1 mark · Fixed chemical combination."
+      },
+      {
+        "prompt": "Is oxygen gas an element even though its molecules contain two atoms? Explain.",
+        "answer": "Yes. Each O₂ molecule contains two atoms of the same element. A compound requires different elements chemically joined.",
+        "marks": 2,
+        "rubric": "1 mark · Identify element. 1 mark · Same atom type."
+      }
+    ]
+  },
+  {
+    "id": "mh8-science-ch7",
+    "book": "mh8-science",
+    "title": "Chapter 7 · Written check",
+    "chapters": [
+      7
+    ],
+    "minutes": 10,
+    "level": "Mixed",
+    "questions": [
+      {
+        "prompt": "Why is copper useful for electrical wires and why is it covered in plastic?",
+        "answer": "Copper conducts electric current well. Plastic is an insulator that helps prevent accidental contact with the conductor.",
+        "marks": 2,
+        "rubric": "1 mark · Conduction. 1 mark · Insulation."
+      },
+      {
+        "prompt": "Explain how graphite challenges a common generalisation about nonmetals.",
+        "answer": "Most nonmetals conduct electricity poorly. Graphite is a form of carbon in which mobile electrons allow electrical conduction.",
+        "marks": 2,
+        "rubric": "1 mark · General trend. 1 mark · Graphite exception."
+      }
+    ]
+  },
+  {
+    "id": "mh8-science-ch8",
+    "book": "mh8-science",
+    "title": "Chapter 8 · Written check",
+    "chapters": [
+      8
+    ],
+    "minutes": 10,
+    "level": "Mixed",
+    "questions": [
+      {
+        "prompt": "Explain how excessive fertiliser runoff can harm pond fish.",
+        "answer": "Extra nutrients promote algal growth. Decomposition of dead algae consumes dissolved oxygen, leaving less for fish.",
+        "marks": 2,
+        "rubric": "1 mark · Algal growth. 1 mark · Oxygen depletion."
+      },
+      {
+        "prompt": "Suggest two different ways to reduce traffic-related air pollution near a school and explain each.",
+        "answer": "Walking safe routes can replace short car trips. Turning off parked vehicle engines cuts unnecessary exhaust.",
+        "marks": 2,
+        "rubric": "1 mark · First measure and reason. 1 mark · Second measure and reason."
+      }
+    ]
+  },
+  {
+    "id": "mh8-science-ch9",
+    "book": "mh8-science",
+    "title": "Chapter 9 · Written check",
+    "chapters": [
+      9
+    ],
+    "minutes": 10,
+    "level": "Mixed",
+    "questions": [
+      {
+        "prompt": "Give two reasons to avoid walking through floodwater.",
+        "answer": "A current can knock a person over. Opaque water can hide open drains, sharp objects or other hazards.",
+        "marks": 2,
+        "rubric": "1 mark · One credible hazard. 1 mark · Second distinct hazard."
+      },
+      {
+        "prompt": "Why should a class practise an evacuation route and agree on an assembly point?",
+        "answer": "Practice helps pupils follow the safe route calmly. A shared meeting place lets teachers check attendance and alert rescuers to missing pupils.",
+        "marks": 2,
+        "rubric": "1 mark · Route familiarity. 1 mark · Headcount."
+      }
+    ]
+  },
+  {
+    "id": "mh8-science-ch10",
+    "book": "mh8-science",
+    "title": "Chapter 10 · Written check",
+    "chapters": [
+      10
+    ],
+    "minutes": 10,
+    "level": "Mixed",
+    "questions": [
+      {
+        "prompt": "Name two structures typical of green leaf cells that animal cells lack and state their roles.",
+        "answer": "The cell wall provides support. Chloroplasts capture light for photosynthesis.",
+        "marks": 2,
+        "rubric": "1 mark · Cell wall and role. 1 mark · Chloroplasts and role."
+      },
+      {
+        "prompt": "Differentiate the nucleus and mitochondria by function.",
+        "answer": "The nucleus contains most of the cell’s DNA and regulates activities. Mitochondria release usable energy through cellular respiration.",
+        "marks": 2,
+        "rubric": "1 mark · Nucleus. 1 mark · Mitochondria."
+      }
+    ]
+  },
+  {
+    "id": "mh8-science-ch11",
+    "book": "mh8-science",
+    "title": "Chapter 11 · Written check",
+    "chapters": [
+      11
+    ],
+    "minutes": 10,
+    "level": "Mixed",
+    "questions": [
+      {
+        "prompt": "How do lungs and the circulatory system work together to supply oxygen?",
+        "answer": "Oxygen diffuses from air sacs into blood. Blood carries it mainly bound to haemoglobin in red cells to the tissues.",
+        "marks": 2,
+        "rubric": "1 mark · Gas exchange. 1 mark · Transport."
+      },
+      {
+        "prompt": "Explain why both breathing and heart rate rise during running.",
+        "answer": "Working muscles require more oxygen and produce more carbon dioxide. Faster breathing increases exchange, and faster circulation carries these gases between tissues and lungs.",
+        "marks": 2,
+        "rubric": "1 mark · Exchange. 1 mark · Transport."
+      }
+    ]
+  },
+  {
+    "id": "mh8-science-ch12",
+    "book": "mh8-science",
+    "title": "Chapter 12 · Written check",
+    "chapters": [
+      12
+    ],
+    "minutes": 10,
+    "level": "Mixed",
+    "questions": [
+      {
+        "prompt": "Predict the effects of lemon juice on blue litmus and soap solution on red litmus.",
+        "answer": "Acidic lemon juice turns blue litmus red. Basic soap solution turns red litmus blue.",
+        "marks": 2,
+        "rubric": "1 mark · Acid result. 1 mark · Base result."
+      },
+      {
+        "prompt": "What is neutralisation? Give the products when hydrochloric acid reacts completely with sodium hydroxide.",
+        "answer": "An acid and a base react to form salt and water in this example. HCl + NaOH → NaCl + H₂O, giving sodium chloride and water.",
+        "marks": 2,
+        "rubric": "1 mark · Acid and base reaction. 1 mark · Products."
+      }
+    ]
+  },
+  {
+    "id": "mh8-science-ch13",
+    "book": "mh8-science",
+    "title": "Chapter 13 · Written check",
+    "chapters": [
+      13
+    ],
+    "minutes": 10,
+    "level": "Mixed",
+    "questions": [
+      {
+        "prompt": "Compare melting ice with rusting iron in terms of substances formed.",
+        "answer": "Melted ice remains water, so the change is physical. Iron reacts with oxygen and moisture to form rust, a new material, so this is chemical.",
+        "marks": 2,
+        "rubric": "1 mark · Water unchanged. 1 mark · New material."
+      },
+      {
+        "prompt": "How do sodium and chlorine atoms form the bond in sodium chloride?",
+        "answer": "Sodium gives up one electron and chlorine gains one. The resulting Na⁺ and Cl⁻ ions attract because their charges are opposite.",
+        "marks": 2,
+        "rubric": "1 mark · Electron transfer. 1 mark · Attraction."
+      }
+    ]
+  },
+  {
+    "id": "mh8-science-ch14",
+    "book": "mh8-science",
+    "title": "Chapter 14 · Written check",
+    "chapters": [
+      14
+    ],
+    "minutes": 10,
+    "level": "Mixed",
+    "questions": [
+      {
+        "prompt": "Why are gaps left in railway tracks with expansion joints?",
+        "answer": "Metal rails expand when heated. Gaps allow the increase in length and reduce the risk of buckling.",
+        "marks": 2,
+        "rubric": "1 mark · Expansion. 1 mark · Space to prevent buckling."
+      },
+      {
+        "prompt": "A thermometer reading rises from 18°C to 43°C. Calculate the change and express that change in kelvins.",
+        "answer": "The increase is 43 − 18 = 25°C. Celsius and kelvin scale divisions have the same size, so the change is 25 K.",
+        "marks": 2,
+        "rubric": "1 mark · 25°C. 1 mark · 25 K."
+      }
+    ]
+  },
+  {
+    "id": "mh8-science-ch15",
+    "book": "mh8-science",
+    "title": "Chapter 15 · Written check",
+    "chapters": [
+      15
+    ],
+    "minutes": 10,
+    "level": "Mixed",
+    "questions": [
+      {
+        "prompt": "A string makes 600 complete vibrations in 3 s. Find its frequency and compare its pitch to a 300 Hz note.",
+        "answer": "Frequency is 600/3 = 200 Hz. A lower frequency means a lower pitch than 300 Hz.",
+        "marks": 2,
+        "rubric": "1 mark · 200 Hz. 1 mark · Lower pitch."
+      },
+      {
+        "prompt": "Two notes have equal frequency but different amplitudes. Compare pitch and loudness under the same conditions.",
+        "answer": "Pitch is the same because frequency is equal. The greater amplitude generally produces a louder sound.",
+        "marks": 2,
+        "rubric": "1 mark · Same pitch. 1 mark · Greater loudness."
+      }
+    ]
+  },
+  {
+    "id": "mh8-science-ch16",
+    "book": "mh8-science",
+    "title": "Chapter 16 · Written check",
+    "chapters": [
+      16
+    ],
+    "minutes": 10,
+    "level": "Mixed",
+    "questions": [
+      {
+        "prompt": "A ray meets a plane mirror at 35° to its surface. Find its angles of incidence and reflection.",
+        "answer": "The normal is perpendicular to the surface, so incidence is 90° − 35° = 55°. Reflection equals incidence, also 55°.",
+        "marks": 2,
+        "rubric": "1 mark · Incidence. 1 mark · Reflection."
+      },
+      {
+        "prompt": "Why does a wall scatter light while a polished mirror forms a clear image?",
+        "answer": "Tiny patches of a rough wall have different normals and send rays in many directions. A flat mirror reflects parallel rays in one direction. Both obey the reflection law.",
+        "marks": 2,
+        "rubric": "1 mark · Different normals. 1 mark · Orderly reflection."
+      }
+    ]
+  },
+  {
+    "id": "mh8-science-ch17",
+    "book": "mh8-science",
+    "title": "Chapter 17 · Written check",
+    "chapters": [
+      17
+    ],
+    "minutes": 10,
+    "level": "Mixed",
+    "questions": [
+      {
+        "prompt": "Explain one advantage and one environmental disadvantage of durable plastic packaging.",
+        "answer": "It resists damage during transport. If discarded, many plastics persist for years and can harm wildlife.",
+        "marks": 2,
+        "rubric": "1 mark · Useful property. 1 mark · Environmental cost."
+      },
+      {
+        "prompt": "Contrast a thermoplastic and a thermosetting plastic when heated, with one example each.",
+        "answer": "A thermoplastic such as polythene can soften and be reshaped. Cured Bakelite is thermosetting and cannot be remoulded by heating.",
+        "marks": 2,
+        "rubric": "1 mark · Thermoplastic and example. 1 mark · Thermoset and example."
+      }
+    ]
+  },
+  {
+    "id": "mh8-science-ch18",
+    "book": "mh8-science",
+    "title": "Chapter 18 · Written check",
+    "chapters": [
+      18
+    ],
+    "minutes": 10,
+    "level": "Mixed",
+    "questions": [
+      {
+        "prompt": "In grass → grasshopper → frog, identify the producer and predict one immediate effect of fewer frogs, all else equal.",
+        "answer": "Grass makes food using sunlight. Less predation may let grasshopper numbers rise.",
+        "marks": 2,
+        "rubric": "1 mark · Grass with reason. 1 mark · Prediction with reason."
+      },
+      {
+        "prompt": "Why would a forest without decomposers eventually have poorer plant growth?",
+        "answer": "Dead matter would accumulate. Nutrients would remain locked in it instead of returning to the soil for roots to absorb.",
+        "marks": 2,
+        "rubric": "1 mark · Accumulation. 1 mark · Reduced nutrient supply."
+      }
+    ]
+  },
+  {
+    "id": "mh8-science-ch19",
+    "book": "mh8-science",
+    "title": "Chapter 19 · Written check",
+    "chapters": [
+      19
+    ],
+    "minutes": 10,
+    "level": "Mixed",
+    "questions": [
+      {
+        "prompt": "What balances gravity in a stable main-sequence star?",
+        "answer": "Gravity pulls material inward. Pressure from hot material and radiation balances this pull, with core fusion supplying energy.",
+        "marks": 2,
+        "rubric": "1 mark · Gravity inward. 1 mark · Pressure support."
+      },
+      {
+        "prompt": "Contrast the late stages of a Sun-like star and a much more massive star.",
+        "answer": "A Sun-like star becomes a red giant and leaves a white dwarf. A massive star can undergo a supernova and leave a neutron star or black hole.",
+        "marks": 2,
+        "rubric": "1 mark · Sun-like pathway. 1 mark · Massive pathway."
+      }
+    ]
+  },
+  {
+    "id": "mh8-science-unit1",
+    "book": "mh8-science",
+    "title": "Unit review · Chapters 1–5",
+    "chapters": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "minutes": 15,
+    "level": "Foundation",
+    "questions": [
+      {
+        "prompt": "How does a bacterium differ from a yeast cell in classification and nuclear structure?",
+        "answer": "A bacterium is a prokaryote without a membrane-bound nucleus. Yeast is a fungus with a membrane-bound nucleus.",
+        "marks": 2,
+        "rubric": "1 mark · Classify both. 1 mark · Contrast nuclei."
+      },
+      {
+        "prompt": "Distinguish a communicable disease from a deficiency disease with examples.",
+        "answer": "A communicable disease such as influenza can spread between people. A deficiency disease such as scurvy results from insufficient nutrients, in this case vitamin C.",
+        "marks": 2,
+        "rubric": "1 mark · Spread and example. 1 mark · Deficiency and example."
+      },
+      {
+        "prompt": "A crate presses normally with 200 N on 0.5 m². What pressure does it exert? What if the area doubles?",
+        "answer": "Pressure is force divided by area, so 200/0.5 = 400 Pa. With 1 m² the same force gives 200 Pa.",
+        "marks": 2,
+        "rubric": "1 mark · 400 Pa. 1 mark · 200 Pa."
+      },
+      {
+        "prompt": "Why does a compass turn near a current-carrying wire? What changes when the current reverses?",
+        "answer": "The current creates a magnetic field which affects the needle. Reversing current reverses this field and the direction of its effect on the needle.",
+        "marks": 2,
+        "rubric": "1 mark · Field. 1 mark · Reversal."
+      },
+      {
+        "prompt": "A neutral atom has 8 protons and 10 neutrons. Find its electron count and mass number.",
+        "answer": "Neutrality requires 8 electrons to balance 8 protons. The mass number counts protons and neutrons, giving 18.",
+        "marks": 2,
+        "rubric": "1 mark · 8 electrons. 1 mark · 18."
+      }
+    ]
+  },
+  {
+    "id": "mh8-science-unit6",
+    "book": "mh8-science",
+    "title": "Unit review · Chapters 6–10",
+    "chapters": [
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "minutes": 15,
+    "level": "Foundation",
+    "questions": [
+      {
+        "prompt": "Explain why air is a mixture while pure water is a compound.",
+        "answer": "Air contains gases in variable proportions. Water has chemically bonded hydrogen and oxygen in a fixed atomic ratio of two to one.",
+        "marks": 2,
+        "rubric": "1 mark · Variable composition. 1 mark · Fixed chemical combination."
+      },
+      {
+        "prompt": "Why is copper useful for electrical wires and why is it covered in plastic?",
+        "answer": "Copper conducts electric current well. Plastic is an insulator that helps prevent accidental contact with the conductor.",
+        "marks": 2,
+        "rubric": "1 mark · Conduction. 1 mark · Insulation."
+      },
+      {
+        "prompt": "Explain how excessive fertiliser runoff can harm pond fish.",
+        "answer": "Extra nutrients promote algal growth. Decomposition of dead algae consumes dissolved oxygen, leaving less for fish.",
+        "marks": 2,
+        "rubric": "1 mark · Algal growth. 1 mark · Oxygen depletion."
+      },
+      {
+        "prompt": "Give two reasons to avoid walking through floodwater.",
+        "answer": "A current can knock a person over. Opaque water can hide open drains, sharp objects or other hazards.",
+        "marks": 2,
+        "rubric": "1 mark · One credible hazard. 1 mark · Second distinct hazard."
+      },
+      {
+        "prompt": "Name two structures typical of green leaf cells that animal cells lack and state their roles.",
+        "answer": "The cell wall provides support. Chloroplasts capture light for photosynthesis.",
+        "marks": 2,
+        "rubric": "1 mark · Cell wall and role. 1 mark · Chloroplasts and role."
+      }
+    ]
+  },
+  {
+    "id": "mh8-science-unit11",
+    "book": "mh8-science",
+    "title": "Unit review · Chapters 11–15",
+    "chapters": [
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "minutes": 15,
+    "level": "Foundation",
+    "questions": [
+      {
+        "prompt": "How do lungs and the circulatory system work together to supply oxygen?",
+        "answer": "Oxygen diffuses from air sacs into blood. Blood carries it mainly bound to haemoglobin in red cells to the tissues.",
+        "marks": 2,
+        "rubric": "1 mark · Gas exchange. 1 mark · Transport."
+      },
+      {
+        "prompt": "Predict the effects of lemon juice on blue litmus and soap solution on red litmus.",
+        "answer": "Acidic lemon juice turns blue litmus red. Basic soap solution turns red litmus blue.",
+        "marks": 2,
+        "rubric": "1 mark · Acid result. 1 mark · Base result."
+      },
+      {
+        "prompt": "Compare melting ice with rusting iron in terms of substances formed.",
+        "answer": "Melted ice remains water, so the change is physical. Iron reacts with oxygen and moisture to form rust, a new material, so this is chemical.",
+        "marks": 2,
+        "rubric": "1 mark · Water unchanged. 1 mark · New material."
+      },
+      {
+        "prompt": "Why are gaps left in railway tracks with expansion joints?",
+        "answer": "Metal rails expand when heated. Gaps allow the increase in length and reduce the risk of buckling.",
+        "marks": 2,
+        "rubric": "1 mark · Expansion. 1 mark · Space to prevent buckling."
+      },
+      {
+        "prompt": "A string makes 600 complete vibrations in 3 s. Find its frequency and compare its pitch to a 300 Hz note.",
+        "answer": "Frequency is 600/3 = 200 Hz. A lower frequency means a lower pitch than 300 Hz.",
+        "marks": 2,
+        "rubric": "1 mark · 200 Hz. 1 mark · Lower pitch."
+      }
+    ]
+  },
+  {
+    "id": "mh8-science-unit16",
+    "book": "mh8-science",
+    "title": "Unit review · Chapters 16–19",
+    "chapters": [
+      16,
+      17,
+      18,
+      19
+    ],
+    "minutes": 15,
+    "level": "Foundation",
+    "questions": [
+      {
+        "prompt": "A ray meets a plane mirror at 35° to its surface. Find its angles of incidence and reflection.",
+        "answer": "The normal is perpendicular to the surface, so incidence is 90° − 35° = 55°. Reflection equals incidence, also 55°.",
+        "marks": 2,
+        "rubric": "1 mark · Incidence. 1 mark · Reflection."
+      },
+      {
+        "prompt": "Explain one advantage and one environmental disadvantage of durable plastic packaging.",
+        "answer": "It resists damage during transport. If discarded, many plastics persist for years and can harm wildlife.",
+        "marks": 2,
+        "rubric": "1 mark · Useful property. 1 mark · Environmental cost."
+      },
+      {
+        "prompt": "In grass → grasshopper → frog, identify the producer and predict one immediate effect of fewer frogs, all else equal.",
+        "answer": "Grass makes food using sunlight. Less predation may let grasshopper numbers rise.",
+        "marks": 2,
+        "rubric": "1 mark · Grass with reason. 1 mark · Prediction with reason."
+      },
+      {
+        "prompt": "What balances gravity in a stable main-sequence star?",
+        "answer": "Gravity pulls material inward. Pressure from hot material and radiation balances this pull, with core fusion supplying energy.",
+        "marks": 2,
+        "rubric": "1 mark · Gravity inward. 1 mark · Pressure support."
+      }
+    ]
+  },
+  {
+    "id": "mh8-science-first",
+    "book": "mh8-science",
+    "title": "First term practice · Chapters 1–9",
+    "chapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "minutes": 30,
+    "level": "Foundation",
+    "questions": [
+      {
+        "prompt": "How does a bacterium differ from a yeast cell in classification and nuclear structure?",
+        "answer": "A bacterium is a prokaryote without a membrane-bound nucleus. Yeast is a fungus with a membrane-bound nucleus.",
+        "marks": 2,
+        "rubric": "1 mark · Classify both. 1 mark · Contrast nuclei."
+      },
+      {
+        "prompt": "Distinguish a communicable disease from a deficiency disease with examples.",
+        "answer": "A communicable disease such as influenza can spread between people. A deficiency disease such as scurvy results from insufficient nutrients, in this case vitamin C.",
+        "marks": 2,
+        "rubric": "1 mark · Spread and example. 1 mark · Deficiency and example."
+      },
+      {
+        "prompt": "A crate presses normally with 200 N on 0.5 m². What pressure does it exert? What if the area doubles?",
+        "answer": "Pressure is force divided by area, so 200/0.5 = 400 Pa. With 1 m² the same force gives 200 Pa.",
+        "marks": 2,
+        "rubric": "1 mark · 400 Pa. 1 mark · 200 Pa."
+      },
+      {
+        "prompt": "Why does a compass turn near a current-carrying wire? What changes when the current reverses?",
+        "answer": "The current creates a magnetic field which affects the needle. Reversing current reverses this field and the direction of its effect on the needle.",
+        "marks": 2,
+        "rubric": "1 mark · Field. 1 mark · Reversal."
+      },
+      {
+        "prompt": "A neutral atom has 8 protons and 10 neutrons. Find its electron count and mass number.",
+        "answer": "Neutrality requires 8 electrons to balance 8 protons. The mass number counts protons and neutrons, giving 18.",
+        "marks": 2,
+        "rubric": "1 mark · 8 electrons. 1 mark · 18."
+      },
+      {
+        "prompt": "Explain why air is a mixture while pure water is a compound.",
+        "answer": "Air contains gases in variable proportions. Water has chemically bonded hydrogen and oxygen in a fixed atomic ratio of two to one.",
+        "marks": 2,
+        "rubric": "1 mark · Variable composition. 1 mark · Fixed chemical combination."
+      },
+      {
+        "prompt": "Why is copper useful for electrical wires and why is it covered in plastic?",
+        "answer": "Copper conducts electric current well. Plastic is an insulator that helps prevent accidental contact with the conductor.",
+        "marks": 2,
+        "rubric": "1 mark · Conduction. 1 mark · Insulation."
+      },
+      {
+        "prompt": "Explain how excessive fertiliser runoff can harm pond fish.",
+        "answer": "Extra nutrients promote algal growth. Decomposition of dead algae consumes dissolved oxygen, leaving less for fish.",
+        "marks": 2,
+        "rubric": "1 mark · Algal growth. 1 mark · Oxygen depletion."
+      },
+      {
+        "prompt": "Give two reasons to avoid walking through floodwater.",
+        "answer": "A current can knock a person over. Opaque water can hide open drains, sharp objects or other hazards.",
+        "marks": 2,
+        "rubric": "1 mark · One credible hazard. 1 mark · Second distinct hazard."
+      }
+    ]
+  },
+  {
+    "id": "mh8-science-second",
+    "book": "mh8-science",
+    "title": "Second term practice · Chapters 10–19",
+    "chapters": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "minutes": 30,
+    "level": "Foundation",
+    "questions": [
+      {
+        "prompt": "Name two structures typical of green leaf cells that animal cells lack and state their roles.",
+        "answer": "The cell wall provides support. Chloroplasts capture light for photosynthesis.",
+        "marks": 2,
+        "rubric": "1 mark · Cell wall and role. 1 mark · Chloroplasts and role."
+      },
+      {
+        "prompt": "How do lungs and the circulatory system work together to supply oxygen?",
+        "answer": "Oxygen diffuses from air sacs into blood. Blood carries it mainly bound to haemoglobin in red cells to the tissues.",
+        "marks": 2,
+        "rubric": "1 mark · Gas exchange. 1 mark · Transport."
+      },
+      {
+        "prompt": "Predict the effects of lemon juice on blue litmus and soap solution on red litmus.",
+        "answer": "Acidic lemon juice turns blue litmus red. Basic soap solution turns red litmus blue.",
+        "marks": 2,
+        "rubric": "1 mark · Acid result. 1 mark · Base result."
+      },
+      {
+        "prompt": "Compare melting ice with rusting iron in terms of substances formed.",
+        "answer": "Melted ice remains water, so the change is physical. Iron reacts with oxygen and moisture to form rust, a new material, so this is chemical.",
+        "marks": 2,
+        "rubric": "1 mark · Water unchanged. 1 mark · New material."
+      },
+      {
+        "prompt": "Why are gaps left in railway tracks with expansion joints?",
+        "answer": "Metal rails expand when heated. Gaps allow the increase in length and reduce the risk of buckling.",
+        "marks": 2,
+        "rubric": "1 mark · Expansion. 1 mark · Space to prevent buckling."
+      },
+      {
+        "prompt": "A string makes 600 complete vibrations in 3 s. Find its frequency and compare its pitch to a 300 Hz note.",
+        "answer": "Frequency is 600/3 = 200 Hz. A lower frequency means a lower pitch than 300 Hz.",
+        "marks": 2,
+        "rubric": "1 mark · 200 Hz. 1 mark · Lower pitch."
+      },
+      {
+        "prompt": "A ray meets a plane mirror at 35° to its surface. Find its angles of incidence and reflection.",
+        "answer": "The normal is perpendicular to the surface, so incidence is 90° − 35° = 55°. Reflection equals incidence, also 55°.",
+        "marks": 2,
+        "rubric": "1 mark · Incidence. 1 mark · Reflection."
+      },
+      {
+        "prompt": "Explain one advantage and one environmental disadvantage of durable plastic packaging.",
+        "answer": "It resists damage during transport. If discarded, many plastics persist for years and can harm wildlife.",
+        "marks": 2,
+        "rubric": "1 mark · Useful property. 1 mark · Environmental cost."
+      },
+      {
+        "prompt": "In grass → grasshopper → frog, identify the producer and predict one immediate effect of fewer frogs, all else equal.",
+        "answer": "Grass makes food using sunlight. Less predation may let grasshopper numbers rise.",
+        "marks": 2,
+        "rubric": "1 mark · Grass with reason. 1 mark · Prediction with reason."
+      },
+      {
+        "prompt": "What balances gravity in a stable main-sequence star?",
+        "answer": "Gravity pulls material inward. Pressure from hot material and radiation balances this pull, with core fusion supplying energy.",
+        "marks": 2,
+        "rubric": "1 mark · Gravity inward. 1 mark · Pressure support."
+      }
+    ]
+  },
+  {
+    "id": "mh8-science-model",
+    "book": "mh8-science",
+    "title": "Whole-book model · All 19 chapters",
+    "chapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "minutes": 60,
+    "level": "Mixed",
+    "questions": [
+      {
+        "prompt": "Why is a virus unlike a free-living single-celled organism? Give two differences.",
+        "answer": "Viruses lack cellular organisation and depend on a host cell to reproduce. A free-living cell has cellular machinery and can reproduce independently.",
+        "marks": 2,
+        "rubric": "1 mark · Organisation. 1 mark · Host dependence."
+      },
+      {
+        "prompt": "Why can two pupils exposed to the same infection have different outcomes?",
+        "answer": "Previous immunity can help one respond more quickly. Differences in general health or the amount of exposure can also affect whether illness develops.",
+        "marks": 2,
+        "rubric": "1 mark · Immunity. 1 mark · Second reasonable factor."
+      },
+      {
+        "prompt": "Why do broad straps feel more comfortable on a heavy bag?",
+        "answer": "The weight is unchanged, but a wider strap distributes the force over more area. Pressure falls because pressure equals force divided by area.",
+        "marks": 2,
+        "rubric": "1 mark · Greater area. 1 mark · Reduced pressure."
+      },
+      {
+        "prompt": "Explain why an electromagnet can be useful for sorting scrap iron.",
+        "answer": "Current through the coil produces a magnetic field that attracts iron. Switching off the current greatly reduces the attraction so the scrap can be released.",
+        "marks": 2,
+        "rubric": "1 mark · Pickup. 1 mark · Release."
+      },
+      {
+        "prompt": "Two atoms have 6 protons each but 6 and 8 neutrons respectively. Compare their atomic and mass numbers.",
+        "answer": "Both atomic numbers are 6. Adding the neutrons gives mass numbers 12 and 14. These are isotopes of carbon.",
+        "marks": 2,
+        "rubric": "1 mark · Same atomic number. 1 mark · Both masses."
+      },
+      {
+        "prompt": "Is oxygen gas an element even though its molecules contain two atoms? Explain.",
+        "answer": "Yes. Each O₂ molecule contains two atoms of the same element. A compound requires different elements chemically joined.",
+        "marks": 2,
+        "rubric": "1 mark · Identify element. 1 mark · Same atom type."
+      },
+      {
+        "prompt": "Explain how graphite challenges a common generalisation about nonmetals.",
+        "answer": "Most nonmetals conduct electricity poorly. Graphite is a form of carbon in which mobile electrons allow electrical conduction.",
+        "marks": 2,
+        "rubric": "1 mark · General trend. 1 mark · Graphite exception."
+      },
+      {
+        "prompt": "Suggest two different ways to reduce traffic-related air pollution near a school and explain each.",
+        "answer": "Walking safe routes can replace short car trips. Turning off parked vehicle engines cuts unnecessary exhaust.",
+        "marks": 2,
+        "rubric": "1 mark · First measure and reason. 1 mark · Second measure and reason."
+      },
+      {
+        "prompt": "Why should a class practise an evacuation route and agree on an assembly point?",
+        "answer": "Practice helps pupils follow the safe route calmly. A shared meeting place lets teachers check attendance and alert rescuers to missing pupils.",
+        "marks": 2,
+        "rubric": "1 mark · Route familiarity. 1 mark · Headcount."
+      },
+      {
+        "prompt": "Differentiate the nucleus and mitochondria by function.",
+        "answer": "The nucleus contains most of the cell’s DNA and regulates activities. Mitochondria release usable energy through cellular respiration.",
+        "marks": 2,
+        "rubric": "1 mark · Nucleus. 1 mark · Mitochondria."
+      },
+      {
+        "prompt": "Explain why both breathing and heart rate rise during running.",
+        "answer": "Working muscles require more oxygen and produce more carbon dioxide. Faster breathing increases exchange, and faster circulation carries these gases between tissues and lungs.",
+        "marks": 2,
+        "rubric": "1 mark · Exchange. 1 mark · Transport."
+      },
+      {
+        "prompt": "What is neutralisation? Give the products when hydrochloric acid reacts completely with sodium hydroxide.",
+        "answer": "An acid and a base react to form salt and water in this example. HCl + NaOH → NaCl + H₂O, giving sodium chloride and water.",
+        "marks": 2,
+        "rubric": "1 mark · Acid and base reaction. 1 mark · Products."
+      },
+      {
+        "prompt": "How do sodium and chlorine atoms form the bond in sodium chloride?",
+        "answer": "Sodium gives up one electron and chlorine gains one. The resulting Na⁺ and Cl⁻ ions attract because their charges are opposite.",
+        "marks": 2,
+        "rubric": "1 mark · Electron transfer. 1 mark · Attraction."
+      },
+      {
+        "prompt": "A thermometer reading rises from 18°C to 43°C. Calculate the change and express that change in kelvins.",
+        "answer": "The increase is 43 − 18 = 25°C. Celsius and kelvin scale divisions have the same size, so the change is 25 K.",
+        "marks": 2,
+        "rubric": "1 mark · 25°C. 1 mark · 25 K."
+      },
+      {
+        "prompt": "Two notes have equal frequency but different amplitudes. Compare pitch and loudness under the same conditions.",
+        "answer": "Pitch is the same because frequency is equal. The greater amplitude generally produces a louder sound.",
+        "marks": 2,
+        "rubric": "1 mark · Same pitch. 1 mark · Greater loudness."
+      },
+      {
+        "prompt": "Why does a wall scatter light while a polished mirror forms a clear image?",
+        "answer": "Tiny patches of a rough wall have different normals and send rays in many directions. A flat mirror reflects parallel rays in one direction. Both obey the reflection law.",
+        "marks": 2,
+        "rubric": "1 mark · Different normals. 1 mark · Orderly reflection."
+      },
+      {
+        "prompt": "Contrast a thermoplastic and a thermosetting plastic when heated, with one example each.",
+        "answer": "A thermoplastic such as polythene can soften and be reshaped. Cured Bakelite is thermosetting and cannot be remoulded by heating.",
+        "marks": 2,
+        "rubric": "1 mark · Thermoplastic and example. 1 mark · Thermoset and example."
+      },
+      {
+        "prompt": "Why would a forest without decomposers eventually have poorer plant growth?",
+        "answer": "Dead matter would accumulate. Nutrients would remain locked in it instead of returning to the soil for roots to absorb.",
+        "marks": 2,
+        "rubric": "1 mark · Accumulation. 1 mark · Reduced nutrient supply."
+      },
+      {
+        "prompt": "Contrast the late stages of a Sun-like star and a much more massive star.",
+        "answer": "A Sun-like star becomes a red giant and leaves a white dwarf. A massive star can undergo a supernova and leave a neutron star or black hole.",
+        "marks": 2,
+        "rubric": "1 mark · Sun-like pathway. 1 mark · Massive pathway."
+      }
+    ]
+  }
+]

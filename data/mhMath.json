@@ -1,0 +1,580 @@
+[
+  {
+    "book": "mh8-math",
+    "chapter": 1,
+    "objective": "Classify a decimal without guessing",
+    "concept": "Long division by a fixed positive integer can produce only finitely many remainders. A zero remainder stops the decimal. A repeated remainder starts a repeating block. That is why even an endless decimal can represent a fraction.",
+    "definition": "A rational number is p/q with integer p and nonzero integer q. Irrational decimals never settle into a repeating block.",
+    "rule": "For a reduced fraction, only factors 2 and 5 in the denominator give a terminating decimal.",
+    "example": "A ribbon 7 m long is cut into 12 equal lengths. Long division gives 0.58333… m. After writing 58 the same remainder recurs, so only 3 repeats. The exact length is 7/12 m.",
+    "tip": "Reduce the fraction before checking the denominator.",
+    "mistake": "A long calculator display cannot prove irrationality.",
+    "recap": "Terminating and recurring decimals are both rational.",
+    "quiz": [
+      {
+        "question": "Which is irrational?",
+        "options": [
+          "√7",
+          "√9",
+          "0.121212…"
+        ],
+        "correct": 0,
+        "why": "7 is a positive integer that is not a perfect square. Its square root is irrational."
+      },
+      {
+        "question": "Which fraction terminates?",
+        "options": [
+          "2/7",
+          "3/40",
+          "1/6"
+        ],
+        "correct": 1,
+        "why": "40 has only prime factors 2 and 5."
+      }
+    ]
+  },
+  {
+    "book": "mh8-math",
+    "chapter": 2,
+    "objective": "Use a crossing line to find hidden angles",
+    "concept": "Imagine straight railway tracks crossed by a road. Sliding one intersection along the road to the other preserves the angles because the tracks point in the same direction. Mark matching corners first.",
+    "definition": "A transversal cuts two lines at distinct points. Interior angles sit between the lines.",
+    "rule": "With parallel lines, corresponding and alternate interior angles are equal. Same-side interior angles add to 180°.",
+    "example": "The road makes a 65° interior angle with one rail. The interior angle on the same side at the other rail is 180° − 65° = 115°. The alternate interior angle is 65°.",
+    "tip": "Write the angle relationship beside each calculation.",
+    "mistake": "Only use parallel-line rules after parallelism is given or proved.",
+    "recap": "Find the matching corner first, then use a straight line to find its neighbour.",
+    "quiz": [
+      {
+        "question": "A corresponding angle to 72° on parallel lines is…",
+        "options": [
+          "108°",
+          "18°",
+          "72°"
+        ],
+        "correct": 2,
+        "why": "The intersections have identical corner angles."
+      },
+      {
+        "question": "An interior angle is 121°. The same-side interior partner is…",
+        "options": [
+          "59°",
+          "121°",
+          "69°"
+        ],
+        "correct": 0,
+        "why": "The pair is supplementary, so subtract 121 from 180."
+      }
+    ]
+  },
+  {
+    "book": "mh8-math",
+    "chapter": 3,
+    "objective": "Reverse repeated multiplication",
+    "concept": "An exponent counts equal factors. Multiplying powers of one base combines factor counts. A cube root instead asks which single number fills all three equal factors.",
+    "definition": "A cube root of n is the real number whose cube equals n.",
+    "rule": "aᵐ × aⁿ = aᵐ⁺ⁿ. The cube root of a negative cube is negative.",
+    "example": "A cubical box holds 216 unit cubes. Factor 216 as 2³ × 3³. Take one factor from each triple to get an edge of 2 × 3 = 6 units. Check 6 × 6 × 6 = 216.",
+    "tip": "Group equal primes in threes.",
+    "mistake": "Adding exponents requires multiplication of powers with a common base.",
+    "recap": "Count factors for powers and extract triples for cube roots.",
+    "quiz": [
+      {
+        "question": "What is ∛(−125)?",
+        "options": [
+          "5",
+          "−5",
+          "−25"
+        ],
+        "correct": 1,
+        "why": "Three factors of −5 multiply to −125."
+      },
+      {
+        "question": "What is 2³ × 2⁴?",
+        "options": [
+          "24",
+          "4096",
+          "128"
+        ],
+        "correct": 2,
+        "why": "Seven factors of 2 give 128."
+      }
+    ]
+  },
+  {
+    "book": "mh8-math",
+    "chapter": 4,
+    "objective": "Distinguish a perpendicular height from a median",
+    "concept": "A triangle made from card balances at the meeting point of its three medians. To find its area instead, measure a perpendicular height. The two constructions answer different questions.",
+    "definition": "A median joins a vertex to the midpoint of the opposite side. An altitude meets the opposite side or its extension at 90°.",
+    "rule": "The centroid divides each median in the ratio 2 ∶ 1 from the vertex.",
+    "example": "For a 12 cm median, split 12 into three equal parts of 4 cm. The centroid lies 8 cm from the vertex and 4 cm from the midpoint. Check that these add to 12.",
+    "tip": "Extend the base when the perpendicular falls outside an obtuse triangle.",
+    "mistake": "A midpoint does not guarantee a right angle.",
+    "recap": "Medians bisect sides. Altitudes give perpendicular heights.",
+    "quiz": [
+      {
+        "question": "A 9 cm median has what length from vertex to centroid?",
+        "options": [
+          "6 cm",
+          "3 cm",
+          "4.5 cm"
+        ],
+        "correct": 0,
+        "why": "Two of three equal parts lie next to the vertex."
+      },
+      {
+        "question": "Which construction requires a right angle?",
+        "options": [
+          "Median",
+          "Altitude",
+          "Angle bisector"
+        ],
+        "correct": 1,
+        "why": "An altitude is perpendicular to the line of the opposite side."
+      }
+    ]
+  },
+  {
+    "book": "mh8-math",
+    "chapter": 5,
+    "objective": "Expand a square by splitting an area",
+    "concept": "Split each side of a square into lengths a and b. The four pieces are two squares and two rectangles. Each rectangle contributes ab, explaining the middle term.",
+    "definition": "An identity is an equality that holds for every allowed value of its variables.",
+    "rule": "(a + b)² = a² + 2ab + b². Also (a + b)(a − b) = a² − b².",
+    "example": "A 32 cm square tile has side 30 + 2. Its area is 900 + 120 + 4 = 1024 cm². The two narrow strips each contribute 60 cm².",
+    "tip": "Choose a nearby multiple of ten for mental calculations.",
+    "mistake": "Squaring a sum does not mean squaring its parts separately.",
+    "recap": "The two cross products give the middle term.",
+    "quiz": [
+      {
+        "question": "Expand (x + 4)².",
+        "options": [
+          "x² + 16",
+          "x² + 4x + 16",
+          "x² + 8x + 16"
+        ],
+        "correct": 2,
+        "why": "The cross terms are each 4x."
+      },
+      {
+        "question": "Evaluate 49 × 51.",
+        "options": [
+          "2499",
+          "2501",
+          "2401"
+        ],
+        "correct": 0,
+        "why": "Use 50² − 1²."
+      }
+    ]
+  },
+  {
+    "book": "mh8-math",
+    "chapter": 6,
+    "objective": "Find factors by reversing expansion",
+    "concept": "Think of an expression as an area. A common width can be pulled outside brackets to show the total length. Factoring can reveal an additional pattern inside the brackets.",
+    "definition": "Factors are quantities multiplied to recover the original expression.",
+    "rule": "ab + ac = a(b + c). Also a² − b² = (a − b)(a + b).",
+    "example": "Two rectangles have areas 6x² and 9x with shared width 3x for x positive. Divide each by 3x to get lengths 2x and 3. The combined area is 3x(2x + 3).",
+    "tip": "Expand the product as a final check.",
+    "mistake": "When taking out a negative factor, change every affected sign.",
+    "recap": "Look for a common factor before a special identity.",
+    "quiz": [
+      {
+        "question": "Factor x² − 25.",
+        "options": [
+          "(x − 5)²",
+          "(x − 5)(x + 5)",
+          "(x + 5)²"
+        ],
+        "correct": 1,
+        "why": "Subtracting two squares cancels the middle terms."
+      },
+      {
+        "question": "What remains inside brackets after taking 4y from 8y² + 12y?",
+        "options": [
+          "2y + 12",
+          "4y + 8",
+          "2y + 3"
+        ],
+        "correct": 2,
+        "why": "Divide each term by 4y."
+      }
+    ]
+  },
+  {
+    "book": "mh8-math",
+    "chapter": 7,
+    "objective": "Decide which quantity stays constant",
+    "concept": "At a fixed price per notebook, doubling the count doubles the cost. For a fixed journey, doubling speed halves travel time. Ask what is held fixed before choosing a model.",
+    "definition": "Direct variation keeps a ratio fixed. Inverse variation keeps a product fixed.",
+    "rule": "Direct, y = kx. Inverse, xy = k for nonzero x.",
+    "example": "Four equal taps fill a tank in 30 minutes. The work is 120 tap-minutes. Six identical taps take 120 ÷ 6 = 20 minutes, assuming steady flow and no losses.",
+    "tip": "Predict whether your answer should grow or shrink.",
+    "mistake": "Two quantities increasing together need not have a constant ratio.",
+    "recap": "Use one known pair to find k, then substitute the new value.",
+    "quiz": [
+      {
+        "question": "Five identical pens cost ₹60. What do eight cost?",
+        "options": [
+          "₹96",
+          "₹63",
+          "₹75"
+        ],
+        "correct": 0,
+        "why": "Each costs ₹12, then multiply by eight."
+      },
+      {
+        "question": "If xy = 36 and x = 9, find y.",
+        "options": [
+          "27",
+          "4",
+          "45"
+        ],
+        "correct": 1,
+        "why": "Divide the constant product by 9."
+      }
+    ]
+  },
+  {
+    "book": "mh8-math",
+    "chapter": 8,
+    "objective": "Construct a quadrilateral from two triangles",
+    "concept": "A hinged four-sided frame can change shape without changing its sides. A diagonal braces it. With a diagonal and four suitable side lengths, construct two triangles on opposite sides for a convex shape.",
+    "definition": "A diagonal joins non-adjacent vertices. A convex quadrilateral has each interior angle below 180°.",
+    "rule": "The interior angles total 360° because a diagonal splits the shape into two triangles.",
+    "example": "Draw AC = 6 cm. Locate B by intersecting arcs of radii 4 cm from A and 5 cm from C. On the other side locate D using 5 cm from A and 4 cm from C. Join AB, BC, CD and DA.",
+    "tip": "Draw a rough labelled sketch first.",
+    "mistake": "Four side lengths alone usually allow several shapes.",
+    "recap": "A diagonal lets you apply triangle construction twice.",
+    "quiz": [
+      {
+        "question": "Three angles measure 80°, 90° and 110°. Find the fourth.",
+        "options": [
+          "90°",
+          "100°",
+          "80°"
+        ],
+        "correct": 2,
+        "why": "Subtract 280° from 360°."
+      },
+      {
+        "question": "Which line is a diagonal of ABCD in order?",
+        "options": [
+          "BD",
+          "AB",
+          "CD"
+        ],
+        "correct": 0,
+        "why": "B and D are non-adjacent vertices."
+      }
+    ]
+  },
+  {
+    "book": "mh8-math",
+    "chapter": 9,
+    "objective": "Choose the correct base for a percentage",
+    "concept": "A discount lowers the marked price. Commission pays an agent for a transaction. The agreement decides whether the commission is based on the actual sale or another amount.",
+    "definition": "The marked price is the listed price before a discount.",
+    "rule": "Discount = marked price × rate ÷ 100. Selling price = marked price − discount.",
+    "example": "A bag marked ₹800 is discounted by 15%. The saving is ₹120, so the buyer pays ₹680. If an agent receives 5% of the sale, the commission is ₹34.",
+    "tip": "Underline the amount each percentage refers to.",
+    "mistake": "Successive discounts act on different amounts, so do not simply add rates.",
+    "recap": "Identify the base, compute the part, then add or subtract as required.",
+    "quiz": [
+      {
+        "question": "A 20% discount on ₹450 saves…",
+        "options": [
+          "₹360",
+          "₹90",
+          "₹45"
+        ],
+        "correct": 1,
+        "why": "One fifth of 450 is 90."
+      },
+      {
+        "question": "A 3% commission on ₹2000 is…",
+        "options": [
+          "₹600",
+          "₹6",
+          "₹60"
+        ],
+        "correct": 2,
+        "why": "Three parts of every hundred give 3 × 20."
+      }
+    ]
+  },
+  {
+    "book": "mh8-math",
+    "chapter": 10,
+    "objective": "Divide algebraic expressions and verify the remainder",
+    "concept": "Long division removes the highest power first. Each subtraction leaves a smaller problem. Stop when the degree of the remainder is lower than the degree of the divisor.",
+    "definition": "The degree of a nonzero polynomial in one variable is its highest exponent with a nonzero coefficient.",
+    "rule": "Dividend = divisor × quotient + remainder.",
+    "example": "Divide x² + 5x + 7 by x + 2. The first term x removes x² + 2x, leaving 3x + 7. Next 3 removes 3x + 6, leaving 1. Check by expanding (x + 2)(x + 3) + 1.",
+    "tip": "Use zero coefficients for missing powers.",
+    "mistake": "Subtract the entire product including its signs.",
+    "recap": "Multiply back and add the remainder.",
+    "quiz": [
+      {
+        "question": "Divide x² − 4 by x − 2.",
+        "options": [
+          "x + 2",
+          "x − 2",
+          "x² + 2"
+        ],
+        "correct": 0,
+        "why": "The difference of squares factors as (x − 2)(x + 2)."
+      },
+      {
+        "question": "What remainder comes from dividing x² + 3 by x?",
+        "options": [
+          "x",
+          "3",
+          "0"
+        ],
+        "correct": 1,
+        "why": "Subtract x times x to leave 3."
+      }
+    ]
+  },
+  {
+    "book": "mh8-math",
+    "chapter": 11,
+    "objective": "Summarise repeated observations",
+    "concept": "A frequency table replaces a long list by values and their counts. Each value contributes once per observation, so multiply by frequency before adding.",
+    "definition": "Frequency counts occurrences. The arithmetic mean shares the total equally among all observations.",
+    "rule": "Mean = sum of (value × frequency) ÷ total frequency.",
+    "example": "Three pupils read two books each and two pupils read seven each. Their combined count is 6 + 14 = 20. Five pupils average four books each, even though nobody read exactly four.",
+    "tip": "Check the mean lies between the extreme values.",
+    "mistake": "Do not divide by the number of distinct values.",
+    "recap": "Count repetitions before sharing the total.",
+    "quiz": [
+      {
+        "question": "Find the mean of 2, 2, 8.",
+        "options": [
+          "5",
+          "6",
+          "4"
+        ],
+        "correct": 2,
+        "why": "Twelve divided among three observations is four."
+      },
+      {
+        "question": "How often does 6 occur in 6, 5, 6, 6?",
+        "options": [
+          "3",
+          "6",
+          "4"
+        ],
+        "correct": 0,
+        "why": "Count only the three entries equal to six."
+      }
+    ]
+  },
+  {
+    "book": "mh8-math",
+    "chapter": 12,
+    "objective": "Build and solve a balance equation",
+    "concept": "Treat the equals sign like a level balance. Subtracting the same amount on both sides preserves equality. Undo additions first, then divide by a nonzero coefficient.",
+    "definition": "A solution is a value that makes both sides equal when substituted.",
+    "rule": "If ax + b = c and a ≠ 0, then x = (c − b)/a.",
+    "example": "Three bus tickets and a ₹12 fee cost ₹87. Set 3x + 12 = 87. Remove ₹12 from both sides to leave 3x = 75. Divide by three to get ₹25. Check 75 + 12 = 87.",
+    "tip": "Define the unknown with its unit.",
+    "mistake": "A minus sign outside brackets changes every enclosed sign.",
+    "recap": "Reverse operations and test your answer.",
+    "quiz": [
+      {
+        "question": "Solve 4x − 7 = 13.",
+        "options": [
+          "1.5",
+          "5",
+          "20"
+        ],
+        "correct": 1,
+        "why": "Adding seven gives 4x = 20."
+      },
+      {
+        "question": "Solve 3(x + 2) = 21.",
+        "options": [
+          "7",
+          "9",
+          "5"
+        ],
+        "correct": 2,
+        "why": "Divide both sides by three before subtracting two."
+      }
+    ]
+  },
+  {
+    "book": "mh8-math",
+    "chapter": 13,
+    "objective": "Prove when two triangles match exactly",
+    "concept": "Cut-out triangles that fit after a slide, turn or flip are congruent. Side lengths and angles then agree in corresponding positions. The order of letters records that match.",
+    "definition": "Congruent figures have the same shape and size.",
+    "rule": "SSS uses three matching sides. SAS uses two sides and their included angle. ASA uses two angles and the included side.",
+    "example": "Two supports each have sides 4 cm and 6 cm enclosing 50°. Place their 6 cm edges together. The same 50° fixes the direction of the 4 cm edge, so its endpoint is fixed. SAS applies.",
+    "tip": "Write the matching vertices in the same order.",
+    "mistake": "Three equal angles allow a scaled copy.",
+    "recap": "Check exactly which angle lies between the given sides.",
+    "quiz": [
+      {
+        "question": "Which test uses all three lengths?",
+        "options": [
+          "SSS",
+          "ASA",
+          "AAA"
+        ],
+        "correct": 0,
+        "why": "The three S letters stand for sides."
+      },
+      {
+        "question": "If ABC matches PQR in order, BC corresponds to…",
+        "options": [
+          "PR",
+          "QR",
+          "PQ"
+        ],
+        "correct": 1,
+        "why": "B maps to Q and C maps to R."
+      }
+    ]
+  },
+  {
+    "book": "mh8-math",
+    "chapter": 14,
+    "objective": "Track how interest becomes principal",
+    "concept": "At each compounding date the interest joins the balance. The next period earns interest on that larger amount. A table with opening balance, interest and closing balance makes the growth visible.",
+    "definition": "Principal is the starting sum. Compound interest is the gain after interest has been added to the balance at each period.",
+    "rule": "For n years compounded annually at r percent, A = P(1 + r/100)ⁿ and interest = A − P.",
+    "example": "Start with ₹1000 at 10% annually. After year one add ₹100 to reach ₹1100. Year two adds ₹110, giving ₹1210. The interest is ₹210 including ₹10 earned on earlier interest.",
+    "tip": "Label the amount and the interest separately.",
+    "mistake": "The rate and number of periods must use the same time unit.",
+    "recap": "Multiply by the growth factor once per period.",
+    "quiz": [
+      {
+        "question": "₹500 grows by 10% each year for two years. Find the balance.",
+        "options": [
+          "₹600",
+          "₹105",
+          "₹605"
+        ],
+        "correct": 2,
+        "why": "Multiply 500 by 1.1 twice."
+      },
+      {
+        "question": "What is the gain when ₹800 becomes ₹882?",
+        "options": [
+          "₹82",
+          "₹882",
+          "₹1682"
+        ],
+        "correct": 0,
+        "why": "Subtract the starting sum."
+      }
+    ]
+  },
+  {
+    "book": "mh8-math",
+    "chapter": 15,
+    "objective": "Measure a trapezium by rearrangement",
+    "concept": "Join a trapezium to a rotated copy. The two parallel lengths combine to make the base of a parallelogram with the original height. Halving its area recovers one trapezium.",
+    "definition": "The height is the perpendicular distance between the parallel sides.",
+    "rule": "Area = (a + b) × h ÷ 2 for parallel sides a and b.",
+    "example": "A garden has parallel boundaries of 8 m and 14 m, 5 m apart. Their average length is 11 m. Multiplying by 5 gives 55 m². This lies between 40 and 70 m².",
+    "tip": "Convert all lengths to one unit first.",
+    "mistake": "A sloping edge is usually longer than the height.",
+    "recap": "Multiply the average parallel length by perpendicular height.",
+    "quiz": [
+      {
+        "question": "For parallel sides 6 and 10 cm and height 4 cm, find the area.",
+        "options": [
+          "64 cm²",
+          "32 cm²",
+          "24 cm²"
+        ],
+        "correct": 1,
+        "why": "The average length is 8 cm."
+      },
+      {
+        "question": "Which unit measures floor area?",
+        "options": [
+          "m³",
+          "m",
+          "m²"
+        ],
+        "correct": 2,
+        "why": "A floor needs two dimensions."
+      }
+    ]
+  },
+  {
+    "book": "mh8-math",
+    "chapter": 16,
+    "objective": "Separate covering from filling",
+    "concept": "Paint covers faces while water occupies space. A cuboid has three pairs of equal faces. Counting unit cubes in a layer and multiplying by the number of layers gives its volume.",
+    "definition": "Surface area sums the areas of exposed faces. Volume measures occupied space.",
+    "rule": "Closed cuboid area = 2(lb + bh + hl). Volume = lbh.",
+    "example": "A closed box is 5 cm by 4 cm by 3 cm. Two faces of each size need 2(20 + 12 + 15) = 94 cm² of card. Three layers of 20 cubes occupy 60 cm³.",
+    "tip": "For an open box, subtract the missing face.",
+    "mistake": "Do not give cubic units for wrapping material.",
+    "recap": "Count faces for area and layers for volume.",
+    "quiz": [
+      {
+        "question": "What volume has a cube of edge 4 cm?",
+        "options": [
+          "64 cm³",
+          "96 cm³",
+          "16 cm³"
+        ],
+        "correct": 0,
+        "why": "Four layers of sixteen cubes give 64."
+      },
+      {
+        "question": "A cube has 6 faces of 9 cm² each. What is its area?",
+        "options": [
+          "27 cm²",
+          "54 cm²",
+          "81 cm²"
+        ],
+        "correct": 1,
+        "why": "Add the six equal areas."
+      }
+    ]
+  },
+  {
+    "book": "mh8-math",
+    "chapter": 17,
+    "objective": "Connect a chord with its distance from the centre",
+    "concept": "Fold a circular disc through its centre so the ends of a chord meet. The fold cuts that chord at a right angle and splits it equally. This creates two congruent right triangles.",
+    "definition": "A chord is a straight segment joining two points on a circle. An arc is a curved portion of its circumference.",
+    "rule": "For radius r and centre-to-chord distance d, half-chord squared is r² − d².",
+    "example": "A circle has radius 5 cm and the chord is 3 cm from the centre. Drop the perpendicular. Half the chord is √(25 − 9) = 4 cm, so the whole chord is 8 cm.",
+    "tip": "Sketch the radius to one endpoint.",
+    "mistake": "The right triangle gives only half the chord.",
+    "recap": "A chord nearer the centre is longer in the same circle.",
+    "quiz": [
+      {
+        "question": "Which chord is longest?",
+        "options": [
+          "A chord away from the centre",
+          "All are equal",
+          "Diameter"
+        ],
+        "correct": 2,
+        "why": "Distance zero makes the half-chord equal to the full radius."
+      },
+      {
+        "question": "A perpendicular from the centre cuts a 14 cm chord. Find each part.",
+        "options": [
+          "7 cm",
+          "14 cm",
+          "28 cm"
+        ],
+        "correct": 0,
+        "why": "The perpendicular bisects the chord."
+      }
+    ]
+  }
+]

@@ -1,0 +1,722 @@
+[
+  {
+    "book": "mh8-math",
+    "chapter": 1,
+    "statement": "Every terminating decimal is rational.",
+    "truth": true,
+    "explain": "It can be written as an integer divided by a power of ten.",
+    "blank": "Write 0.75 as ___ / 4.",
+    "answer": "3",
+    "reason": "75/100 reduces by dividing both terms by 25.",
+    "pairs": [
+      [
+        "√2",
+        "irrational"
+      ],
+      [
+        "√16",
+        "rational"
+      ]
+    ]
+  },
+  {
+    "book": "mh8-math",
+    "chapter": 2,
+    "statement": "Alternate interior angles must be equal even if the lines are not parallel.",
+    "truth": false,
+    "explain": "Equality of alternate interior angles implies the lines are parallel.",
+    "blank": "Two interior angles on the same side of a transversal between parallel lines are 65° and ___°.",
+    "answer": "115",
+    "reason": "They sum to 180°, giving 180 − 65.",
+    "pairs": [
+      [
+        "Corresponding angles on parallel lines",
+        "equal"
+      ],
+      [
+        "Adjacent angles in a linear pair",
+        "supplementary"
+      ]
+    ]
+  },
+  {
+    "book": "mh8-math",
+    "chapter": 3,
+    "statement": "A negative number can have a real cube root.",
+    "truth": true,
+    "explain": "Three negative factors make a negative product.",
+    "blank": "The cube root of 343 is ___.",
+    "answer": "7",
+    "reason": "7 × 7 × 7 gives 343.",
+    "pairs": [
+      [
+        "2³",
+        "8"
+      ],
+      [
+        "3²",
+        "9"
+      ]
+    ]
+  },
+  {
+    "book": "mh8-math",
+    "chapter": 4,
+    "statement": "Every median is an altitude.",
+    "truth": false,
+    "explain": "A midpoint need not be the foot of a perpendicular.",
+    "blank": "A triangle has ___ medians.",
+    "answer": "3",
+    "reason": "Each vertex joins to the midpoint of its opposite side.",
+    "pairs": [
+      [
+        "Centroid",
+        "meeting of medians"
+      ],
+      [
+        "Orthocentre",
+        "meeting of altitudes"
+      ]
+    ]
+  },
+  {
+    "book": "mh8-math",
+    "chapter": 5,
+    "statement": "(a + b)² equals a² + b² for all values.",
+    "truth": false,
+    "explain": "Two cross products contribute an additional 2ab.",
+    "blank": "The coefficient of x in (x + 4)² is ___.",
+    "answer": "8",
+    "reason": "Expand to x² + 2 × 4x + 16.",
+    "pairs": [
+      [
+        "(x + 2)(x − 2)",
+        "x² − 4"
+      ],
+      [
+        "(x − 2)²",
+        "x² − 4x + 4"
+      ]
+    ]
+  },
+  {
+    "book": "mh8-math",
+    "chapter": 6,
+    "statement": "x is a factor of x² + 5x.",
+    "truth": true,
+    "explain": "Both terms contain x, so the expression is x(x + 5).",
+    "blank": "The greatest positive integer dividing both coefficients in 12a + 18b is ___.",
+    "answer": "6",
+    "reason": "12 = 2 × 6 and 18 = 3 × 6, with 2 and 3 coprime.",
+    "pairs": [
+      [
+        "x² − 1",
+        "(x − 1)(x + 1)"
+      ],
+      [
+        "x² + 2x + 1",
+        "(x + 1)²"
+      ]
+    ]
+  },
+  {
+    "book": "mh8-math",
+    "chapter": 7,
+    "statement": "In inverse variation doubling one quantity doubles the other.",
+    "truth": false,
+    "explain": "The product stays fixed, so the other quantity halves.",
+    "blank": "If y = kx and y = 21 when x = 3, k = ___.",
+    "answer": "7",
+    "reason": "Divide 21 by 3 to find the constant.",
+    "pairs": [
+      [
+        "Direct variation for positive x",
+        "constant ratio y/x"
+      ],
+      [
+        "Inverse variation for positive x",
+        "constant product xy"
+      ]
+    ]
+  },
+  {
+    "book": "mh8-math",
+    "chapter": 8,
+    "statement": "All squares are rectangles.",
+    "truth": true,
+    "explain": "A square has four right angles, as required for a rectangle.",
+    "blank": "The fourth angle of a quadrilateral with angles 70°, 90°, 110° is ___°.",
+    "answer": "90",
+    "reason": "Subtract 270° from the angle sum of 360°.",
+    "pairs": [
+      [
+        "Rhombus that is not a square",
+        "four equal sides and unequal diagonals"
+      ],
+      [
+        "Rectangle that is not a square",
+        "equal diagonals and unequal adjacent sides"
+      ]
+    ]
+  },
+  {
+    "book": "mh8-math",
+    "chapter": 9,
+    "statement": "A 20% discount followed by a 20% increase restores the original price.",
+    "truth": false,
+    "explain": "₹100 becomes ₹80 then ₹96 because the base changes.",
+    "blank": "Commission at 5% on ₹600 is ₹___.",
+    "answer": "30",
+    "reason": "Take 5/100 of 600.",
+    "pairs": [
+      [
+        "10% discount on ₹200",
+        "₹20 saved"
+      ],
+      [
+        "15% discount on ₹200",
+        "₹30 saved"
+      ]
+    ]
+  },
+  {
+    "book": "mh8-math",
+    "chapter": 10,
+    "statement": "The nonzero remainder has smaller degree than the divisor in polynomial division.",
+    "truth": true,
+    "explain": "Otherwise its leading term could be divided again.",
+    "blank": "The constant remainder when x² + 4 is divided by x is ___.",
+    "answer": "4",
+    "reason": "Write the dividend as x times x plus 4.",
+    "pairs": [
+      [
+        "(6x² + 3x) ÷ 3",
+        "2x² + x"
+      ],
+      [
+        "(6x² + 3x) ÷ 3x for x ≠ 0",
+        "2x + 1"
+      ]
+    ]
+  },
+  {
+    "book": "mh8-math",
+    "chapter": 11,
+    "statement": "The mode is always the largest observation.",
+    "truth": false,
+    "explain": "Mode depends on frequency, not size.",
+    "blank": "Find the arithmetic mean of 4, 5 and 9. It is ___.",
+    "answer": "6",
+    "reason": "The total 18 is shared among three observations.",
+    "pairs": [
+      [
+        "Mode of 1, 1, 5",
+        "1"
+      ],
+      [
+        "Range of 1, 1, 5",
+        "4"
+      ]
+    ]
+  },
+  {
+    "book": "mh8-math",
+    "chapter": 12,
+    "statement": "Subtracting the same number from both sides preserves equality.",
+    "truth": true,
+    "explain": "Equal quantities decrease by equal amounts.",
+    "blank": "For 3x − 4 = 14, x = ___.",
+    "answer": "6",
+    "reason": "Add 4 to obtain 3x = 18, then divide by 3.",
+    "pairs": [
+      [
+        "x + 5 = 8",
+        "x = 3"
+      ],
+      [
+        "2x = 8",
+        "x = 4"
+      ]
+    ]
+  },
+  {
+    "book": "mh8-math",
+    "chapter": 13,
+    "statement": "Equal corresponding angles alone guarantee congruence.",
+    "truth": false,
+    "explain": "Enlargement preserves angles but changes lengths.",
+    "blank": "The S in SSS stands for ___.",
+    "answer": "side",
+    "reason": "SSS compares all three corresponding side lengths.",
+    "pairs": [
+      [
+        "SAS",
+        "two sides and the included angle"
+      ],
+      [
+        "ASA",
+        "two angles and the included side"
+      ]
+    ]
+  },
+  {
+    "book": "mh8-math",
+    "chapter": 14,
+    "statement": "With annual compounding, unpaid interest joins the principal for the next year.",
+    "truth": true,
+    "explain": "The second year's interest uses the balance at the end of year one.",
+    "blank": "₹100 at 10% compounded annually for two years grows to ₹___.",
+    "answer": "121",
+    "reason": "Multiply 100 by 1.1 twice. The increase is ₹21.",
+    "pairs": [
+      [
+        "Simple interest on ₹200 at 10% for 2 years",
+        "₹40"
+      ],
+      [
+        "Annual compound interest on ₹200 at 10% for 2 years",
+        "₹42"
+      ]
+    ]
+  },
+  {
+    "book": "mh8-math",
+    "chapter": 15,
+    "statement": "Doubling the base of a triangle while keeping its altitude fixed doubles its area.",
+    "truth": true,
+    "explain": "The area is half the product of base and altitude.",
+    "blank": "A parallelogram with base 8 cm and perpendicular height 5 cm has area ___ cm².",
+    "answer": "40",
+    "reason": "Multiply 8 by 5, using the perpendicular height.",
+    "pairs": [
+      [
+        "Triangle of base 6 and height 4",
+        "12 square units"
+      ],
+      [
+        "Rectangle of length 6 and width 4",
+        "24 square units"
+      ]
+    ]
+  },
+  {
+    "book": "mh8-math",
+    "chapter": 16,
+    "statement": "Volume is measured in square units.",
+    "truth": false,
+    "explain": "A solid occupies three dimensions, so use cubic units.",
+    "blank": "A cube of edge 3 cm has total surface area ___ cm².",
+    "answer": "54",
+    "reason": "Each of six faces has area 9 cm².",
+    "pairs": [
+      [
+        "Volume of a cube with edge a",
+        "a³"
+      ],
+      [
+        "Lateral area of a cube with edge a",
+        "4a²"
+      ]
+    ]
+  },
+  {
+    "book": "mh8-math",
+    "chapter": 17,
+    "statement": "A diameter is a chord.",
+    "truth": true,
+    "explain": "Its endpoints lie on the circle and it passes through the centre.",
+    "blank": "The longest chord of a circle of radius 9 cm is ___ cm long.",
+    "answer": "18",
+    "reason": "The diameter is twice the radius.",
+    "pairs": [
+      [
+        "Minor arc",
+        "less than a semicircle"
+      ],
+      [
+        "Major arc",
+        "more than a semicircle"
+      ]
+    ]
+  },
+  {
+    "book": "mh8-science",
+    "chapter": 1,
+    "statement": "All microscopic organisms belong to a single kingdom.",
+    "truth": false,
+    "explain": "Being small does not determine cell structure or nutrition.",
+    "blank": "Mushrooms and yeasts belong to the kingdom ___.",
+    "answer": "fungi",
+    "reason": "Fungi absorb nutrients and lack chlorophyll.",
+    "pairs": [
+      [
+        "Amoeba",
+        "single-celled protist"
+      ],
+      [
+        "Yeast",
+        "single-celled fungus"
+      ]
+    ]
+  },
+  {
+    "book": "mh8-science",
+    "chapter": 2,
+    "statement": "Every disease can spread from one person to another.",
+    "truth": false,
+    "explain": "A deficiency disease results from lack of a nutrient.",
+    "blank": "A lack of vitamin C can lead to ___.",
+    "answer": "scurvy",
+    "reason": "Vitamin C helps keep connective tissues healthy. Its deficiency causes scurvy.",
+    "pairs": [
+      [
+        "Vitamin D deficiency in children",
+        "rickets"
+      ],
+      [
+        "Vitamin A deficiency",
+        "night blindness"
+      ]
+    ]
+  },
+  {
+    "book": "mh8-science",
+    "chapter": 3,
+    "statement": "At a fixed normal force a larger contact area reduces pressure.",
+    "truth": true,
+    "explain": "The force is spread over more area.",
+    "blank": "A normal force of 30 N on 5 m² exerts ___ Pa.",
+    "answer": "6",
+    "reason": "Divide the normal force by area, 30/5.",
+    "pairs": [
+      [
+        "Pressure",
+        "pascal"
+      ],
+      [
+        "Force",
+        "newton"
+      ]
+    ]
+  },
+  {
+    "book": "mh8-science",
+    "chapter": 4,
+    "statement": "A nearby compass can turn when current flows in a wire.",
+    "truth": true,
+    "explain": "An electric current creates a magnetic field around the wire.",
+    "blank": "The unit of electric current is the ___.",
+    "answer": "ampere",
+    "reason": "One ampere corresponds to one coulomb of charge per second.",
+    "pairs": [
+      [
+        "Ammeter",
+        "measures current"
+      ],
+      [
+        "Voltmeter",
+        "measures potential difference"
+      ]
+    ]
+  },
+  {
+    "book": "mh8-science",
+    "chapter": 5,
+    "statement": "A neutral atom has no charged particles.",
+    "truth": false,
+    "explain": "The positive and negative charges balance.",
+    "blank": "A neutral atom with 8 protons has ___ electrons.",
+    "answer": "8",
+    "reason": "Each electron balances one proton in charge.",
+    "pairs": [
+      [
+        "Neutron",
+        "no electric charge"
+      ],
+      [
+        "Proton",
+        "positive electric charge"
+      ]
+    ]
+  },
+  {
+    "book": "mh8-science",
+    "chapter": 6,
+    "statement": "A compound always has the same elements in a fixed mass ratio.",
+    "truth": true,
+    "explain": "A pure compound has a definite chemical composition.",
+    "blank": "Matter made of only one type of atom is an ___.",
+    "answer": "element",
+    "reason": "The atoms of an element have the same proton number.",
+    "pairs": [
+      [
+        "Air",
+        "mixture"
+      ],
+      [
+        "Pure water",
+        "compound"
+      ]
+    ]
+  },
+  {
+    "book": "mh8-science",
+    "chapter": 7,
+    "statement": "Every nonmetal is a poor electrical conductor.",
+    "truth": false,
+    "explain": "Graphite is a form of carbon that conducts electricity.",
+    "blank": "The ability to be drawn into wires is called ___.",
+    "answer": "ductility",
+    "reason": "Ductile materials can stretch into thin wires without breaking.",
+    "pairs": [
+      [
+        "Malleability",
+        "forming sheets"
+      ],
+      [
+        "Sonority",
+        "ringing sound when struck"
+      ]
+    ]
+  },
+  {
+    "book": "mh8-science",
+    "chapter": 8,
+    "statement": "Clear water is always free of pollutants.",
+    "truth": false,
+    "explain": "Some dissolved pollutants cannot be seen.",
+    "blank": "Unwanted sound that interferes with daily life is called ___ pollution.",
+    "answer": "noise",
+    "reason": "Excessive sound can disrupt sleep and harm hearing.",
+    "pairs": [
+      [
+        "Vehicle exhaust",
+        "air pollution"
+      ],
+      [
+        "Untreated sewage entering a river",
+        "water pollution"
+      ]
+    ]
+  },
+  {
+    "book": "mh8-science",
+    "chapter": 9,
+    "statement": "Preparing an emergency plan is part of disaster management.",
+    "truth": true,
+    "explain": "Planning reduces confusion during an emergency.",
+    "blank": "Moving people from a threatened area to safety is called ___.",
+    "answer": "evacuation",
+    "reason": "Evacuation reduces exposure to a hazard.",
+    "pairs": [
+      [
+        "Preparedness",
+        "practice drill before an event"
+      ],
+      [
+        "Recovery",
+        "rebuilding after damage"
+      ]
+    ]
+  },
+  {
+    "book": "mh8-science",
+    "chapter": 10,
+    "statement": "Animal cells have a rigid cellulose cell wall.",
+    "truth": false,
+    "explain": "Animal cells have a cell membrane but lack a cell wall.",
+    "blank": "The green pigment in chloroplasts is ___.",
+    "answer": "chlorophyll",
+    "reason": "Chlorophyll absorbs light used in photosynthesis.",
+    "pairs": [
+      [
+        "Nucleus",
+        "contains most genetic information in a plant cell"
+      ],
+      [
+        "Mitochondrion",
+        "releases energy through aerobic respiration"
+      ]
+    ]
+  },
+  {
+    "book": "mh8-science",
+    "chapter": 11,
+    "statement": "Arteries always carry oxygen-rich blood.",
+    "truth": false,
+    "explain": "The pulmonary artery carries oxygen-poor blood towards the lungs.",
+    "blank": "The muscular organ that pumps blood is the ___.",
+    "answer": "heart",
+    "reason": "Its chambers contract to move blood through blood vessels.",
+    "pairs": [
+      [
+        "Lungs",
+        "gas exchange"
+      ],
+      [
+        "Kidneys",
+        "filtering wastes from blood"
+      ]
+    ]
+  },
+  {
+    "book": "mh8-science",
+    "chapter": 12,
+    "statement": "An acid turns blue litmus red.",
+    "truth": true,
+    "explain": "Litmus changes colour depending on acidity.",
+    "blank": "A neutral aqueous solution at 25 °C has pH ___.",
+    "answer": "7",
+    "reason": "At this temperature pH 7 represents neutrality.",
+    "pairs": [
+      [
+        "Lemon juice",
+        "acidic"
+      ],
+      [
+        "Soap solution",
+        "basic"
+      ]
+    ]
+  },
+  {
+    "book": "mh8-science",
+    "chapter": 13,
+    "statement": "Melting ice produces a new substance.",
+    "truth": false,
+    "explain": "Both the solid and liquid are water. Only the state changes.",
+    "blank": "The smallest particle of an element that retains its chemical identity is an ___.",
+    "answer": "atom",
+    "reason": "Chemical changes rearrange atoms to form new substances.",
+    "pairs": [
+      [
+        "Covalent bond",
+        "shared electrons"
+      ],
+      [
+        "Ionic bond",
+        "attraction between opposite ions"
+      ]
+    ]
+  },
+  {
+    "book": "mh8-science",
+    "chapter": 14,
+    "statement": "Heat flows spontaneously from a hotter object to a colder one.",
+    "truth": true,
+    "explain": "Net heat transfer continues until thermal equilibrium is reached.",
+    "blank": "The SI unit of heat energy is the ___.",
+    "answer": "joule",
+    "reason": "Heat is transferred energy, measured in joules.",
+    "pairs": [
+      [
+        "Thermometer",
+        "measures temperature"
+      ],
+      [
+        "Calorimeter",
+        "helps measure heat transferred"
+      ]
+    ]
+  },
+  {
+    "book": "mh8-science",
+    "chapter": 15,
+    "statement": "Sound travels through a perfect vacuum.",
+    "truth": false,
+    "explain": "Sound needs matter to carry its vibrations.",
+    "blank": "Frequency is measured in ___.",
+    "answer": "hertz",
+    "reason": "One hertz means one cycle per second.",
+    "pairs": [
+      [
+        "Greater frequency",
+        "higher pitch"
+      ],
+      [
+        "Greater amplitude under the same conditions",
+        "louder sound"
+      ]
+    ]
+  },
+  {
+    "book": "mh8-science",
+    "chapter": 16,
+    "statement": "The angles of incidence and reflection are measured from the normal.",
+    "truth": true,
+    "explain": "The normal is perpendicular to the reflecting surface.",
+    "blank": "For an incidence angle of 37° the reflection angle is ___°.",
+    "answer": "37",
+    "reason": "The angles measured from the normal are equal.",
+    "pairs": [
+      [
+        "Incident ray",
+        "travels towards the mirror"
+      ],
+      [
+        "Reflected ray",
+        "travels away from the mirror"
+      ]
+    ]
+  },
+  {
+    "book": "mh8-science",
+    "chapter": 17,
+    "statement": "All plastics soften repeatedly on heating.",
+    "truth": false,
+    "explain": "Thermosetting materials retain a permanent network after setting.",
+    "blank": "Name the five-letter synthetic fibre used in ropes and beginning with N. ___",
+    "answer": "nylon",
+    "reason": "Nylon fibres are strong and useful for making ropes.",
+    "pairs": [
+      [
+        "PVC",
+        "thermoplastic"
+      ],
+      [
+        "Bakelite",
+        "thermosetting material"
+      ]
+    ]
+  },
+  {
+    "book": "mh8-science",
+    "chapter": 18,
+    "statement": "Decomposers help return nutrients to an ecosystem.",
+    "truth": true,
+    "explain": "They break down dead material into simpler substances.",
+    "blank": "An animal that eats only plants is a ___.",
+    "answer": "herbivore",
+    "reason": "Herbivores obtain energy from plant matter.",
+    "pairs": [
+      [
+        "Grass",
+        "producer"
+      ],
+      [
+        "Grasshopper eating grass",
+        "primary consumer"
+      ]
+    ]
+  },
+  {
+    "book": "mh8-science",
+    "chapter": 19,
+    "statement": "All stars end their lives as black holes.",
+    "truth": false,
+    "explain": "A star's mass strongly influences its end state. The Sun will leave a white dwarf.",
+    "blank": "The process joining light nuclei to release energy in stars is nuclear ___.",
+    "answer": "fusion",
+    "reason": "In the Sun’s core hydrogen nuclei ultimately combine to form helium.",
+    "pairs": [
+      [
+        "Sun",
+        "main-sequence star"
+      ],
+      [
+        "White dwarf",
+        "dense stellar remnant"
+      ]
+    ]
+  }
+]

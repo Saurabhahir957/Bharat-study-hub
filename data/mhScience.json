@@ -1,0 +1,648 @@
+[
+  {
+    "book": "mh8-science",
+    "chapter": 1,
+    "objective": "Explain why scientists group living things by features that they share.",
+    "concept": "A whale and a fish both swim, yet a whale breathes with lungs and feeds its young with milk. Classifying living things depends on deep similarities. Even microscopic life includes several kinds of organisms. Bacteria lack a membrane-bound nucleus. Amoeba and yeast each have a nucleus, yet belong to different groups because other features differ.",
+    "definition": "Classification means arranging organisms in groups using shared characteristics. A microorganism is an organism too small to see clearly with the unaided eye.",
+    "rule": "In the five-kingdom model, consider cell structure, number of cells and method of obtaining food. Viruses have no cellular structure and fall outside these five kingdoms.",
+    "example": "A textbook groups mushrooms with microscopic yeast. The difference in size seems surprising until we compare their nutrition. Both absorb nutrients from their surroundings and have fungal cell walls. Both belong to Fungi.",
+    "tip": "In a comparison table, give both organisms an entry under the same feature, such as presence of a membrane-bound nucleus.",
+    "mistake": "Small size alone cannot place an organism in the bacterial group. Many tiny organisms have a nucleus.",
+    "recap": "Compare several characteristics before naming a group. Organisms in a single kingdom can differ greatly in size.",
+    "quiz": [
+      {
+        "question": "Which feature separates yeast from bacteria?",
+        "options": [
+          "Being microscopic",
+          "Having only one cell",
+          "A membrane-bound nucleus"
+        ],
+        "correct": 2,
+        "why": "Yeast has a membrane around its nucleus. Bacteria lack that structure. Both can be microscopic and single-celled."
+      },
+      {
+        "question": "Why does the five-kingdom model exclude viruses?",
+        "options": [
+          "They lack cells",
+          "They all live in water",
+          "They are all visible to the eye"
+        ],
+        "correct": 0,
+        "why": "The five kingdoms describe cellular life. A virus has no cellular structure."
+      }
+    ]
+  },
+  {
+    "book": "mh8-science",
+    "chapter": 2,
+    "objective": "Distinguish a disease cause from its symptoms and route of spread.",
+    "concept": "Good health includes physical, mental and social wellbeing. Infectious diseases involve agents such as viruses or bacteria. Some travel through the air, others through contaminated water or a carrier. Noncommunicable conditions such as a nutritional deficiency do not pass from person to person in this way.",
+    "definition": "A symptom is a change a person experiences, such as a headache. A vector is a living carrier that can transmit a disease-causing agent between hosts.",
+    "rule": "Match a prevention measure to the route it interrupts. Different causes can produce similar symptoms, so a symptom alone cannot establish a diagnosis.",
+    "example": "A class compares dengue with iron-deficiency anaemia. A mosquito can carry the dengue virus. Iron deficiency involves a shortage of a nutrient. Mosquito screens address one transmission route, while balanced nutrition helps meet iron needs.",
+    "tip": "Write the cause, route and prevention measure in separate columns. Use a dash for transmission if the condition is noncommunicable.",
+    "mistake": "Calling the mosquito the cause of dengue confuses the carrier with the virus.",
+    "recap": "Identify the cause first. Then explain whether transmission occurs and how a suitable preventive measure helps.",
+    "quiz": [
+      {
+        "question": "In dengue transmission, what role can a mosquito play?",
+        "options": [
+          "Symptom",
+          "Vector",
+          "Nutrient"
+        ],
+        "correct": 1,
+        "why": "A vector carries an infectious agent. In this case the agent is a virus."
+      },
+      {
+        "question": "Which condition does not spread through ordinary contact?",
+        "options": [
+          "Measles",
+          "Iron-deficiency anaemia",
+          "The common cold"
+        ],
+        "correct": 1,
+        "why": "Iron-deficiency anaemia is linked to insufficient available iron. Measles and colds are infections."
+      }
+    ]
+  },
+  {
+    "book": "mh8-science",
+    "chapter": 3,
+    "objective": "Predict how changing force or contact area affects pressure.",
+    "concept": "A force can change speed, direction or shape. Two equal and opposite forces acting on the same object balance. Even a balanced object can press on a surface. A narrow strap concentrates the force of a bag on less skin. A wide strap spreads the same force over more skin.",
+    "definition": "Pressure is the normal force on a surface per unit area. Normal means perpendicular to that surface.",
+    "rule": "P = F ÷ A. With force in newtons and area in square metres, the unit is the pascal. 1 Pa = 1 N/m².",
+    "example": "A box pushes down with 120 N on a base of 0.30 m². Its pressure is 120 ÷ 0.30 = 400 Pa. Turn the box onto a face of area 0.15 m². The force stays at 120 N, so pressure doubles to 800 Pa.",
+    "tip": "Convert square centimetres to square metres by dividing by 10,000. Show the area of all touching surfaces together.",
+    "mistake": "Equal forces can produce different pressures. Always check the area.",
+    "recap": "At fixed area, more normal force raises pressure. At fixed force, a larger contact area lowers it.",
+    "quiz": [
+      {
+        "question": "A bench exerts 90 N over 0.03 m². What pressure does it exert?",
+        "options": [
+          "2.7 Pa",
+          "3,000 Pa",
+          "30 Pa"
+        ],
+        "correct": 1,
+        "why": "Divide force by contact area. 90 ÷ 0.03 = 3,000 Pa."
+      },
+      {
+        "question": "Why do wide tyres help a vehicle cross soft ground?",
+        "options": [
+          "They remove gravity",
+          "They reduce the mass to zero",
+          "They spread the load over more ground"
+        ],
+        "correct": 2,
+        "why": "With the same load distributed over a larger area, the ground experiences less pressure."
+      }
+    ]
+  },
+  {
+    "book": "mh8-science",
+    "chapter": 4,
+    "objective": "Relate the flow of electric charge to the magnetic effect around a conductor.",
+    "concept": "A cell supplies a potential difference. In a closed conducting loop, charge can flow through each component. A compass near a current-carrying wire responds to the magnetic field around the wire. The fields from the turns in a coil can reinforce one another, giving a strong field inside the coil.",
+    "definition": "Electric current is charge passing a point per unit time. An electromagnet produces a magnetic field using current in a coil, often around a soft iron core.",
+    "rule": "I = Q ÷ t. One ampere means one coulomb of charge per second. Reversing the current reverses the direction of its magnetic field.",
+    "example": "In a model crane, 12 C passes through a coil in 6 s. The average current is 12 ÷ 6 = 2 A. Opening the switch breaks the path. The current stops and the soft iron core loses most of its magnetism, releasing the load.",
+    "tip": "In a circuit diagram, follow a continuous path from one terminal of the cell back to the other.",
+    "mistake": "A switch interrupts current throughout a simple series loop, even if it is placed after the lamp.",
+    "recap": "Current needs a closed path. Its magnetic effect lets an electrical switch control attraction.",
+    "quiz": [
+      {
+        "question": "A charge of 18 C passes a point in 3 s. Find the average current.",
+        "options": [
+          "54 A",
+          "15 A",
+          "6 A"
+        ],
+        "correct": 2,
+        "why": "Current is the charge divided by elapsed time, giving 18 ÷ 3 = 6 A."
+      },
+      {
+        "question": "What happens to the poles of a coil if the current reverses?",
+        "options": [
+          "They swap ends",
+          "Both become north poles",
+          "The coil loses its turns"
+        ],
+        "correct": 0,
+        "why": "The direction of the magnetic field reverses while the shape of the coil stays the same."
+      }
+    ]
+  },
+  {
+    "book": "mh8-science",
+    "chapter": 5,
+    "objective": "Use atomic and mass numbers to find the particles in an atom.",
+    "concept": "The tiny central nucleus contains protons and usually neutrons. Electrons occupy the region around it. A proton has one positive charge and an electron has an equal negative charge. Neutrons carry no net charge. Atoms with the same number of protons belong to the same element.",
+    "definition": "Isotopes are atoms of one element with different numbers of neutrons. An ion is a particle with a net electric charge.",
+    "rule": "Atomic number Z = protons. Mass number A = protons + neutrons. A neutral atom has equal numbers of protons and electrons.",
+    "example": "A neutral chlorine atom has Z = 17 and A = 35. It has 17 protons, 35 − 17 = 18 neutrons and 17 electrons. If it gains one electron, its charge becomes −1 and its nucleus is unchanged.",
+    "tip": "Write protons, neutrons and electrons on three lines. Check the charge by subtracting electron count from proton count.",
+    "mistake": "Mass number counts particles in a particular nucleus. A decimal atomic mass in a periodic table is a different quantity.",
+    "recap": "Protons identify the element, neutrons distinguish isotopes, and the balance of protons and electrons determines charge.",
+    "quiz": [
+      {
+        "question": "An atom has Z = 12 and A = 25. How many neutrons does it have?",
+        "options": [
+          "13",
+          "12",
+          "37"
+        ],
+        "correct": 0,
+        "why": "The 25 nuclear particles include 12 protons. The other 13 are neutrons."
+      },
+      {
+        "question": "Two isotopes of carbon differ in which count?",
+        "options": [
+          "Protons",
+          "Neutrons",
+          "Atomic number"
+        ],
+        "correct": 1,
+        "why": "Both are carbon and have six protons. Their neutron counts differ."
+      }
+    ]
+  },
+  {
+    "book": "mh8-science",
+    "chapter": 6,
+    "objective": "Classify a sample as an element, compound or mixture using its composition.",
+    "concept": "Water is made from hydrogen and oxygen chemically joined in a fixed proportion. Its properties differ greatly from those of either element. Sea water contains water and several dissolved salts. Their amounts vary by location, and the substances can be separated by physical methods.",
+    "definition": "An element contains one kind of atom. A compound contains two or more elements chemically combined in a fixed ratio. A mixture contains substances physically combined.",
+    "rule": "In a formula, a subscript counts the atoms immediately before it, or the group inside the preceding brackets. A missing subscript means one.",
+    "example": "A label shows Ca(OH)₂. One calcium atom goes with two OH groups. Count 1 calcium, 2 oxygen and 2 hydrogen atoms per formula unit, giving 5 atoms in total.",
+    "tip": "Ask whether the composition can vary. Then check whether physical separation into different substances is possible.",
+    "mistake": "A clear, uniform liquid can be a mixture. Dissolved substances can be invisible.",
+    "recap": "A formula describes a fixed composition. A mixture can look uniform even when its proportions vary.",
+    "quiz": [
+      {
+        "question": "How many oxygen atoms are represented in one molecule of CO₂?",
+        "options": [
+          "2",
+          "1",
+          "3"
+        ],
+        "correct": 0,
+        "why": "The subscript 2 follows O. There is one carbon atom and there are two oxygen atoms."
+      },
+      {
+        "question": "Which sample has a variable composition?",
+        "options": [
+          "Salt water",
+          "Pure oxygen",
+          "Pure carbon dioxide"
+        ],
+        "correct": 0,
+        "why": "Salt water can contain different proportions of salt and water. The two pure substances have defined compositions."
+      }
+    ]
+  },
+  {
+    "book": "mh8-science",
+    "chapter": 7,
+    "objective": "Choose a material by connecting its properties to its intended use.",
+    "concept": "Many metals transfer heat and electricity well. Their structure also lets them change shape under force without breaking easily. Many solid nonmetals are brittle and conduct poorly. Exceptions matter. Graphite, a form of carbon, conducts electricity, and the metal mercury is liquid at ordinary room temperature.",
+    "definition": "Malleability is the ability to be beaten into sheets. Ductility is the ability to be drawn into wires.",
+    "rule": "Use several properties to classify a material. For a practical choice, state the property and then explain how it performs the required job.",
+    "example": "Copper carries electric current and can be drawn into long, thin strands, so it suits a flexible cable. Its plastic coating resists electric current and keeps adjacent conductors separate. The two materials solve different problems.",
+    "tip": "For a two-mark answer on metal foil, name malleability and then explain how it permits a thin sheet.",
+    "mistake": "Graphite shows why electrical conductivity by itself cannot identify every metal.",
+    "recap": "Sheet making depends on malleability, wire drawing on ductility and electrical use on conductivity.",
+    "quiz": [
+      {
+        "question": "Which property is needed to draw aluminium into wire?",
+        "options": [
+          "Brittleness",
+          "Transparency",
+          "Ductility"
+        ],
+        "correct": 2,
+        "why": "A ductile substance can be stretched into a wire without snapping."
+      },
+      {
+        "question": "Which example shows that a nonmetal can conduct electricity?",
+        "options": [
+          "Graphite",
+          "Iron",
+          "Aluminium"
+        ],
+        "correct": 0,
+        "why": "Graphite is a form of carbon, a nonmetal. The other choices are metals."
+      }
+    ]
+  },
+  {
+    "book": "mh8-science",
+    "chapter": 8,
+    "objective": "Trace a pollutant from its source to an effect and a practical control.",
+    "concept": "Pollution occurs when substances or energy enter the environment at levels that cause harm. Dust and smoke affect air. Wastewater can change water quality. Excessive sound can disturb sleep and concentration. Pollutants can move between places, so a river may carry the effects of a discharge downstream.",
+    "definition": "A pollutant is a substance or form of energy that harms living things or the environment at the level present.",
+    "rule": "Describe the source, route and affected organism or place. Aim to reduce pollution at the source before trying to clean up the damage.",
+    "example": "Heavy rain washes excess plant nutrients from fields into a pond. Algae may grow quickly. When much of this material dies, decomposition uses dissolved oxygen. Fish may then struggle. A strip of vegetation can help slow runoff before it enters the pond.",
+    "tip": "Link each solution to the cause. Wastewater treatment addresses water quality, while controlling loudspeakers addresses noise.",
+    "mistake": "Clear water can still contain dissolved pollutants. Appearance alone cannot establish safety.",
+    "recap": "Track where the pollutant travels and how it causes harm before choosing a control.",
+    "quiz": [
+      {
+        "question": "Which action directly reduces traffic noise near a school?",
+        "options": [
+          "Adding more streetlights",
+          "Painting the school wall",
+          "Avoiding unnecessary honking"
+        ],
+        "correct": 2,
+        "why": "A horn is a source of sound. Reducing unnecessary use cuts noise at the source."
+      },
+      {
+        "question": "Why can decay of a large algal bloom harm fish?",
+        "options": [
+          "It can reduce dissolved oxygen",
+          "It converts all water to oil",
+          "It removes gravity"
+        ],
+        "correct": 0,
+        "why": "Decomposers use dissolved oxygen during aerobic breakdown, leaving less oxygen available for fish."
+      }
+    ]
+  },
+  {
+    "book": "mh8-science",
+    "chapter": 9,
+    "objective": "Distinguish a hazard from disaster risk and identify stages of disaster management.",
+    "concept": "A hazard such as a flood can affect people differently. A house beside a river is more exposed than one far uphill. Weak construction can make damage worse. Useful warnings, accessible routes and prepared helpers can reduce the consequences. Management starts before an emergency and continues after it.",
+    "definition": "Vulnerability means how easily people or property can be harmed. Preparedness means planning and practising how to act safely.",
+    "rule": "Mitigation reduces possible damage, preparedness builds readiness, response addresses immediate needs and recovery restores daily life.",
+    "example": "A school improves drainage before the monsoon. That is mitigation. It practises an evacuation drill as preparedness. During a flood warning, staff follow official instructions and account for pupils. Later, repairs and reopening form part of recovery.",
+    "tip": "When naming a stage, say what the action achieves. Two actions before a flood can serve different purposes.",
+    "mistake": "A hazard does not always become a disaster. Exposure and vulnerability affect the impact.",
+    "recap": "Reduce risk early, prepare people, follow authorities during danger and restore services safely afterwards.",
+    "quiz": [
+      {
+        "question": "Which activity is an example of preparedness?",
+        "options": [
+          "Repairing a damaged bridge after a flood",
+          "Recording last year’s rainfall alone",
+          "Practising a school evacuation drill"
+        ],
+        "correct": 2,
+        "why": "A drill builds readiness by rehearsing what people should do."
+      },
+      {
+        "question": "Why might the same flood affect two settlements differently?",
+        "options": [
+          "All buildings are equally strong",
+          "Water ignores elevation",
+          "Their levels of exposure and vulnerability differ"
+        ],
+        "correct": 2,
+        "why": "Location, building strength and access to help can change the damage a settlement experiences."
+      }
+    ]
+  },
+  {
+    "book": "mh8-science",
+    "chapter": 10,
+    "objective": "Connect cell structures to the work they perform.",
+    "concept": "A cell is a working unit with a boundary and organised contents. The cell membrane regulates movement of substances. Cytoplasm contains structures with specialised jobs. In a typical plant or animal cell, the nucleus holds most genetic information. Mitochondria release usable energy from food during aerobic respiration.",
+    "definition": "An organelle is a specialised structure within a cell. A chloroplast captures light energy for photosynthesis. A vacuole can store water and dissolved substances.",
+    "rule": "Plant cells have a cell wall outside the membrane. Green plant tissues usually contain chloroplasts. Both plants and animals need energy from respiration.",
+    "example": "A leaf cell in sunlight can make sugars in chloroplasts. An underground root cell usually lacks chloroplasts and receives sugars from other parts of the plant. Both cells use mitochondria to obtain usable energy.",
+    "tip": "In a labelled plant cell, draw the membrane just inside the wall. Leave space for a large central vacuole.",
+    "mistake": "Plants also respire. Making sugars and releasing energy from them are different processes.",
+    "recap": "Membranes regulate movement, chloroplasts capture light and mitochondria help release energy.",
+    "quiz": [
+      {
+        "question": "Which structure regulates movement across the cell boundary?",
+        "options": [
+          "Cell membrane",
+          "Chloroplast",
+          "Nucleus"
+        ],
+        "correct": 0,
+        "why": "The selectively permeable membrane controls entry and exit of many substances."
+      },
+      {
+        "question": "Which structure is usually absent in an underground root cell but common in a green leaf cell?",
+        "options": [
+          "Cell membrane",
+          "Chloroplast",
+          "Cytoplasm"
+        ],
+        "correct": 1,
+        "why": "Chloroplasts use light in photosynthesis. Root cells underground usually receive little or no light."
+      }
+    ]
+  },
+  {
+    "book": "mh8-science",
+    "chapter": 11,
+    "objective": "Explain how breathing and blood circulation supply working muscles.",
+    "concept": "Air reaches tiny air sacs in the lungs. Oxygen moves into blood across their thin walls. Red blood cells carry oxygen using haemoglobin. The heart pumps this blood to tissues. Carbon dioxide produced by cells travels back to the lungs in blood and leaves during exhalation.",
+    "definition": "An organ system is a group of organs working together. Arteries carry blood away from the heart, veins carry it towards the heart and capillaries allow exchange with tissues.",
+    "rule": "Trace the loop in order. The right side of the heart sends blood to the lungs. The left side sends returning oxygen-rich blood to the body.",
+    "example": "Climbing stairs increases energy demand in leg muscles. The muscles use more oxygen and release more carbon dioxide. Faster breathing helps exchange gases, while a faster heartbeat helps transport them.",
+    "tip": "Use arrows when drawing a circulation pathway. Include the heart twice in one journey from body to lungs and back to body.",
+    "mistake": "Calling every artery oxygen-rich fails for the pulmonary artery, which carries oxygen-poor blood to the lungs.",
+    "recap": "Breathing exchanges gases with the environment. Circulation links that exchange to each tissue.",
+    "quiz": [
+      {
+        "question": "Which blood vessels carry blood away from the heart?",
+        "options": [
+          "Veins",
+          "Air sacs",
+          "Arteries"
+        ],
+        "correct": 2,
+        "why": "Direction of flow defines an artery regardless of the oxygen it carries."
+      },
+      {
+        "question": "Where does most gas exchange between air and blood occur?",
+        "options": [
+          "Windpipe",
+          "Air sacs of the lungs",
+          "Stomach"
+        ],
+        "correct": 1,
+        "why": "The air sacs have thin walls, a large surface and many nearby capillaries."
+      }
+    ]
+  },
+  {
+    "book": "mh8-science",
+    "chapter": 12,
+    "objective": "Interpret indicator colours and explain neutralisation in water.",
+    "concept": "An acid increases the amount of hydrogen ions in water. A base can accept hydrogen ions. A soluble base is called an alkali and increases hydroxide ions in water. Indicator colour changes provide evidence about a solution without tasting it.",
+    "definition": "An indicator changes colour over a range of acidity. Neutralisation is a reaction in which an acid and a base counteract each other.",
+    "rule": "Acids turn blue litmus red. Bases turn red litmus blue. Neutral solutions leave both unchanged. An acid reacting with a metal hydroxide produces a salt and water.",
+    "example": "A paper record shows blue litmus stayed blue in liquid A. That alone allows a neutral or basic solution. Red litmus turned blue in A, which supports the conclusion that A is basic.",
+    "tip": "State the original and final colour of each indicator. Use only observations provided in a question or teacher demonstration.",
+    "mistake": "An unchanged strip cannot always identify a neutral solution. Never taste an unknown liquid to test it.",
+    "recap": "Use both litmus observations together. The final acidity after mixing depends on the amounts that react.",
+    "quiz": [
+      {
+        "question": "Which observation supports the presence of an acid?",
+        "options": [
+          "Red litmus turns blue",
+          "Blue litmus stays blue",
+          "Blue litmus turns red"
+        ],
+        "correct": 2,
+        "why": "An acid causes the colour change from blue to red. A base gives the reverse change with red litmus."
+      },
+      {
+        "question": "What forms when hydrochloric acid exactly neutralises sodium hydroxide?",
+        "options": [
+          "Only oxygen",
+          "Sodium chloride and water",
+          "Only hydrogen"
+        ],
+        "correct": 1,
+        "why": "The hydrogen and hydroxide ions form water. Sodium and chloride ions remain in solution."
+      }
+    ]
+  },
+  {
+    "book": "mh8-science",
+    "chapter": 13,
+    "objective": "Distinguish a chemical change from a physical change and explain bonding with outer electrons.",
+    "concept": "In a physical change such as melting, particles of the same substance rearrange. In a chemical change, atoms join in new ways and form different substances. Chemical bonds hold atoms or ions together. The outer electrons help explain how these bonds arise.",
+    "definition": "An ionic bond is the attraction between oppositely charged ions. A covalent bond involves atoms sharing electron pairs.",
+    "rule": "Count atoms of each element on both sides of an equation. Change coefficients in front of formulas to balance it. Keep the formulas themselves fixed.",
+    "example": "In 2H₂ + O₂ → 2H₂O, the left side has four hydrogen atoms and two oxygen atoms. Two water molecules on the right contain the same counts. The atoms are conserved even though the properties of water differ from the gases.",
+    "tip": "Draw a tally for each element, remembering to multiply subscripts by the coefficient.",
+    "mistake": "Bubbles can appear when water boils. Bubbles alone do not prove a new substance formed.",
+    "recap": "A chemical change rearranges atoms. Bonding explains how particles stay together in the resulting substance.",
+    "quiz": [
+      {
+        "question": "Which change creates a new substance?",
+        "options": [
+          "Ice melting",
+          "Rust forming on iron",
+          "Glass breaking"
+        ],
+        "correct": 1,
+        "why": "Rust contains iron compounds formed by reaction. Melting and breaking alter form."
+      },
+      {
+        "question": "How many oxygen atoms does 3CO₂ represent?",
+        "options": [
+          "6",
+          "3",
+          "2"
+        ],
+        "correct": 0,
+        "why": "Three molecules each contain two oxygen atoms, giving 3 × 2 = 6."
+      }
+    ]
+  },
+  {
+    "book": "mh8-science",
+    "chapter": 14,
+    "objective": "Explain the direction of heat flow and convert Celsius to Fahrenheit.",
+    "concept": "Two cups can have the same temperature yet contain different amounts of water. Heating the larger quantity through the same temperature rise generally takes more energy. Energy moves spontaneously from a warmer object to a cooler one until they reach thermal equilibrium in an isolated system.",
+    "definition": "Temperature tells how hot or cold an object is. Heat is energy transferred because of a temperature difference. Thermal expansion is an increase in dimensions on heating.",
+    "rule": "Temperature in °F = (temperature in °C × 9 ÷ 5) + 32. For a temperature change, multiply only by 9 ÷ 5.",
+    "example": "A weather report gives 30 °C. Multiply 30 by 9 and divide by 5 to get 54. Add 32 to get 86 °F. A rise of 5 °C increases this reading by 9 °F to 95 °F.",
+    "tip": "Write the scale after the number. Check the conversion using 0 °C = 32 °F.",
+    "mistake": "Heat can enter melting ice without raising its temperature. Energy is needed for the change of state.",
+    "recap": "Heat flows down a temperature difference. Temperature scales use different zero points and step sizes.",
+    "quiz": [
+      {
+        "question": "Which Fahrenheit reading equals 20 °C?",
+        "options": [
+          "68 °F",
+          "36 °F",
+          "52 °F"
+        ],
+        "correct": 0,
+        "why": "20 × 9 ÷ 5 = 36. Adding the offset of 32 gives 68."
+      },
+      {
+        "question": "Why are small gaps left between some bridge sections?",
+        "options": [
+          "To allow thermal expansion",
+          "To prevent all heat transfer",
+          "To stop gravity"
+        ],
+        "correct": 0,
+        "why": "Bridge materials generally expand in warm weather. Space for expansion helps prevent buckling."
+      }
+    ]
+  },
+  {
+    "book": "mh8-science",
+    "chapter": 15,
+    "objective": "Relate pitch and loudness to the vibration that produces a sound.",
+    "concept": "A vibrating drum skin pushes nearby air particles together and then lets them spread apart. Regions of high and low pressure travel through air to the ear. The air particles oscillate close to their original positions as the wave carries energy forward. Sound requires a material medium.",
+    "definition": "Frequency is the number of complete vibrations per second, measured in hertz. Amplitude is the greatest displacement from the resting position.",
+    "rule": "Frequency = number of vibrations ÷ time in seconds. Higher frequency gives higher pitch. At the same frequency and distance, increasing amplitude generally increases loudness.",
+    "example": "A tuning fork completes 880 vibrations in 2 s. Its frequency is 880 ÷ 2 = 440 Hz. A second fork at 220 Hz makes half as many vibrations each second and sounds lower in pitch.",
+    "tip": "On a displacement–time graph compare the number of cycles over equal times for pitch and the height above the centre line for amplitude.",
+    "mistake": "Striking a drum harder usually changes loudness much more than pitch.",
+    "recap": "Vibrations produce sound. Frequency sets pitch and amplitude influences loudness.",
+    "quiz": [
+      {
+        "question": "A string completes 600 vibrations in 3 s. Find its frequency.",
+        "options": [
+          "200 Hz",
+          "1,800 Hz",
+          "603 Hz"
+        ],
+        "correct": 0,
+        "why": "Divide the vibration count by the duration. 600 ÷ 3 gives 200 vibrations per second."
+      },
+      {
+        "question": "Why does sound fail to cross a perfect vacuum?",
+        "options": [
+          "There are no particles to transmit vibrations",
+          "Light travels too fast",
+          "Its pitch becomes very low"
+        ],
+        "correct": 0,
+        "why": "Sound needs interacting particles. A vacuum contains none."
+      }
+    ]
+  },
+  {
+    "book": "mh8-science",
+    "chapter": 16,
+    "objective": "Construct a reflected ray and predict the image position in a plane mirror.",
+    "concept": "When light hits a smooth mirror it changes direction. Imagine a straight line perpendicular to the mirror at the point of incidence. This normal is the reference for both angles. Reflected rays entering your eyes seem to come from a point behind the mirror.",
+    "definition": "The angle of incidence lies between the incoming ray and the normal. A virtual image is formed where rays appear to meet when traced backwards.",
+    "rule": "The angle of reflection equals the angle of incidence. The incident ray, reflected ray and normal lie in one plane. Image distance behind a plane mirror equals object distance in front.",
+    "example": "A ray makes 25° with the mirror surface. The normal forms 90° with that surface, so the angle of incidence is 90° − 25° = 65°. Draw the reflected ray 65° from the normal on the other side.",
+    "tip": "Use a ruler for the normal and put arrowheads on both rays. Mark the equal angles beside the normal.",
+    "mistake": "Measuring from the surface gives the complementary angle. A virtual image cannot be caught on a screen at its apparent position.",
+    "recap": "Draw the normal first. Equal angles determine direction, and equal distances locate the plane mirror image.",
+    "quiz": [
+      {
+        "question": "A book is 30 cm in front of a plane mirror. What is its distance from its image?",
+        "options": [
+          "30 cm",
+          "15 cm",
+          "60 cm"
+        ],
+        "correct": 2,
+        "why": "The image is 30 cm behind the mirror. The full separation is 30 + 30 cm."
+      },
+      {
+        "question": "A light ray travels along the normal towards a mirror. What is the reflection angle?",
+        "options": [
+          "0°",
+          "45°",
+          "90°"
+        ],
+        "correct": 0,
+        "why": "The incident angle is zero and the reflected ray retraces the path."
+      }
+    ]
+  },
+  {
+    "book": "mh8-science",
+    "chapter": 17,
+    "objective": "Connect the properties of manufactured materials with useful choices and waste reduction.",
+    "concept": "Manufacturers transform raw materials to obtain useful properties. Glass can be transparent and rigid but brittle. Plastics are often light and resist water. Many synthetic fibres are strong and dry quickly. A useful property such as durability can also make discarded material persist for years.",
+    "definition": "A polymer is a large molecule built from repeated smaller units. A thermoplastic softens on heating and can be reshaped. A cured thermosetting plastic cannot simply be remelted and reshaped.",
+    "rule": "Judge a material over its whole life. Consider function, durability, repair, reuse and the local options for collection and recycling.",
+    "example": "A school replaces disposable event signs with a durable board and removable lettering. Over eight events one board replaces eight single-use boards, avoiding seven replacements. The overall benefit also depends on manufacture and disposal.",
+    "tip": "In a comparison answer, connect each property to a particular job. Transparent glass suits windows because it transmits visible light.",
+    "mistake": "A recycling symbol alone cannot guarantee that a local facility accepts the item. Never burn plastic waste.",
+    "recap": "Choose materials for their purpose and reduce waste through reuse and responsible disposal.",
+    "quiz": [
+      {
+        "question": "Which property makes glass useful in a clear window?",
+        "options": [
+          "Brittleness",
+          "Opacity",
+          "Transparency"
+        ],
+        "correct": 2,
+        "why": "Transparent materials transmit light and let us see through them. Brittle materials fracture easily."
+      },
+      {
+        "question": "Which material category can generally be softened and reshaped repeatedly by heating?",
+        "options": [
+          "Cured thermosetting plastic",
+          "Fired pottery",
+          "Thermoplastic"
+        ],
+        "correct": 2,
+        "why": "Thermoplastics soften when warmed sufficiently. Cured thermosetting plastics have a network that prevents simple remelting."
+      }
+    ]
+  },
+  {
+    "book": "mh8-science",
+    "chapter": 18,
+    "objective": "Follow energy and matter through an ecosystem using food chains.",
+    "concept": "An ecosystem includes organisms and physical factors such as water, light and soil. Producers capture light energy in food. Consumers obtain energy by eating other organisms. Decomposers break down dead matter, returning nutrients to the environment. Several feeding relationships connect to form a food web.",
+    "definition": "A trophic level is a feeding position in a food chain. A primary consumer feeds on producers. A secondary consumer feeds on primary consumers.",
+    "rule": "Draw each food-chain arrow from the food to the organism that consumes it. Matter cycles, while energy flows through the system and much eventually leaves as heat.",
+    "example": "In grass → grasshopper → frog → snake, grass is the producer. The grasshopper is the primary consumer. If grass becomes scarce, fewer grasshoppers may survive, reducing the food available to frogs. Other foods in a real web can modify this effect.",
+    "tip": "When predicting a population change, give the feeding link that supports your prediction and explain any assumption about alternative foods.",
+    "mistake": "The arrow shows where energy goes. A predator points towards prey only in a diagram explicitly using a different convention.",
+    "recap": "Food webs show interdependence. Producers supply food, consumers transfer energy and decomposers help recycle nutrients.",
+    "quiz": [
+      {
+        "question": "In a chain of leaves → caterpillar → bird, which is the primary consumer?",
+        "options": [
+          "Caterpillar",
+          "Bird",
+          "Leaf-producing plant"
+        ],
+        "correct": 0,
+        "why": "The caterpillar obtains energy directly from the producer. The bird eats the primary consumer."
+      },
+      {
+        "question": "What role do decomposers play?",
+        "options": [
+          "Create sunlight",
+          "Prevent all energy loss",
+          "Return nutrients from dead matter"
+        ],
+        "correct": 2,
+        "why": "Decomposers release nutrients that can become available to producers. Energy still leaves the ecosystem as heat."
+      }
+    ]
+  },
+  {
+    "book": "mh8-science",
+    "chapter": 19,
+    "objective": "Explain why stars shine and why their final stages depend on mass.",
+    "concept": "Gravity draws gas and dust together into a dense, hot protostar. When its core becomes hot and dense enough, hydrogen nuclei can fuse to form helium and release energy. During the long main sequence stage, outward pressure balances the inward pull of gravity. The star changes when its core fuel supply changes.",
+    "definition": "Nuclear fusion joins light atomic nuclei. A light-year is the distance light travels in a year. A white dwarf is a small, dense remnant left by a star like the Sun.",
+    "rule": "A Sun-like star expands into a red giant, sheds outer layers and leaves a white dwarf. A much more massive star may undergo a supernova and leave a neutron star or a black hole.",
+    "example": "Light from a star 40 light-years away takes about 40 years to reach us. If we see a sudden brightening today, it happened there about 40 years ago. Astronomers observe different stars at many stages to piece together their long lives.",
+    "tip": "Draw a branching sequence after the main sequence stage. Label one path Sun-like and the other much more massive.",
+    "mistake": "A light-year measures distance. Also, having more fuel need not mean a longer life because massive stars use their fuel much faster.",
+    "recap": "Gravity gathers matter, fusion powers main sequence stars, and mass strongly influences how a star ends.",
+    "quiz": [
+      {
+        "question": "Which process powers the Sun during its main sequence stage?",
+        "options": [
+          "Hydrogen fusion",
+          "Burning coal",
+          "Reflection of sunlight"
+        ],
+        "correct": 0,
+        "why": "Hydrogen nuclei combine in the hot core and energy is released. Ordinary chemical burning cannot sustain the Sun."
+      },
+      {
+        "question": "Which remnant is expected for a star like the Sun?",
+        "options": [
+          "Black hole",
+          "Neutron star",
+          "White dwarf"
+        ],
+        "correct": 2,
+        "why": "A Sun-like star sheds its outer layers and leaves a white dwarf. The other remnants require much greater initial mass."
+      }
+    ]
+  }
+]

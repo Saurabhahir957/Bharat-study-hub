@@ -117,6 +117,11 @@
     "status": "Reachable",
     "time": "2026-12-24T03:59:14+00:00"
   },
+  "https://books.ebalbharati.in/pdfs/103030004.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-26T09:04:32+00:00"
+  },
   "https://books.ebalbharati.in/pdfs/1103000662.pdf": {
     "http": 200,
     "status": "Reachable",
@@ -301,6 +306,131 @@
     "http": 200,
     "status": "Reachable",
     "time": "2026-12-24T03:59:14+00:00"
+  },
+  "https://books.ebalbharati.in/pdfs/203030004.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-26T09:04:32+00:00"
+  },
+  "https://books.ebalbharati.in/pdfs/303020004.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-26T09:04:32+00:00"
+  },
+  "https://books.ebalbharati.in/pdfs/403020004.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-26T09:04:32+00:00"
+  },
+  "https://books.ebalbharati.in/pdfs/503020004.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-26T09:04:32+00:00"
+  },
+  "https://books.ebalbharati.in/pdfs/603020004.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-26T09:04:32+00:00"
+  },
+  "https://books.ebalbharati.in/pdfs/703020004.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-26T09:04:32+00:00"
+  },
+  "https://books.ebalbharati.in/pdfs/801000584.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-26T09:04:32+00:00"
+  },
+  "https://books.ebalbharati.in/pdfs/801020001.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-26T09:04:32+00:00"
+  },
+  "https://books.ebalbharati.in/pdfs/801020004.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-26T09:04:32+00:00"
+  },
+  "https://books.ebalbharati.in/pdfs/801020011.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-26T09:04:32+00:00"
+  },
+  "https://books.ebalbharati.in/pdfs/801020012.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-26T09:04:32+00:00"
+  },
+  "https://books.ebalbharati.in/pdfs/802000584.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-26T09:04:32+00:00"
+  },
+  "https://books.ebalbharati.in/pdfs/802020004.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-26T09:04:32+00:00"
+  },
+  "https://books.ebalbharati.in/pdfs/802020011.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-26T09:04:32+00:00"
+  },
+  "https://books.ebalbharati.in/pdfs/802020012.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-26T09:04:32+00:00"
+  },
+  "https://books.ebalbharati.in/pdfs/803000584.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-26T09:04:32+00:00"
+  },
+  "https://books.ebalbharati.in/pdfs/803020001.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-26T09:04:32+00:00"
+  },
+  "https://books.ebalbharati.in/pdfs/803020004.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-26T09:04:32+00:00"
+  },
+  "https://books.ebalbharati.in/pdfs/803020011.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-26T09:04:32+00:00"
+  },
+  "https://books.ebalbharati.in/pdfs/804020004.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-26T09:04:32+00:00"
+  },
+  "https://books.ebalbharati.in/pdfs/805020004.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-26T09:04:32+00:00"
+  },
+  "https://books.ebalbharati.in/pdfs/806020004.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-26T09:04:32+00:00"
+  },
+  "https://books.ebalbharati.in/pdfs/807020004.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-26T09:04:32+00:00"
+  },
+  "https://books.ebalbharati.in/pdfs/809020004.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-26T09:04:32+00:00"
+  },
+  "https://books.ebalbharati.in/pdfs/811020004.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-26T09:04:32+00:00"
   },
   "https://books.ebalbharati.in/pdfs/902000609.pdf": {
     "http": 200,
@@ -1967,6 +2097,11 @@
     "http": 404,
     "status": "Broken",
     "time": "2026-12-23T20:13:57+00:00"
+  },
+  "https://ebooks.ebalbharati.in/pdfs/803020012.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-26T09:05:46+00:00"
   },
   "https://education.kerala.gov.in/pareekshabhavan/": {
     "http": 200,
