@@ -274,14 +274,14 @@ export default function Maharashtra({ grade }: { grade: number }) {
                         <strong>{grade > 8 ? b.title : b.subject}</strong>
                         <small>
                           {count
-                            ? count + (b.id === 'mh8-english' ? ' lessons' : ' chapters')
+                            ? count + (b.id === 'mh8-english' ? (count === 1 ? ' lesson' : ' lessons') : (count === 1 ? ' chapter' : ' chapters'))
                             : 'Textbook PDF'}
                           {guidedChapters
                             ? guidedChapters === count
                               ? ' · Notes & quizzes'
                               : ' · ' + guidedChapters + ' with notes & quizzes'
                             : learned
-                              ? ' · ' + learned + ' lessons'
+                              ? ' · ' + learned + (learned === 1 ? ' lesson' : ' lessons')
                               : ''}
                         </small>
                         <span>
