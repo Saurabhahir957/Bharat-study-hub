@@ -1,5 +1,9 @@
 # Maharashtra release · 26 December 2026
 
+## Linear equations checkpoint
+
+Practice Sets 1.3–1.5 added 20 worked answers. The two SSC books now have 66 solutions. Next is Problem Set 1 on PDF pages 37–39. The staged build passed with 167 routes, along with data, import, lint and Class 8 content checks. The Chromium test in tests/ssc-linear.mjs checked 36 answers and source links, with layout at 320, 768 and 1440 pixels. Educator review pending.
+
 ## 27 December 2026 · SSC update
 
 The SSC batch is documented in QUALITY_REPORT.md. Run node tests/ssc.mjs and node tests/ssc-capture.mjs against port 3000 after the staged build.

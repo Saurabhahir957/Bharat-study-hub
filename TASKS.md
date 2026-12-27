@@ -1,9 +1,13 @@
 # Maharashtra-only queue · 26 December 2026
 
+## Linear equations checkpoint
+
+Practice Sets 1.3–1.5 added 20 worked answers. The two SSC books now have 66 solutions. Next is Problem Set 1 on PDF pages 37–39. The staged build passed with 167 routes, along with data, import, lint and Class 8 content checks. The Chromium test in tests/ssc-linear.mjs checked 36 answers and source links, with layout at 320, 768 and 1440 pixels. Educator review pending.
+
 ## 27 December 2026 · SSC update
 
 - [x] Add English SSC maths study guides for both books, exercise navigation and independent chapter tests.
-- [ ] Finish SSC English Mathematics before the next subject. Start at Part I Practice Set 1.3, PDF p. 26. Check every subpart, then the 51 sets without solutions and partial sets. Recheck prescribed editions, PYQs and educator review. Later priorities are remaining SSC subjects, HSC, Classes 11, 9, 8, 7, 6 and primary.
+- [ ] Finish SSC English Mathematics before the next subject. Start at Part I Problem Set 1, PDF p. 37. Check every subpart, then the 48 sets without solutions and partial sets. Recheck prescribed editions, PYQs and educator review. Later priorities are remaining SSC subjects, HSC, Classes 11, 9, 8, 7, 6 and primary.
 
 
 [Edition and chapter tracker](MH_TRACKER.md) · [Progress](MH_PROGRESS.md)

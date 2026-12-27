@@ -605,5 +605,284 @@
       "Use V = 4πr³/3. Substitution gives 4π × 27/3 = 36π cm³."
     ],
     "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=155"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 1,
+    "exercise": "Practice Set 1.3",
+    "question": "1",
+    "prompt": "Calculate the determinant with rows (3, 2) and (4, 5).",
+    "answer": "7",
+    "steps": [
+      "Multiply from top left to bottom right to obtain (3) × (5) = 15.",
+      "The other diagonal gives (2) × (4) = 8. Subtract in order to get 15 − (8) = 7."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=26"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 1,
+    "exercise": "Practice Set 1.3",
+    "question": "2 (1)",
+    "prompt": "Calculate the determinant with rows (-1, 7) and (2, 4).",
+    "answer": "-18",
+    "steps": [
+      "Multiply from top left to bottom right to obtain (-1) × (4) = -4.",
+      "The other diagonal gives (7) × (2) = 14. Subtract in order to get -4 − (14) = -18."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=26"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 1,
+    "exercise": "Practice Set 1.3",
+    "question": "2 (2)",
+    "prompt": "Calculate the determinant with rows (5, 3) and (-7, 0).",
+    "answer": "21",
+    "steps": [
+      "Multiply from top left to bottom right to obtain (5) × (0) = 0.",
+      "The other diagonal gives (3) × (-7) = -21. Subtract in order to get 0 − (-21) = 21."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=26"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 1,
+    "exercise": "Practice Set 1.3",
+    "question": "2 (3)",
+    "prompt": "Calculate the determinant with rows (7/3, 5/3) and (3/2, 1/2).",
+    "answer": "-4/3",
+    "steps": [
+      "Multiply from top left to bottom right to obtain (7/3) × (1/2) = 7/6.",
+      "The other diagonal gives (5/3) × (3/2) = 5/2. Subtract in order to get 7/6 − (5/2) = -4/3."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=26"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 1,
+    "exercise": "Practice Set 1.3",
+    "question": "3 (1)",
+    "prompt": "Use Cramer’s rule for 3x − 4y = 10 and 4x + 3y = 5.",
+    "answer": "x = 2, y = -1",
+    "steps": [
+      "Keep −4 as the coefficient of y in the first row.",
+      "D = (3)(3) − (-4)(4) = 25. Since this is nonzero, the lines meet once.",
+      "Replace the first column by the constants. Dx = (10)(3) − (-4)(5) = 50. Replace the second column instead for Dy = (3)(5) − (10)(4) = -25.",
+      "Divide each result by D. Then x = 50/(25) = 2 and y = -25/(25) = -1."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=26"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 1,
+    "exercise": "Practice Set 1.3",
+    "question": "3 (2)",
+    "prompt": "Use Cramer’s rule for 4x + 3y − 4 = 0 and 6x = 8 − 5y.",
+    "answer": "x = -2, y = 4",
+    "steps": [
+      "Move constants to the right. The equations become 4x + 3y = 4 and 6x + 5y = 8.",
+      "D = (4)(5) − (3)(6) = 2. Since this is nonzero, the lines meet once.",
+      "Replace the first column by the constants. Dx = (4)(5) − (3)(8) = -4. Replace the second column instead for Dy = (4)(8) − (4)(6) = 8.",
+      "Divide each result by D. Then x = -4/(2) = -2 and y = 8/(2) = 4."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=26"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 1,
+    "exercise": "Practice Set 1.3",
+    "question": "3 (3)",
+    "prompt": "Use Cramer’s rule for x + 2y = −1 and 2x − 3y = 12.",
+    "answer": "x = 3, y = -2",
+    "steps": [
+      "Write the implicit coefficient of x as 1 and preserve the negative constant −1.",
+      "D = (1)(-3) − (2)(2) = -7. Since this is nonzero, the lines meet once.",
+      "Replace the first column by the constants. Dx = (-1)(-3) − (2)(12) = -21. Replace the second column instead for Dy = (1)(12) − (-1)(2) = 14.",
+      "Divide each result by D. Then x = -21/(-7) = 3 and y = 14/(-7) = -2."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=26"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 1,
+    "exercise": "Practice Set 1.3",
+    "question": "3 (4)",
+    "prompt": "Use Cramer’s rule for 6x − 4y = −12 and 8x − 3y = −2.",
+    "answer": "x = 2, y = 6",
+    "steps": [
+      "Both right-hand values are negative. Keep their signs when swapping columns.",
+      "D = (6)(-3) − (-4)(8) = 14. Since this is nonzero, the lines meet once.",
+      "Replace the first column by the constants. Dx = (-12)(-3) − (-4)(-2) = 28. Replace the second column instead for Dy = (6)(-2) − (-12)(8) = 84.",
+      "Divide each result by D. Then x = 28/(14) = 2 and y = 84/(14) = 6."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=26"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 1,
+    "exercise": "Practice Set 1.3",
+    "question": "3 (5)",
+    "prompt": "Use Cramer’s rule for 4m + 6n = 54 and 3m + 2n = 28.",
+    "answer": "m = 6, n = 5",
+    "steps": [
+      "Use the m coefficients in column one and the n coefficients in column two.",
+      "D = (4)(2) − (6)(3) = -10. Since this is nonzero, the lines meet once.",
+      "Replace the first column by the constants. Dm = (54)(2) − (6)(28) = -60. Replace the second column instead for Dn = (4)(28) − (54)(3) = -50.",
+      "Divide each result by D. Then m = -60/(-10) = 6 and n = -50/(-10) = 5."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=26"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 1,
+    "exercise": "Practice Set 1.3",
+    "question": "3 (6)",
+    "prompt": "Use Cramer’s rule for 2x + 3y = 2 and x − y/2 = 1/2.",
+    "answer": "x = 5/8, y = 1/4",
+    "steps": [
+      "Double the whole second equation, giving 2x − y = 1.",
+      "D = (2)(-1) − (3)(2) = -8. Since this is nonzero, the lines meet once.",
+      "Replace the first column by the constants. Dx = (2)(-1) − (3)(1) = -5. Replace the second column instead for Dy = (2)(1) − (2)(2) = -2.",
+      "Divide each result by D. Then x = -5/(-8) = 5/8 and y = -2/(-8) = 1/4."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=26"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 1,
+    "exercise": "Practice Set 1.4",
+    "question": "1 (1)",
+    "prompt": "Solve 2/x − 3/y = 15 and 8/x + 5/y = 77.",
+    "answer": "x = 1/9, y = 1",
+    "steps": [
+      "Neither variable can be zero. Set u = 1/x and v = 1/y. Then 2u − 3v = 15 and 8u + 5v = 77.",
+      "Subtract four times the first from the second. This gives 17v = 17, so v = 1. Then 2u = 18.",
+      "Take reciprocals of u = 9 and v = 1. Check that 8 × 9 + 5 = 77."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=29"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 1,
+    "exercise": "Practice Set 1.4",
+    "question": "1 (2)",
+    "prompt": "Solve 10/(x + y) + 2/(x − y) = 4 and 15/(x + y) − 5/(x − y) = −2.",
+    "answer": "x = 3, y = 2",
+    "steps": [
+      "Let u = 1/(x + y), v = 1/(x − y), with both denominators nonzero. Divide the first equation by 2, obtaining 5u + v = 2.",
+      "Multiply this by 5 and add 15u − 5v = −2. Then 40u = 8, so u = 1/5 and v = 1.",
+      "Thus x + y = 5 and x − y = 1. Add to get 2x = 6 and subtract to get 2y = 4."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=29"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 1,
+    "exercise": "Practice Set 1.4",
+    "question": "1 (3)",
+    "prompt": "Find x and y when 27/(x − 2) + 31/(y + 3) = 85 and 31/(x − 2) + 27/(y + 3) = 89.",
+    "answer": "x = 5/2, y = −2",
+    "steps": [
+      "Use u = 1/(x − 2) and v = 1/(y + 3). Exclude x = 2 and y = −3.",
+      "Adding gives 58(u + v) = 174. Subtract the first equation from the second for 4(u − v) = 4.",
+      "Now u + v = 3 and u − v = 1, so u = 2 and v = 1. Hence x − 2 = 1/2 and y + 3 = 1."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=29"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 1,
+    "exercise": "Practice Set 1.4",
+    "question": "1 (4)",
+    "prompt": "Solve 1/(3x + y) + 1/(3x − y) = 3/4 and 1/[2(3x + y)] − 1/[2(3x − y)] = −1/8.",
+    "answer": "x = 1, y = 1",
+    "steps": [
+      "With nonzero denominators put u = 1/(3x + y), v = 1/(3x − y). Double the second equation.",
+      "Now u + v = 3/4 and u − v = −1/4. Adding gives 2u = 1/2, hence u = 1/4 and v = 1/2.",
+      "Take reciprocals. The equations 3x + y = 4 and 3x − y = 2 give 6x = 6 and then y = 1."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=29"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 1,
+    "exercise": "Practice Set 1.5",
+    "question": "1",
+    "prompt": "A pair differs by 3. Twice the smaller plus three times the larger gives 19. Find both.",
+    "answer": "2 and 5",
+    "steps": [
+      "Write the smaller as t and the larger as t + 3. Then 2t + 3(t + 3) = 19.",
+      "Simplify to 5t = 10. Thus t = 2. Check that 2 × 2 + 3 × 5 = 19."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=36"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 1,
+    "exercise": "Practice Set 1.5",
+    "question": "2",
+    "prompt": "For the rectangle with opposite sides 2x + y + 8 and 4x − y, and the other pair 2y and x + 4, find x, y, perimeter and area.",
+    "answer": "x = 12, y = 8. Perimeter = 112 units. Area = 640 square units.",
+    "steps": [
+      "Equal opposite edges give 2x + y + 8 = 4x − y, so x − y = 4. Also 2y = x + 4.",
+      "Substitute x = y + 4 to obtain 2y = y + 8. Hence y = 8 and x = 12.",
+      "The dimensions are 4(12) − 8 = 40 and 2(8) = 16. Calculate 2(40 + 16) and 40 × 16."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=36"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 1,
+    "exercise": "Practice Set 1.5",
+    "question": "3",
+    "prompt": "The father’s age plus twice his son’s is 70 years. Doubling the father’s age instead gives a total of 95. Find their ages.",
+    "answer": "Father 40 years, son 15 years.",
+    "steps": [
+      "Let the ages be f and s. Double f + 2s = 70 to get 2f + 4s = 140.",
+      "Subtract 2f + s = 95. This gives 3s = 45, so s = 15 and f = 70 − 30 = 40."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=36"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 1,
+    "exercise": "Practice Set 1.5",
+    "question": "4",
+    "prompt": "A denominator exceeds twice the numerator by 4. After reducing each by 6, the new denominator is twelve times the new numerator. Find the original fraction.",
+    "answer": "7/18",
+    "steps": [
+      "Let the numerator be n. Then the original denominator is 2n + 4.",
+      "The new condition is 2n + 4 − 6 = 12(n − 6). Hence 2n − 2 = 12n − 72, giving n = 7.",
+      "The denominator was 18. After subtraction the pair is 1 and 12, as required."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=36"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 1,
+    "exercise": "Practice Set 1.5",
+    "question": "5",
+    "prompt": "A 10-tonne truck is filled by either 150 A boxes and 100 B boxes or 260 A boxes and 40 B boxes. Find each box mass.",
+    "answer": "A weighs 30 kg and B weighs 55 kg.",
+    "steps": [
+      "Write both loads in kilograms. Divide 150a + 100b = 10000 by 50 and 260a + 40b = 10000 by 20.",
+      "The equations become 3a + 2b = 200 and 13a + 2b = 500. Subtract to get 10a = 300.",
+      "Thus a = 30 and b = (200 − 90)/2 = 55. The second load weighs 7800 + 2200 = 10000 kg."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=36"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 1,
+    "exercise": "Practice Set 1.5",
+    "question": "6",
+    "prompt": "A 1,900 km journey takes five hours using a bus at 60 km/h and a plane at 700 km/h. How much of it is by bus?",
+    "answer": "150 km by bus.",
+    "steps": [
+      "Let t be the bus time in hours. The flight lasts 5 − t hours, so 60t + 700(5 − t) = 1900.",
+      "Rearrange to 640t = 1600, giving t = 2.5. Multiply by the bus speed to get 150 km. The flight covers the remaining 1750 km."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=36"
   }
 ]

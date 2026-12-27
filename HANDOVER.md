@@ -1,8 +1,12 @@
 # Handover
 
+## Linear equations checkpoint
+
+Practice Sets 1.3–1.5 added 20 worked answers. The two SSC books now have 66 solutions. Next is Problem Set 1 on PDF pages 37–39. The staged build passed with 167 routes, along with data, import, lint and Class 8 content checks. The Chromium test in tests/ssc-linear.mjs checked 36 answers and source links, with layout at 320, 768 and 1440 pixels. Educator review pending.
+
 ## 27 December 2026 · SSC update
 
-Fetch main and work/maharashtra-completion-2026-12, compare tips and keep local edits. Start at Balbharati 1003000608 Practice Set 1.3, page 26 of the PDF. Check the complete set and publisher key. Add paraphrased answers through npm run study:queue, run npm run coverage, npm run test:study and the tests in QUALITY_REPORT.md. Preserve Class 8. Do not publish the unverified biology package. This priority supersedes the historical Class 8 queue below.
+Fetch main and work/maharashtra-completion-2026-12, compare tips and keep local edits. Start at Balbharati 1003000608 Problem Set 1, page 37 of the PDF. Check the complete set and publisher key. Add paraphrased answers through npm run study:queue, run npm run coverage, npm run test:study and the tests in QUALITY_REPORT.md. Preserve Class 8. Do not publish the unverified biology package. This priority supersedes the historical Class 8 queue below.
 
 
 The Git history before migration ends at `5c66f61`, which contains the five English-medium Class 8 banks. The same worktree also held eight documentation changes. The full pre-edit workspace and Git bundle were verified locally. Use the live checkout and normal commits for subsequent work.

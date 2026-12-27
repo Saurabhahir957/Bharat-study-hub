@@ -9,12 +9,12 @@
   "batch": {
     "notes": 13,
     "mcqs": 52,
-    "solutions": 46,
+    "solutions": 66,
     "papers": 13,
     "written": 26,
     "verifiedPYQs": 0,
     "exerciseSets": 65,
-    "withoutSolutions": 51
+    "withoutSolutions": 48
   },
   "books": {
     "mh-1003000608": {

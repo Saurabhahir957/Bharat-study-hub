@@ -1,5 +1,9 @@
 # Project status
 
+## Linear equations checkpoint
+
+Practice Sets 1.3–1.5 added 20 worked answers. The two SSC books now have 66 solutions. Next is Problem Set 1 on PDF pages 37–39. The staged build passed with 167 routes, along with data, import, lint and Class 8 content checks. The Chromium test in tests/ssc-linear.mjs checked 36 answers and source links, with layout at 320, 768 and 1440 pixels. Educator review pending.
+
 ## 27 December 2026 · SSC update
 
 The current priority is Class 10 SSC English Mathematics. Both volumes have study room materials. No subject has full verified coverage. See QUALITY_REPORT.md, PROGRESS.json, MISSING_CONTENT.json and DEPLOYMENT_REPORT.md. Older Class 8 work remains available.

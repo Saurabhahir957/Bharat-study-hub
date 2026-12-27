@@ -1,5 +1,9 @@
 # Maharashtra SSC Mathematics · 27 December 2026
 
+## Linear equations checkpoint
+
+Practice Sets 1.3–1.5 added 20 worked answers. The two SSC books now have 66 solutions. Next is Problem Set 1 on PDF pages 37–39. The staged build passed with 167 routes, along with data, import, lint and Class 8 content checks. The Chromium test in tests/ssc-linear.mjs checked 36 answers and source links, with layout at 320, 768 and 1440 pixels. Educator review pending.
+
 Two Balbharati English-medium books, 13 ordered chapters and 65 exercise-set starting pages were checked against publisher text. The document named Maharashtra Board Curriculum Dataset in Drive was available as a native Google Doc. Its SSC maths ordering matched. We extracted 19 registry leads and 13 JSON sections. The HSC biology pilot (including 12 proposed solutions and 10 MCQs) remains private in the ignored .cache/gemini-review.json for a later source and licensing check. It is excluded from counts, builds and commits. The secondary claims about schedules, marks, passing rules and current textbook prescription were withheld.
 
 New learner materials include 13 guides, 46 selected worked subparts, 52 MCQs, 13 recall cards, four interactive diagrams and 13 independent five-mark papers with 26 questions. Of 65 indexed sets, 51 have no worked answer here. A covered set can be partial. No official PYQs or full-syllabus mocks are claimed. See docs/sscEvidence.md for four question banks.
