@@ -10,12 +10,12 @@
   "batch": {
     "notes": 13,
     "mcqs": 72,
-    "solutions": 122,
+    "solutions": 166,
     "papers": 13,
     "written": 26,
     "verifiedPYQs": 0,
     "exerciseSets": 65,
-    "withoutSolutions": 46
+    "withoutSolutions": 42
   },
   "books": {
     "mh-1003000608": {
@@ -74,5 +74,5 @@
       ]
     }
   },
-  "next": "SSC Mathematics Part I Practice Set 2.3, PDF page 49. Validate current prescription separately."
+  "next": "SSC Mathematics Part I Problem Set 2, PDF page 63. Validate current prescription separately."
 }

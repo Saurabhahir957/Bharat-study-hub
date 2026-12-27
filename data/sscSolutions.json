@@ -212,744 +212,6 @@
   },
   {
     "book": "mh-1003000608",
-    "chapter": 2,
-    "exercise": "Practice Set 2.1",
-    "question": "1",
-    "prompt": "Give two examples of a quadratic equation.",
-    "answer": "2x² − 7x + 3 = 0 and 4y² − 9 = 0",
-    "steps": [
-      "Choose a nonzero coefficient for the squared term, for example 2 or 4.",
-      "Add lower powers if desired. The second example has zero linear coefficient but still has degree two."
-    ],
-    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=44"
-  },
-  {
-    "book": "mh-1003000608",
-    "chapter": 2,
-    "exercise": "Practice Set 2.1",
-    "question": "2 (1)",
-    "prompt": "Does x² + 5x − 2 = 0 have degree two?",
-    "answer": "Yes, it is quadratic.",
-    "steps": [
-      "The equation is already a polynomial equal to zero. Its powers are 2, 1 and 0.",
-      "The leading coefficient is 1, so the squared term remains and the degree is two."
-    ],
-    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=44"
-  },
-  {
-    "book": "mh-1003000608",
-    "chapter": 2,
-    "exercise": "Practice Set 2.1",
-    "question": "2 (2)",
-    "prompt": "Classify y² = 5y − 10 by degree.",
-    "answer": "Quadratic.",
-    "steps": [
-      "Bring the right side to the left, reversing both signs. This gives y² − 5y + 10 = 0.",
-      "The nonzero term of highest degree is y². Whether the equation has real roots is a separate question."
-    ],
-    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=44"
-  },
-  {
-    "book": "mh-1003000608",
-    "chapter": 2,
-    "exercise": "Practice Set 2.1",
-    "question": "2 (3)",
-    "prompt": "Does y² + 1/y = 2 reduce to a quadratic?",
-    "answer": "No. Clearing the denominator gives a cubic equation.",
-    "steps": [
-      "Exclude y = 0 because of the reciprocal. Multiply every term by y.",
-      "The result y³ + 1 = 2y has standard form y³ − 2y + 1 = 0. Its highest power is three."
-    ],
-    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=44"
-  },
-  {
-    "book": "mh-1003000608",
-    "chapter": 2,
-    "exercise": "Practice Set 2.1",
-    "question": "2 (4)",
-    "prompt": "Is the relation x + 1/x = −2 quadratic after simplification?",
-    "answer": "Yes. The equivalent quadratic is x² + 2x + 1 = 0.",
-    "steps": [
-      "Exclude x = 0 because its reciprocal is undefined. Multiply by x to get x² + 1 = −2x.",
-      "Bring all terms to one side. The result has degree two and its only root, −1, is allowed."
-    ],
-    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=44"
-  },
-  {
-    "book": "mh-1003000608",
-    "chapter": 2,
-    "exercise": "Practice Set 2.1",
-    "question": "2 (5)",
-    "prompt": "Classify (m + 2)(m − 5) = 0.",
-    "answer": "Quadratic.",
-    "steps": [
-      "Multiply the brackets to get m² − 5m + 2m − 10 = 0.",
-      "The linear terms combine, leaving m² − 3m − 10 = 0. The m² term does not cancel."
-    ],
-    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=44"
-  },
-  {
-    "book": "mh-1003000608",
-    "chapter": 2,
-    "exercise": "Practice Set 2.1",
-    "question": "2 (6)",
-    "prompt": "Does m³ + 3m² − 2 = 3m³ simplify to a quadratic?",
-    "answer": "No. The equation has degree three.",
-    "steps": [
-      "Move all terms to the right to obtain 0 = 3m³ − m³ − 3m² + 2.",
-      "The cubic terms leave 2m³. Because this term survives, the degree is three."
-    ],
-    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=44"
-  },
-  {
-    "book": "mh-1003000608",
-    "chapter": 2,
-    "exercise": "Practice Set 2.1",
-    "question": "3 (1)",
-    "prompt": "Put 2y = 10 − y² in standard form and identify the coefficients.",
-    "answer": "y² + 2y − 10 = 0. The coefficients are (1, 2, −10).",
-    "steps": [
-      "Add y² to both sides, then subtract 10.",
-      "Read coefficients in descending powers of y. The squared term has an implicit 1."
-    ],
-    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=44"
-  },
-  {
-    "book": "mh-1003000608",
-    "chapter": 2,
-    "exercise": "Practice Set 2.1",
-    "question": "3 (2)",
-    "prompt": "Find the standard form and coefficients of (x − 1)² = 2x + 3.",
-    "answer": "x² − 4x − 2 = 0, with a = 1, b = −4 and c = −2.",
-    "steps": [
-      "Expand the square to get x² − 2x + 1. The middle term comes from two copies of −x.",
-      "Subtract 2x + 3 from both sides. Combine −2x − 2x and 1 − 3."
-    ],
-    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=44"
-  },
-  {
-    "book": "mh-1003000608",
-    "chapter": 2,
-    "exercise": "Practice Set 2.1",
-    "question": "3 (3)",
-    "prompt": "Identify a, b and c after rearranging x² + 5x = −(3 − x).",
-    "answer": "x² + 4x + 3 = 0. Thus a = 1, b = 4, c = 3.",
-    "steps": [
-      "Distribute the negative sign on the right to get −3 + x.",
-      "Subtract x from both sides and add 3. The two linear terms combine to 4x."
-    ],
-    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=44"
-  },
-  {
-    "book": "mh-1003000608",
-    "chapter": 2,
-    "exercise": "Practice Set 2.1",
-    "question": "3 (4)",
-    "prompt": "Express 3m² = 2m² − 9 with zero on the right.",
-    "answer": "m² + 9 = 0, with a = 1, b = 0 and c = 9.",
-    "steps": [
-      "Subtract 2m² from both sides. This leaves m² = −9.",
-      "Add 9. No term in m occurs, so its coefficient is zero."
-    ],
-    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=44"
-  },
-  {
-    "book": "mh-1003000608",
-    "chapter": 2,
-    "exercise": "Practice Set 2.1",
-    "question": "3 (5)",
-    "prompt": "Find the standard form and coefficients for the printed relation P(3 + 6p) = −5.",
-    "answer": "6p² + 3p + 5 = 0, with a = 6, b = 3 and c = 5.",
-    "steps": [
-      "The question prints uppercase P outside the brackets and lowercase p inside. The textbook answer key uses p for both, so treat them as the same variable here.",
-      "Expand p(3 + 6p) to get 3p + 6p². Add 5 to both sides and arrange in descending powers of p."
-    ],
-    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=44"
-  },
-  {
-    "book": "mh-1003000608",
-    "chapter": 2,
-    "exercise": "Practice Set 2.1",
-    "question": "3 (6)",
-    "prompt": "Give the standard form and coefficients of x² − 9 = 13.",
-    "answer": "x² − 22 = 0, with a = 1, b = 0 and c = −22.",
-    "steps": [
-      "Subtract 13 from both sides. Combine −9 and −13 to get −22.",
-      "Write the left side as x² + 0x − 22 so the missing coefficient is visible."
-    ],
-    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=44"
-  },
-  {
-    "book": "mh-1003000608",
-    "chapter": 2,
-    "exercise": "Practice Set 2.1",
-    "question": "4 (1)",
-    "prompt": "Test 1 and −1 in x² + 4x − 5 = 0.",
-    "answer": "Only 1 is a root among these candidates.",
-    "steps": [
-      "At 1 the expression is 1 + 4 − 5 = 0.",
-      "At −1 it is (−1)² + 4(−1) − 5 = −8. A root must make the expression zero."
-    ],
-    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=44"
-  },
-  {
-    "book": "mh-1003000608",
-    "chapter": 2,
-    "exercise": "Practice Set 2.1",
-    "question": "4 (2)",
-    "prompt": "Which of 2 and 5/2 satisfies 2m² − 5m = 0?",
-    "answer": "5/2 is a root and 2 is not.",
-    "steps": [
-      "Factor the expression as m(2m − 5). At m = 2 the result is 2(4 − 5) = −2.",
-      "With m = 5/2 the second factor becomes 5 − 5 = 0. The product is zero."
-    ],
-    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=44"
-  },
-  {
-    "book": "mh-1003000608",
-    "chapter": 2,
-    "exercise": "Practice Set 2.1",
-    "question": "5",
-    "prompt": "Find k so that 3 solves kx² − 10x + 3 = 0.",
-    "answer": "k = 3",
-    "steps": [
-      "Substitute x = 3 to obtain 9k − 30 + 3 = 0.",
-      "Rearrange to 9k = 27. Divide by 9 and check that 27 − 30 + 3 = 0."
-    ],
-    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=44"
-  },
-  {
-    "book": "mh-1003000608",
-    "chapter": 2,
-    "exercise": "Practice Set 2.1",
-    "question": "6",
-    "prompt": "Choose k so that −7/5 is a root of 5m² + 2m + k = 0.",
-    "answer": "k = −7",
-    "steps": [
-      "Square the entire fraction. The first term becomes 5 × 49/25 = 49/5 and the second term becomes −14/5.",
-      "The equation is 35/5 + k = 0. Hence k must cancel 7."
-    ],
-    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=44"
-  },
-  {
-    "book": "mh-1003000608",
-    "chapter": 2,
-    "exercise": "Practice Set 2.2",
-    "question": "1 (1)",
-    "prompt": "Factor x² − 15x + 54 and find its zeros.",
-    "answer": "x = 6 or x = 9",
-    "steps": [
-      "The numbers −6 and −9 multiply to 54 and add to −15.",
-      "Write (x − 6)(x − 9) = 0. A product can be zero only if at least one factor is zero."
-    ],
-    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=46"
-  },
-  {
-    "book": "mh-1003000608",
-    "chapter": 2,
-    "exercise": "Practice Set 2.2",
-    "question": "1 (2)",
-    "prompt": "Find the roots of x² + x − 20 = 0 by factoring.",
-    "answer": "x = −5 or x = 4",
-    "steps": [
-      "The constant is negative, so the two numbers must have opposite signs. Choose 5 and −4 since their sum is 1.",
-      "The product (x + 5)(x − 4) is zero when x + 5 = 0 or x − 4 = 0."
-    ],
-    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=46"
-  },
-  {
-    "book": "mh-1003000608",
-    "chapter": 2,
-    "exercise": "Practice Set 2.2",
-    "question": "1 (3)",
-    "prompt": "Solve 2y² + 27y + 13 = 0 by grouping.",
-    "answer": "y = −13 or y = −1/2",
-    "steps": [
-      "The leading coefficient times the constant is 26. Split 27y into 26y + y.",
-      "Group the terms as 2y(y + 13) + (y + 13) = 0.",
-      "Factor out y + 13. Either y + 13 = 0 or 2y + 1 = 0."
-    ],
-    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=46"
-  },
-  {
-    "book": "mh-1003000608",
-    "chapter": 2,
-    "exercise": "Practice Set 2.2",
-    "question": "1 (4)",
-    "prompt": "Use factors to solve 5m² = 22m + 15.",
-    "answer": "m = 5 or m = −3/5",
-    "steps": [
-      "Rewrite as 5m² − 22m − 15 = 0. The pair −25 and 3 has sum −22 and product −75.",
-      "Group 5m² − 25m + 3m − 15 into 5m(m − 5) + 3(m − 5).",
-      "Set each factor of (5m + 3)(m − 5) to zero."
-    ],
-    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=46"
-  },
-  {
-    "book": "mh-1003000608",
-    "chapter": 2,
-    "exercise": "Practice Set 2.2",
-    "question": "1 (5)",
-    "prompt": "Solve 2x² − 2x + 1/2 = 0 and identify any repeated root.",
-    "answer": "x = 1/2 is a double root.",
-    "steps": [
-      "Multiply by 2 to remove the fraction. This gives 4x² − 4x + 1 = 0.",
-      "The expression is (2x − 1)². Both factors are identical, so 2x = 1 gives the same root twice."
-    ],
-    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=46"
-  },
-  {
-    "book": "mh-1003000608",
-    "chapter": 2,
-    "exercise": "Practice Set 2.2",
-    "question": "1 (6)",
-    "prompt": "Find the allowed roots of 6x − 2/x = 1.",
-    "answer": "x = 2/3 or x = −1/2",
-    "steps": [
-      "Exclude zero before multiplying by x. Move the right side to the left to obtain 6x² − x − 2 = 0.",
-      "Split −x into 3x − 4x. Group as 3x(2x + 1) − 2(2x + 1) = 0.",
-      "The factors 3x − 2 and 2x + 1 yield two nonzero roots. Both are allowed."
-    ],
-    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=46"
-  },
-  {
-    "book": "mh-1003000608",
-    "chapter": 2,
-    "exercise": "Practice Set 2.2",
-    "question": "1 (7)",
-    "prompt": "Complete the factorisation of √2 x² + 7x + 5√2 = 0.",
-    "answer": "x = −5/√2 or x = −√2",
-    "steps": [
-      "The product of the leading coefficient and constant is 10, so split 7x as 5x + 2x.",
-      "The result is x(√2 x + 5) + √2(√2 x + 5) = 0 because √2 × √2 = 2.",
-      "Now (√2 x + 5)(x + √2) = 0. Set each bracket to zero and isolate x."
-    ],
-    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=46"
-  },
-  {
-    "book": "mh-1003000608",
-    "chapter": 2,
-    "exercise": "Practice Set 2.2",
-    "question": "1 (8)",
-    "prompt": "Factor 3x² − 2√6 x + 2 = 0 as a square.",
-    "answer": "x = √6/3 is a double root.",
-    "steps": [
-      "The outer terms are (√3 x)² and (√2)². The middle term is −2(√3 x)(√2).",
-      "Thus (√3 x − √2)² = 0. Solve √3 x = √2 and multiply numerator and denominator of √2/√3 by √3."
-    ],
-    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=47"
-  },
-  {
-    "book": "mh-1003000608",
-    "chapter": 2,
-    "exercise": "Practice Set 2.2",
-    "question": "1 (9)",
-    "prompt": "Solve 2m(m − 24) = 50 using factors.",
-    "answer": "m = 25 or m = −1",
-    "steps": [
-      "Divide by 2, expand and subtract 25 to get m² − 24m − 25 = 0.",
-      "The numbers −25 and 1 have sum −24 and product −25. Therefore (m − 25)(m + 1) = 0."
-    ],
-    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=47"
-  },
-  {
-    "book": "mh-1003000608",
-    "chapter": 2,
-    "exercise": "Practice Set 2.2",
-    "question": "1 (10)",
-    "prompt": "Find both solutions to 25m² = 9.",
-    "answer": "m = 3/5 or m = −3/5",
-    "steps": [
-      "Subtract 9 to obtain (5m)² − 3² = 0.",
-      "The difference of squares factors as (5m − 3)(5m + 3). This gives 5m = 3 or 5m = −3."
-    ],
-    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=47"
-  },
-  {
-    "book": "mh-1003000608",
-    "chapter": 2,
-    "exercise": "Practice Set 2.2",
-    "question": "1 (11)",
-    "prompt": "Solve 7m² = 21m without losing a possible zero root.",
-    "answer": "m = 0 or m = 3",
-    "steps": [
-      "Bring the terms together and factor out 7m to get 7m(m − 3) = 0.",
-      "Either 7m = 0 or m − 3 = 0. Dividing by m at the start would discard the first solution."
-    ],
-    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=47"
-  },
-  {
-    "book": "mh-1003000608",
-    "chapter": 2,
-    "exercise": "Practice Set 2.2",
-    "question": "1 (12)",
-    "prompt": "Find both roots of m² − 11 = 0.",
-    "answer": "m = √11 or m = −√11",
-    "steps": [
-      "Write 11 as (√11)². Then m² − (√11)² = (m − √11)(m + √11).",
-      "Either bracket can be zero. Squaring each candidate gives 11, so both work."
-    ],
-    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=47"
-  },
-  {
-    "book": "mh-1003000608",
-    "chapter": 3,
-    "exercise": "Practice Set 3.1",
-    "question": "1 (3)",
-    "prompt": "Test −10, −6, −2, 2, … for an arithmetic pattern.",
-    "answer": "Arithmetic progression with d = 4.",
-    "steps": [
-      "Subtract each term from the next. Start with −6 − (−10) = 4.",
-      "The next differences are −2 − (−6) = 4 and 2 − (−2) = 4. All displayed steps agree."
-    ],
-    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=71"
-  },
-  {
-    "book": "mh-1003000608",
-    "chapter": 3,
-    "exercise": "Practice Set 3.1",
-    "question": "2 (2)",
-    "prompt": "Build the progression starting at −3 with a step of zero.",
-    "answer": "−3, −3, −3, −3, …",
-    "steps": [
-      "Set the first term to −3. Adding zero gives the same number again.",
-      "Every later term equals −3 + (n − 1) × 0. A constant sequence qualifies as an arithmetic progression."
-    ],
-    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=71"
-  },
-  {
-    "book": "mh-1003000608",
-    "chapter": 3,
-    "exercise": "Practice Set 3.1",
-    "question": "2 (4)",
-    "prompt": "List the first few terms when a = −1.25 and d = 3.",
-    "answer": "−1.25, 1.75, 4.75, 7.75, …",
-    "steps": [
-      "The first jump crosses zero. Adding 3 to −1.25 gives 1.75.",
-      "Continue adding 3 twice. Check the fourth term directly as −1.25 + 3 × 3 = 7.75."
-    ],
-    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=71"
-  },
-  {
-    "book": "mh-1003000608",
-    "chapter": 4,
-    "exercise": "Practice Set 4.1",
-    "question": "1",
-    "prompt": "In the medicine example, split a total GST rate of 12% into the two local components.",
-    "answer": "CGST 6% and SGST 6%.",
-    "steps": [
-      "The exercise uses equal central and state shares for an intra-state sale.",
-      "Divide 12% by 2 to obtain 6% each. Both rates apply to the same taxable amount."
-    ],
-    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=97"
-  },
-  {
-    "book": "mh-1003000608",
-    "chapter": 4,
-    "exercise": "Practice Set 4.1",
-    "question": "2",
-    "prompt": "What state and combined rates correspond to CGST of 9% for a local sale?",
-    "answer": "SGST 9% and total GST 18%.",
-    "steps": [
-      "Match the state rate to the given central rate of 9%.",
-      "Add 9% + 9% because both components use the same tax base."
-    ],
-    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=97"
-  },
-  {
-    "book": "mh-1003000608",
-    "chapter": 4,
-    "exercise": "Practice Set 4.1",
-    "question": "3",
-    "prompt": "For two tins priced at ₹2,800 each before tax, how much goes to each component of the given 28% local GST?",
-    "answer": "CGST ₹784 and SGST ₹784.",
-    "steps": [
-      "The combined taxable value is 2 × ₹2,800 = ₹5,600.",
-      "Each share is 28% ÷ 2 = 14%. Multiply ₹5,600 by 14/100 to get ₹784.",
-      "Check that twice ₹784 equals ₹1,568, which is 28% of ₹5,600."
-    ],
-    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=97"
-  },
-  {
-    "book": "mh-1003000608",
-    "chapter": 5,
-    "exercise": "Practice Set 5.1",
-    "question": "1 (3)",
-    "prompt": "Count the possible single-card draws from a standard deck without jokers.",
-    "answer": "52 outcomes.",
-    "steps": [
-      "An outcome identifies both suit and rank. The four suits therefore give different outcomes even for the same rank.",
-      "For each of 4 suits there are 13 ranks. The count is 4 × 13 = 52."
-    ],
-    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=126"
-  },
-  {
-    "book": "mh-1003000608",
-    "chapter": 5,
-    "exercise": "Practice Set 5.1",
-    "question": "1 (4)",
-    "prompt": "Count the choices if one card is labelled with each integer from 10 through 20 and one is drawn.",
-    "answer": "11 outcomes.",
-    "steps": [
-      "Subtracting 10 from 20 counts 10 gaps between labels.",
-      "Include the starting label too. The inclusive count is 20 − 10 + 1 = 11."
-    ],
-    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=126"
-  },
-  {
-    "book": "mh-1003000608",
-    "chapter": 6,
-    "exercise": "Practice Set 6.1",
-    "question": "1",
-    "prompt": "Estimate average daily study time using the five two-hour groups and frequencies in Q1.",
-    "answer": "4.36 hours per student.",
-    "steps": [
-      "For intervals starting at 0, 2, 4, 6 and 8 hours, use the midpoints 1, 3, 5, 7 and 9 hours.",
-      "Weight them by student counts. The total is 7 × 1 + 18 × 3 + 12 × 5 + 10 × 7 + 3 × 9 = 218 student-hours.",
-      "Divide by 7 + 18 + 12 + 10 + 3 = 50 students to get 218/50 = 4.36 hours."
-    ],
-    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=148"
-  },
-  {
-    "book": "mh-1003000608",
-    "chapter": 6,
-    "exercise": "Practice Set 6.1",
-    "question": "2",
-    "prompt": "Use an assumed mean to estimate the toll per vehicle from the Q2 grouped data.",
-    "answer": "Approximately ₹521.43 per vehicle.",
-    "steps": [
-      "Subtract the assumed mean ₹550 from the five class centres ₹350 through ₹750. The deviations are −200, −100, 0, 100 and 200 rupees.",
-      "Multiply by the corresponding vehicle counts. The weighted sum is −16,000 − 11,000 + 0 + 7,000 + 8,000 = −12,000 rupees.",
-      "There are 80 + 110 + 120 + 70 + 40 = 420 vehicles. Add the average deviation to ₹550, giving ₹550 − ₹12,000/420 ≈ ₹521.43."
-    ],
-    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=148"
-  },
-  {
-    "book": "mh-1003000609",
-    "chapter": 1,
-    "exercise": "Practice Set 1.1",
-    "question": "1",
-    "prompt": "Compare triangle areas for base–height pairs (9, 5) and (10, 6), in that order.",
-    "answer": "3 ∶ 4",
-    "steps": [
-      "Each area is half the base times its perpendicular height. In a ratio the halves cancel.",
-      "The products give 45 ∶ 60. Divide both by 15."
-    ],
-    "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=15"
-  },
-  {
-    "book": "mh-1003000609",
-    "chapter": 1,
-    "exercise": "Practice Set 1.1",
-    "question": "2",
-    "prompt": "In Fig. 1.13 compare areas ABC and ADB when perpendiculars BC and AD measure 4 and 8.",
-    "answer": "Area ABC / Area ADB = 1/2.",
-    "steps": [
-      "Use AB as the base for both triangles. Their vertices lie on opposite sides, but heights are positive lengths.",
-      "Cancel the shared factor AB/2. The ratio becomes BC/AD = 4/8."
-    ],
-    "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=16"
-  },
-  {
-    "book": "mh-1003000609",
-    "chapter": 1,
-    "exercise": "Practice Set 1.1",
-    "question": "3",
-    "prompt": "In Fig. 1.14 find altitude QT when RQ = PS = 6 and PR = 12.",
-    "answer": "QT = 3 units.",
-    "steps": [
-      "Use base RQ and perpendicular PS to obtain area 6 × 6 ÷ 2 = 18 square units. An altitude may meet the extended base.",
-      "Using base PR gives 12 × QT ÷ 2 = 18, so QT = 18/6."
-    ],
-    "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=16"
-  },
-  {
-    "book": "mh-1003000609",
-    "chapter": 2,
-    "exercise": "Practice Set 2.1",
-    "question": "1",
-    "prompt": "Test the six sets of lengths in Q1 for the Pythagorean property.",
-    "answer": "Triplets are (i), (iii), (iv) and (vi).",
-    "steps": [
-      "Compare the sum of the two smaller squares with the largest square. Order within each set does not matter.",
-      "For (i), (iii), (iv) and (vi) respectively, 9 + 16 = 25, 25 + 144 = 169, 576 + 4900 = 5476 and 121 + 3600 = 3721.",
-      "For (ii), 16 + 81 = 97 differs from 144. For (v), 100 + 576 = 676 differs from 729."
-    ],
-    "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=48"
-  },
-  {
-    "book": "mh-1003000609",
-    "chapter": 2,
-    "exercise": "Practice Set 2.1",
-    "question": "2",
-    "prompt": "The altitude NQ divides hypotenuse MP into lengths 9 and 4. Find NQ.",
-    "answer": "NQ = 6 units.",
-    "steps": [
-      "The two smaller right triangles are similar by equal angles, so MQ/NQ = NQ/QP.",
-      "Cross-multiply to get NQ² = 9 × 4 = 36. A length takes the positive square root."
-    ],
-    "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=48"
-  },
-  {
-    "book": "mh-1003000609",
-    "chapter": 3,
-    "exercise": "Practice Set 3.1",
-    "question": "1 (1)",
-    "prompt": "At contact point A, what angle does radius AC make with tangent AB?",
-    "answer": "∠CAB = 90°.",
-    "steps": [
-      "A tangent touches the circle at just one point, here A.",
-      "The radius drawn to that contact point is perpendicular to the tangent, giving a right angle."
-    ],
-    "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=65"
-  },
-  {
-    "book": "mh-1003000609",
-    "chapter": 3,
-    "exercise": "Practice Set 3.1",
-    "question": "1 (2)",
-    "prompt": "Find the distance from centre C to tangent AB for radius 6 cm.",
-    "answer": "6 cm.",
-    "steps": [
-      "Distance to a line means the shortest distance, measured along a perpendicular.",
-      "CA is perpendicular to AB at A and is a radius. Its length is 6 cm."
-    ],
-    "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=65"
-  },
-  {
-    "book": "mh-1003000609",
-    "chapter": 3,
-    "exercise": "Practice Set 3.1",
-    "question": "1 (3)",
-    "prompt": "Find BC when CA and the tangent segment AB are both 6 cm.",
-    "answer": "BC = 6√2 cm.",
-    "steps": [
-      "The radius meets the tangent at right angles. Opposite that right angle, BC is the hypotenuse.",
-      "BC² = 6² + 6² = 72 cm². Factor 72 as 36 × 2 before taking the square root."
-    ],
-    "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=65"
-  },
-  {
-    "book": "mh-1003000609",
-    "chapter": 3,
-    "exercise": "Practice Set 3.1",
-    "question": "1 (4)",
-    "prompt": "With AB = AC in the tangent diagram, determine ∠ABC.",
-    "answer": "∠ABC = 45°.",
-    "steps": [
-      "The two equal sides give equal opposite angles at B and C.",
-      "The right angle at A leaves 180° − 90° = 90° to share equally. Divide by two."
-    ],
-    "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=65"
-  },
-  {
-    "book": "mh-1003000609",
-    "chapter": 4,
-    "exercise": "Practice Set 4.1",
-    "question": "1",
-    "prompt": "Construct ABC with sides AB = 5.5 cm, BC = 6 cm and CA = 4.5 cm, then a similar LMN with BC/MN = 5/4.",
-    "answer": "LM = 4.4 cm, MN = 4.8 cm and NL = 3.6 cm.",
-    "steps": [
-      "Draw BC. Arcs from B and C of radii 5.5 and 4.5 cm meet at A. Join A to both ends.",
-      "The new triangle is smaller. Multiply each original length by 4/5.",
-      "Draw MN of length 4.8 cm. Intersect arcs from M of radius 4.4 cm and N of radius 3.6 cm at L. Join LM and LN. All three corresponding sides have the same ratio."
-    ],
-    "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=106"
-  },
-  {
-    "book": "mh-1003000609",
-    "chapter": 4,
-    "exercise": "Practice Set 4.1",
-    "question": "4",
-    "prompt": "Scale AMT about A by 5/7 to construct AHE, using AM = 6.3 cm, AT = 5.6 cm and included angle 50°.",
-    "answer": "AH = 4.5 cm, AE = 4 cm and HE is parallel to MT.",
-    "steps": [
-      "Draw two rays at A separated by 50°. Mark M and T at the given distances and join MT.",
-      "Place H on AM at 6.3 × 5/7 = 4.5 cm from A. Draw a parallel to MT through H to meet AT at E.",
-      "Corresponding angles are equal, so AE/AT = AH/AM = 5/7. Check AE = 5.6 × 5/7 = 4 cm."
-    ],
-    "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=106"
-  },
-  {
-    "book": "mh-1003000609",
-    "chapter": 5,
-    "exercise": "Practice Set 5.1",
-    "question": "1 (1)",
-    "prompt": "Measure the straight-line distance from (2, 3) to (4, 1).",
-    "answer": "2√2 units.",
-    "steps": [
-      "The changes are 4 − 2 = 2 horizontally and 1 − 3 = −2 vertically.",
-      "Square both changes before adding. Distance = √(4 + 4) = √8 = 2√2."
-    ],
-    "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=117"
-  },
-  {
-    "book": "mh-1003000609",
-    "chapter": 5,
-    "exercise": "Practice Set 5.1",
-    "question": "1 (4)",
-    "prompt": "Find the length of LM between (5, −8) and (−7, −3).",
-    "answer": "13 units.",
-    "steps": [
-      "The horizontal change is −7 − 5 = −12. The vertical change is −3 − (−8) = 5.",
-      "Use the distance formula to obtain √(144 + 25) = √169 = 13."
-    ],
-    "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=117"
-  },
-  {
-    "book": "mh-1003000609",
-    "chapter": 6,
-    "exercise": "Practice Set 6.1",
-    "question": "1",
-    "prompt": "For an acute angle with sine 7/25, calculate cosine and tangent.",
-    "answer": "cos θ = 24/25 and tan θ = 7/24.",
-    "steps": [
-      "Choose opposite side 7 and hypotenuse 25. The adjacent side measures √(625 − 49) = 24.",
-      "Cosine compares adjacent to hypotenuse. Tangent compares opposite to adjacent."
-    ],
-    "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=141"
-  },
-  {
-    "book": "mh-1003000609",
-    "chapter": 6,
-    "exercise": "Practice Set 6.1",
-    "question": "2",
-    "prompt": "Given tan θ = 3/4 for acute θ, find sec θ and cos θ.",
-    "answer": "sec θ = 5/4 and cos θ = 4/5.",
-    "steps": [
-      "Use legs 3 opposite and 4 adjacent. The hypotenuse is √(9 + 16) = 5.",
-      "Divide hypotenuse by adjacent for secant. Reverse that ratio for cosine."
-    ],
-    "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=141"
-  },
-  {
-    "book": "mh-1003000609",
-    "chapter": 7,
-    "exercise": "Practice Set 7.1",
-    "question": "1",
-    "prompt": "Compute the volume for a cone of radius 1.5 cm and height 5 cm.",
-    "answer": "3.75π cm³, approximately 11.79 cm³ using π ≈ 22/7.",
-    "steps": [
-      "The volume is one third of that of a cylinder with the same base and height.",
-      "Use π × 1.5² × 5 ÷ 3 = 3.75π. Cubic units come from multiplying base area by a length."
-    ],
-    "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=155"
-  },
-  {
-    "book": "mh-1003000609",
-    "chapter": 7,
-    "exercise": "Practice Set 7.1",
-    "question": "2",
-    "prompt": "How much volume does a sphere 6 cm across enclose?",
-    "answer": "36π cm³, or 113.04 cm³ using π ≈ 3.14.",
-    "steps": [
-      "The given length is a diameter. Halve it to get radius 3 cm.",
-      "Use V = 4πr³/3. Substitution gives 4π × 27/3 = 36π cm³."
-    ],
-    "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=155"
-  },
-  {
-    "book": "mh-1003000608",
     "chapter": 1,
     "exercise": "Practice Set 1.3",
     "question": "1",
@@ -1633,5 +895,1344 @@
       "Add to find 2h = 100, so h = 50 and j = 90 − 50 = 40."
     ],
     "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=39"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Practice Set 2.1",
+    "question": "1",
+    "prompt": "Give two examples of a quadratic equation.",
+    "answer": "2x² − 7x + 3 = 0 and 4y² − 9 = 0",
+    "steps": [
+      "Choose a nonzero coefficient for the squared term, for example 2 or 4.",
+      "Add lower powers if desired. The second example has zero linear coefficient but still has degree two."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=44"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Practice Set 2.1",
+    "question": "2 (1)",
+    "prompt": "Does x² + 5x − 2 = 0 have degree two?",
+    "answer": "Yes, it is quadratic.",
+    "steps": [
+      "The equation is already a polynomial equal to zero. Its powers are 2, 1 and 0.",
+      "The leading coefficient is 1, so the squared term remains and the degree is two."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=44"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Practice Set 2.1",
+    "question": "2 (2)",
+    "prompt": "Classify y² = 5y − 10 by degree.",
+    "answer": "Quadratic.",
+    "steps": [
+      "Bring the right side to the left, reversing both signs. This gives y² − 5y + 10 = 0.",
+      "The nonzero term of highest degree is y². Whether the equation has real roots is a separate question."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=44"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Practice Set 2.1",
+    "question": "2 (3)",
+    "prompt": "Does y² + 1/y = 2 reduce to a quadratic?",
+    "answer": "No. Clearing the denominator gives a cubic equation.",
+    "steps": [
+      "Exclude y = 0 because of the reciprocal. Multiply every term by y.",
+      "The result y³ + 1 = 2y has standard form y³ − 2y + 1 = 0. Its highest power is three."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=44"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Practice Set 2.1",
+    "question": "2 (4)",
+    "prompt": "Is the relation x + 1/x = −2 quadratic after simplification?",
+    "answer": "Yes. The equivalent quadratic is x² + 2x + 1 = 0.",
+    "steps": [
+      "Exclude x = 0 because its reciprocal is undefined. Multiply by x to get x² + 1 = −2x.",
+      "Bring all terms to one side. The result has degree two and its only root, −1, is allowed."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=44"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Practice Set 2.1",
+    "question": "2 (5)",
+    "prompt": "Classify (m + 2)(m − 5) = 0.",
+    "answer": "Quadratic.",
+    "steps": [
+      "Multiply the brackets to get m² − 5m + 2m − 10 = 0.",
+      "The linear terms combine, leaving m² − 3m − 10 = 0. The m² term does not cancel."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=44"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Practice Set 2.1",
+    "question": "2 (6)",
+    "prompt": "Does m³ + 3m² − 2 = 3m³ simplify to a quadratic?",
+    "answer": "No. The equation has degree three.",
+    "steps": [
+      "Move all terms to the right to obtain 0 = 3m³ − m³ − 3m² + 2.",
+      "The cubic terms leave 2m³. Because this term survives, the degree is three."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=44"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Practice Set 2.1",
+    "question": "3 (1)",
+    "prompt": "Put 2y = 10 − y² in standard form and identify the coefficients.",
+    "answer": "y² + 2y − 10 = 0. The coefficients are (1, 2, −10).",
+    "steps": [
+      "Add y² to both sides, then subtract 10.",
+      "Read coefficients in descending powers of y. The squared term has an implicit 1."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=44"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Practice Set 2.1",
+    "question": "3 (2)",
+    "prompt": "Find the standard form and coefficients of (x − 1)² = 2x + 3.",
+    "answer": "x² − 4x − 2 = 0, with a = 1, b = −4 and c = −2.",
+    "steps": [
+      "Expand the square to get x² − 2x + 1. The middle term comes from two copies of −x.",
+      "Subtract 2x + 3 from both sides. Combine −2x − 2x and 1 − 3."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=44"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Practice Set 2.1",
+    "question": "3 (3)",
+    "prompt": "Identify a, b and c after rearranging x² + 5x = −(3 − x).",
+    "answer": "x² + 4x + 3 = 0. Thus a = 1, b = 4, c = 3.",
+    "steps": [
+      "Distribute the negative sign on the right to get −3 + x.",
+      "Subtract x from both sides and add 3. The two linear terms combine to 4x."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=44"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Practice Set 2.1",
+    "question": "3 (4)",
+    "prompt": "Express 3m² = 2m² − 9 with zero on the right.",
+    "answer": "m² + 9 = 0, with a = 1, b = 0 and c = 9.",
+    "steps": [
+      "Subtract 2m² from both sides. This leaves m² = −9.",
+      "Add 9. No term in m occurs, so its coefficient is zero."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=44"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Practice Set 2.1",
+    "question": "3 (5)",
+    "prompt": "Find the standard form and coefficients for the printed relation P(3 + 6p) = −5.",
+    "answer": "6p² + 3p + 5 = 0, with a = 6, b = 3 and c = 5.",
+    "steps": [
+      "The question prints uppercase P outside the brackets and lowercase p inside. The textbook answer key uses p for both, so treat them as the same variable here.",
+      "Expand p(3 + 6p) to get 3p + 6p². Add 5 to both sides and arrange in descending powers of p."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=44"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Practice Set 2.1",
+    "question": "3 (6)",
+    "prompt": "Give the standard form and coefficients of x² − 9 = 13.",
+    "answer": "x² − 22 = 0, with a = 1, b = 0 and c = −22.",
+    "steps": [
+      "Subtract 13 from both sides. Combine −9 and −13 to get −22.",
+      "Write the left side as x² + 0x − 22 so the missing coefficient is visible."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=44"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Practice Set 2.1",
+    "question": "4 (1)",
+    "prompt": "Test 1 and −1 in x² + 4x − 5 = 0.",
+    "answer": "Only 1 is a root among these candidates.",
+    "steps": [
+      "At 1 the expression is 1 + 4 − 5 = 0.",
+      "At −1 it is (−1)² + 4(−1) − 5 = −8. A root must make the expression zero."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=44"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Practice Set 2.1",
+    "question": "4 (2)",
+    "prompt": "Which of 2 and 5/2 satisfies 2m² − 5m = 0?",
+    "answer": "5/2 is a root and 2 is not.",
+    "steps": [
+      "Factor the expression as m(2m − 5). At m = 2 the result is 2(4 − 5) = −2.",
+      "With m = 5/2 the second factor becomes 5 − 5 = 0. The product is zero."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=44"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Practice Set 2.1",
+    "question": "5",
+    "prompt": "Find k so that 3 solves kx² − 10x + 3 = 0.",
+    "answer": "k = 3",
+    "steps": [
+      "Substitute x = 3 to obtain 9k − 30 + 3 = 0.",
+      "Rearrange to 9k = 27. Divide by 9 and check that 27 − 30 + 3 = 0."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=44"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Practice Set 2.1",
+    "question": "6",
+    "prompt": "Choose k so that −7/5 is a root of 5m² + 2m + k = 0.",
+    "answer": "k = −7",
+    "steps": [
+      "Square the entire fraction. The first term becomes 5 × 49/25 = 49/5 and the second term becomes −14/5.",
+      "The equation is 35/5 + k = 0. Hence k must cancel 7."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=44"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Practice Set 2.2",
+    "question": "1 (1)",
+    "prompt": "Factor x² − 15x + 54 and find its zeros.",
+    "answer": "x = 6 or x = 9",
+    "steps": [
+      "The numbers −6 and −9 multiply to 54 and add to −15.",
+      "Write (x − 6)(x − 9) = 0. A product can be zero only if at least one factor is zero."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=46"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Practice Set 2.2",
+    "question": "1 (2)",
+    "prompt": "Find the roots of x² + x − 20 = 0 by factoring.",
+    "answer": "x = −5 or x = 4",
+    "steps": [
+      "The constant is negative, so the two numbers must have opposite signs. Choose 5 and −4 since their sum is 1.",
+      "The product (x + 5)(x − 4) is zero when x + 5 = 0 or x − 4 = 0."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=46"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Practice Set 2.2",
+    "question": "1 (3)",
+    "prompt": "Solve 2y² + 27y + 13 = 0 by grouping.",
+    "answer": "y = −13 or y = −1/2",
+    "steps": [
+      "The leading coefficient times the constant is 26. Split 27y into 26y + y.",
+      "Group the terms as 2y(y + 13) + (y + 13) = 0.",
+      "Factor out y + 13. Either y + 13 = 0 or 2y + 1 = 0."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=46"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Practice Set 2.2",
+    "question": "1 (4)",
+    "prompt": "Use factors to solve 5m² = 22m + 15.",
+    "answer": "m = 5 or m = −3/5",
+    "steps": [
+      "Rewrite as 5m² − 22m − 15 = 0. The pair −25 and 3 has sum −22 and product −75.",
+      "Group 5m² − 25m + 3m − 15 into 5m(m − 5) + 3(m − 5).",
+      "Set each factor of (5m + 3)(m − 5) to zero."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=46"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Practice Set 2.2",
+    "question": "1 (5)",
+    "prompt": "Solve 2x² − 2x + 1/2 = 0 and identify any repeated root.",
+    "answer": "x = 1/2 is a double root.",
+    "steps": [
+      "Multiply by 2 to remove the fraction. This gives 4x² − 4x + 1 = 0.",
+      "The expression is (2x − 1)². Both factors are identical, so 2x = 1 gives the same root twice."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=46"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Practice Set 2.2",
+    "question": "1 (6)",
+    "prompt": "Find the allowed roots of 6x − 2/x = 1.",
+    "answer": "x = 2/3 or x = −1/2",
+    "steps": [
+      "Exclude zero before multiplying by x. Move the right side to the left to obtain 6x² − x − 2 = 0.",
+      "Split −x into 3x − 4x. Group as 3x(2x + 1) − 2(2x + 1) = 0.",
+      "The factors 3x − 2 and 2x + 1 yield two nonzero roots. Both are allowed."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=46"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Practice Set 2.2",
+    "question": "1 (7)",
+    "prompt": "Complete the factorisation of √2 x² + 7x + 5√2 = 0.",
+    "answer": "x = −5/√2 or x = −√2",
+    "steps": [
+      "The product of the leading coefficient and constant is 10, so split 7x as 5x + 2x.",
+      "The result is x(√2 x + 5) + √2(√2 x + 5) = 0 because √2 × √2 = 2.",
+      "Now (√2 x + 5)(x + √2) = 0. Set each bracket to zero and isolate x."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=46"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Practice Set 2.2",
+    "question": "1 (8)",
+    "prompt": "Factor 3x² − 2√6 x + 2 = 0 as a square.",
+    "answer": "x = √6/3 is a double root.",
+    "steps": [
+      "The outer terms are (√3 x)² and (√2)². The middle term is −2(√3 x)(√2).",
+      "Thus (√3 x − √2)² = 0. Solve √3 x = √2 and multiply numerator and denominator of √2/√3 by √3."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=47"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Practice Set 2.2",
+    "question": "1 (9)",
+    "prompt": "Solve 2m(m − 24) = 50 using factors.",
+    "answer": "m = 25 or m = −1",
+    "steps": [
+      "Divide by 2, expand and subtract 25 to get m² − 24m − 25 = 0.",
+      "The numbers −25 and 1 have sum −24 and product −25. Therefore (m − 25)(m + 1) = 0."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=47"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Practice Set 2.2",
+    "question": "1 (10)",
+    "prompt": "Find both solutions to 25m² = 9.",
+    "answer": "m = 3/5 or m = −3/5",
+    "steps": [
+      "Subtract 9 to obtain (5m)² − 3² = 0.",
+      "The difference of squares factors as (5m − 3)(5m + 3). This gives 5m = 3 or 5m = −3."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=47"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Practice Set 2.2",
+    "question": "1 (11)",
+    "prompt": "Solve 7m² = 21m without losing a possible zero root.",
+    "answer": "m = 0 or m = 3",
+    "steps": [
+      "Bring the terms together and factor out 7m to get 7m(m − 3) = 0.",
+      "Either 7m = 0 or m − 3 = 0. Dividing by m at the start would discard the first solution."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=47"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Practice Set 2.2",
+    "question": "1 (12)",
+    "prompt": "Find both roots of m² − 11 = 0.",
+    "answer": "m = √11 or m = −√11",
+    "steps": [
+      "Write 11 as (√11)². Then m² − (√11)² = (m − √11)(m + √11).",
+      "Either bracket can be zero. Squaring each candidate gives 11, so both work."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=47"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Practice Set 2.3",
+    "question": "1 (1)",
+    "prompt": "Complete the square in x² + x − 20 = 0 to obtain both roots.",
+    "answer": "x = 4 or x = −5",
+    "steps": [
+      "First write x² + x = 20. Half of 1 is 1/2. Add its square, 1/4, on each side.",
+      "Now (x + 1/2)² = 81/4, so x + 1/2 = ±9/2.",
+      "Subtract 1/2 from each possibility. The results are 8/2 and −10/2."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=49"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Practice Set 2.3",
+    "question": "1 (2)",
+    "prompt": "Solve x² + 2x − 5 = 0 by making a perfect square.",
+    "answer": "x = −1 + √6 or x = −1 − √6",
+    "steps": [
+      "Move 5 to the right. The expression x² + 2x needs another 1 to become (x + 1)².",
+      "Add 1 to both sides for (x + 1)² = 6. Taking both square roots gives x + 1 = ±√6.",
+      "Subtract 1 without changing the signs on the two square roots."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=49"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Practice Set 2.3",
+    "question": "1 (3)",
+    "prompt": "Find the roots of m² − 5m = −3 by completing the square.",
+    "answer": "m = (5 + √13)/2 or m = (5 − √13)/2",
+    "steps": [
+      "Half of the linear coefficient is −5/2. Its square is positive, so add 25/4 to each side.",
+      "Then (m − 5/2)² = −12/4 + 25/4 = 13/4.",
+      "Take square roots and add 5/2. This yields m = 5/2 ± √13/2."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=49"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Practice Set 2.3",
+    "question": "1 (4)",
+    "prompt": "Use a square involving 3y to solve 9y² − 12y + 2 = 0.",
+    "answer": "y = (2 + √2)/3 or y = (2 − √2)/3",
+    "steps": [
+      "Write 9y² − 12y = −2. Since −12y equals −2 × 3y × 2, the missing term for a perfect square is 2².",
+      "Add 4 to get (3y − 2)² = 2. Therefore 3y − 2 = ±√2.",
+      "Add 2 and divide the entire right side by 3."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=49"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Practice Set 2.3",
+    "question": "1 (5)",
+    "prompt": "Complete the square to solve 2y² + 9y + 10 = 0.",
+    "answer": "y = −2 or y = −5/2",
+    "steps": [
+      "Divide by 2 before halving the linear coefficient. This gives y² + (9/2)y = −5.",
+      "Add (9/4)² to each side. Then (y + 9/4)² = −80/16 + 81/16 = 1/16.",
+      "Hence y = −9/4 ± 1/4. Simplify −8/4 and −10/4 separately."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=49"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Practice Set 2.3",
+    "question": "1 (6)",
+    "prompt": "Find both roots of 5x² = 4x + 7 by completing the square.",
+    "answer": "x = (2 + √39)/5 or x = (2 − √39)/5",
+    "steps": [
+      "Multiply by 5 and collect the x terms to obtain 25x² − 20x = 35. This makes the leading term (5x)².",
+      "Add 4 to both sides to make (5x − 2)² = 39.",
+      "Taking square roots gives 5x − 2 = ±√39. Add 2 before dividing by 5."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=49"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Practice Set 2.4",
+    "question": "1 (1)",
+    "prompt": "Identify a, b and c in x² − 7x + 5 = 0.",
+    "answer": "a = 1, b = −7, c = 5",
+    "steps": [
+      "Compare with ax² + bx + c = 0. The squared term is 1 × x².",
+      "The minus sign belongs to the coefficient of x. The term without a variable is positive 5."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=53"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Practice Set 2.4",
+    "question": "1 (2)",
+    "prompt": "Read the coefficients after putting 2m² = 5m − 5 in standard form.",
+    "answer": "a = 2, b = −5, c = 5",
+    "steps": [
+      "Subtract 5m and add 5 to both sides. The equation becomes 2m² − 5m + 5 = 0.",
+      "Compare the signed coefficients in descending powers of m, starting with the squared term."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=53"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Practice Set 2.4",
+    "question": "1 (3)",
+    "prompt": "Determine all three coefficients for y² = 7y.",
+    "answer": "a = 1, b = −7, c = 0",
+    "steps": [
+      "Subtract 7y to obtain y² − 7y = 0.",
+      "Write the left side as 1y² − 7y + 0. The missing constant is zero. Dividing by y would lose the root y = 0."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=53"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Practice Set 2.4",
+    "question": "2 (1)",
+    "prompt": "Use the quadratic formula for x² + 6x + 5 = 0.",
+    "answer": "x = −1 or x = −5",
+    "steps": [
+      "With a = 1, b = 6, c = 5, calculate Δ = b² − 4ac = 36 − 20 = 16.",
+      "Substitute into x = (−b ± √Δ)/(2a). This gives (−6 ± 4)/2.",
+      "The plus sign gives −2/2 and the minus sign gives −10/2."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=53"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Practice Set 2.4",
+    "question": "2 (2)",
+    "prompt": "Apply the formula to x² − 3x − 2 = 0.",
+    "answer": "x = (3 + √17)/2 or x = (3 − √17)/2",
+    "steps": [
+      "Here a = 1, b = −3 and c = −2. The discriminant is (−3)² − 4(1)(−2) = 9 + 8 = 17.",
+      "Since −b = 3, the formula gives x = (3 ± √17)/2. The positive discriminant gives two distinct real roots."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=53"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Practice Set 2.4",
+    "question": "2 (3)",
+    "prompt": "Solve 3m² + 2m − 7 = 0 using the quadratic formula.",
+    "answer": "m = (−1 + √22)/3 or m = (−1 − √22)/3",
+    "steps": [
+      "Use a = 3, b = 2 and c = −7. Compute Δ = 4 − 4(3)(−7) = 88.",
+      "The formula gives m = (−2 ± √88)/6. Since 88 = 4 × 22, write √88 as 2√22.",
+      "Factor 2 from the whole numerator and cancel it against 6."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=53"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Practice Set 2.4",
+    "question": "2 (4)",
+    "prompt": "Find the roots of 5m² − 4m − 2 = 0 using the formula.",
+    "answer": "m = (2 + √14)/5 or m = (2 − √14)/5",
+    "steps": [
+      "Read a = 5, b = −4 and c = −2. Then Δ = 16 − 4(5)(−2) = 56.",
+      "Substitute to get m = (4 ± √56)/10. Since √56 = 2√14, both numerator terms are divisible by 2.",
+      "Divide the numerator and denominator by 2, retaining both signs."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=53"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Practice Set 2.4",
+    "question": "2 (5)",
+    "prompt": "Solve y² + y/3 = 2 by the quadratic formula.",
+    "answer": "y = (−1 + √73)/6 or y = (−1 − √73)/6",
+    "steps": [
+      "Clear the fraction by multiplying both sides by 3. In 3y² + y − 6 = 0, the coefficients are 3, 1 and −6.",
+      "Evaluate Δ = 1² − 4(3)(−6) = 73.",
+      "The formula uses −b = −1 and 2a = 6, so y = (−1 ± √73)/6."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=53"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Practice Set 2.4",
+    "question": "2 (6)",
+    "prompt": "Use the formula to solve 5x² + 13x + 8 = 0.",
+    "answer": "x = −1 or x = −8/5",
+    "steps": [
+      "Compute Δ = 13² − 4(5)(8) = 169 − 160 = 9.",
+      "Use √9 = 3 to obtain x = (−13 ± 3)/10.",
+      "Simplify −10/10 and −16/10. The second root remains a fraction."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=53"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Practice Set 2.4",
+    "question": "3",
+    "prompt": "Follow the coefficient-to-root method for x² + 2√3 x + 3 = 0.",
+    "answer": "x = −√3 is a double root.",
+    "steps": [
+      "Compare terms to obtain a = 1, b = 2√3 and c = 3.",
+      "Square the entire middle coefficient. Then Δ = (2√3)² − 4(1)(3) = 12 − 12 = 0.",
+      "The formula x = (−b ± √Δ)/(2a) now gives (−2√3 ± 0)/2. Both signs produce the same value.",
+      "Check by writing the original expression as (x + √3)²."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=54"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Practice Set 2.5",
+    "question": "1 (1)",
+    "prompt": "Compare the roots of a real quadratic when the discriminant is 5 and when it is −5.",
+    "answer": "D = 5 gives two distinct real roots. D = −5 gives no real roots.",
+    "steps": [
+      "In the formula x = (−b ± √D)/(2a), the sign of D determines whether the square root is real.",
+      "When D = 5, adding and subtracting √5 give different real values. When D = −5, no real number can have square −5."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=59"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Practice Set 2.5",
+    "question": "1 (2)",
+    "prompt": "Construct a quadratic with root sum −7 and root product 5.",
+    "answer": "x² + 7x + 5 = 0",
+    "steps": [
+      "For roots u and v, expand (x − u)(x − v) to get x² − (u + v)x + uv.",
+      "Insert the sum and product. The middle term is −(−7)x = 7x, while the constant stays positive."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=59"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Practice Set 2.5",
+    "question": "1 (3)",
+    "prompt": "Find the sum and product of the roots of 2x² − 4x − 3 = 0.",
+    "answer": "Sum = 2 and product = −3/2.",
+    "steps": [
+      "Read the coefficients in descending powers. They are a = 2, b = −4 and c = −3.",
+      "The sum is −b/a = −(−4)/2 = 2. The product is c/a = −3/2. Only the sum formula changes the sign."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=59"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Practice Set 2.5",
+    "question": "2 (1)",
+    "prompt": "Calculate D for x² + 7x − 1 = 0.",
+    "answer": "D = 53",
+    "steps": [
+      "Use D = b² − 4ac with a = 1, b = 7 and c = −1.",
+      "Then D = 49 − 4(1)(−1) = 49 + 4 = 53."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=59"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Practice Set 2.5",
+    "question": "2 (2)",
+    "prompt": "Evaluate the discriminant of 2y² − 5y + 10 = 0.",
+    "answer": "D = −55",
+    "steps": [
+      "Square the full linear coefficient. Here (−5)² = 25.",
+      "The product 4ac is 4 × 2 × 10 = 80. Hence D = 25 − 80 = −55."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=59"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Practice Set 2.5",
+    "question": "2 (3)",
+    "prompt": "Compute the discriminant of √2 x² + 4x + 2√2 = 0.",
+    "answer": "D = 0",
+    "steps": [
+      "The product of the leading and constant coefficients is √2 × 2√2 = 2 × 2 = 4.",
+      "Subtract four times this product from the square of 4. This gives D = 16 − 16 = 0."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=59"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Practice Set 2.5",
+    "question": "3 (1)",
+    "prompt": "Classify the roots of x² − 4x + 4 = 0.",
+    "answer": "Two equal real roots, both 2.",
+    "steps": [
+      "Compute D = (−4)² − 4(1)(4) = 0. The plus and minus choices in the formula therefore coincide.",
+      "Check the repeated root by factoring. The equation is (x − 2)² = 0."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=59"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Practice Set 2.5",
+    "question": "3 (2)",
+    "prompt": "What kind of roots does 2y² − 7y + 2 = 0 have?",
+    "answer": "Two distinct real roots.",
+    "steps": [
+      "Use the coefficients 2, −7 and 2 to obtain D = 49 − 4 × 2 × 2 = 33.",
+      "Since 33 is positive, √33 is real and nonzero. Adding and subtracting it produce different roots."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=59"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Practice Set 2.5",
+    "question": "3 (3)",
+    "prompt": "Describe the roots of m² + 2m + 9 = 0.",
+    "answer": "There are no real roots.",
+    "steps": [
+      "Calculate D = 2² − 4(1)(9) = 4 − 36 = −32. A negative discriminant rules out real roots.",
+      "To see why, rewrite the left side as (m + 1)² + 8. It is at least 8 for every real m."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=59"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Practice Set 2.5",
+    "question": "4 (1)",
+    "prompt": "Build a quadratic whose roots are 0 and 4.",
+    "answer": "x² − 4x = 0",
+    "steps": [
+      "A root of zero gives the factor x. The other root gives x − 4.",
+      "Set their product equal to zero. Expanding x(x − 4) gives x² − 4x, with no constant term."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=60"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Practice Set 2.5",
+    "question": "4 (2)",
+    "prompt": "Find an equation with roots 3 and −10.",
+    "answer": "x² + 7x − 30 = 0",
+    "steps": [
+      "The corresponding factors are x − 3 and x + 10. The second factor becomes zero at −10.",
+      "Expand (x − 3)(x + 10) = x² + 10x − 3x − 30. Combine like terms and equate to zero."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=60"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Practice Set 2.5",
+    "question": "4 (3)",
+    "prompt": "Form a quadratic from the pair 1/2 and −1/2.",
+    "answer": "x² − 1/4 = 0, equivalently 4x² − 1 = 0.",
+    "steps": [
+      "Multiply (x − 1/2)(x + 1/2). The opposite linear terms cancel.",
+      "Use the difference of squares to obtain x² − (1/2)² = 0. Multiplying by 4 clears the denominator."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=60"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Practice Set 2.5",
+    "question": "4 (4)",
+    "prompt": "Construct an equation with the two roots 2 − √5 and 2 + √5.",
+    "answer": "x² − 4x − 1 = 0",
+    "steps": [
+      "Add the conjugate expressions. The radicals cancel and the sum is 4.",
+      "Multiply the same expressions using the difference of squares. The product is 2² − (√5)² = 4 − 5 = −1.",
+      "Use x² − (sum)x + product = 0 to get the equation."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=60"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Practice Set 2.5",
+    "question": "5",
+    "prompt": "For x² − 4kx + k + 3 = 0, choose k so the root sum is twice the product.",
+    "answer": "k = 3",
+    "steps": [
+      "The leading coefficient is 1, so the root sum is 4k and the product is k + 3.",
+      "Write 4k = 2(k + 3). Expanding and subtracting 2k gives 2k = 6.",
+      "At k = 3 the sum is 12 and the product is 6, which satisfy the condition."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=60"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Practice Set 2.5",
+    "question": "6 (1)",
+    "prompt": "If α and β solve y² − 2y − 7 = 0, find α² + β².",
+    "answer": "α² + β² = 18",
+    "steps": [
+      "The coefficients give α + β = 2 and αβ = −7.",
+      "Expand (α + β)² and subtract the cross term 2αβ. This yields 2² − 2(−7) = 4 + 14 = 18."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=60"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Practice Set 2.5",
+    "question": "6 (2)",
+    "prompt": "For the roots α and β of y² − 2y − 7 = 0, evaluate α³ + β³.",
+    "answer": "α³ + β³ = 50",
+    "steps": [
+      "The sum of the roots is 2 and the product is −7.",
+      "Use α³ + β³ = (α + β)³ − 3αβ(α + β).",
+      "Substitution gives 2³ − 3(−7)(2) = 8 + 42 = 50."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=60"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Practice Set 2.5",
+    "question": "7 (1)",
+    "prompt": "Which values of k make the roots of 3y² + ky + 12 = 0 real and equal?",
+    "answer": "k = 12 or k = −12",
+    "steps": [
+      "Equal real roots require D = 0. Here D = k² − 4(3)(12) = k² − 144.",
+      "Solve k² = 144. Both signs work because they have the same square.",
+      "For k = 12 the expression is 3(y + 2)². For k = −12 it becomes 3(y − 2)²."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=60"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Practice Set 2.5",
+    "question": "7 (2)",
+    "prompt": "Find k for which kx(x − 2) + 6 = 0 is a quadratic with a repeated real root.",
+    "answer": "k = 6",
+    "steps": [
+      "Expanding gives kx² − 2kx + 6 = 0. The leading coefficient must be nonzero, so exclude k = 0.",
+      "Set D = (−2k)² − 4(k)(6) = 4k(k − 6) equal to zero. The only allowed value is 6.",
+      "Check by substituting 6. The equation becomes 6(x − 1)² = 0 and the repeated root is 1."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=60"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Practice Set 2.6",
+    "question": "1",
+    "prompt": "Pragati’s age two years earlier multiplied by her age three years later gives 84. How old is she now?",
+    "answer": "Pragati is 9 years old.",
+    "steps": [
+      "If her present age is x years, the two ages are x − 2 and x + 3. Thus (x − 2)(x + 3) = 84.",
+      "Expand and move 84 to the left. Then x² + x − 90 = (x + 10)(x − 9) = 0.",
+      "Reject the negative age −10. Check that 7 × 12 = 84."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=62"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Practice Set 2.6",
+    "question": "2",
+    "prompt": "Which two successive positive even integers have squares totalling 244?",
+    "answer": "10 and 12.",
+    "steps": [
+      "The gap between consecutive even numbers is 2. Write x² + (x + 2)² = 244.",
+      "Expand and divide by 2 to get x² + 2x − 120 = 0. Factor as (x − 10)(x + 12) = 0.",
+      "Only 10 is positive. Its successor is 12, and 100 + 144 = 244."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=62"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Practice Set 2.6",
+    "question": "3",
+    "prompt": "In a rectangular orchard of 150 trees, a row contains five more trees than a column. Find both counts.",
+    "answer": "15 trees per row and 10 per column.",
+    "steps": [
+      "Let each column contain x trees. A row contains x + 5, so multiplying the two dimensions gives x(x + 5) = 150.",
+      "Factor x² + 5x − 150 as (x + 15)(x − 10). The roots are −15 and 10.",
+      "A count must be positive, so use 10. Then each row has 10 + 5 = 15 trees."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=62"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Practice Set 2.6",
+    "question": "4",
+    "prompt": "Vivek is five years older than Kishor. Their ages in years have reciprocals adding to 1/6. Find their ages.",
+    "answer": "Kishor is 10 years old and Vivek is 15.",
+    "steps": [
+      "Use x for Kishor’s age. Then 1/x + 1/(x + 5) = 1/6, with x positive.",
+      "Multiply by 6x(x + 5). This gives 6(x + 5) + 6x = x(x + 5), hence x² − 7x − 30 = 0.",
+      "Factor as (x − 10)(x + 3) = 0. Reject −3 and add five to 10 for Vivek. Check that 1/10 + 1/15 = 5/30."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=62"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Practice Set 2.6",
+    "question": "5",
+    "prompt": "A second test score is 10 marks above the first. Five times the second score equals the square of the first. Find the first score.",
+    "answer": "10 marks in the first test.",
+    "steps": [
+      "Write x for the first score and x + 10 for the second. The relation is x² = 5(x + 10).",
+      "Rearrange to x² − 5x − 50 = 0, or (x − 10)(x + 5) = 0.",
+      "Reject −5 for this nonnegative score. A second score of 20 gives 5 × 20 = 10²."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=62"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Practice Set 2.6",
+    "question": "6",
+    "prompt": "For a daily batch of x pots, each costs ₹(10x + 40) to make. The batch costs ₹600. Find the batch size and unit cost.",
+    "answer": "6 pots per day at ₹100 each.",
+    "steps": [
+      "Total cost equals quantity multiplied by unit cost. Thus x(10x + 40) = 600.",
+      "Divide by 10 and rearrange to obtain x² + 4x − 60 = (x − 6)(x + 10) = 0.",
+      "Reject the negative count. For 6 pots, the unit cost is ₹(60 + 40) = ₹100. Six such costs total ₹600."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=62"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Practice Set 2.6",
+    "question": "7",
+    "prompt": "A boat travels 36 km downstream and 36 km back in 8 hours. Its still-water speed is 12 km/h. How fast is the current?",
+    "answer": "The current flows at 6 km/h.",
+    "steps": [
+      "For current speed v, the speeds are 12 + v and 12 − v km/h. The return journey requires 0 ≤ v < 12.",
+      "Add the travel times. Then 36/(12 + v) + 36/(12 − v) = 8. Multiplying by 144 − v² gives 864 = 8(144 − v²).",
+      "Thus v² = 36. Choose the nonnegative root. The two legs take 36/18 = 2 hours and 36/6 = 6 hours."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=62"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Practice Set 2.6",
+    "question": "8",
+    "prompt": "Pintu needs six days longer than Nishu to finish a job alone. They complete it together in four days. Find their separate times.",
+    "answer": "Nishu needs 6 days and Pintu needs 12 days.",
+    "steps": [
+      "Let Nishu’s time be x days. Their daily fractions of the job add to 1/x + 1/(x + 6) = 1/4.",
+      "Multiply by 4x(x + 6) to obtain 4(x + 6) + 4x = x(x + 6). Simplify to x² − 2x − 24 = 0.",
+      "Factor as (x − 6)(x + 4) = 0. Only 6 is positive. Adding six days gives Pintu’s time. Check that 1/6 + 1/12 = 1/4."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=62"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Practice Set 2.6",
+    "question": "9",
+    "prompt": "Division of 460 leaves remainder 1. The quotient is six more than five times the positive divisor. Find both integers.",
+    "answer": "Divisor 9 and quotient 51.",
+    "steps": [
+      "Write the divisor as d and the quotient as 5d + 6. Using dividend = divisor × quotient + remainder gives 460 = d(5d + 6) + 1.",
+      "Factor 5d² + 6d − 459 = 0 as (d − 9)(5d + 51) = 0. Only 9 is a positive integer root.",
+      "The quotient is 5 × 9 + 6 = 51. Check that 9 × 51 + 1 = 460 and 1 < 9."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=62"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Practice Set 2.6",
+    "question": "10",
+    "prompt": "A trapezium of area 33 cm² has parallel sides AB = x and CD = 2x + 1, equal legs x − 2 and height x − 4, all in cm. Determine the four sides.",
+    "answer": "AB = 7 cm, CD = 15 cm and AD = BC = 5 cm.",
+    "steps": [
+      "Use half the sum of the parallel sides times the perpendicular height. Then 33 = (3x + 1)(x − 4)/2.",
+      "Double and expand to get 3x² − 11x − 70 = 0. This factors as (3x + 10)(x − 7) = 0.",
+      "The height must be positive, so x > 4. Reject −10/3 and use 7. The other base is 2(7) + 1 = 15 cm and each leg is 7 − 2 = 5 cm.",
+      "Check with the height, not the sloping leg. The area is (7 + 15) × 3/2 = 33 cm²."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=62"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 3,
+    "exercise": "Practice Set 3.1",
+    "question": "1 (3)",
+    "prompt": "Test −10, −6, −2, 2, … for an arithmetic pattern.",
+    "answer": "Arithmetic progression with d = 4.",
+    "steps": [
+      "Subtract each term from the next. Start with −6 − (−10) = 4.",
+      "The next differences are −2 − (−6) = 4 and 2 − (−2) = 4. All displayed steps agree."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=71"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 3,
+    "exercise": "Practice Set 3.1",
+    "question": "2 (2)",
+    "prompt": "Build the progression starting at −3 with a step of zero.",
+    "answer": "−3, −3, −3, −3, …",
+    "steps": [
+      "Set the first term to −3. Adding zero gives the same number again.",
+      "Every later term equals −3 + (n − 1) × 0. A constant sequence qualifies as an arithmetic progression."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=71"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 3,
+    "exercise": "Practice Set 3.1",
+    "question": "2 (4)",
+    "prompt": "List the first few terms when a = −1.25 and d = 3.",
+    "answer": "−1.25, 1.75, 4.75, 7.75, …",
+    "steps": [
+      "The first jump crosses zero. Adding 3 to −1.25 gives 1.75.",
+      "Continue adding 3 twice. Check the fourth term directly as −1.25 + 3 × 3 = 7.75."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=71"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 4,
+    "exercise": "Practice Set 4.1",
+    "question": "1",
+    "prompt": "In the medicine example, split a total GST rate of 12% into the two local components.",
+    "answer": "CGST 6% and SGST 6%.",
+    "steps": [
+      "The exercise uses equal central and state shares for an intra-state sale.",
+      "Divide 12% by 2 to obtain 6% each. Both rates apply to the same taxable amount."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=97"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 4,
+    "exercise": "Practice Set 4.1",
+    "question": "2",
+    "prompt": "What state and combined rates correspond to CGST of 9% for a local sale?",
+    "answer": "SGST 9% and total GST 18%.",
+    "steps": [
+      "Match the state rate to the given central rate of 9%.",
+      "Add 9% + 9% because both components use the same tax base."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=97"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 4,
+    "exercise": "Practice Set 4.1",
+    "question": "3",
+    "prompt": "For two tins priced at ₹2,800 each before tax, how much goes to each component of the given 28% local GST?",
+    "answer": "CGST ₹784 and SGST ₹784.",
+    "steps": [
+      "The combined taxable value is 2 × ₹2,800 = ₹5,600.",
+      "Each share is 28% ÷ 2 = 14%. Multiply ₹5,600 by 14/100 to get ₹784.",
+      "Check that twice ₹784 equals ₹1,568, which is 28% of ₹5,600."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=97"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 5,
+    "exercise": "Practice Set 5.1",
+    "question": "1 (3)",
+    "prompt": "Count the possible single-card draws from a standard deck without jokers.",
+    "answer": "52 outcomes.",
+    "steps": [
+      "An outcome identifies both suit and rank. The four suits therefore give different outcomes even for the same rank.",
+      "For each of 4 suits there are 13 ranks. The count is 4 × 13 = 52."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=126"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 5,
+    "exercise": "Practice Set 5.1",
+    "question": "1 (4)",
+    "prompt": "Count the choices if one card is labelled with each integer from 10 through 20 and one is drawn.",
+    "answer": "11 outcomes.",
+    "steps": [
+      "Subtracting 10 from 20 counts 10 gaps between labels.",
+      "Include the starting label too. The inclusive count is 20 − 10 + 1 = 11."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=126"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 6,
+    "exercise": "Practice Set 6.1",
+    "question": "1",
+    "prompt": "Estimate average daily study time using the five two-hour groups and frequencies in Q1.",
+    "answer": "4.36 hours per student.",
+    "steps": [
+      "For intervals starting at 0, 2, 4, 6 and 8 hours, use the midpoints 1, 3, 5, 7 and 9 hours.",
+      "Weight them by student counts. The total is 7 × 1 + 18 × 3 + 12 × 5 + 10 × 7 + 3 × 9 = 218 student-hours.",
+      "Divide by 7 + 18 + 12 + 10 + 3 = 50 students to get 218/50 = 4.36 hours."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=148"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 6,
+    "exercise": "Practice Set 6.1",
+    "question": "2",
+    "prompt": "Use an assumed mean to estimate the toll per vehicle from the Q2 grouped data.",
+    "answer": "Approximately ₹521.43 per vehicle.",
+    "steps": [
+      "Subtract the assumed mean ₹550 from the five class centres ₹350 through ₹750. The deviations are −200, −100, 0, 100 and 200 rupees.",
+      "Multiply by the corresponding vehicle counts. The weighted sum is −16,000 − 11,000 + 0 + 7,000 + 8,000 = −12,000 rupees.",
+      "There are 80 + 110 + 120 + 70 + 40 = 420 vehicles. Add the average deviation to ₹550, giving ₹550 − ₹12,000/420 ≈ ₹521.43."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=148"
+  },
+  {
+    "book": "mh-1003000609",
+    "chapter": 1,
+    "exercise": "Practice Set 1.1",
+    "question": "1",
+    "prompt": "Compare triangle areas for base–height pairs (9, 5) and (10, 6), in that order.",
+    "answer": "3 ∶ 4",
+    "steps": [
+      "Each area is half the base times its perpendicular height. In a ratio the halves cancel.",
+      "The products give 45 ∶ 60. Divide both by 15."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=15"
+  },
+  {
+    "book": "mh-1003000609",
+    "chapter": 1,
+    "exercise": "Practice Set 1.1",
+    "question": "2",
+    "prompt": "In Fig. 1.13 compare areas ABC and ADB when perpendiculars BC and AD measure 4 and 8.",
+    "answer": "Area ABC / Area ADB = 1/2.",
+    "steps": [
+      "Use AB as the base for both triangles. Their vertices lie on opposite sides, but heights are positive lengths.",
+      "Cancel the shared factor AB/2. The ratio becomes BC/AD = 4/8."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=16"
+  },
+  {
+    "book": "mh-1003000609",
+    "chapter": 1,
+    "exercise": "Practice Set 1.1",
+    "question": "3",
+    "prompt": "In Fig. 1.14 find altitude QT when RQ = PS = 6 and PR = 12.",
+    "answer": "QT = 3 units.",
+    "steps": [
+      "Use base RQ and perpendicular PS to obtain area 6 × 6 ÷ 2 = 18 square units. An altitude may meet the extended base.",
+      "Using base PR gives 12 × QT ÷ 2 = 18, so QT = 18/6."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=16"
+  },
+  {
+    "book": "mh-1003000609",
+    "chapter": 2,
+    "exercise": "Practice Set 2.1",
+    "question": "1",
+    "prompt": "Test the six sets of lengths in Q1 for the Pythagorean property.",
+    "answer": "Triplets are (i), (iii), (iv) and (vi).",
+    "steps": [
+      "Compare the sum of the two smaller squares with the largest square. Order within each set does not matter.",
+      "For (i), (iii), (iv) and (vi) respectively, 9 + 16 = 25, 25 + 144 = 169, 576 + 4900 = 5476 and 121 + 3600 = 3721.",
+      "For (ii), 16 + 81 = 97 differs from 144. For (v), 100 + 576 = 676 differs from 729."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=48"
+  },
+  {
+    "book": "mh-1003000609",
+    "chapter": 2,
+    "exercise": "Practice Set 2.1",
+    "question": "2",
+    "prompt": "The altitude NQ divides hypotenuse MP into lengths 9 and 4. Find NQ.",
+    "answer": "NQ = 6 units.",
+    "steps": [
+      "The two smaller right triangles are similar by equal angles, so MQ/NQ = NQ/QP.",
+      "Cross-multiply to get NQ² = 9 × 4 = 36. A length takes the positive square root."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=48"
+  },
+  {
+    "book": "mh-1003000609",
+    "chapter": 3,
+    "exercise": "Practice Set 3.1",
+    "question": "1 (1)",
+    "prompt": "At contact point A, what angle does radius AC make with tangent AB?",
+    "answer": "∠CAB = 90°.",
+    "steps": [
+      "A tangent touches the circle at just one point, here A.",
+      "The radius drawn to that contact point is perpendicular to the tangent, giving a right angle."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=65"
+  },
+  {
+    "book": "mh-1003000609",
+    "chapter": 3,
+    "exercise": "Practice Set 3.1",
+    "question": "1 (2)",
+    "prompt": "Find the distance from centre C to tangent AB for radius 6 cm.",
+    "answer": "6 cm.",
+    "steps": [
+      "Distance to a line means the shortest distance, measured along a perpendicular.",
+      "CA is perpendicular to AB at A and is a radius. Its length is 6 cm."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=65"
+  },
+  {
+    "book": "mh-1003000609",
+    "chapter": 3,
+    "exercise": "Practice Set 3.1",
+    "question": "1 (3)",
+    "prompt": "Find BC when CA and the tangent segment AB are both 6 cm.",
+    "answer": "BC = 6√2 cm.",
+    "steps": [
+      "The radius meets the tangent at right angles. Opposite that right angle, BC is the hypotenuse.",
+      "BC² = 6² + 6² = 72 cm². Factor 72 as 36 × 2 before taking the square root."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=65"
+  },
+  {
+    "book": "mh-1003000609",
+    "chapter": 3,
+    "exercise": "Practice Set 3.1",
+    "question": "1 (4)",
+    "prompt": "With AB = AC in the tangent diagram, determine ∠ABC.",
+    "answer": "∠ABC = 45°.",
+    "steps": [
+      "The two equal sides give equal opposite angles at B and C.",
+      "The right angle at A leaves 180° − 90° = 90° to share equally. Divide by two."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=65"
+  },
+  {
+    "book": "mh-1003000609",
+    "chapter": 4,
+    "exercise": "Practice Set 4.1",
+    "question": "1",
+    "prompt": "Construct ABC with sides AB = 5.5 cm, BC = 6 cm and CA = 4.5 cm, then a similar LMN with BC/MN = 5/4.",
+    "answer": "LM = 4.4 cm, MN = 4.8 cm and NL = 3.6 cm.",
+    "steps": [
+      "Draw BC. Arcs from B and C of radii 5.5 and 4.5 cm meet at A. Join A to both ends.",
+      "The new triangle is smaller. Multiply each original length by 4/5.",
+      "Draw MN of length 4.8 cm. Intersect arcs from M of radius 4.4 cm and N of radius 3.6 cm at L. Join LM and LN. All three corresponding sides have the same ratio."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=106"
+  },
+  {
+    "book": "mh-1003000609",
+    "chapter": 4,
+    "exercise": "Practice Set 4.1",
+    "question": "4",
+    "prompt": "Scale AMT about A by 5/7 to construct AHE, using AM = 6.3 cm, AT = 5.6 cm and included angle 50°.",
+    "answer": "AH = 4.5 cm, AE = 4 cm and HE is parallel to MT.",
+    "steps": [
+      "Draw two rays at A separated by 50°. Mark M and T at the given distances and join MT.",
+      "Place H on AM at 6.3 × 5/7 = 4.5 cm from A. Draw a parallel to MT through H to meet AT at E.",
+      "Corresponding angles are equal, so AE/AT = AH/AM = 5/7. Check AE = 5.6 × 5/7 = 4 cm."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=106"
+  },
+  {
+    "book": "mh-1003000609",
+    "chapter": 5,
+    "exercise": "Practice Set 5.1",
+    "question": "1 (1)",
+    "prompt": "Measure the straight-line distance from (2, 3) to (4, 1).",
+    "answer": "2√2 units.",
+    "steps": [
+      "The changes are 4 − 2 = 2 horizontally and 1 − 3 = −2 vertically.",
+      "Square both changes before adding. Distance = √(4 + 4) = √8 = 2√2."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=117"
+  },
+  {
+    "book": "mh-1003000609",
+    "chapter": 5,
+    "exercise": "Practice Set 5.1",
+    "question": "1 (4)",
+    "prompt": "Find the length of LM between (5, −8) and (−7, −3).",
+    "answer": "13 units.",
+    "steps": [
+      "The horizontal change is −7 − 5 = −12. The vertical change is −3 − (−8) = 5.",
+      "Use the distance formula to obtain √(144 + 25) = √169 = 13."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=117"
+  },
+  {
+    "book": "mh-1003000609",
+    "chapter": 6,
+    "exercise": "Practice Set 6.1",
+    "question": "1",
+    "prompt": "For an acute angle with sine 7/25, calculate cosine and tangent.",
+    "answer": "cos θ = 24/25 and tan θ = 7/24.",
+    "steps": [
+      "Choose opposite side 7 and hypotenuse 25. The adjacent side measures √(625 − 49) = 24.",
+      "Cosine compares adjacent to hypotenuse. Tangent compares opposite to adjacent."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=141"
+  },
+  {
+    "book": "mh-1003000609",
+    "chapter": 6,
+    "exercise": "Practice Set 6.1",
+    "question": "2",
+    "prompt": "Given tan θ = 3/4 for acute θ, find sec θ and cos θ.",
+    "answer": "sec θ = 5/4 and cos θ = 4/5.",
+    "steps": [
+      "Use legs 3 opposite and 4 adjacent. The hypotenuse is √(9 + 16) = 5.",
+      "Divide hypotenuse by adjacent for secant. Reverse that ratio for cosine."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=141"
+  },
+  {
+    "book": "mh-1003000609",
+    "chapter": 7,
+    "exercise": "Practice Set 7.1",
+    "question": "1",
+    "prompt": "Compute the volume for a cone of radius 1.5 cm and height 5 cm.",
+    "answer": "3.75π cm³, approximately 11.79 cm³ using π ≈ 22/7.",
+    "steps": [
+      "The volume is one third of that of a cylinder with the same base and height.",
+      "Use π × 1.5² × 5 ÷ 3 = 3.75π. Cubic units come from multiplying base area by a length."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=155"
+  },
+  {
+    "book": "mh-1003000609",
+    "chapter": 7,
+    "exercise": "Practice Set 7.1",
+    "question": "2",
+    "prompt": "How much volume does a sphere 6 cm across enclose?",
+    "answer": "36π cm³, or 113.04 cm³ using π ≈ 3.14.",
+    "steps": [
+      "The given length is a diameter. Halve it to get radius 3 cm.",
+      "Use V = 4πr³/3. Substitution gives 4π × 27/3 = 36π cm³."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=155"
   }
 ]

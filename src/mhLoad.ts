@@ -1,6 +1,7 @@
 import type { Note, Paper, Exercise } from './mhTypes'
 import type { Extra } from './MHQuiz'
 import ssc from '../data/sscIndex.json'
+import bankIndex from '../data/subjectBank.json'
 import index from '../data/mhSections.json'
 export const isSSC = (id: string) => Object.hasOwn(ssc, id)
 export const unitId = (book: string, chapter: number) => book + ':' + chapter
@@ -30,4 +31,15 @@ export async function loadUnit(book: string, chapter: number, _mode?: string): P
   const unit = await files['../data/generated/mhUnit-' + book + '-' + chapter + '.json']()
   if (unit.id !== id) throw Error('Chapter mismatch')
   return unit
+}
+
+const banks = import.meta.glob<Unit['questions']>('../data/generated/mhBank-*.json', {
+  import: 'default',
+})
+export const subjectInfo = (id: string) =>
+  (bankIndex as Record<string, { key: string; chapters: number; volumes: number }>)[id]
+export async function loadSubject(book: string): Promise<Unit> {
+  const info = subjectInfo(book)
+  const questions = info ? await banks['../data/generated/mhBank-' + info.key + '.json']() : []
+  return { id: (info?.key || book) + ':full', items: [], papers: [], questions }
 }

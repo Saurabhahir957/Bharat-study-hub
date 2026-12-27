@@ -18,7 +18,7 @@ import { useLocal } from './ui'
 import { Cover } from './MHArt'
 import StudySections from './StudySections'
 const StudyExtras = lazy(() => import('./StudyExtras'))
-import { flags, unitId, hasGuide, hasPapers, hasAnswers } from './mhLoad'
+import { subjectInfo, flags, unitId, hasGuide, hasPapers, hasAnswers } from './mhLoad'
 import './maharashtra.css'
 const questionBanks: Record<string, string> = {
   'mh-1003000608':
@@ -372,14 +372,17 @@ export default function Maharashtra({ grade }: { grade: number }) {
                 mode={mode === 'Full' ? 'Test' : mode}
                 onSelect={(m) => open(book.id, 0, m)}
               />
-              {mode === 'Test' && units.some((_, i) => flags(book.id, i + 1)?.mcqs) && (
+              {mode === 'Test' && subjectInfo(book.id) && (
                 <button className="btn" onClick={() => open(book.id, 0, 'Full')}>
                   Full Subject Quiz
                 </button>
               )}
               {mode === 'Full' && (
                 <>
-                  <p>All available chapters in this book · {medium}</p>
+                  <p>
+                    {book.subject} · {medium} · {subjectInfo(book.id)?.chapters || 0} available chapters
+                    across {subjectInfo(book.id)?.volumes || 0} books
+                  </p>
                   <Suspense fallback={<p>Loading…</p>}>
                     <StudyExtras book={book.id} chapter={0} mode="Test" />
                   </Suspense>

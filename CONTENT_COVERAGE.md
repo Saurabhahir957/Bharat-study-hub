@@ -20,6 +20,8 @@ The catalogue counts links. It does not count every document a destination may c
 
 ## Maharashtra study room
 
+83 textbook editions · 906 indexed headings · 117 headings with a guide or reader lesson · 117 with quizzes · 286 four-option questions · 323 worked answers · 105 with practice papers · 0 authenticated previous year questions. See [per-edition matrix](SUBJECT_MATRIX.json). Totals include reader materials and overlap the breakdown below.
+
 Class 10 English mathematics · 13 guides, 72 MCQs. See PROGRESS.json for selected answers and papers. Educator review pending.
 
 92 Class 8 guides, 157 selected textbook solutions, 184 MCQs, 276 other interactive prompts and 184 written questions in 129 arrangements are tracked in MH_TRACKER.md. These are separate from the standard reader and exam counts below.

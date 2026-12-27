@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import { chapters, lessons } from './catalog'
-import { loadUnit, flags, type Unit } from './mhLoad'
+import { loadUnit, loadSubject, type Unit } from './mhLoad'
 import ChapterTest from './ChapterTest'
 import { MathLine } from './MathLine'
 import PastPapers from './PastPapers'
@@ -17,10 +17,8 @@ export default function StudyExtras({
   const [error, fail] = useState(false)
   useEffect(() => {
     let active = true
-    const ids = chapter
-      ? [chapter]
-      : (chapters[book] || []).map((_, i) => i + 1).filter((n) => flags(book, n)?.mcqs)
-    Promise.all(ids.map((n) => loadUnit(book, n)))
+    if (mode === 'PYQ') return
+    Promise.all([chapter ? loadUnit(book, chapter) : loadSubject(book)])
       .then((result) => {
         if (active) set(result)
       })
@@ -30,7 +28,7 @@ export default function StudyExtras({
     return () => {
       active = false
     }
-  }, [book, chapter])
+  }, [book, chapter, mode])
   if (mode === 'PYQ') return <PastPapers book={book} chapter={chapter} />
   if (error) return <p role="alert">This material could not be loaded. Please reconnect and reload.</p>
   if (!units) return <p role="status">Loading study material…</p>
@@ -40,12 +38,7 @@ export default function StudyExtras({
     (l) => l.source === book && l.title === chapters[book]?.[chapter - 1]?.title,
   )
   if (mode === 'Test')
-    return (
-      <ChapterTest
-        chapterId={chapter ? unit.id : book + ':full'}
-        questions={units.flatMap((u) => u.questions)}
-      />
-    )
+    return <ChapterTest chapterId={unit.id} questions={units.flatMap((u) => u.questions)} />
   if (mode === 'Important') {
     const questions = unit.papers.filter((p) => p.chapters.length === 1).flatMap((p) => p.questions)
     if (lesson) questions.push({ prompt: lesson.task, answer: lesson.solution, rubric: '', marks: 0 })

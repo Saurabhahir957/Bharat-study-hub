@@ -15,7 +15,7 @@
     "audit:links": "python3 scripts/verify.py",
     "admin": "node scripts/admin.mjs",
     "test": "node tests/verify.mjs",
-    "coverage": "node scripts/coverage.mjs && node scripts/curriculum.mjs",
+    "coverage": "node scripts/coverage.mjs",
     "test:data": "node scripts/admin.mjs validate && node tests/admin.mjs && node tests/database.mjs",
     "capture": "node tests/capture.mjs",
     "test:seo": "node tests/public-seo.mjs",

@@ -3,7 +3,8 @@
 ## Subject sections and quizzes
 
 - [x] Add all eight subject sections, four-option quiz setup, chapter loading, exercise sets 2.1 and 2.2, subject matrix and strict completion gate.
-- [ ] Group matching subject volumes for full quizzes. Continue Practice Set 2.3 on p. 49. Verify missing subjects, indexes and exercise inventories per docs/curriculumReview.md. Authenticate past papers before importing any question.
+- [x] Group matching volumes for full quizzes and add worked answers for Practice Sets 2.3–2.6.
+- [ ] Verify missing subjects, indexes and exercise inventories per docs/curriculumReview.md. Authenticate past papers before importing any question.
 
 ## Chapter 1 exercise checkpoint
 

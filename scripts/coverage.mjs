@@ -1,6 +1,7 @@
 import { notes as batch } from './study.mjs'
 import { notes as prior, summary as mhSummary } from './mh-records.mjs'
 import './mh-tracker.mjs'
+import './curriculum.mjs'
 import fs from 'node:fs'
 const mhNotes = [...prior, ...batch]
 const read = (t) => JSON.parse(fs.readFileSync('data/' + t + '.json', 'utf8'))
@@ -43,6 +44,7 @@ function uniqSubjects() {
 const date = new Date().toISOString().slice(0, 10)
 const cbseIndex = sources.filter((r) => r.review.startsWith('Official index'))
 const ncertMaths = lessons.filter((l) => l.source === 'ref-38' && !l.board)
+const { total: inventory } = JSON.parse(fs.readFileSync('SUBJECT_MATRIX.json'))
 const coverage = [
   '# Content coverage · ' + date,
   'The catalogue counts links. It does not count every document a destination may contain. Reachable means the live check returned a nonempty HTTP 200 response. The other statuses need manual confirmation. No record implies comprehensive syllabus coverage, recognition today, or independent teacher approval.',
@@ -95,6 +97,22 @@ const coverage = [
     lessons.length +
     ' printable mini papers reuse the chapter exercises.',
   '## Maharashtra study room',
+  inventory.books +
+    ' textbook editions · ' +
+    inventory.chapters +
+    ' indexed headings · ' +
+    inventory.notes +
+    ' headings with a guide or reader lesson · ' +
+    inventory.quizChapters +
+    ' with quizzes · ' +
+    inventory.mcqs +
+    ' four-option questions · ' +
+    inventory.solutions +
+    ' worked answers · ' +
+    inventory.paperChapters +
+    ' with practice papers · ' +
+    inventory.verifiedPYQs +
+    ' authenticated previous year questions. See [per-edition matrix](SUBJECT_MATRIX.json). Totals include reader materials and overlap the breakdown below.',
   'Class 10 English mathematics · ' +
     batch.length +
     ' guides, ' +

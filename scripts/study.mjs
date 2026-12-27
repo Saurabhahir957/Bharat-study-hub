@@ -149,7 +149,7 @@ const progress = {
     withoutSolutions: uncovered.length,
   },
   books: manifest,
-  next: 'SSC Mathematics Part I Practice Set 2.3, PDF page 49. Validate current prescription separately.',
+  next: 'SSC Mathematics Part I Problem Set 2, PDF page 63. Validate current prescription separately.',
 }
 const readPyqs = new Set(
   read('data/verifiedPyqs.json')

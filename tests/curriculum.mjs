@@ -178,6 +178,38 @@ console.log('Coverage gaps (presence is not full exercise coverage)', {
   ...gaps,
   setsWithoutAnswers: uncovered.length,
 })
+const banks = data('subjectBank')
+const scope = (b) => [b.board, b.grades, b.stream, b.subject, b.languages, b.year]
+for (const [book, info] of Object.entries(banks)) {
+  const rows = data('generated/mhBank-' + info.key)
+  const prompts = new Set()
+  const volumes = new Set(),
+    ids = new Set()
+  for (const q of rows) {
+    const [volume] = q.chapterId.split(':')
+    assert(seen.has(q.chapterId))
+    assert.deepEqual(scope(books.find((b) => b.id === volume)), scope(books.find((b) => b.id === book)))
+    assert(['Easy', 'Medium', 'Hard'].includes(q.difficulty))
+    const text = q.question.normalize('NFKC').toLowerCase().trim()
+    assert(!prompts.has(text), text)
+    prompts.add(text)
+    volumes.add(volume)
+    ids.add(q.chapterId)
+  }
+  assert.equal(volumes.size, info.volumes)
+  assert.equal(ids.size, info.chapters)
+  for (const id of ids) {
+    const chapter = data('generated/mhUnit-' + id.replace(':', '-'))
+    assert.deepEqual(
+      rows.filter((q) => q.chapterId === id),
+      chapter.questions.map((q) => ({ ...q, chapterId: id })),
+    )
+  }
+}
+console.log(
+  'PASS full subject scope and difficulty',
+  new Set(Object.values(banks).map((b) => b.key)).size,
+)
 if (process.argv.includes('--strict')) {
   assert(!Object.values(gaps).some(Boolean) && !uncovered.length, 'Incomplete or unverified curriculum')
 }

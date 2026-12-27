@@ -2,7 +2,7 @@
 
 ## Subject sections and quizzes
 
-83 editions, 70 indexes and 906 chapter entries. 117 entries have notes or a reader lesson and a quiz. 105 have solutions and chapter-linked practice papers. 286 four-option questions and 279 worked textbook answers across Maharashtra. No verified PYQs. See SUBJECT_MATRIX.json. All entries still need educator review.
+83 editions, 70 indexes and 906 chapter entries. 117 entries have notes or a reader lesson and a quiz. 105 have solutions and chapter-linked practice papers. 286 four-option questions and 323 worked textbook answers across Maharashtra. No verified PYQs. See SUBJECT_MATRIX.json. All entries still need educator review.
 
 ## Chapter 1 exercise checkpoint
 

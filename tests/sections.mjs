@@ -85,12 +85,27 @@ try {
   await quiz.getByLabel('Timer').selectOption('30')
   await click('Start quiz', quiz)
   await quiz.getByRole('timer').waitFor()
+  await p.evaluate(() => {
+    const key = 'bsh-chapter-test-v1-mh-1003000608:1'
+    const run = JSON.parse(localStorage.getItem(key))
+    run.deadline = Date.now() - 1
+    localStorage.setItem(key, JSON.stringify(run))
+  })
+  await p.reload()
+  await quiz.getByText('Answer review').waitFor()
+  await p.goto(root + path + '&chapter=2&mode=Solutions')
+  await click('Expand all')
+  for (const [i, count] of [17, 12, 6, 10, 18, 10].entries()) {
+    await p.getByLabel('Exercise set').selectOption('Practice Set 2.' + (i + 1))
+    assert.equal(await p.locator('details.mhsolution[open]').count(), count)
+    await fit()
+  }
   await p.goto(root + path + '&mode=Test')
   await click('Full Subject Quiz')
   await quiz.waitFor()
   assert.match(
     await quiz.getByLabel('Number of questions').innerText(),
-    /All available questions \(50\)/,
+    /All available questions \(78\)/,
   )
   await p.goto(root + path + '&chapter=1&mode=Revision')
   await p.locator('.mhread details summary').first().click()

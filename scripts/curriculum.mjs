@@ -17,6 +17,24 @@ const fourth = read('fourthChoices')
 const insights = read('subjectInsights')
 const pyqs = read('verifiedPyqs')
 const lessons = read('lessons').filter((l) => l.published !== false)
+// Editorial difficulty, in each reader lesson's original question order.
+const readerLevels = {
+  'mh-sets': ['Easy', 'Easy'],
+  'mh-motion': ['Medium', 'Medium'],
+  'mh-linear': ['Easy', 'Medium'],
+  'mh-quadratic': ['Easy', 'Easy'],
+  'mh-progression': ['Medium', 'Easy'],
+  'mh-gravity': ['Medium', 'Easy'],
+  'mh-shredhi': ['Easy', 'Easy'],
+  'mh-units': ['Medium', 'Easy'],
+  'mh-journal': ['Easy', 'Medium'],
+  'mh-database': ['Easy', 'Medium'],
+  'mh-mole': ['Medium', 'Easy'],
+  'mh-logic': ['Easy', 'Medium'],
+  'mh-demand': ['Medium', 'Medium'],
+  'mh-density': ['Easy', 'Medium'],
+  'mh-torque': ['Medium', 'Medium'],
+}
 const lock = fs.existsSync('data/editionOrder.json') ? read('editionOrder') : {}
 const matrix = {},
   units = new Map(),
@@ -50,7 +68,8 @@ for (const b of books) {
       companion: companion?.id,
     }
     if (companion)
-      data.questions = companion.questions.map((q) => ({
+      data.questions = companion.questions.map((q, i) => ({
+        difficulty: readerLevels[companion.id]?.[i],
         question: q.text,
         options: q.choices,
         correct: q.answer,
@@ -120,7 +139,13 @@ for (const [id, u] of units) {
     papers: u.papers.length,
     pyqs: pyqs.filter((q) => q.chapterId === id && q.verification === 'verified').length,
   }
-  Object.assign(row, flags, { review: 'pending' })
+  Object.assign(row, flags, {
+    textbook: true,
+    importantQuestions: u.papers.some((p) => p.chapters.length === 1) || !!u.companion,
+    revision: !!u.note || !!u.companion,
+    insight: !!u.insight,
+    review: 'pending',
+  })
   total.verifiedPYQs += flags.pyqs
   total.notes += Number(flags.notes || flags.reader)
   total.quizChapters += Number(count > 0)
@@ -132,6 +157,30 @@ for (const [id, u] of units) {
     write(out + 'mhUnit-' + book + '-' + n + '.json', u)
   }
 }
+// Combine only identical grade, stream, language, subject, year and board.
+const groups = new Map()
+for (const b of books) {
+  const scope = JSON.stringify([b.board, b.grades, b.subject, b.stream, b.languages, b.year])
+  if (!groups.has(scope)) groups.set(scope, [])
+  groups.get(scope).push(b.id)
+}
+const subjectBank = {}
+for (const ids of groups.values()) {
+  ids.sort()
+  const rows = ids
+    .flatMap((book) => Object.keys(matrix[book].chapters).map((id) => units.get(id)))
+    .filter((u) => u.questions.length)
+  if (!rows.length) continue
+  const bank = rows.flatMap((u) => u.questions.map((q) => ({ ...q, chapterId: u.id })))
+  for (const book of ids)
+    subjectBank[book] = {
+      key: ids[0],
+      chapters: rows.length,
+      volumes: new Set(rows.map((r) => r.id.split(':')[0])).size,
+    }
+  write(out + 'mhBank-' + ids[0] + '.json', bank)
+}
+write('data/subjectBank.json', subjectBank)
 write('data/editionOrder.json', lock)
 write('data/mhSections.json', coverage)
 write('SUBJECT_MATRIX.json', {

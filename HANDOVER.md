@@ -2,7 +2,7 @@
 
 ## Subject sections and quizzes
 
-Run npm run coverage, npm run test:curriculum and sh scripts/build-preview.sh. Verify with node tests/sections.mjs. Continue SSC Mathematics I Practice Set 2.3, page 49. Retain the 29 existing quadratic answers. Do not change data/editionOrder.json without migrating affected IDs. The prior Gemini extraction is documented in QUALITY_REPORT.md. Keep unverified claims out of builds.
+Run npm run coverage, npm run test:curriculum and sh scripts/build-preview.sh. Verify with node tests/sections.mjs. Continue SSC Mathematics I Problem Set 2 on PDF p. 63. Retain the 73 existing quadratic answers. Do not change data/editionOrder.json without migrating affected IDs. The prior Gemini extraction is documented in QUALITY_REPORT.md. Keep unverified claims out of builds.
 
 ## Chapter 1 exercise checkpoint
 

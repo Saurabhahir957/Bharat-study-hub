@@ -84,3 +84,5 @@ The staged TypeScript and production build passed with 167 routes plus 404. Form
 The Class 8 inventory now indexes 207 entries. The content suite checked 92 guides, 157 selected answers, 184 MCQs, 276 other interactive items and 129 arrangements using 184 distinct written questions. The independent Marathi data checks recomputed selected answers, validated edition-specific page links and checked paper scoring.
 
 `node tests/mh-marathi.mjs` passed against the staged build. Chromium verified notes, solutions, marking keys, language attributes, Devanagari digit input, a 5/5 score after refresh, the chapter 9 textbook-only state and both newly indexed Marathi books. No overflow or browser errors were observed in the tested sections at 320, 375 or 1,440 pixels. Current session applicability and Marathi educator review remain pending.
+
+The second batch passed the 19 subject bank scope checks, lint and staged production build. tests/sections.mjs verified the combined English maths bank (78 items), expired deadline recovery and each of the six quadratic practice set filters.
