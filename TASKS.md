@@ -1,5 +1,10 @@
 # Maharashtra-only queue · 26 December 2026
 
+## Biology and combined coverage
+
+- [x] Match the Gemini biology pilot to the Class 12 Balbharati chapter and integrate edited MCQs, notes, solutions, diagrams and independent practice.
+- [ ] Check the seed figure Q6 arrows and review the entire guide with an educator. Preserve the subject matrix and address missing entries per edition.
+
 ## Subject sections and quizzes
 
 - [x] Add all eight subject sections, four-option quiz setup, chapter loading, exercise sets 2.1 and 2.2, subject matrix and strict completion gate.

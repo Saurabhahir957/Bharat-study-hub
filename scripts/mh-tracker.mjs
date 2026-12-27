@@ -1,3 +1,4 @@
+import * as extended from './extended.mjs'
 import fs from 'node:fs'
 const load = (key) => JSON.parse(fs.readFileSync('data/' + key + '.json'))
 import * as batch from './study.mjs'
@@ -9,9 +10,9 @@ import {
   summary,
   regionalCoverage,
 } from './mh-records.mjs'
-const notes = [...prior, ...batch.notes],
-  solutions = [...previous, ...batch.solutions],
-  papers = [...earlier, ...batch.papers]
+const notes = [...prior, ...batch.notes, ...extended.notes],
+  solutions = [...previous, ...batch.solutions, ...extended.solutions],
+  papers = [...earlier, ...batch.papers, ...extended.papers]
 const checks = load('checks'),
   chapters = load('chapters'),
   lessons = load('lessons')

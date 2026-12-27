@@ -1,0 +1,122 @@
+[
+  {
+    "question": "Which structure within the synergids directs the growing pollen tube toward the egg cell?",
+    "options": [
+      "Sporoderm",
+      "Filiform apparatus",
+      "Antipodal plate",
+      "Micropyle cap"
+    ],
+    "correct": 1,
+    "why": "The synergids have wall ingrowths at the micropylar end. Together these form the filiform apparatus, which helps guide the pollen tube.",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Before the two polar nuclei fuse, what is the usual arrangement in a mature Polygonum-type embryo sac?",
+    "options": [
+      "8-celled, 7-nucleate",
+      "6-celled, 8-nucleate",
+      "7-celled, 8-nucleate",
+      "7-celled, 7-nucleate"
+    ],
+    "correct": 2,
+    "why": "It contains 3 antipodals, 2 synergids, 1 egg cell, and 1 large central cell with 2 polar nuclei (total 7 cells, 8 nuclei).",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "In typical double fertilisation, what is the minimum number of pollen grains needed for 35 ovules if every pollen tube succeeds?",
+    "options": [
+      "18",
+      "35",
+      "70",
+      "14"
+    ],
+    "correct": 1,
+    "why": "The two sperm cells from one pollen grain take part in different fusions in a single embryo sac. Each of the 35 ovules therefore needs its own pollen tube.",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "In the usual seed with two coats, which layer develops from the inner integument?",
+    "options": [
+      "Testa",
+      "Pericarp",
+      "Tegmen",
+      "Hilum"
+    ],
+    "correct": 2,
+    "why": "The outer integument forms the testa, the inner integument forms the tegmen, and the ovary wall forms the pericarp.",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Which outbreeding device involves anthers and stigmas placed at different heights within the same flower?",
+    "options": [
+      "Dichogamy",
+      "Heterostyly",
+      "Apomixis",
+      "Fragmentation"
+    ],
+    "correct": 1,
+    "why": "In heterostylous plants, the lengths of stamens and styles differ between floral forms. This arrangement can favour transfer of pollen between forms.",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Which cell in a two-celled pollen grain divides mitotically to produce two haploid male gametes?",
+    "options": [
+      "Vegetative cell",
+      "Tapetal cell",
+      "Generative cell",
+      "Antipodal cell"
+    ],
+    "correct": 2,
+    "why": "The smaller generative cell undergoes mitosis to produce two male gametes. The vegetative cell supports pollen tube growth.",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "In the typical Polygonum pattern, which member of a linear megaspore tetrad gives rise to the embryo sac?",
+    "options": [
+      "All four together",
+      "The three nearest the micropyle",
+      "The single chalazal megaspore",
+      "The middle pair"
+    ],
+    "correct": 2,
+    "why": "Three megaspores usually degenerate. The one at the chalazal end, away from the micropyle, remains functional. The orientation of the drawing does not matter.",
+    "difficulty": "Easy"
+  },
+  {
+    "question": "Which pair correctly compares pollination types?",
+    "options": [
+      "Autogamy - wind only",
+      "Geitonogamy - genetically like autogamy",
+      "Xenogamy - zero variation",
+      "Hydrophily - insect vector"
+    ],
+    "correct": 1,
+    "why": "Geitonogamy transfers pollen between distinct flowers on one plant. Both gametes come from the same parent, as in autogamy, though offspring need not be identical to it.",
+    "difficulty": "Medium"
+  },
+  {
+    "question": "Assertion: Nucellar embryos in Citrus can give uniform seedlings. Reason: They arise from maternal somatic cells without gamete fusion.",
+    "options": [
+      "Both A and R true, R explains A",
+      "Both A and R true, R does not explain A",
+      "A true, R false",
+      "A false, R true"
+    ],
+    "correct": 0,
+    "why": "The nucellus is maternal tissue. Embryos derived directly from it generally retain the maternal genotype, unlike seedlings formed through sexual reproduction.",
+    "difficulty": "Hard"
+  },
+  {
+    "question": "After the two polar nuclei have fused, which structure joins the second male gamete in triple fusion?",
+    "options": [
+      "Egg cell (n)",
+      "Two antipodals",
+      "Diploid secondary nucleus (2n)",
+      "One synergid"
+    ],
+    "correct": 2,
+    "why": "One male gamete (n) fuses with the diploid secondary nucleus (2n) to form a triploid (3n) Primary Endosperm Nucleus.",
+    "difficulty": "Medium"
+  }
+]

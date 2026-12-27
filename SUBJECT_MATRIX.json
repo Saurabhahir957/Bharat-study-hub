@@ -3,11 +3,11 @@
   "total": {
     "books": 83,
     "chapters": 906,
-    "notes": 117,
-    "quizChapters": 117,
-    "mcqs": 286,
-    "solutions": 323,
-    "paperChapters": 105,
+    "notes": 118,
+    "quizChapters": 118,
+    "mcqs": 296,
+    "solutions": 351,
+    "paperChapters": 106,
     "verifiedPYQs": 0
   },
   "matrix": {
@@ -8646,16 +8646,16 @@
         "mh-1203030421:1": {
           "title": "Reproduction in Lower and Higher Plants",
           "no": "1",
-          "notes": false,
+          "notes": true,
           "reader": false,
-          "solutions": 0,
-          "mcqs": 0,
-          "papers": 0,
+          "solutions": 28,
+          "mcqs": 10,
+          "papers": 2,
           "pyqs": 0,
           "textbook": true,
-          "importantQuestions": false,
-          "revision": false,
-          "insight": false,
+          "importantQuestions": true,
+          "revision": true,
+          "insight": true,
           "review": "pending"
         },
         "mh-1203030421:2": {

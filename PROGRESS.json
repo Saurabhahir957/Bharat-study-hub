@@ -1,5 +1,11 @@
 {
-  "version": 2,
+  "version": 3,
+  "additionalGuides": {
+    "notes": 1,
+    "mcqs": 10,
+    "solutions": 28,
+    "papers": 2
+  },
   "curriculumMatrix": "SUBJECT_MATRIX.json",
   "review": "Independent drafts, session and educator review pending",
   "completed": {

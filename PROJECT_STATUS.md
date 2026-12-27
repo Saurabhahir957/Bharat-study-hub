@@ -1,8 +1,12 @@
 # Project status
 
+## Biology and combined coverage
+
+The current build covers 83 catalogued Maharashtra editions. Of 906 indexed entries, 118 have notes or reader lessons and quizzes, 106 have answers and papers. The combined inventory includes 296 four-option MCQs, 351 textbook answers and 20 quiz banks. No verified PYQs. There are still 13 missing indexes, 788 entries lacking notes and 800 lacking answers. These are catalogue gaps only. Uncatalogued books and optional subjects remain outside the counts.
+
 ## Subject sections and quizzes
 
-83 editions, 70 indexes and 906 chapter entries. 117 entries have notes or a reader lesson and a quiz. 105 have solutions and chapter-linked practice papers. 286 four-option questions and 323 worked textbook answers across Maharashtra. No verified PYQs. See SUBJECT_MATRIX.json. All entries still need educator review.
+Before Biology was added, 117 entries had notes or a reader lesson and a quiz, and 105 had solutions and chapter-linked practice papers. No verified PYQs. See SUBJECT_MATRIX.json. All entries still need educator review.
 
 ## Chapter 1 exercise checkpoint
 

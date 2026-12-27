@@ -1,5 +1,9 @@
 # Changelog
 
+## Biology and combined coverage
+
+Introduced a common eight-section subject menu, on-demand chapter bundles, four-choice timed quizzes, cross-volume subject banks, 70 more quadratic answers since d30fc39, and Class 12 Biology chapter 1 materials.
+
 ## 27 December 2026 · SSC update
 
 Added Class 10 Maharashtra maths English study room, question bank and exercise links, interactive revision and a local incremental study importer.

@@ -1,0 +1,377 @@
+[
+  {
+    "book": "mh-1203030421",
+    "chapter": 1,
+    "exercise": "Exercise",
+    "question": "1 (1)",
+    "prompt": "Which pollen surface is best suited to a ride on an insect?",
+    "answer": "Option A · A rough, sticky surface.",
+    "steps": [
+      "The insect brushes against anthers while visiting a flower. A textured, adhesive coat helps grains cling to its body.",
+      "A later visit can bring those grains into contact with a stigma. Smooth, dry pollen is more readily carried by air."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1203030421.pdf#page=26"
+  },
+  {
+    "book": "mh-1203030421",
+    "chapter": 1,
+    "exercise": "Exercise",
+    "question": "1 (2)",
+    "prompt": "Identify the cell inside an ovule that divides by meiosis to form megaspores.",
+    "answer": "Option D · The megaspore mother cell.",
+    "steps": [
+      "A diploid mother cell differentiates within the nucellus. The nucellus is the surrounding tissue.",
+      "Meiosis of this cell usually yields four haploid megaspores. A megaspore is a product of the division."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1203030421.pdf#page=26"
+  },
+  {
+    "book": "mh-1203030421",
+    "chapter": 1,
+    "exercise": "Exercise",
+    "question": "1 (3)",
+    "prompt": "Which pair in the exercise differs in the number of chromosome sets?",
+    "answer": "Option C · The secondary nucleus (2n) and typical endosperm (3n).",
+    "steps": [
+      "Two haploid polar nuclei combine to give a diploid secondary nucleus. A further haploid contribution from one male gamete produces the triploid primary endosperm nucleus.",
+      "Both integuments and nucellus are diploid. Root and shoot tips have the same ploidy, and both antipodals and synergids are haploid in the usual embryo sac."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1203030421.pdf#page=26"
+  },
+  {
+    "book": "mh-1203030421",
+    "chapter": 1,
+    "exercise": "Exercise",
+    "question": "1 (4)",
+    "prompt": "Which transfer between flowers needs a pollen carrier yet draws both gametes from one plant?",
+    "answer": "Option A · Geitonogamy.",
+    "steps": [
+      "Pollen travels from one flower to another flower on the same individual. An agent must move it between the two flowers.",
+      "The genetic source is still one parent, as in autogamy. Xenogamy involves different plants."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1203030421.pdf#page=26"
+  },
+  {
+    "book": "mh-1203030421",
+    "chapter": 1,
+    "exercise": "Exercise",
+    "question": "1 (5)",
+    "prompt": "If a flowering plant has 2n = 12, which listed cells normally contain six chromosomes?",
+    "answer": "Option D · Synergids.",
+    "steps": [
+      "Halving 12 gives the haploid number n = 6. Synergids belong to the haploid female gametophyte.",
+      "Leaf cells and cotyledon cells are normally diploid, with 12 chromosomes. Typical triploid endosperm has 18."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1203030421.pdf#page=26"
+  },
+  {
+    "book": "mh-1203030421",
+    "chapter": 1,
+    "exercise": "Exercise",
+    "question": "1 (6)",
+    "prompt": "Which nuclear contributions initiate typical endosperm development?",
+    "answer": "Option C · Two polar nuclei and one male gamete.",
+    "steps": [
+      "In the central cell, the two polar nuclei supply two haploid chromosome sets, sometimes already united in a secondary nucleus.",
+      "One male gamete supplies the third set. This triple fusion forms the primary endosperm nucleus, which divides as endosperm develops."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1203030421.pdf#page=26"
+  },
+  {
+    "book": "mh-1203030421",
+    "chapter": 1,
+    "exercise": "Exercise",
+    "question": "1 (7)",
+    "prompt": "Which listed item belongs to the male side of reproduction rather than being part of the ovule?",
+    "answer": "Option D · Pollen grain.",
+    "steps": [
+      "The nucellus is tissue in the ovule, the embryo sac lies within it, and the micropyle is an opening in the ovule’s coverings.",
+      "Pollen develops in the anther and carries the male gametophyte. It is not a structure of the ovule."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1203030421.pdf#page=26"
+  },
+  {
+    "book": "mh-1203030421",
+    "chapter": 1,
+    "exercise": "Exercise",
+    "question": "2 (1)",
+    "prompt": "Where does the pistil first recognise pollen arriving at the flower?",
+    "answer": "The stigma.",
+    "steps": [
+      "The stigma receives pollen and its surface interacts with the pollen coat.",
+      "Compatible grains can hydrate and germinate. In some species further compatibility checks occur during tube growth in the style."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1203030421.pdf#page=26"
+  },
+  {
+    "book": "mh-1203030421",
+    "chapter": 1,
+    "exercise": "Exercise",
+    "question": "2 (2)",
+    "prompt": "Count the haploid cells in a typical mature embryo sac.",
+    "answer": "Six haploid cells.",
+    "steps": [
+      "Count one egg, two synergids and three antipodals. Each has a haploid nucleus, so 1 + 2 + 3 = 6.",
+      "The seventh cell is the central cell. It contains two polar nuclei or their fused diploid secondary nucleus. Do not count the polar nuclei as two separate cells."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1203030421.pdf#page=26"
+  },
+  {
+    "book": "mh-1203030421",
+    "chapter": 1,
+    "exercise": "Exercise",
+    "question": "2 (3)",
+    "prompt": "Why does a carpel with twenty ovules need at least twenty successful pollen grains despite each delivering two male gametes?",
+    "answer": "Each pollen tube normally supplies both gametes to just one ovule.",
+    "steps": [
+      "In double fertilisation one gamete fuses with the egg. The other participates in triple fusion in the same embryo sac.",
+      "Each pair therefore serves one ovule. Twenty ovules require at least twenty successful pollen tubes, each from a separate grain."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1203030421.pdf#page=26"
+  },
+  {
+    "book": "mh-1203030421",
+    "chapter": 1,
+    "exercise": "Exercise",
+    "question": "2 (4)",
+    "prompt": "What cellular change is called megasporogenesis?",
+    "answer": "The formation of haploid megaspores by meiosis of a diploid megaspore mother cell.",
+    "steps": [
+      "The mother cell is located in the nucellus of the ovule. Its meiotic divisions usually form four megaspores.",
+      "Typically only one survives. Its later development into the embryo sac is a separate stage."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1203030421.pdf#page=26"
+  },
+  {
+    "book": "mh-1203030421",
+    "chapter": 1,
+    "exercise": "Exercise",
+    "question": "2 (5)",
+    "prompt": "Which pollen-transfer process uses water as its carrier?",
+    "answer": "Hydrophily, or pollination by water.",
+    "steps": [
+      "Water transports pollen to a receptive stigma, either on the surface or below it.",
+      "An aquatic habitat alone does not prove hydrophily. Flowers above water can still rely on insects or wind."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1203030421.pdf#page=26"
+  },
+  {
+    "book": "mh-1203030421",
+    "chapter": 1,
+    "exercise": "Exercise",
+    "question": "2 (6)",
+    "prompt": "Which tissue in the anther feeds developing pollen?",
+    "answer": "The tapetum.",
+    "steps": [
+      "This is the innermost layer of the pollen sac wall. It faces the developing microspores.",
+      "Its cells provide nutrients and materials needed as pollen grains mature."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1203030421.pdf#page=26"
+  },
+  {
+    "book": "mh-1203030421",
+    "chapter": 1,
+    "exercise": "Exercise",
+    "question": "2 (7)",
+    "prompt": "What is the term for fruit growth without prior fertilisation?",
+    "answer": "Parthenocarpy.",
+    "steps": [
+      "Normally developing seeds help stimulate growth of the ovary. In parthenocarpy the ovary can develop into a fruit without fertilisation.",
+      "Such fruits are generally seedless. Contrast this with apomixis, which concerns embryo formation."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1203030421.pdf#page=26"
+  },
+  {
+    "book": "mh-1203030421",
+    "chapter": 1,
+    "exercise": "Exercise",
+    "question": "2 (8)",
+    "prompt": "Does an apomictic embryo depend on pollination or egg fertilisation?",
+    "answer": "An apomictic embryo develops without egg fertilisation. Pollination is unnecessary in autonomous apomixis.",
+    "steps": [
+      "The embryo can arise without fusion of an egg and a male gamete. This distinguishes apomixis from sexual embryo development.",
+      "Some plants still need pollen for fertilisation of the central cell to support endosperm formation. That exception concerns seed nourishment, not the origin of the embryo."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1203030421.pdf#page=26"
+  },
+  {
+    "book": "mh-1203030421",
+    "chapter": 1,
+    "exercise": "Exercise",
+    "question": "2 (9)",
+    "prompt": "Trace the usual origins of a fruit and the seeds within it.",
+    "answer": "The ovary develops into the fruit and the ovules develop into seeds.",
+    "steps": [
+      "The ovary wall becomes the fruit wall, called the pericarp.",
+      "Within the ovary, the integuments of each developing ovule form the seed coat around its contents."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1203030421.pdf#page=26"
+  },
+  {
+    "book": "mh-1203030421",
+    "chapter": 1,
+    "exercise": "Exercise",
+    "question": "2 (10)",
+    "prompt": "How does the filiform apparatus help a pollen tube reach its destination?",
+    "answer": "It helps guide the pollen tube into a synergid near the egg.",
+    "steps": [
+      "The filiform apparatus consists of wall ingrowths at the micropylar end of the synergids.",
+      "This specialised region helps direct the tube to the egg apparatus, where the male gametes are released."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1203030421.pdf#page=26"
+  },
+  {
+    "book": "mh-1203030421",
+    "chapter": 1,
+    "exercise": "Exercise",
+    "question": "3 (1)",
+    "prompt": "Why might more than one embryo in a citrus seed be useful to a nursery?",
+    "answer": "Nucellar embryos can provide several genetically uniform seedlings from one seed.",
+    "steps": [
+      "Polyembryony means the presence of multiple embryos in one seed. Their origins need not be the same.",
+      "An embryo arising from the nucellus comes from maternal tissue. It generally retains the parent genotype and can give uniform rootstock for orchards.",
+      "An embryo formed from a fertilised egg may differ. Multiple embryos alone do not guarantee identical offspring."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1203030421.pdf#page=26"
+  },
+  {
+    "book": "mh-1203030421",
+    "chapter": 1,
+    "exercise": "Exercise",
+    "question": "3 (2)",
+    "prompt": "Explain the usual connection between pollen transfer, developing seeds and fruit growth.",
+    "answer": "Developing seeds usually help stimulate the ovary to grow into a fruit.",
+    "steps": [
+      "Compatible pollen on a stigma allows the male gametes to reach an embryo sac. Double fertilisation initiates the embryo and its nutritive tissue.",
+      "The ovule develops into a seed. Growth signals associated with developing seeds encourage the ovary wall to form the fruit wall.",
+      "Parthenocarpy is an exception. A fruit such as a cultivated seedless banana can develop without fertilisation."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1203030421.pdf#page=26"
+  },
+  {
+    "book": "mh-1203030421",
+    "chapter": 1,
+    "exercise": "Exercise",
+    "question": "3 (3)",
+    "prompt": "How can a pollen grain reach the right species of flower yet fail to fertilise it?",
+    "answer": "Self-incompatibility can prevent an otherwise viable pollen grain from delivering its gametes.",
+    "steps": [
+      "Pollination only places pollen on the stigma. Successful fertilisation also requires compatibility between pollen and pistil.",
+      "Recognition of an incompatible pollen type can prevent germination or halt pollen tube growth in the style. The male gametes then cannot reach the embryo sac."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1203030421.pdf#page=26"
+  },
+  {
+    "book": "mh-1203030421",
+    "chapter": 1,
+    "exercise": "Exercise",
+    "question": "3 (4)",
+    "prompt": "Describe three mechanisms that favour pollen exchange between different plants.",
+    "answer": "Dichogamy separates timing, herkogamy separates positions and self-incompatibility blocks incompatible pollen.",
+    "steps": [
+      "With dichogamy, pollen release and stigma receptivity occur at different times in a flower.",
+      "With herkogamy, the relative positions of anthers and stigma reduce direct transfer of pollen within the flower.",
+      "With self-incompatibility, the pistil rejects certain pollen, often from the same plant. Timing and distance alone may still permit transfer between flowers on one plant."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1203030421.pdf#page=26"
+  },
+  {
+    "book": "mh-1203030421",
+    "chapter": 1,
+    "exercise": "Exercise",
+    "question": "4 (1)",
+    "prompt": "Trace both fusions that occur when an angiosperm embryo sac receives two male gametes.",
+    "answer": "Syngamy produces a diploid zygote. Triple fusion typically produces a triploid primary endosperm nucleus.",
+    "steps": [
+      "A compatible pollen grain germinates on the stigma. The tube grows through the style and usually enters the ovule through the micropyle.",
+      "The tube releases two male gametes into a synergid. One haploid gamete unites with the haploid egg, giving n + n = 2n. The zygote develops into the embryo.",
+      "The second gamete unites with the two polar nuclei or their fused secondary nucleus. The resulting n + n + n = 3n nucleus gives rise to nutritive endosperm.",
+      "The two fusions within one embryo sac together constitute double fertilisation."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1203030421.pdf#page=26"
+  },
+  {
+    "book": "mh-1203030421",
+    "chapter": 1,
+    "exercise": "Exercise",
+    "question": "4 (2)",
+    "prompt": "How does a haploid microspore become a mature male gametophyte?",
+    "answer": "Two mitotic divisions ultimately give a vegetative cell and two male gametes.",
+    "steps": [
+      "A haploid microspore enlarges and develops a wall with an outer exine and inner intine. Its nucleus divides by mitosis.",
+      "Unequal partitioning forms a large vegetative cell and a smaller generative cell. The vegetative cell supports pollen tube growth.",
+      "The generative cell divides mitotically into two haploid male gametes. Depending on the species this happens before pollen release or during pollen tube growth.",
+      "Meiosis produced the original microspores. These later mitoses do not halve the chromosome number again."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1203030421.pdf#page=26"
+  },
+  {
+    "book": "mh-1203030421",
+    "chapter": 1,
+    "exercise": "Exercise",
+    "question": "4 (3)",
+    "prompt": "Follow development from a zygote to the recognisable parts of a typical dicot embryo.",
+    "answer": "A mature dicot embryo has two cotyledons and an embryonic axis bearing a plumule and a radicle.",
+    "steps": [
+      "An early transverse division produces a terminal cell and a basal cell. The basal lineage mainly forms the suspensor, which positions the young embryo in nutritive tissue.",
+      "Divisions in the terminal lineage produce the embryo proper. A globular embryo becomes heart-shaped as two cotyledons start to project.",
+      "The axis elongates. Above the cotyledons the shoot end bears the plumule. Below them the hypocotyl leads to the radicle, the future primary root."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1203030421.pdf#page=27"
+  },
+  {
+    "book": "mh-1203030421",
+    "chapter": 1,
+    "exercise": "Exercise",
+    "question": "4 (4)",
+    "prompt": "Describe a longitudinal view of an anatropous ovule and trace the fate of its embryo-sac components.",
+    "answer": "The inverted ovule has its micropyle close to the stalk. The egg contributes to the embryo and the central cell to the endosperm.",
+    "steps": [
+      "Refer to the interactive figure in Notes. Label the funiculus, the hilum at its attachment, the fused ridge or raphe, and the chalaza opposite the micropyle. Show the integuments surrounding the nucellus except at the opening.",
+      "Inside the nucellus draw an embryo sac. At the micropylar end place an egg between two synergids. At the opposite end place three antipodals. Mark two polar nuclei within one central cell.",
+      "After one fusion the egg becomes the zygote, which develops into the embryo. The other fusion produces the primary endosperm nucleus. Synergids and antipodals usually degenerate. The integuments, outside the sac, form seed coats."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1203030421.pdf#page=27"
+  },
+  {
+    "book": "mh-1203030421",
+    "chapter": 1,
+    "exercise": "Exercise",
+    "question": "5",
+    "prompt": "Use the flower diagram to connect pollen transfer, gametes, floral structures and fruit formation.",
+    "answer": "Left side, top down: stigma, androecium, pollen grains, male gametophyte, ovule (egg within its embryo sac), fertilisation or syngamy, thalamus. Right side: pollination, style, petals, nectar and scent, calyx.",
+    "steps": [
+      "Anthers are part of the androecium. They produce pollen, which reaches the receptive stigma by pollination. The pollen tube then grows down the style.",
+      "Inside the ovule, the embryo sac contains the egg. Syngamy forms the zygote. Distinguish the embryo developing from the zygote from the whole seed developing from the ovule.",
+      "The thalamus or receptacle supports the floral parts. The calyx protects the bud. Coloured petals, a food reward such as nectar and floral scent can attract insects."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1203030421.pdf#page=27"
+  },
+  {
+    "book": "mh-1203030421",
+    "chapter": 1,
+    "exercise": "Exercise",
+    "question": "6",
+    "prompt": "Identify the external and internal structures of the dicot seed shown on the publisher page.",
+    "answer": "The outer scar is the hilum. Identify the seed coat, storage cotyledon, leaf-like plumule and pointed radicle in the section. The small opening near the hilum is the micropyle.",
+    "steps": [
+      "The hilum marks the former attachment to the funiculus. The nearby micropyle is a small opening, distinct from the elongated scar.",
+      "In the cut view, follow the embryonic axis from the folded young shoot to the radicle. The broad food-storing tissue is a cotyledon. The seed coat surrounds it.",
+      "Use the publisher diagram for label placement. The precise outer-layer arrow positions still need review."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1203030421.pdf#page=27"
+  },
+  {
+    "book": "mh-1203030421",
+    "chapter": 1,
+    "exercise": "Exercise",
+    "question": "7",
+    "prompt": "Match the four ovule structures with their corresponding seed parts.",
+    "answer": "Option C · A–IV, B–I, C–V, D–II.",
+    "steps": [
+      "The funiculus is the attachment stalk. The scar at the attachment becomes the hilum.",
+      "The zygote develops into the embryo. The inner integument forms the tegmen, while the outer integument forms the testa."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1203030421.pdf#page=27"
+  }
+]

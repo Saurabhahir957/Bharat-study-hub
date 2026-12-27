@@ -1,0 +1,110 @@
+[
+  {
+    "id": "mh-1203030421-ch1-formation",
+    "title": "Independent practice A · From plant multiplication to pollination",
+    "book": "mh-1203030421",
+    "chapters": [
+      1
+    ],
+    "minutes": 35,
+    "level": "Mixed",
+    "questions": [
+      {
+        "prompt": "A Spirogyra filament separates into pieces that grow into new filaments. Identify the process and explain why it is asexual.",
+        "marks": 2,
+        "answer": "This is fragmentation. Each viable piece grows from the parent body without the fusion of gametes.",
+        "rubric": "1 mark for fragmentation and 1 for explaining the absence of gamete fusion."
+      },
+      {
+        "prompt": "A potato tuber sprouts from an eye. Which structure does the eye contain, and why is the new plant described as a clone?",
+        "marks": 2,
+        "answer": "An eye contains a bud on the modified stem. Growth from the parent’s somatic cells by mitosis usually preserves the parental genotype, apart from possible mutations.",
+        "rubric": "1 mark for recognising the bud and 1 for relating mitosis to genetic continuity."
+      },
+      {
+        "prompt": "A pollen sac contains 18 microspore mother cells. Assuming normal meiosis and no loss, calculate the number of microspores. If the plant has 32 chromosomes in each somatic cell, how many does one microspore carry?",
+        "marks": 3,
+        "answer": "Meiosis produces a tetrad of four microspores per mother cell. The total is 18 × 4 = 72. Meiosis halves the chromosome number, so each microspore has 32 ÷ 2 = 16 chromosomes.",
+        "rubric": "1 mark for the tetrad, 1 for 72 microspores and 1 for 16 chromosomes per microspore."
+      },
+      {
+        "prompt": "A student labels the tapetum, exine and germ pore as three layers of a pollen grain. Correct this description and explain each function.",
+        "marks": 3,
+        "answer": "The tapetum is the innermost nutritive layer of the anther wall and supports developing pollen. Exine is the resistant outer pollen wall, rich in sporopollenin. A germ pore is a region where this outer covering is absent or thin, allowing the pollen tube to emerge.",
+        "rubric": "1 mark each for correctly locating and explaining the tapetum, exine and germ pore."
+      },
+      {
+        "prompt": "Three pollen transfers end on receptive stigmas. The first stays within one flower, the second reaches another flower on that plant, and the third reaches a flower on a different plant of the same species. Name the three transfers in order.",
+        "marks": 3,
+        "answer": "The transfers are autogamy, geitonogamy and xenogamy. Geitonogamy moves pollen between flowers but both belong to the same parent plant. Xenogamy involves two plants.",
+        "rubric": "1 mark per correct term in its proper position."
+      },
+      {
+        "prompt": "A flower has exposed anthers, abundant light pollen and a large feathery stigma. Infer the likely pollination agent and connect two features to successful transfer.",
+        "marks": 3,
+        "answer": "Wind is the likely agent. Exposed anthers release pollen into moving air. Light grains travel readily and the large feathery stigma intercepts airborne pollen. Producing many grains helps offset losses.",
+        "rubric": "1 mark for wind and 1 each for any two distinct features linked to their functions."
+      },
+      {
+        "prompt": "In a bisexual flower, pollen is released on Monday and the stigma becomes receptive on Thursday after pollen release has ended. Identify this timing pattern. Explain what it limits, why pollen from the same plant might still arrive, and how the reverse timing is named.",
+        "marks": 4,
+        "answer": "This is protandry, a form of dichogamy. Different maturation times reduce autogamy because the flower’s own pollen is released before its stigma is ready. Another flower on the same plant could release pollen on Thursday, allowing geitonogamy. Female maturity before male maturity is protogyny.",
+        "rubric": "1 mark for protandry, 1 for explaining reduced autogamy, 1 for the possibility of geitonogamy and 1 for protogyny."
+      }
+    ]
+  },
+  {
+    "id": "mh-1203030421-ch1-development",
+    "title": "Independent practice B · From ovule to seed and fruit",
+    "book": "mh-1203030421",
+    "chapters": [
+      1
+    ],
+    "minutes": 35,
+    "level": "Mixed",
+    "questions": [
+      {
+        "prompt": "A drawing places the micropyle and chalaza at the same end of an ovule. Correct the drawing in words and state one role of the micropyle.",
+        "marks": 2,
+        "answer": "The micropyle is an opening in the integuments. The chalaza is at the opposite end. In porogamy the pollen tube enters the ovule through the micropyle.",
+        "rubric": "1 mark for opposite positions and 1 for a correct function of the micropyle."
+      },
+      {
+        "prompt": "In a typical monosporic embryo sac, one functional megaspore gives rise to eight nuclei. Explain the number of divisions and why the mature sac is described as seven-celled.",
+        "marks": 3,
+        "answer": "Three successive mitotic nuclear divisions give 1 → 2 → 4 → 8 nuclei. The egg and two synergids form three cells, and the three antipodals add three more. The two polar nuclei share one central cell, giving seven cells in all before polar fusion.",
+        "rubric": "1 mark for three mitoses, 1 for the six peripheral cells and 1 for the two nuclei sharing one central cell."
+      },
+      {
+        "prompt": "A pollen grain has landed on a stigma. Why does this observation alone establish neither compatibility nor fertilisation?",
+        "marks": 2,
+        "answer": "Landing establishes pollination. The pistil may reject incompatible pollen. Even compatible pollen must deliver male gametes through a pollen tube before fusion can occur.",
+        "rubric": "1 mark for possible rejection and 1 for distinguishing pollen arrival from gamete delivery and fusion."
+      },
+      {
+        "prompt": "A flowering plant has 2n = 20. Trace the two male gametes in a typical embryo sac through double fertilisation. State the chromosome count and developmental fate of each product.",
+        "marks": 4,
+        "answer": "One male gamete with 10 chromosomes fuses with the egg carrying 10. This syngamy forms a zygote with 20 chromosomes that develops into the embryo. The other male gamete contributes 10 chromosomes to the central cell containing two polar contributions of 10 each. Triple fusion forms a primary endosperm nucleus with 30 chromosomes. It gives rise to the nutritive endosperm.",
+        "rubric": "1 mark for each correct fusion, 1 for the zygote count and fate together, and 1 for the endosperm nucleus count and fate together."
+      },
+      {
+        "prompt": "Trace the origin of three structures in an ordinary fruit containing seeds. Identify what becomes the seed, the protective seed coat and the fruit wall.",
+        "marks": 3,
+        "answer": "The ovule matures into the seed. Its integuments form the protective seed coat. The ovary wall develops into the fruit wall or pericarp. These origins distinguish the covering of each seed from the surrounding fruit wall.",
+        "rubric": "1 mark each for ovule to seed, integuments to seed coat and ovary wall to pericarp."
+      },
+      {
+        "prompt": "A mature castor seed retains endosperm, while a mature pea seed has reserves in its cotyledons. Classify each seed and explain why absence of endosperm at maturity does not prove that it never formed.",
+        "marks": 3,
+        "answer": "Castor is endospermic because endosperm persists. Pea is non-endospermic at maturity. During development the embryo uses the endosperm, and reserves are stored in the enlarged cotyledons.",
+        "rubric": "1 mark for each correct classification and 1 for explaining consumption of endosperm during development."
+      },
+      {
+        "prompt": "Match each observation with a biological term and explain why the terms describe different features. A fruit forms without fertilisation, an embryo forms without fusion of gametes, and a Citrus seed contains several embryos.",
+        "marks": 3,
+        "answer": "Fruit development without fertilisation is parthenocarpy. Asexual embryo formation in a seed is apomixis. More than one embryo in a seed is polyembryony. The first concerns fruit formation, the second embryo origin and the third embryo number.",
+        "rubric": "1 mark for each term paired with its distinguishing feature."
+      }
+    ]
+  }
+]

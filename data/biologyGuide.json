@@ -1,0 +1,30 @@
+{
+  "book": "mh-1203030421",
+  "chapter": 1,
+  "objective": "Trace a flowering plant’s life from one generation to the next and explain why a seed contains tissues with different chromosome numbers.",
+  "concept": "A new plant can arise without the fusion of gametes. For example, a fragment of the green alga Spirogyra can become a new filament. In the sexual life cycle of a flowering plant, the familiar leafy plant is the sporophyte. Its cells usually have two sets of chromosomes (2n). Meiosis in the flower produces spores with one set (n). These develop into tiny gametophytes. The male gametophyte develops in a pollen grain, and the female gametophyte is the embryo sac inside an ovule. The gametophytes produce gametes. Fusion of a male gamete with the egg restores two sets of chromosomes in the zygote. The zygote grows into an embryo, which can become the next leafy plant when the seed germinates.",
+  "definition": "Pollination is the transfer of pollen from an anther to a stigma. Fertilisation involves fusion of gametes. A compatible pollen grain on the stigma can develop a tube that carries two male gametes to the embryo sac. Pollen transfer alone does not establish that fertilisation has occurred.",
+  "rule": "Double fertilisation involves two fusions in the same embryo sac. In syngamy, one male gamete (n) joins the egg (n) to form the zygote (2n). In triple fusion, the other male gamete (n) combines with the contribution of two polar nuclei (n + n) to form the primary endosperm nucleus (usually 3n). The endosperm nourishes the developing embryo.",
+  "example": "Suppose a flowering plant has 18 chromosomes in a typical leaf cell. Since 2n = 18, one set contains 9. The egg and each male gamete carry 9 chromosomes. The zygote receives 9 + 9 = 18. The primary endosperm nucleus receives 9 + 9 + 9 = 27. The seed coat develops from the parent plant’s ovule coverings, so its typical cells retain 18 chromosomes. These three tissues belong to one seed but have different origins.",
+  "tip": "For a question on pollination, identify the pollen’s source. Transfer within one flower is autogamy. Transfer between two flowers on the same plant is geitonogamy. Transfer between different plants of the same species is xenogamy. A pollinating insect may visit two flowers on the same plant, so its presence alone cannot prove xenogamy.",
+  "mistake": "The two male gametes have different partners. Only one joins the egg. The other contributes to endosperm formation. Counting both in the embryo gives an incorrect chromosome number.",
+  "recap": "Meiosis produces spores. Spores develop into gametophytes, which produce gametes. Pollination brings pollen to the stigma. Double fertilisation starts embryo and endosperm development. The ovule becomes a seed, the ovary usually develops into a fruit and the embryo can grow into a new sporophyte.",
+  "insight": {
+    "heading": "What becomes of each part of a pea flower?",
+    "paragraphs": [
+      "A pea pod is a fruit. Each pea inside it is a seed. A single ovary contains several ovules, so one flower can produce a pod with several seeds. The pod wall and the thin covering of each pea come from different parts of the flower.",
+      "In a typical mature embryo sac before the polar nuclei fuse, there are seven cells but eight nuclei. The egg and two synergids occupy one end. Three antipodal cells lie at the other end. The remaining central cell contains two polar nuclei. Counting cells and nuclei separately explains why the totals differ.",
+      "In a developing pea seed, the embryo uses the endosperm’s reserves. By maturity, much of the food is stored in the embryo’s two seed leaves, called cotyledons. In castor, substantial endosperm remains in the mature seed. Both plants form endosperm, but they differ in how much remains at maturity.",
+      "There are exceptions to the usual sequence. In apomixis, a seed can contain an embryo formed without fertilisation of the egg. In parthenocarpy, a fruit develops without fertilisation and is typically seedless. To distinguish the terms, ask whether the question concerns embryo formation or fruit development."
+    ],
+    "columns": ["Structure in the flower", "Later role or structure"],
+    "rows": [
+      ["Zygote", "Develops into the embryo, including the young root and shoot."],
+      ["Primary endosperm nucleus", "Gives rise to the nutritive endosperm."],
+      ["Integuments of the ovule", "Become the protective seed coat."],
+      ["Whole ovule", "Develops into one seed, such as a pea."],
+      ["Ovary wall", "Forms the fruit wall, called the pericarp. In a pea this is the pod wall."],
+      ["Whole ovary", "Develops into the fruit enclosing the seeds."]
+    ]
+  }
+}

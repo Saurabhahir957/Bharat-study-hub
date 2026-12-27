@@ -1,5 +1,9 @@
 # SSC study room release
 
+## Biology and combined coverage
+
+The current Cloud build uses port 3000. Open /class/12?board=MSBSHSE&book=mh-1203030421&chapter=1 to inspect Biology or /class/10?board=MSBSHSE&book=mh-1003000608 to select a maths section. The previous build remains in .cache/release-IsKeNgav. The public repository and access-controlled preview are separate.
+
 ## Subject sections and quizzes
 
 The staged preview build produced 117 separate study chunks and 167 routes. Test /class/10?board=MSBSHSE&book=mh-1003000608&mode=Test on port 3000. The Cloud gateway remains personal. No public hosting change.

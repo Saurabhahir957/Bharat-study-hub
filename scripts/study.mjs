@@ -1,3 +1,4 @@
+import * as extended from './extended.mjs'
 import fs from 'node:fs'
 import assert from 'node:assert/strict'
 import { notes as legacy, solutions as oldAnswers, papers as oldPapers } from './mh-records.mjs'
@@ -134,7 +135,13 @@ for (const r of sets) {
 for (const r of data.Solutions) assert(ids.has(setKey(r)), setKey(r))
 const uncovered = sets.filter((s) => !data.Solutions.some((r) => setKey(s) === setKey(r))).map(setKey)
 const progress = {
-  version: 2,
+  version: 3,
+  additionalGuides: {
+    notes: extended.notes.length,
+    mcqs: extended.notes.flatMap((n) => n.quiz).length,
+    solutions: extended.solutions.length,
+    papers: extended.papers.length,
+  },
   curriculumMatrix: 'SUBJECT_MATRIX.json',
   review: 'Independent drafts, session and educator review pending',
   completed: { classes: 0, subjects: 0, chapters: 0 },
@@ -165,9 +172,13 @@ const missing = read('data/resources.json')
     const chapters = (index[b.id] || []).map((u, i) => {
       const match = (r) => r.book === b.id && r.chapter === i + 1
       const gaps = []
-      if (![...legacy, ...notes].some(match)) gaps.push('study room notes and quiz')
-      if (![...oldAnswers, ...data.Solutions].some(match)) gaps.push('solutions')
-      if (![...oldPapers, ...data.Papers].some((p) => p.book === b.id && p.chapters.includes(i + 1)))
+      if (![...legacy, ...notes, ...extended.notes].some(match)) gaps.push('study room notes and quiz')
+      if (![...oldAnswers, ...data.Solutions, ...extended.solutions].some(match)) gaps.push('solutions')
+      if (
+        ![...oldPapers, ...data.Papers, ...extended.papers].some(
+          (p) => p.book === b.id && p.chapters.includes(i + 1),
+        )
+      )
         gaps.push('papers')
       if (!readPyqs.has(b.id + ':' + (i + 1))) gaps.push('verified PYQs')
       return [i + 1, ...gaps]

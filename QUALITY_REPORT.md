@@ -1,5 +1,9 @@
 # Maharashtra SSC Mathematics · 27 December 2026
 
+## Biology and combined coverage
+
+The Class 12 biology pilot was compared with the publisher chapter, PDF pp. 11–27. Ten original research-file MCQs were adapted with revised explanations, including corrected scope for nucellar embryos and megaspore orientation. A new guide, interactive schematic, 28 worked entries and two independent 20-mark papers are included. Seed-label placement is pending review. No publisher PDFs, private source documents, academic-year claims or exam predictions are included.
+
 ## Subject sections and quizzes
 
 Chapter IDs combine publisher edition ID and one-based position. An order digest guards against silent reassignment of exercise references. The new matrix tracks all 83 catalogued books including 13 missing indexes. Four-choice MCQs include 184 revised Class 8 items, 72 SSC maths items and 30 existing reader questions. The 26 new quadratic answers include a note on the printed P/p inconsistency. All instructional content remains independent and unreviewed. The audit of existing official links and Gemini leads is in docs/curriculumReview.md.
@@ -8,7 +12,7 @@ Chapter IDs combine publisher edition ID and one-based position. An order digest
 
 The first follow-up (7e93564) added 20 answers. Problem Set 1 adds 30 more, including five graphical solutions and five applications of Cramer’s rule. Chapter 1 has 66 worked entries, counting the graph table as one and subparts individually. Both books have 96 in total. Printed signs and fraction layouts were checked against the publisher PDF, with results compared to its key. No new PYQs or educator approvals.
 
-Two Balbharati English-medium books, 13 ordered chapters and 65 exercise-set starting pages were checked against publisher text. The document named Maharashtra Board Curriculum Dataset in Drive was available as a native Google Doc. Its SSC maths ordering matched. We extracted 19 registry leads and 13 JSON sections. The HSC biology pilot (including 12 proposed solutions and 10 MCQs) remains private in the ignored .cache/gemini-review.json for a later source and licensing check. It is excluded from counts, builds and commits. The secondary claims about schedules, marks, passing rules and current textbook prescription were withheld.
+Two Balbharati English-medium books, 13 ordered chapters and 65 exercise-set starting pages were checked against publisher text. The document named Maharashtra Board Curriculum Dataset in Drive was available as a native Google Doc. Its SSC maths ordering matched. We extracted 19 registry leads and 13 JSON sections. The original research file is excluded from commits. The later biology update above documents the independently checked subset. The secondary claims about schedules, marks, passing rules and current textbook prescription were withheld.
 
 The initial a4c2f17 batch included 13 guides, 46 selected worked subparts, 52 MCQs, 13 recall cards, four interactive diagrams and 13 independent five-mark papers with 26 questions. Of 65 indexed sets, 51 have no worked answer here. A covered set can be partial. No official PYQs or full-syllabus mocks are claimed. See docs/sscEvidence.md for four question banks.
 

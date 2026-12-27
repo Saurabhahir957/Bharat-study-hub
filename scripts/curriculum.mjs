@@ -1,3 +1,4 @@
+import * as extended from './extended.mjs'
 import fs from 'node:fs'
 import assert from 'node:assert/strict'
 import { createHash } from 'node:crypto'
@@ -14,7 +15,7 @@ const books = read('resources').filter(
 )
 const index = read('chapters')
 const fourth = read('fourthChoices')
-const insights = read('subjectInsights')
+const insights = { ...read('subjectInsights'), ...extended.insights }
 const pyqs = read('verifiedPyqs')
 const lessons = read('lessons').filter((l) => l.published !== false)
 // Editorial difficulty, in each reader lesson's original question order.
@@ -84,7 +85,7 @@ function unit(r, n = r.chapter) {
   assert(units.has(id), 'Unmapped chapter ' + id)
   return units.get(id)
 }
-for (const note of [...old.notes, ...batch.notes]) {
+for (const note of [...old.notes, ...batch.notes, ...extended.notes]) {
   const u = unit(note)
   assert(!u.note, u.id)
   for (const q of note.quiz)
@@ -98,8 +99,9 @@ for (const note of [...old.notes, ...batch.notes]) {
   u.questions = [...note.quiz, ...u.questions]
 }
 for (const extra of old.extras) unit(extra).extra = extra
-for (const answer of [...old.solutions, ...batch.solutions]) unit(answer).items.push(answer)
-for (const paper of [...old.papers, ...batch.papers])
+for (const answer of [...old.solutions, ...batch.solutions, ...extended.solutions])
+  unit(answer).items.push(answer)
+for (const paper of [...old.papers, ...batch.papers, ...extended.papers])
   for (const n of paper.chapters) unit(paper, n).papers.push(paper)
 const total = {
   books: books.length,

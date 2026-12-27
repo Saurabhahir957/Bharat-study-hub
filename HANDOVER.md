@@ -1,5 +1,9 @@
 # Handover
 
+## Biology and combined coverage
+
+Start from the newest GitHub tip. Next maths source is 1003000608.pdf page 63, Problem Set 2. For biology use 1203030421.pdf page 27 to check the Q6 arrow positions. See scripts/extended.mjs for independent Biology materials and tests/biology.mjs for the regression. Keep source PDFs outside the project.
+
 ## Subject sections and quizzes
 
 Run npm run coverage, npm run test:curriculum and sh scripts/build-preview.sh. Verify with node tests/sections.mjs. Continue SSC Mathematics I Problem Set 2 on PDF p. 63. Retain the 73 existing quadratic answers. Do not change data/editionOrder.json without migrating affected IDs. The prior Gemini extraction is documented in QUALITY_REPORT.md. Keep unverified claims out of builds.

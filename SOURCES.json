@@ -134,6 +134,13 @@
       "url": "https://books.ebalbharati.in/pdfs/1003000609.pdf",
       "checked": "2026-12-27 · contents and exercise pages checked, current session pending",
       "license": "Link only"
+    },
+    {
+      "book": "mh-1203030421",
+      "url": "https://books.ebalbharati.in/pdfs/1203030421.pdf",
+      "checked": "2026-12-27 · chapter 1 PDF pp. 11–27, textbook pp. 1–17. Current prescription pending.",
+      "license": "Link only",
+      "adaptation": "Maharashtra Board Curriculum Dataset, Biology chapter 1. Ten independent MCQs edited for scope and accuracy. Original explanations matched against the publisher chapter. No session, marks or official exam claims imported."
     }
   ]
 }

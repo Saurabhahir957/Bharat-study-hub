@@ -19,7 +19,7 @@ Testing distinguishes structured study room records from the earlier reader and 
 | 9 | 6 | 76 | 0 | 2 | 0 |
 | 10 | 13 | 141 | 13 | 5 | 166 |
 | 11 | 16 | 185 | 0 | 4 | 0 |
-| 12 | 21 | 211 | 0 | 4 | 0 |
+| 12 | 21 | 211 | 1 | 4 | 28 |
 
 ## Class 1 · Mathematics · English
 
@@ -1410,7 +1410,7 @@ Contents pending. No chapter coverage confirmed.
 
 | Entry | Title | Solutions | Notes | Concepts | Written prompts | MCQs | Other quiz tasks | Papers | Test scope |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | Reproduction in Lower and Higher Plants | — | — | — | — | — | — | — | Index only |
+| 1 | Reproduction in Lower and Higher Plants | 28 | Draft | Draft | 14 | 10 | — | 2 | Data checks |
 | 2 | Reproduction in Lower and Higher Animals | — | — | — | — | — | — | — | Index only |
 | 3 | Inheritance and Variation | — | — | — | — | — | — | — | Index only |
 | 4 | Molecular Basis of Inheritance | — | — | — | — | — | — | — | Index only |

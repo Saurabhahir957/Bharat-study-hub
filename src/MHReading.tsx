@@ -1,3 +1,4 @@
+import Ovule from './Ovule'
 import { useState, useEffect } from 'react'
 import { Copy, Printer } from 'lucide-react'
 import type { Exercise, Note, Paper } from './mhTypes'
@@ -216,6 +217,7 @@ export function Reading({
               {x.exercise} · {mr ? 'प्र.' : 'Q'} {x.question}
               <span>{x.prompt}</span>
             </summary>
+            {x.book === 'mh-1203030421' && x.question === '4 (4)' && <Ovule />}
             <ol>
               {x.steps.map((s, j) => (
                 <li key={j}>{s}</li>
@@ -316,7 +318,9 @@ export function Reading({
         }
         text={note.rule}
       />
-      {isSSC(note.book) ? (
+      {note.book === 'mh-1203030421' && note.chapter === 1 ? (
+        <Ovule />
+      ) : isSSC(note.book) ? (
         <SSCVisual note={note} />
       ) : (
         <Diagram book={note.book} chapter={note.chapter} />

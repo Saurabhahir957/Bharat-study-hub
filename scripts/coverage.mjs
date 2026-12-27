@@ -1,9 +1,10 @@
+import * as extended from './extended.mjs'
 import { notes as batch } from './study.mjs'
 import { notes as prior, summary as mhSummary } from './mh-records.mjs'
 import './mh-tracker.mjs'
 import './curriculum.mjs'
 import fs from 'node:fs'
-const mhNotes = [...prior, ...batch]
+const mhNotes = [...prior, ...batch, ...extended.notes]
 const read = (t) => JSON.parse(fs.readFileSync('data/' + t + '.json', 'utf8'))
 const [boards, lessons, catalog, exams] = ['boards', 'lessons', 'resources', 'exams'].map((t) =>
   read(t).filter((x) => x.published !== false),

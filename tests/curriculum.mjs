@@ -1,3 +1,4 @@
+import * as extended from '../scripts/extended.mjs'
 // Read-only integrity test. Run the curriculum generator first. --strict gates completion.
 import fs from 'node:fs'
 import assert from 'node:assert/strict'
@@ -14,10 +15,10 @@ const books = data('resources').filter(
     b.board === 'MSBSHSE' && b.kind === 'textbooks' && b.grades.length === 1 && b.published !== false,
 )
 const lessons = data('lessons').filter((l) => l.published !== false)
-const notes = [...legacy.notes, ...data('sscNotes')]
-const quizzes = [...legacy.notes, ...data('sscQuiz')]
-const answers = [...legacy.solutions, ...data('sscSolutions')]
-const papers = [...legacy.papers, ...data('sscPapers')]
+const notes = [...legacy.notes, ...data('sscNotes'), ...extended.notes]
+const quizzes = [...legacy.notes, ...data('sscQuiz'), ...extended.notes]
+const answers = [...legacy.solutions, ...data('sscSolutions'), ...extended.solutions]
+const papers = [...legacy.papers, ...data('sscPapers'), ...extended.papers]
 const sets = data('sscSets')
 const pyqs = data('verifiedPyqs')
 const key = (r) => r.book + ':' + r.chapter
