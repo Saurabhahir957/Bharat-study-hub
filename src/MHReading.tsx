@@ -152,6 +152,9 @@ export function Reading({
 }) {
   const [size, resize] = useLocal('mh-size', 18)
   const [open, set] = useState(false)
+  const [exercise, chooseExercise] = useState('')
+  const choices = [...new Set(items.map((item) => item.exercise))]
+  const shown = exercise ? items.filter((item) => item.exercise === exercise) : items
   const mr = isMarathi(note?.book ?? items[0]?.book)
   if (mode === 'Quiz' && note) return <MHQuiz note={note} more={extra} />
   if (mode === 'Solutions' && !items.length) return <p>Answers for this chapter are pending.</p>
@@ -159,6 +162,23 @@ export function Reading({
     return (
       <article className="mhread" lang={mr ? 'mr' : 'en'}>
         <div className="mhbar">
+          {isSSC(items[0].book) && choices.length > 1 && (
+            <label>
+              Exercise set
+              <select
+                aria-label="Exercise set"
+                value={exercise}
+                onChange={(e) => chooseExercise(e.target.value)}
+              >
+                <option value="">All exercises ({items.length})</option>
+                {choices.map((choice) => (
+                  <option value={choice} key={choice}>
+                    {choice} ({items.filter((item) => item.exercise === choice).length})
+                  </option>
+                ))}
+              </select>
+            </label>
+          )}
           <button className="outline" onClick={() => set(!open)}>
             {mr ? (open ? 'सर्व बंद करा' : 'सर्व उघडा') : open ? 'Collapse all' : 'Expand all'}
           </button>
@@ -181,15 +201,15 @@ export function Reading({
                       {s.exercise} · PDF p. {s.page} ↗
                     </a>{' '}
                     {items.some((x) => x.exercise === s.exercise)
-                      ? 'Selected answers below'
+                      ? 'Worked answers available'
                       : 'Answers pending'}
                   </li>
                 ))}
             </ul>
           </details>
         )}
-        {items.map((x, i) => (
-          <details key={String(open) + i} open={open} className="mhsolution">
+        {shown.map((x, i) => (
+          <details key={exercise + String(open) + i} open={open} className="mhsolution">
             <summary>
               {x.exercise} · {mr ? 'प्र.' : 'Q'} {x.question}
               <span>{x.prompt}</span>

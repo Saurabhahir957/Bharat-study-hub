@@ -1,8 +1,8 @@
 # Maharashtra release · 26 December 2026
 
-## Linear equations checkpoint
+## Chapter 1 exercise checkpoint
 
-Practice Sets 1.3–1.5 added 20 worked answers. The two SSC books now have 66 solutions. Next is Problem Set 1 on PDF pages 37–39. The staged build passed with 167 routes, along with data, import, lint and Class 8 content checks. The Chromium test in tests/ssc-linear.mjs checked 36 answers and source links, with layout at 320, 768 and 1440 pixels. Educator review pending.
+npm run lint, npm run test:study, npm run test:data, node tests/mh-content.mjs and the staged production build passed. node tests/ssc-linear.mjs checked all six exercise filters, all 66 Chapter 1 solution panels and source URLs, collapse and expand controls and overflow at 320, 768 and 1440 pixels.
 
 ## 27 December 2026 · SSC update
 

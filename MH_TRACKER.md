@@ -17,7 +17,7 @@ Testing distinguishes structured study room records from the earlier reader and 
 | 7 | 1 | 0 | 0 | 0 | 0 |
 | 8 | 20 | 207 | 92 | 0 | 157 |
 | 9 | 6 | 76 | 0 | 2 | 0 |
-| 10 | 13 | 141 | 13 | 5 | 66 |
+| 10 | 13 | 141 | 13 | 5 | 96 |
 | 11 | 16 | 185 | 0 | 4 | 0 |
 | 12 | 21 | 211 | 0 | 4 | 0 |
 
@@ -756,7 +756,7 @@ Contents pending. No chapter coverage confirmed.
 
 | Entry | Title | Solutions | Notes | Concepts | Written prompts | MCQs | Other quiz tasks | Papers | Test scope |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | Linear Equations in Two Variables | 36 | Draft | Draft | 3 | 4 | — | 1 | Data checks |
+| 1 | Linear Equations in Two Variables | 66 | Draft | Draft | 3 | 4 | — | 1 | Data checks |
 | 2 | Quadratic Equations | 3 | Draft | Draft | 3 | 4 | — | 1 | Data checks |
 | 3 | Arithmetic Progression | 3 | Draft | Draft | 3 | 4 | — | 1 | Data checks |
 | 4 | Financial Planning | 3 | Draft | Draft | 2 | 4 | — | 1 | Data checks |

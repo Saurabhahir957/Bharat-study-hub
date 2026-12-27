@@ -10,6 +10,21 @@ try {
   p.on('pageerror', (e) => errors.push(e.message))
   await p.goto('http://localhost:3000/class/10?board=MSBSHSE&book=' + book + '&chapter=1&mode=Solutions')
   await p.getByRole('button', { name: 'Expand all' }).click()
+  const selector = p.getByRole('combobox', { name: 'Exercise set' })
+  for (const [exercise, count] of Object.entries({
+    'Practice Set 1.1': 9,
+    'Practice Set 1.2': 7,
+    'Practice Set 1.3': 10,
+    'Practice Set 1.4': 4,
+    'Practice Set 1.5': 6,
+    'Problem Set 1': 30,
+  })) {
+    await selector.selectOption(exercise)
+    const titles = await p.locator('details[open].mhsolution summary').allTextContents()
+    assert.equal(titles.length, count)
+    assert(titles.every((title) => title.startsWith(exercise)))
+  }
+  await selector.selectOption('')
   const live = await p
     .locator('details[open].mhsolution')
     .evaluateAll((nodes) =>

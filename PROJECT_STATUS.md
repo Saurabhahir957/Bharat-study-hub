@@ -1,8 +1,8 @@
 # Project status
 
-## Linear equations checkpoint
+## Chapter 1 exercise checkpoint
 
-Practice Sets 1.3–1.5 added 20 worked answers. The two SSC books now have 66 solutions. Next is Problem Set 1 on PDF pages 37–39. The staged build passed with 167 routes, along with data, import, lint and Class 8 content checks. The Chromium test in tests/ssc-linear.mjs checked 36 answers and source links, with layout at 320, 768 and 1440 pixels. Educator review pending.
+SSC Mathematics has 96 worked answers. Chapter 1 contains 66 across six exercise sets, including 30 in Problem Set 1. A selector filters the answers. Of 65 sets across both books, 47 have no worked answers and some are partial. Educator approval and session applicability are pending.
 
 ## 27 December 2026 · SSC update
 

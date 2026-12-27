@@ -1,12 +1,12 @@
 # Maharashtra SSC Mathematics · 27 December 2026
 
-## Linear equations checkpoint
+## Chapter 1 exercise checkpoint
 
-Practice Sets 1.3–1.5 added 20 worked answers. The two SSC books now have 66 solutions. Next is Problem Set 1 on PDF pages 37–39. The staged build passed with 167 routes, along with data, import, lint and Class 8 content checks. The Chromium test in tests/ssc-linear.mjs checked 36 answers and source links, with layout at 320, 768 and 1440 pixels. Educator review pending.
+The first follow-up (7e93564) added 20 answers. Problem Set 1 adds 30 more, including five graphical solutions and five applications of Cramer’s rule. Chapter 1 has 66 worked entries, counting the graph table as one and subparts individually. Both books have 96 in total. Printed signs and fraction layouts were checked against the publisher PDF, with results compared to its key. No new PYQs or educator approvals.
 
 Two Balbharati English-medium books, 13 ordered chapters and 65 exercise-set starting pages were checked against publisher text. The document named Maharashtra Board Curriculum Dataset in Drive was available as a native Google Doc. Its SSC maths ordering matched. We extracted 19 registry leads and 13 JSON sections. The HSC biology pilot (including 12 proposed solutions and 10 MCQs) remains private in the ignored .cache/gemini-review.json for a later source and licensing check. It is excluded from counts, builds and commits. The secondary claims about schedules, marks, passing rules and current textbook prescription were withheld.
 
-New learner materials include 13 guides, 46 selected worked subparts, 52 MCQs, 13 recall cards, four interactive diagrams and 13 independent five-mark papers with 26 questions. Of 65 indexed sets, 51 have no worked answer here. A covered set can be partial. No official PYQs or full-syllabus mocks are claimed. See docs/sscEvidence.md for four question banks.
+The initial a4c2f17 batch included 13 guides, 46 selected worked subparts, 52 MCQs, 13 recall cards, four interactive diagrams and 13 independent five-mark papers with 26 questions. Of 65 indexed sets, 51 have no worked answer here. A covered set can be partial. No official PYQs or full-syllabus mocks are claimed. See docs/sscEvidence.md for four question banks.
 
 An independent AI check covered the initial 33 exercise references, arithmetic of the notes, cards, diagram models, MCQs and written keys. We clarified one construction distractor, specified an arithmetic progression and replaced a repeated GST calculation. Thirteen additional answers for Practice Sets 1.1 and 1.2 were compared with the publisher exercises and answer key. Educator approval and academic-year applicability remain pending for all chapters.
 

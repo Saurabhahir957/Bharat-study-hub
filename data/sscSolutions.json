@@ -884,5 +884,412 @@
       "Rearrange to 640t = 1600, giving t = 2.5. Multiply by the bus speed to get 150 km. The flight covers the remaining 1750 km."
     ],
     "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=36"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 1,
+    "exercise": "Problem Set 1",
+    "question": "1 (1)",
+    "prompt": "On the line 4x + 5y = 19, which ordinate goes with x = 1?",
+    "answer": "B · y = 3",
+    "steps": [
+      "Substitute x = 1 to get 4 + 5y = 19.",
+      "Subtract 4 and divide 15 by 5. The point (1, 3) lies on the line."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=37"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 1,
+    "exercise": "Problem Set 1",
+    "question": "1 (2)",
+    "prompt": "Given Dx = 49, Dy = −63 and D = 7, find x.",
+    "answer": "A · x = 7",
+    "steps": [
+      "D is nonzero, so use x = Dx/D. The value Dy would be needed for y.",
+      "Divide 49 by 7 to get 7."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=37"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 1,
+    "exercise": "Problem Set 1",
+    "question": "1 (3)",
+    "prompt": "Evaluate the determinant with first row (5, 3) and second row (−7, −4).",
+    "answer": "D · 1",
+    "steps": [
+      "The diagonal products are 5 × (−4) = −20 and 3 × (−7) = −21.",
+      "Subtract the second product, including its sign. This gives −20 − (−21) = 1."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=37"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 1,
+    "exercise": "Problem Set 1",
+    "question": "1 (4)",
+    "prompt": "Find the coefficient determinant for x + y = 3 and 3x − 2y = 4.",
+    "answer": "C · D = −5",
+    "steps": [
+      "Read off the rows (1, 1) and (3, −2). The constants are excluded.",
+      "Multiply across diagonals to obtain 1 × (−2) − 1 × 3 = −5."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=37"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 1,
+    "exercise": "Problem Set 1",
+    "question": "1 (5)",
+    "prompt": "How many solutions do ax + by = c and mx + ny = d have if an ≠ bm?",
+    "answer": "A · Exactly one solution.",
+    "steps": [
+      "The coefficient determinant an − bm cannot be zero under this condition.",
+      "Both ratios in Cramer’s rule are therefore defined and give one ordered pair."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=37"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 1,
+    "exercise": "Problem Set 1",
+    "question": "2",
+    "prompt": "Find the two plotting points of 2x − 6y = 3 specified by x = −5 and by y = 0.",
+    "answer": "(−5, −13/6) and (3/2, 0)",
+    "steps": [
+      "At x = −5, the equation becomes −10 − 6y = 3. Thus −6y = 13.",
+      "At y = 0, solve 2x = 3. Use the two resulting points to draw one straight line."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=37"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 1,
+    "exercise": "Problem Set 1",
+    "question": "3 (1)",
+    "prompt": "Locate the crossing of 2x + 3y = 12 and x − y = 1 graphically.",
+    "answer": "(3, 2)",
+    "steps": [
+      "On a common grid, draw the first line through (0, 4) and (6, 0). Draw the second through (0, -1) and (1, 0).",
+      "Extend the lines to read the intersection at x = 3, y = 2. Check the first left side gives 6 + (6) = 12, and the second gives 3 + (-2) = 1."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=37"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 1,
+    "exercise": "Problem Set 1",
+    "question": "3 (2)",
+    "prompt": "Locate the crossing of x − 3y = 1 and 3x − 2y = -4 graphically.",
+    "answer": "(-2, -1)",
+    "steps": [
+      "On a common grid, draw the first line through (1, 0) and (4, 1). Draw the second through (0, 2) and (2, 5).",
+      "Extend the lines to read the intersection at x = -2, y = -1. Check the first left side gives -2 + (3) = 1, and the second gives -6 + (2) = -4."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=37"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 1,
+    "exercise": "Problem Set 1",
+    "question": "3 (3)",
+    "prompt": "Locate the crossing of 5x − 6y = -30 and 5x + 4y = 20 graphically.",
+    "answer": "(0, 5)",
+    "steps": [
+      "On a common grid, draw the first line through (-6, 0) and (6, 10). Draw the second through (4, 0) and (-4, 10).",
+      "Extend the lines to read the intersection at x = 0, y = 5. Check the first left side gives 0 + (-30) = -30, and the second gives 0 + (20) = 20."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=37"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 1,
+    "exercise": "Problem Set 1",
+    "question": "3 (4)",
+    "prompt": "Locate the crossing of 3x − y = 2 and 2x + y = 8 graphically.",
+    "answer": "(2, 4)",
+    "steps": [
+      "On a common grid, draw the first line through (0, -2) and (1, 1). Draw the second through (0, 8) and (4, 0).",
+      "Extend the lines to read the intersection at x = 2, y = 4. Check the first left side gives 6 + (-4) = 2, and the second gives 4 + (4) = 8."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=37"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 1,
+    "exercise": "Problem Set 1",
+    "question": "3 (5)",
+    "prompt": "Locate the crossing of 3x + y = 10 and x − y = 2 graphically.",
+    "answer": "(3, 1)",
+    "steps": [
+      "On a common grid, draw the first line through (0, 10) and (2, 4). Draw the second through (0, -2) and (2, 0).",
+      "Extend the lines to read the intersection at x = 3, y = 1. Check the first left side gives 9 + (1) = 10, and the second gives 3 + (-1) = 2."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=37"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 1,
+    "exercise": "Problem Set 1",
+    "question": "4 (1)",
+    "prompt": "Calculate the determinant with rows (4, 3) and (2, 7).",
+    "answer": "22",
+    "steps": [
+      "Multiply from top left to bottom right to obtain (4) × (7) = 28.",
+      "The other diagonal gives (3) × (2) = 6. Subtract in order to get 28 − (6) = 22."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=37"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 1,
+    "exercise": "Problem Set 1",
+    "question": "4 (2)",
+    "prompt": "Calculate the determinant with rows (5, -2) and (-3, 1).",
+    "answer": "-1",
+    "steps": [
+      "Multiply from top left to bottom right to obtain (5) × (1) = 5.",
+      "The other diagonal gives (-2) × (-3) = 6. Subtract in order to get 5 − (6) = -1."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=37"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 1,
+    "exercise": "Problem Set 1",
+    "question": "4 (3)",
+    "prompt": "Calculate the determinant with rows (3, -1) and (1, 4).",
+    "answer": "13",
+    "steps": [
+      "Multiply from top left to bottom right to obtain (3) × (4) = 12.",
+      "The other diagonal gives (-1) × (1) = -1. Subtract in order to get 12 − (-1) = 13."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=37"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 1,
+    "exercise": "Problem Set 1",
+    "question": "5 (1)",
+    "prompt": "Use Cramer’s rule for 6x − 3y = −10 and 3x + 5y − 8 = 0.",
+    "answer": "x = -2/3, y = 2",
+    "steps": [
+      "Write the second line as 3x + 5y = 8. The constants in order are −10 and 8.",
+      "D = (6)(5) − (-3)(3) = 39. Since this is nonzero, the lines meet once.",
+      "Replace the first column by the constants. Dx = (-10)(5) − (-3)(8) = -26. Replace the second column instead for Dy = (6)(8) − (-10)(3) = 78.",
+      "Divide each result by D. Then x = -26/(39) = -2/3 and y = 78/(39) = 2."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=38"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 1,
+    "exercise": "Problem Set 1",
+    "question": "5 (2)",
+    "prompt": "Use Cramer’s rule for 4m − 2n = −4 and 4m + 3n = 16.",
+    "answer": "m = 1, n = 4",
+    "steps": [
+      "Use m first in each row. The second column contains −2 and 3.",
+      "D = (4)(3) − (-2)(4) = 20. Since this is nonzero, the lines meet once.",
+      "Replace the first column by the constants. Dm = (-4)(3) − (-2)(16) = 20. Replace the second column instead for Dn = (4)(16) − (-4)(4) = 80.",
+      "Divide each result by D. Then m = 20/(20) = 1 and n = 80/(20) = 4."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=38"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 1,
+    "exercise": "Problem Set 1",
+    "question": "5 (3)",
+    "prompt": "Use Cramer’s rule for 3x − 2y = 5/2 and x/3 + 3y = −4/3.",
+    "answer": "x = 1/2, y = -1/2",
+    "steps": [
+      "Multiply the first equation by 2 and the second by 3. This gives 6x − 4y = 5 and x + 9y = −4.",
+      "D = (6)(9) − (-4)(1) = 58. Since this is nonzero, the lines meet once.",
+      "Replace the first column by the constants. Dx = (5)(9) − (-4)(-4) = 29. Replace the second column instead for Dy = (6)(-4) − (5)(1) = -29.",
+      "Divide each result by D. Then x = 29/(58) = 1/2 and y = -29/(58) = -1/2."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=38"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 1,
+    "exercise": "Problem Set 1",
+    "question": "5 (4)",
+    "prompt": "Use Cramer’s rule for 7x + 3y = 15 and 12y − 5x = 39.",
+    "answer": "x = 7/11, y = 116/33",
+    "steps": [
+      "Order both rows by x then y. The second row is −5x + 12y = 39.",
+      "D = (7)(12) − (3)(-5) = 99. Since this is nonzero, the lines meet once.",
+      "Replace the first column by the constants. Dx = (15)(12) − (3)(39) = 63. Replace the second column instead for Dy = (7)(39) − (15)(-5) = 348.",
+      "Divide each result by D. Then x = 63/(99) = 7/11 and y = 348/(99) = 116/33."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=38"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 1,
+    "exercise": "Problem Set 1",
+    "question": "5 (5)",
+    "prompt": "Use Cramer’s rule for (x + y − 8)/2 = (x + 2y − 14)/3 = (3x − y)/4.",
+    "answer": "x = 2, y = 6",
+    "steps": [
+      "Equate the first two fractions to obtain 3(x + y − 8) = 2(x + 2y − 14), or x − y = −4. Comparing first and last gives 2(x + y − 8) = 3x − y, or −x + 3y = 16.",
+      "D = (1)(3) − (-1)(-1) = 2. Since this is nonzero, the lines meet once.",
+      "Replace the first column by the constants. Dx = (-4)(3) − (-1)(16) = 4. Replace the second column instead for Dy = (1)(16) − (-4)(-1) = 12.",
+      "Divide each result by D. Then x = 4/(2) = 2 and y = 12/(2) = 6."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=38"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 1,
+    "exercise": "Problem Set 1",
+    "question": "6 (1)",
+    "prompt": "Solve 2/x + 2/(3y) = 1/6 and 3/x + 2/y = 0.",
+    "answer": "x = 6, y = −4",
+    "steps": [
+      "Put u = 1/x and v = 1/y, excluding zero denominators. Multiply the first equation by 6 to get 12u + 4v = 1.",
+      "Twice the second equation gives 6u + 4v = 0. Subtract to obtain 6u = 1.",
+      "Then 3(1/6) + 2v = 0 gives v = −1/4. Invert u and v for the required pair."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=38"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 1,
+    "exercise": "Problem Set 1",
+    "question": "6 (2)",
+    "prompt": "Solve 7/(2x + 1) + 13/(y + 2) = 27 and 13/(2x + 1) + 7/(y + 2) = 33.",
+    "answer": "x = −1/4, y = −1",
+    "steps": [
+      "Let u = 1/(2x + 1) and v = 1/(y + 2). Avoid x = −1/2 and y = −2.",
+      "Add the equations for 20(u + v) = 60. Second minus first gives 6(u − v) = 6. Hence u = 2 and v = 1.",
+      "Now 2x + 1 = 1/2 and y + 2 = 1. Subtract the constants and divide the first result by 2."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=38"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 1,
+    "exercise": "Problem Set 1",
+    "question": "6 (3)",
+    "prompt": "Solve 148/x + 231/y = 527/(xy) and 231/x + 148/y = 610/(xy).",
+    "answer": "x = 1, y = 2",
+    "steps": [
+      "As xy is nonzero, multiply through by xy. The equations become 148y + 231x = 527 and 231y + 148x = 610.",
+      "Adding gives 379(x + y) = 1137. Subtract the first from the second for 83(y − x) = 83.",
+      "Thus x + y = 3 and y − x = 1. Add to get 2y = 4, then recover x = 1."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=38"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 1,
+    "exercise": "Problem Set 1",
+    "question": "6 (4)",
+    "prompt": "Find the nonzero pair satisfying (7x − 2y)/(xy) = 5 and (8x + 7y)/(xy) = 15.",
+    "answer": "x = 1, y = 1",
+    "steps": [
+      "Split each numerator. With u = 1/x, v = 1/y, obtain 7v − 2u = 5 and 8v + 7u = 15.",
+      "Multiply the first by 7 and the second by 2. Add to cancel u, giving 65v = 65.",
+      "Now v = 1, so 7 − 2u = 5 gives u = 1. Their reciprocals are also 1."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=38"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 1,
+    "exercise": "Problem Set 1",
+    "question": "6 (5)",
+    "prompt": "Solve 1/[2(3x + 4y)] + 1/[5(2x − 3y)] = 1/4 and 5/(3x + 4y) − 2/(2x − 3y) = −3/2.",
+    "answer": "x = 2, y = 1",
+    "steps": [
+      "Put u = 1/(3x + 4y) and v = 1/(2x − 3y), keeping both denominators nonzero. Multiply the first line by 10 to obtain 5u + 2v = 5/2.",
+      "Add 5u − 2v = −3/2 to get 10u = 1. Then u = 1/10 and v = 1.",
+      "Invert the substitutions. Twice 3x + 4y = 10 minus three times 2x − 3y = 1 gives 17y = 17. Then 2x = 4."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=38"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 1,
+    "exercise": "Problem Set 1",
+    "question": "7 (1)",
+    "prompt": "A two-digit number and its reversal total 143. The units digit exceeds the tens digit by 3. Find the original number.",
+    "answer": "58",
+    "steps": [
+      "Call the units digit x and the tens digit y. Adding 10y + x and 10x + y gives 11(x + y) = 143.",
+      "Add x + y = 13 and x − y = 3. Then x = 8 and y = 5. Check that 58 + 85 = 143."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=38"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 1,
+    "exercise": "Problem Set 1",
+    "question": "7 (2)",
+    "prompt": "A ₹700 trip buys 1.5 kg of tea and 5 kg of sugar including ₹50 travel. A delivery of 2 kg of tea and 7 kg of sugar costs ₹880 without fees. Find both rates.",
+    "answer": "Tea ₹300/kg, sugar ₹40/kg.",
+    "steps": [
+      "Remove the fare to get 1.5t + 5s = 650. Double this to obtain 3t + 10s = 1300.",
+      "Triple 2t + 7s = 880 and subtract twice the previous equation. This leaves s = 2640 − 2600 = 40.",
+      "Now 2t = 880 − 280 = 600, so t = 300."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=39"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 1,
+    "exercise": "Problem Set 1",
+    "question": "7 (3)",
+    "prompt": "₹100 and ₹50 notes total ₹2,500. Exchanging the counts reduces the value by ₹500. Find the original counts.",
+    "answer": "20 notes of ₹100 and 10 notes of ₹50.",
+    "steps": [
+      "Let x count ₹100 notes and y count ₹50 notes. Divide the original and swapped totals by 50 to get 2x + y = 50 and x + 2y = 40.",
+      "Subtract for x − y = 10. Substituting x = y + 10 in the second gives 3y = 30. The swapped value is ₹1,000 + ₹1,000 = ₹2,000."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=39"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 1,
+    "exercise": "Problem Set 1",
+    "question": "7 (4)",
+    "prompt": "Two present ages total 31. Three years earlier the older person was four times the younger person’s age. Find their present ages.",
+    "answer": "Manish 23 years, Savita 8 years.",
+    "steps": [
+      "Three years ago each age was 3 less, so their total was 31 − 6 = 25.",
+      "In a 4 to 1 ratio the five equal shares are 5 years each. The ages then were 20 and 5. Add 3 to each."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=39"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 1,
+    "exercise": "Problem Set 1",
+    "question": "7 (5)",
+    "prompt": "Daily wages for skilled and unskilled work are in the ratio 5 to 3 and total ₹720. Find the two rates.",
+    "answer": "Skilled ₹450/day, unskilled ₹270/day.",
+    "steps": [
+      "Represent the wages by 5k and 3k. Their sum gives 8k = 720.",
+      "Each share is ₹90. Multiply by 5 and 3 respectively and check that ₹450 + ₹270 = ₹720."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=39"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 1,
+    "exercise": "Problem Set 1",
+    "question": "7 (6)",
+    "prompt": "Two riders start 30 km apart. They meet in 20 minutes when approaching, or the faster catches the other in 3 hours when both travel in the same direction. Find their speeds.",
+    "answer": "Hamid 50 km/h, Joseph 40 km/h.",
+    "steps": [
+      "The closing speed towards each other is 30 ÷ (1/3) = 90 km/h. Hence h + j = 90.",
+      "In a chase the speed difference closes the gap, so h − j = 30 ÷ 3 = 10.",
+      "Add to find 2h = 100, so h = 50 and j = 90 − 50 = 40."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=39"
   }
 ]
