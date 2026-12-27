@@ -1,5 +1,9 @@
 # SSC study room release
 
+## Reader and browser checks · 27 December 2026
+
+Staged production build rendered 167 routes plus 404 with preview indexing disabled. Chromium verified the local server on port 3000. The separate branch is not merged to main. No public production deployment or external preview availability is claimed.
+
 ## Biology and combined coverage
 
 The current Cloud build uses port 3000. Open /class/12?board=MSBSHSE&book=mh-1203030421&chapter=1 to inspect Biology or /class/10?board=MSBSHSE&book=mh-1003000608 to select a maths section. The previous build remains in .cache/release-IsKeNgav. The public repository and access-controlled preview are separate.

@@ -1,5 +1,9 @@
 # Maharashtra-only queue · 26 December 2026
 
+## Reader and browser checks · 27 December 2026
+
+- [x] Route textbook chapters to the study room, resolve missing board parameters and restore companion lesson links. Test search and PDF print selection.
+
 ## Maharashtra expansion · 27 December 2026
 
 - [x] Import 101 SSC, 19 Class 8 and 8 Class 2 answers plus five independent lesson, quiz and paper packs. Add a dry run and question inventory.

@@ -66,15 +66,22 @@ export function Rows({ rows, q, suffix }: { rows: Result[]; q?: string; suffix?:
                   return (
                     <div className="unit" key={i}>
                       <b>{no}</b>
-                      {lesson ? (
-                        <a className="inline-link" href={'/learn/' + lesson.id}>
-                          {title} →
-                        </a>
-                      ) : r.board === 'MSBSHSE' && r.grades[0] === 8 ? (
+                      {r.board === 'MSBSHSE' && r.grades.length === 1 ? (
                         <a
                           className="inline-link"
-                          href={'/class/8?board=MSBSHSE&book=' + r.resource?.id + '&chapter=' + (i + 1)}
+                          href={
+                            '/class/' +
+                            r.grades[0] +
+                            '?board=MSBSHSE&book=' +
+                            r.resource?.id +
+                            '&chapter=' +
+                            (i + 1)
+                          }
                         >
+                          {title} →
+                        </a>
+                      ) : lesson ? (
+                        <a className="inline-link" href={'/learn/' + lesson.id}>
                           {title} →
                         </a>
                       ) : (

@@ -91,7 +91,9 @@ export default function Maharashtra({ grade }: { grade: number }) {
       ? 'Notes · Quiz' + (entry.papers ? ' · Papers' : '')
       : entry?.reader
         ? 'Open lesson'
-        : 'Textbook only'
+        : entry?.solutions
+          ? entry.solutions + ' worked answers'
+          : 'Textbook only'
   }
   function open(id = '', n = 0, mode = 'Notes') {
     const next = books.find((b) => b.id === id)
@@ -437,7 +439,7 @@ export default function Maharashtra({ grade }: { grade: number }) {
                       Extra lesson and practice →
                     </a>
                   )}
-                  {(guided || companion) && (
+                  {(guided || companion || hasAnswers(book.id, n) || hasPapers(book.id, n)) && (
                     <div className="mhtabs">
                       {modes.map((m) => (
                         <button key={m} aria-pressed={mode === m} onClick={() => open(book.id, n, m)}>

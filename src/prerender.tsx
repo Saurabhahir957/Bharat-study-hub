@@ -65,6 +65,9 @@ function bootData(path: string) {
   const files: string[] = []
   const resources = sources.filter((r) => r.id === lesson?.source)
   const contents: typeof chapters = {}
+  if (lesson?.board === 'MSBSHSE' && chapters[lesson.source]) {
+    contents[lesson.source] = chapters[lesson.source]
+  }
   for (const { file, indices } of indexes) {
     const matching = indices.filter((i) => keep(sources[i]))
     if (!matching.length) continue

@@ -4,6 +4,7 @@ import { Sponsorship } from './Sponsorship'
 import { lazy, Suspense, useEffect, useState } from 'react'
 import {
   boards,
+  sources,
   boardPath,
   exams,
   lessons,
@@ -35,7 +36,16 @@ function ClassRoom({ grade }: { grade: number }) {
     const params = new URLSearchParams(location.search)
     setView(
       params.get('board') === 'MSBSHSE' ||
-        (grade === 8 && !params.has('board') && !params.has('library'))
+        (!params.has('board') &&
+          !params.has('library') &&
+          (grade === 8 ||
+            sources.some(
+              (r) =>
+                r.board === 'MSBSHSE' &&
+                r.kind === 'textbooks' &&
+                r.id === params.get('book') &&
+                r.grades.includes(grade),
+            )))
         ? 'mh'
         : 'general',
     )

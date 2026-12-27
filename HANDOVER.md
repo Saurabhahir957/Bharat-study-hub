@@ -1,5 +1,9 @@
 # Handover
 
+## Reader and browser checks · 27 December 2026
+
+The reader regression in tests/expansion.mjs covers the companion link, deep links without board, printing and filtered counts. Keep the lesson-specific index in src/prerender.tsx to prevent hydration errors. Next content batch is 4.1.
+
 ## Maharashtra expansion · 27 December 2026
 
 Fetch codex/maharashtra-content-expansion. Continue Part I, 1003000608.pdf page 97, Practice Set 4.1 Q4–7. Preserve Q1–3. Check all six Q6 parts. Count exercise items separately from in-text activities. See docs/shaalaaReview.md for access limits. Use node scripts/import-expansion.mjs batch.json, then repeat with --apply before the file argument. Use { "Solutions": [...] } for existing SSC maths sets or { "notes": [], "solutions": [], "papers": [] } for other editions. Validate with npm run coverage, npm run test:study, node tests/import-expansion.mjs and sh scripts/build-preview.sh. Serve dist on port 3000 and run node tests/expansion.mjs, node tests/ssc.mjs and npm test. Do not commit cached books or staging directories.

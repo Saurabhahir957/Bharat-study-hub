@@ -157,7 +157,46 @@ export function Reading({
   const [open, set] = useState(false)
   const [exercise, chooseExercise] = useState('')
   const choices = [...new Set(items.map((item) => item.exercise))]
-  const shown = exercise ? items.filter((item) => item.exercise === exercise) : items
+  const [question, findQuestion] = useState('')
+  const normalize = (s: string) =>
+    s.normalize('NFKC').toLowerCase().replace(/[−–]/g, '-').replace(/\s+/g, '')
+  const order = sets
+    .filter((s) => s.book === items[0]?.book && s.chapter === items[0]?.chapter)
+    .map((s) => s.exercise)
+  const numbers = new Intl.Collator('en', { numeric: true })
+  if (order.length) choices.sort((a, b) => order.indexOf(a) - order.indexOf(b))
+  const shown = items.filter(
+    (x) =>
+      (!exercise || exercise === x.exercise) &&
+      normalize(x.exercise + ' Q' + x.question + ' ' + x.prompt + ' ' + x.answer).includes(
+        normalize(question),
+      ),
+  )
+  if (order.length)
+    shown.sort(
+      (a, b) =>
+        order.indexOf(a.exercise) - order.indexOf(b.exercise) || numbers.compare(a.question, b.question),
+    )
+  useEffect(() => {
+    if (mode !== 'Solutions') return
+    let collapsed: HTMLDetailsElement[] = []
+    const before = () => {
+      collapsed = Array.from(
+        document.querySelectorAll<HTMLDetailsElement>('details[data-answer]:not([open])'),
+      )
+      for (const d of collapsed) d.open = true
+    }
+    const after = () => {
+      for (const d of collapsed) d.open = false
+      collapsed = []
+    }
+    window.addEventListener('beforeprint', before)
+    window.addEventListener('afterprint', after)
+    return () => {
+      window.removeEventListener('beforeprint', before)
+      window.removeEventListener('afterprint', after)
+    }
+  }, [mode])
   const mr = isMarathi(note?.book ?? items[0]?.book)
   if (mode === 'Quiz' && note) return <MHQuiz note={note} more={extra} />
   if (mode === 'Solutions' && !items.length) return <p>Answers for this chapter are pending.</p>
@@ -165,7 +204,7 @@ export function Reading({
     return (
       <article className="mhread" lang={mr ? 'mr' : 'en'}>
         <div className="mhbar">
-          {isSSC(items[0].book) && choices.length > 1 && (
+          {choices.length > 1 && (
             <label>
               Exercise set
               <select
@@ -182,15 +221,38 @@ export function Reading({
               </select>
             </label>
           )}
-          <button className="outline" onClick={() => set(!open)}>
+          <label className="mhsearch">
+            <input
+              type="search"
+              aria-label={mr ? 'प्रश्न शोधा' : 'Search questions'}
+              placeholder={mr ? 'प्रश्न शोधा' : 'Search questions or answers'}
+              value={question}
+              onChange={(e) => findQuestion(e.target.value)}
+            />
+          </label>
+          <button className="outline" disabled={!shown.length} onClick={() => set(!open)}>
             {mr ? (open ? 'सर्व बंद करा' : 'सर्व उघडा') : open ? 'Collapse all' : 'Expand all'}
           </button>
           <Print mr={mr} />
         </div>
         <p>
           {mr
-            ? 'निवडक उदाहरणे · छापण्यापूर्वी उत्तरे उघडा. मूळ प्रश्न पाहण्यासाठी पाठ्यपुस्तकाचे पान उघडा.'
-            : 'Selected exercises · Open answers before printing. Use the page link for the original question.'}
+            ? 'निवडक उदाहरणे · निवडलेली सर्व उत्तरे छापली जातील. मूळ प्रश्न पाहण्यासाठी पाठ्यपुस्तकाचे पान उघडा.'
+            : 'Selected exercises · Printing includes all filtered answers. Follow the page link for the original question.'}
+        </p>
+        <p role="status">
+          {shown.length} / {items.length} {mr ? 'उत्तरे' : 'answers'}
+          {!shown.length && (
+            <button
+              className="inline-link"
+              onClick={() => {
+                chooseExercise('')
+                findQuestion('')
+              }}
+            >
+              {mr ? 'सर्व दाखवा' : 'Clear filters'}
+            </button>
+          )}
         </p>
         {isSSC(items[0]?.book) && (
           <details className="mhsolution">
@@ -211,8 +273,13 @@ export function Reading({
             </ul>
           </details>
         )}
-        {shown.map((x, i) => (
-          <details key={exercise + String(open) + i} open={open} className="mhsolution">
+        {shown.map((x) => (
+          <details
+            data-answer
+            key={JSON.stringify([x.exercise, x.question, open])}
+            open={open}
+            className="mhsolution"
+          >
             <summary>
               {x.exercise} · {mr ? 'प्र.' : 'Q'} {x.question}
               <span>{x.prompt}</span>

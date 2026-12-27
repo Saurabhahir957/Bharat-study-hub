@@ -12,7 +12,7 @@ import {
   Printer,
   WifiOff,
 } from 'lucide-react'
-import { lessons, isLab, excerpt, schoolResults, type Lesson } from './catalog'
+import { chapters, lessons, isLab, excerpt, schoolResults, type Lesson } from './catalog'
 import { CheckButton, ResultRow, useLocal } from './ui'
 import { MathLine } from './MathLine'
 
@@ -188,6 +188,7 @@ export function Markdown({ text }: { text: string }) {
   )
 }
 export function Reader({ lesson: l }: { lesson: Lesson }) {
+  const position = (chapters[l.source] || []).findIndex((c) => c.title === l.title) + 1
   const [marks, bookmark] = useLocal<string[]>('marks', []),
     [done, finish] = useLocal<string[]>('done', [])
   const [focus, toggle] = useState(false),
@@ -372,6 +373,24 @@ export function Reader({ lesson: l }: { lesson: Lesson }) {
           <a href="/ncert-class-10-maths" className="inline-link">
             NCERT Class 10 Mathematics · {tr('Chapter list')} →
           </a>
+        )}
+        {l.board === 'MSBSHSE' && position > 0 && (
+          <p>
+            <a
+              className="inline-link"
+              href={
+                '/class/' +
+                l.grade +
+                '?board=MSBSHSE&book=' +
+                l.source +
+                '&chapter=' +
+                position +
+                '&mode=Solutions'
+              }
+            >
+              Textbook solutions and availability →
+            </a>
+          </p>
         )}
         {l.board === 'MSBSHSE' && (
           <a className="inline-link" href="/boards/msbshse">

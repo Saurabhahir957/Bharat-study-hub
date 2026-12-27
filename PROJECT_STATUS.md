@@ -1,5 +1,9 @@
 # Project status
 
+## Reader and browser checks · 27 December 2026
+
+Reader links now resolve Maharashtra editions across grades. Search within Solutions by set number, question, prompt or answer. Printing opens filtered answers and restores collapsed rows. The matching source index is available during lesson hydration.
+
 ## Maharashtra expansion · 27 December 2026
 
 This branch adds 128 worked answers, five study guides, 46 MCQs and five practice papers. Combined Maharashtra totals are 479 answers, 342 MCQs, 121 entries with notes or a lesson, and 111 entries with paper coverage. The 83 editions have 906 indexed entries. 13 edition indexes are pending. No verified PYQs or signed-off chapters. See QUESTION_COVERAGE.json and SUBJECT_MATRIX.json. Historical checkpoints below describe earlier snapshots.

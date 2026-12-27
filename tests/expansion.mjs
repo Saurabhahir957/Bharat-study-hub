@@ -1,0 +1,94 @@
+import assert from 'node:assert/strict'
+import fs from 'node:fs'
+import { execFileSync } from 'node:child_process'
+import { chromium } from 'playwright'
+const read = (name) => JSON.parse(fs.readFileSync('data/' + name + '.json'))
+const { solutions, notes, papers } = read('maharashtraExpansion')
+const resources = read('resources')
+const out = process.env.ARTIFACTS || '.cache/qa'
+fs.mkdirSync(out, { recursive: true })
+const browser = await chromium.launch({ executablePath: '/usr/bin/chromium', args: ['--no-sandbox'] })
+try {
+  const p = await browser.newPage({ viewport: { width: 320, height: 840 } })
+  p.setDefaultTimeout(10000)
+  const errors = []
+  p.on('pageerror', (e) => errors.push(e.message))
+  const go = async ({ book, chapter }, mode) => {
+    const grade = resources.find((b) => b.id === book).grades[0]
+    await p.goto(
+      'http://localhost:3000/class/' + grade + '?book=' + book + '&chapter=' + chapter + '&mode=' + mode,
+    )
+    await p.locator('.mhroom').waitFor()
+  }
+  const click = (name) => p.getByRole('button', { name, exact: true }).first().click()
+  const see = (s) => p.getByText(s, { exact: true }).first().waitFor()
+  const fit = async () =>
+    assert(await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth), p.url())
+  let checked = 0
+  for (const n of notes) {
+    await go(n, 'Notes')
+    await see(n.objective)
+    await fit()
+    await click('Quiz')
+    for (const [i, q] of n.quiz.entries()) {
+      await p.locator('fieldset').nth(i).locator('button').nth(q.correct).click()
+      await p.getByText(q.why, { exact: false }).first().waitFor()
+      checked++
+    }
+    await see('All correct. Well done!')
+    await fit()
+    await click('Papers')
+    const paper = papers.find((r) => r.book === n.book && r.chapters.includes(n.chapter))
+    await p.getByRole('heading', { name: paper.title, exact: true }).waitFor()
+    await click('Show marking key')
+    await see('Answers and marking')
+    await fit()
+  }
+  for (const n of [...new Map(solutions.map((a) => [a.book + ':' + a.chapter, a])).values()]) {
+    await go(n, 'Solutions')
+    await click('Expand all')
+    for (const a of solutions.filter((a) => a.book === n.book && a.chapter === n.chapter)) {
+      const row = p.locator('[data-answer]').filter({ hasText: a.prompt })
+      await row.getByText(a.answer, { exact: true }).waitFor()
+      assert.equal(await row.locator('a[href="' + a.source + '"]').count(), 1)
+    }
+    await fit()
+  }
+  console.log('New materials visible', notes.length, checked, papers.length, solutions.length)
+  await p.goto('http://localhost:3000/learn/mh-sets')
+  await p.locator('html[data-ready=true]').waitFor()
+  await p.getByRole('link', { name: 'Textbook solutions and availability →' }).click()
+  await p.locator('.mhroom').waitFor()
+  assert.match(p.url(), /book=mh-903000608&chapter=1&mode=Solutions/)
+  const target = { book: 'mh-1003000608', chapter: 3 }
+  await go(target, 'Solutions')
+  const search = p.getByRole('searchbox', { name: 'Search questions' })
+  await search.fill('practice set 3.2 Q7')
+  const rows = p.locator('[data-answer]')
+  assert.equal(await rows.count(), 1)
+  await fit()
+  await p.screenshot({ path: out + '/mobile.png' })
+  await p.setViewportSize({ width: 1366, height: 900 })
+  await p.pdf({ path: out + '/filtered.pdf' })
+  const text = execFileSync('pdftotext', [out + '/filtered.pdf', '-'], { encoding: 'utf8' })
+  assert.match(text, /Term 41 is 55/)
+  assert(!text.includes('Position 55.'))
+  assert.equal(await p.locator('[data-answer][open]').count(), 0)
+  await rows.locator('summary').click()
+  await see('Term 41 is 55.')
+  await p.screenshot({ path: out + '/desktop.png' })
+  await search.fill('missingzz')
+  await click('Clear filters')
+  assert.equal(await rows.count(), 69)
+  await p.getByLabel('Exercise set').selectOption('Problem Set 3')
+  assert.equal(await rows.count(), 23)
+  await search.fill('common value')
+  assert.equal(await rows.count(), 1)
+  await fit()
+  assert.deepEqual(errors, [])
+  console.log(
+    'PASS no-board deep links, question search, exercise filters, print content and restored state',
+  )
+} finally {
+  await browser.close()
+}

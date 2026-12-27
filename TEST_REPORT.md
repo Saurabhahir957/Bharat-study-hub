@@ -1,5 +1,9 @@
 # Maharashtra release · 26 December 2026
 
+## Reader and browser checks · 27 December 2026
+
+Passed npm run typecheck, npm run lint, npm run test:study, npm run test:data, node tests/mh-content.mjs, node tests/import-expansion.mjs, npm run coverage, npm run build via sh scripts/build-preview.sh, npm test and git diff --check. Chromium passed tests/sections.mjs, tests/mh-ui.mjs, tests/ssc.mjs and tests/expansion.mjs. Verified 267 SSC answers, 72 SSC quiz responses, 27 other new answers, 46 new quiz responses and five new marking keys. PDF text included the selected answer and excluded an unrelated answer. The first npm test caught React error 418 on the companion reader. Including the lesson edition index fixed the mismatch. Rerun passed all 167 route checks and 6,189 internal link checks with no console errors or sampled axe findings. Checks do not establish all external link availability or academic sign-off.
+
 ## Biology and combined coverage
 
 Chromium passed node tests/biology.mjs at 320, 375 and 1440 pixels, including the comparison table, diagram toggle, 28 answer panels, a perfect 10-question quiz and both paper keys. node tests/sections.mjs, npm run test:study, npm run lint, npm run typecheck and the staged production build passed. node tests/curriculum.mjs confirmed 118 populated chapters and 20 subject banks. The strict completion test correctly remains red. The preceding d0fc2ce browser run passed 167 routes and 5,768 internal links, with zero logged browser errors. The SSC rerun checked all 166 worked maths answers and 72 SSC questions.
