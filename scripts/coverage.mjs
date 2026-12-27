@@ -1,3 +1,4 @@
+import './question-coverage.mjs'
 import * as extended from './extended.mjs'
 import { notes as batch } from './study.mjs'
 import { notes as prior, summary as mhSummary } from './mh-records.mjs'
@@ -121,7 +122,7 @@ const coverage = [
     ' MCQs. See PROGRESS.json for selected answers and papers. Educator review pending.',
   '' +
     mhSummary +
-    ' are tracked in MH_TRACKER.md. These are separate from the standard reader and exam counts below.',
+    ' in the original Class 8 collection. See MH_TRACKER.md for combined totals. These are separate from the standard reader and exam counts below.',
   '## Board coverage',
   'Grade shortcuts are provisional. The grade, stream and language of an individual listing take priority. A dash means no tagged content.',
   table(

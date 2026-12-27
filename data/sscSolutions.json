@@ -2234,5 +2234,1328 @@
       "Use V = 4πr³/3. Substitution gives 4π × 27/3 = 36π cm³."
     ],
     "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=155"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Problem Set 2",
+    "question": "1 (1)",
+    "prompt": "Identify the option that reduces to degree two after simplification.",
+    "answer": "B. x(x + 5) = 2",
+    "steps": [
+      "Expanding B gives x² + 5x − 2 = 0. Its leading coefficient is 1.",
+      "Clearing denominators in A and D produces a cubic in each case. C is linear."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=63"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Problem Set 2",
+    "question": "1 (2)",
+    "prompt": "Which choice loses its quadratic term when like terms are collected?",
+    "answer": "A. x² + 4x = 11 + x²",
+    "steps": [
+      "Subtract x² from both sides of A to leave 4x = 11.",
+      "B and C retain their squared terms. In D the squared terms combine to give −2x²."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=63"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Problem Set 2",
+    "question": "1 (3)",
+    "prompt": "For which k does x² + kx + k have a repeated zero?",
+    "answer": "C. k = 0 or 4",
+    "steps": [
+      "Equal roots require b² − 4ac = 0, so k² − 4k = 0.",
+      "Factor as k(k − 4) = 0. Both values work since the leading coefficient stays 1."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=63"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Problem Set 2",
+    "question": "1 (4)",
+    "prompt": "Evaluate D for √2 x² − 5x + √2 = 0.",
+    "answer": "B. D = 17",
+    "steps": [
+      "The coefficients give ac = √2 × √2 = 2 and b² = (−5)² = 25.",
+      "Hence D = b² − 4ac = 25 − 8 = 17."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=63"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Problem Set 2",
+    "question": "1 (5)",
+    "prompt": "Select the polynomial equation whose two zeros are 3 and 5.",
+    "answer": "B. x² − 8x + 15 = 0",
+    "steps": [
+      "Use factors x − 3 and x − 5 so either given value makes the product zero.",
+      "Expand (x − 3)(x − 5) = x² − 5x − 3x + 15."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=63"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Problem Set 2",
+    "question": "1 (6)",
+    "prompt": "Which option gives a root sum of −5?",
+    "answer": "D. 3x² + 15x + 3 = 0",
+    "steps": [
+      "For ax² + bx + c = 0 the sum equals −b/a. We need b = 5a.",
+      "Only D has this ratio, since 15 = 5 × 3. The sum is −15/3 = −5."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=63"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Problem Set 2",
+    "question": "1 (7)",
+    "prompt": "Classify the roots of 5m² − 5m + 5 = 0.",
+    "answer": "C. Neither root is real.",
+    "steps": [
+      "Compute D = (−5)² − 4 × 5 × 5 = −75.",
+      "A negative discriminant has no real square root, so the quadratic formula yields no real values."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=63"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Problem Set 2",
+    "question": "1 (8)",
+    "prompt": "Determine the coefficient m that makes 2 a zero of x² + mx − 5.",
+    "answer": "C. m = 1/2",
+    "steps": [
+      "Substitute x = 2 to get 4 + 2m − 5 = 0.",
+      "Then 2m = 1. Divide by 2 to obtain m = 1/2."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=63"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Problem Set 2",
+    "question": "2 (1)",
+    "prompt": "Check the degree of x² + 2x + 11 = 0.",
+    "answer": "Quadratic",
+    "steps": [
+      "The equation is already arranged with zero on the right.",
+      "The highest power is 2 and its coefficient is 1, so the degree is two."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=64"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Problem Set 2",
+    "question": "2 (2)",
+    "prompt": "Does x² − 2x + 5 = x² remain quadratic after simplification?",
+    "answer": "No. It is linear.",
+    "steps": [
+      "Subtract x² from each side to get −2x + 5 = 0.",
+      "The leading term is now −2x, of degree one."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=64"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Problem Set 2",
+    "question": "2 (3)",
+    "prompt": "Classify (x + 2)² = 2x² by degree.",
+    "answer": "Quadratic",
+    "steps": [
+      "Expand to obtain x² + 4x + 4 = 2x².",
+      "Subtract the left side from the right. The equation x² − 4x − 4 = 0 still has a squared term."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=64"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Problem Set 2",
+    "question": "3 (1)",
+    "prompt": "Calculate D for 2y² − y + 2 = 0.",
+    "answer": "D = −15",
+    "steps": [
+      "Read a = 2, b = −1 and c = 2.",
+      "Then D = (−1)² − 4 × 2 × 2 = 1 − 16 = −15."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=64"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Problem Set 2",
+    "question": "3 (2)",
+    "prompt": "Calculate D for 5m² − m = 0.",
+    "answer": "D = 1",
+    "steps": [
+      "No constant appears, so c = 0 and the product 4ac vanishes.",
+      "Only b² remains. With b = −1 this gives D = 1."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=64"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Problem Set 2",
+    "question": "3 (3)",
+    "prompt": "Calculate D for √5 x² − x − √5 = 0.",
+    "answer": "D = 21",
+    "steps": [
+      "Here ac = √5 × (−√5) = −5.",
+      "Thus D = (−1)² − 4(−5) = 1 + 20 = 21."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=64"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Problem Set 2",
+    "question": "4",
+    "prompt": "Choose k so that −2 satisfies 2x² + kx − 2 = 0.",
+    "answer": "k = 3",
+    "steps": [
+      "Replace x by −2 to get 2(−2)² − 2k − 2 = 0.",
+      "Simplifying gives 6 − 2k = 0, so k = 6/2 = 3."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=64"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Problem Set 2",
+    "question": "5 (1)",
+    "prompt": "Write a monic quadratic with zeros 10 and −10.",
+    "answer": "x² − 100 = 0",
+    "steps": [
+      "The factors are x − 10 and x + 10.",
+      "Use the difference of squares to obtain (x − 10)(x + 10) = x² − 10²."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=64"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Problem Set 2",
+    "question": "5 (2)",
+    "prompt": "Construct an equation for the conjugate roots 1 ± 3√5.",
+    "answer": "x² − 2x − 44 = 0",
+    "steps": [
+      "Subtract 1 from x. The resulting values are ±3√5, so (x − 1)² = 45.",
+      "Expand to x² − 2x + 1 = 45 and subtract 45."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=64"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Problem Set 2",
+    "question": "5 (3)",
+    "prompt": "Write the quadratic having zeros 0 and 7.",
+    "answer": "x² − 7x = 0",
+    "steps": [
+      "The zero root supplies a factor x. The other root supplies x − 7.",
+      "Multiply to get x(x − 7) = 0. Dividing by x would lose the zero root."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=64"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Problem Set 2",
+    "question": "6 (1)",
+    "prompt": "What type of roots does 3x² − 5x + 7 = 0 have?",
+    "answer": "No real roots",
+    "steps": [
+      "Evaluate D = 25 − 4 × 3 × 7 = −59.",
+      "Since D is negative, the graph has no intersection with the x-axis."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=64"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Problem Set 2",
+    "question": "6 (2)",
+    "prompt": "Classify the roots of √3 x² + √2 x − 2√3 = 0.",
+    "answer": "Two distinct real roots",
+    "steps": [
+      "Compute ac = √3 × (−2√3) = −6.",
+      "D = (√2)² − 4(−6) = 26. Its positive sign guarantees two different real values."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=64"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Problem Set 2",
+    "question": "6 (3)",
+    "prompt": "Classify the roots of m² − 2m + 1 = 0.",
+    "answer": "Real and equal, both 1",
+    "steps": [
+      "Recognise a perfect square and write (m − 1)² = 0.",
+      "Each of the two identical factors vanishes at m = 1."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=64"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Problem Set 2",
+    "question": "7 (1)",
+    "prompt": "Find the real x satisfying 1/(x + 5) = 1/x².",
+    "answer": "x = (1 ± √21)/2",
+    "steps": [
+      "Exclude −5 and 0 before multiplying by x²(x + 5). This leaves x² = x + 5.",
+      "For x² − x − 5 = 0 the discriminant is 1 + 20 = 21.",
+      "Apply the quadratic formula to obtain (1 ± √21)/2. Neither root is excluded."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=64"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Problem Set 2",
+    "question": "7 (2)",
+    "prompt": "Find both zeros of x² − 3x/10 − 1/10.",
+    "answer": "x = 1/2 or −1/5",
+    "steps": [
+      "Multiply the equation by 10 to get 10x² − 3x − 1 = 0.",
+      "Split −3x into −5x + 2x to factor as (5x + 1)(2x − 1) = 0.",
+      "Setting each factor to zero gives −1/5 and 1/2."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=64"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Problem Set 2",
+    "question": "7 (3)",
+    "prompt": "Find all x for which (2x + 3)² equals 25.",
+    "answer": "x = 1 or −4",
+    "steps": [
+      "Both 5 and −5 have square 25. Hence 2x + 3 = ±5.",
+      "Subtract 3 and divide by 2. The results are 2/2 and −8/2."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=64"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Problem Set 2",
+    "question": "7 (4)",
+    "prompt": "Find both zeros of m² + 5m + 5.",
+    "answer": "m = (−5 ± √5)/2",
+    "steps": [
+      "For a = 1, b = 5 and c = 5, D = 25 − 20 = 5.",
+      "Use m = (−b ± √D)/(2a). Substitution gives (−5 ± √5)/2."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=64"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Problem Set 2",
+    "question": "7 (5)",
+    "prompt": "Solve 5m² + 2m + 1 = 0 over the real numbers.",
+    "answer": "No real solution",
+    "steps": [
+      "Multiply by 5 to get 25m² + 10m + 5 = 0.",
+      "Rewrite as (5m + 1)² = −4. A real square cannot be negative."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=64"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Problem Set 2",
+    "question": "7 (6)",
+    "prompt": "Solve x² − 4x − 3 = 0 by completing a square.",
+    "answer": "x = 2 ± √7",
+    "steps": [
+      "Move the constant and add 4 on both sides. Then x² − 4x + 4 = 7.",
+      "Take both square roots of (x − 2)² = 7 and add 2."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=64"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Problem Set 2",
+    "question": "8",
+    "prompt": "Find m giving a repeated real root in (m − 12)x² + 2(m − 12)x + 2 = 0.",
+    "answer": "m = 14",
+    "steps": [
+      "Set t = m − 12. We need t ≠ 0 or the equation becomes 2 = 0.",
+      "For equal roots set D = (2t)² − 8t = 4t(t − 2) = 0.",
+      "Only t = 2 qualifies. Thus m = 14 and the equation is 2(x + 1)² = 0."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=64"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Problem Set 2",
+    "question": "9",
+    "prompt": "Two roots sum to 5 and their cubes sum to 35. Recover a quadratic.",
+    "answer": "x² − 5x + 6 = 0",
+    "steps": [
+      "Call the roots a and b. Use a³ + b³ = (a + b)³ − 3ab(a + b).",
+      "This gives 35 = 125 − 15ab, so ab = 6.",
+      "Insert the sum and product into x² − (a + b)x + ab = 0. Check that 2³ + 3³ = 35."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=64"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Problem Set 2",
+    "question": "10",
+    "prompt": "For the roots a, b of 2x² + 2(p + q)x + p² + q² = 0, form the equation with roots (a + b)² and (a − b)².",
+    "answer": "x² − 4pqx − (p² − q²)² = 0",
+    "steps": [
+      "By the sum and product rules, a + b = −(p + q) and ab = (p² + q²)/2.",
+      "The first new root is (p + q)². The second is (a + b)² − 4ab = −(p − q)².",
+      "Their sum is 4pq and their product is −(p² − q²)². Use x² − (sum)x + product = 0."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=64"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Problem Set 2",
+    "question": "11",
+    "prompt": "Mukund has ₹50 more than Sagar. Their rupee amounts multiply to 15,000. Find each amount.",
+    "answer": "Sagar ₹100 and Mukund ₹150",
+    "steps": [
+      "Let Sagar have x rupees. Then x(x + 50) = 15000.",
+      "Factor x² + 50x − 15000 = (x − 100)(x + 150) = 0.",
+      "Reject the negative amount. With x = 100, the other amount is ₹150."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=64"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Problem Set 2",
+    "question": "12",
+    "prompt": "The larger number squared exceeds the smaller squared by 120. The smaller squared equals twice the larger. Find both numbers.",
+    "answer": "Larger 12, smaller 2√6 or −2√6",
+    "steps": [
+      "Write a² − b² = 120 and b² = 2a, so a must be nonnegative.",
+      "Substitute to get a² − 2a − 120 = (a − 12)(a + 10) = 0. Reject −10.",
+      "Now b² = 24, so b = ±2√6. Both values are below 12 and 144 − 24 = 120."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=64"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Problem Set 2",
+    "question": "13",
+    "prompt": "Sharing 540 oranges among 30 extra students reduces each equal share by three. How many students were there initially?",
+    "answer": "60 students",
+    "steps": [
+      "With n students, the drop in share is 540/n − 540/(n + 30) = 3.",
+      "Combine the fractions to get 16200 = 3n(n + 30), giving (n − 60)(n + 90) = 0.",
+      "Only 60 is positive. Check that the shares fall from 9 to 6 oranges."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=64"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Problem Set 2",
+    "question": "14",
+    "prompt": "A rectangular farm is 10 m longer than twice its width. A square pond has side one-third of the width and one-twentieth of the farm area. Find the dimensions.",
+    "answer": "Farm 100 m × 45 m. Pond 15 m × 15 m.",
+    "steps": [
+      "For width w metres, equate areas as w(2w + 10) = 20(w/3)².",
+      "Since w > 0, divide by w and multiply by 9. Then 18w + 90 = 20w, so w = 45.",
+      "The length is 2 × 45 + 10 = 100 m and the pond side is 45/3 = 15 m. Check that 4500 = 20 × 225."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=64"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Problem Set 2",
+    "question": "15",
+    "prompt": "Two taps together fill a tank in 2 hours. One takes 3 hours longer alone. Find each solo filling time.",
+    "answer": "Larger tap 3 hours, smaller tap 6 hours",
+    "steps": [
+      "If the faster tap takes t hours, the rates in tanks per hour give 1/t + 1/(t + 3) = 1/2.",
+      "Multiply by 2t(t + 3) to get 4t + 6 = t² + 3t. Then (t − 3)(t + 2) = 0.",
+      "Reject negative time. The slower tap takes 3 + 3 = 6 hours. Check that 1/3 + 1/6 = 1/2."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=64"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 3,
+    "exercise": "Practice Set 3.1",
+    "question": "1 (1)",
+    "prompt": "Check the pattern of consecutive positive even numbers starting at 2.",
+    "answer": "Yes, d = 2.",
+    "steps": [
+      "Compare 4 − 2 and 6 − 4. Both equal 2.",
+      "The next gap, 8 − 6, is also 2. Each even number advances by two."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=71"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 3,
+    "exercise": "Practice Set 3.1",
+    "question": "1 (2)",
+    "prompt": "Check the half-unit sequence starting at 2 and ending in the displayed 7/2.",
+    "answer": "Yes, d = 1/2.",
+    "steps": [
+      "Use a common denominator. The terms become 4/2, 5/2, 6/2 and 7/2.",
+      "Each numerator increases by one while the denominator stays at two."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=71"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 3,
+    "exercise": "Practice Set 3.1",
+    "question": "1 (4)",
+    "prompt": "Do the decimals starting with 0.3 and 0.33 form an AP?",
+    "answer": "No common difference.",
+    "steps": [
+      "The first step is 0.33 − 0.30 = 0.03.",
+      "An equal step would put the third term at 0.36. The printed third term differs, so the test fails."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=71"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 3,
+    "exercise": "Practice Set 3.1",
+    "question": "1 (5)",
+    "prompt": "Test the sequence that starts at zero and continues through −4, −8 and −12.",
+    "answer": "Yes, d = −4.",
+    "steps": [
+      "The first change is −4 − 0 = −4.",
+      "Check the signs in −8 − (−4) and −12 − (−8). Both give −4."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=71"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 3,
+    "exercise": "Practice Set 3.1",
+    "question": "1 (6)",
+    "prompt": "Classify the repeated value −1/5.",
+    "answer": "Constant AP, d = 0.",
+    "steps": [
+      "Subtract the first two terms in order. −1/5 − (−1/5) = 0.",
+      "The same cancellation occurs at each step. A common difference may be zero."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=71"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 3,
+    "exercise": "Practice Set 3.1",
+    "question": "1 (7)",
+    "prompt": "Check the sequence formed by adding successive multiples of √2 to 3.",
+    "answer": "Yes, d = √2.",
+    "steps": [
+      "Subtract 3 from 3 + √2 to get √2.",
+      "The next gap is (3 + 2√2) − (3 + √2) = √2. Each increase of the coefficient by one adds exactly √2."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=71"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 3,
+    "exercise": "Practice Set 3.1",
+    "question": "1 (8)",
+    "prompt": "Test the three terms beginning at 127 and ending at 137.",
+    "answer": "Yes, d = 5.",
+    "steps": [
+      "132 − 127 = 5.",
+      "137 − 132 = 5 as well. The equal gaps give the common difference."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=71"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 3,
+    "exercise": "Practice Set 3.1",
+    "question": "2 (1)",
+    "prompt": "Start at 10 and advance by 5.",
+    "answer": "10, 15, 20, 25, …",
+    "steps": [
+      "The first term is already given. Add 5 once to reach 15.",
+      "Two more jumps give 20 and 25. Four terms require three jumps."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=71"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 3,
+    "exercise": "Practice Set 3.1",
+    "question": "2 (3)",
+    "prompt": "Form an AP from −7 with half-unit increases.",
+    "answer": "−7, −6.5, −6, −5.5, …",
+    "steps": [
+      "Half a unit is 0.5. Move right on the number line to −6.5.",
+      "Another full unit, made of two half steps, takes you through −6 to −5.5."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=71"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 3,
+    "exercise": "Practice Set 3.1",
+    "question": "2 (5)",
+    "prompt": "Use first term 6 and common difference −3.",
+    "answer": "6, 3, 0, −3, …",
+    "steps": [
+      "Adding −3 means subtracting 3. The next two terms are 3 and 0.",
+      "Keep moving left after zero to get −3."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=71"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 3,
+    "exercise": "Practice Set 3.1",
+    "question": "2 (6)",
+    "prompt": "Start at −19 and decrease by four each time.",
+    "answer": "−19, −23, −27, −31, …",
+    "steps": [
+      "The first move takes you to −19 − 4 = −23.",
+      "Two further decreases give −27 and −31. Check −31 − (−27) = −4."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=71"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 3,
+    "exercise": "Practice Set 3.1",
+    "question": "3 (1)",
+    "prompt": "Identify the starting value and step for the progression through 5, 1 and −3.",
+    "answer": "a = 5, d = −4.",
+    "steps": [
+      "Read the leftmost term as 5. The change to 1 is 1 − 5 = −4.",
+      "Check the crossing of zero with −3 − 1 = −4."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=72"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 3,
+    "exercise": "Practice Set 3.1",
+    "question": "3 (2)",
+    "prompt": "Find the AP parameters for the decimal sequence beginning at 0.6 and then 0.9.",
+    "answer": "a = 0.6, d = 0.3.",
+    "steps": [
+      "In tenths the initial values are 6, 9 and 12.",
+      "Both gaps are three tenths. Convert back to decimal notation."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=72"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 3,
+    "exercise": "Practice Set 3.1",
+    "question": "3 (3)",
+    "prompt": "Determine the starting term and interval for the progression from 127 through 135 to 143.",
+    "answer": "a = 127, d = 8.",
+    "steps": [
+      "The starting term is 127. Subtract it from 135 to obtain 8.",
+      "Adding 8 to 135 gives 143, confirming the step."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=72"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 3,
+    "exercise": "Practice Set 3.1",
+    "question": "3 (4)",
+    "prompt": "Find the first term and step for the odd numerators over 4 starting with 1/4.",
+    "answer": "a = 1/4, d = 1/2.",
+    "steps": [
+      "The first numerator is 1. The next gap is (3 − 1)/4 = 2/4.",
+      "The gap from 3/4 to 5/4 is also 2/4. Reduce to one half."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=72"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 3,
+    "exercise": "Practice Set 3.2",
+    "question": "1 (i)",
+    "prompt": "Fill the term and difference boxes for the sequence starting at 1 then 8.",
+    "answer": "a = 1, d = 7.",
+    "steps": [
+      "Read t₁ = 1, t₂ = 8 and t₃ = 15.",
+      "Compute 8 − 1 = 7 and 15 − 8 = 7."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=76"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 3,
+    "exercise": "Practice Set 3.2",
+    "question": "1 (ii)",
+    "prompt": "Complete the boxes for consecutive positive multiples of 3.",
+    "answer": "a = 3, d = 3.",
+    "steps": [
+      "In order, t₁ through t₄ are 3, 6, 9 and 12.",
+      "6 − 3 and 9 − 6 both give 3. Here the step happens to equal the first term."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=76"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 3,
+    "exercise": "Practice Set 3.2",
+    "question": "1 (iii)",
+    "prompt": "Supply the out-of-order term boxes for the descending AP starting with −3 and −8.",
+    "answer": "a = −3, d = −5.",
+    "steps": [
+      "In the requested order t₃ = −13, t₂ = −8, t₄ = −18, t₁ = −3.",
+      "Use consecutive indices for differences. −8 − (−3) = −5 and −13 − (−8) = −5."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=76"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 3,
+    "exercise": "Practice Set 3.2",
+    "question": "1 (iv)",
+    "prompt": "Complete the term boxes for the countdown in tens from 70.",
+    "answer": "a = 70, d = −10.",
+    "steps": [
+      "The first three terms are 70, 60 and 50.",
+      "Subtract in forward order. 60 − 70 = 50 − 60 = −10."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=76"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 3,
+    "exercise": "Practice Set 3.2",
+    "question": "2",
+    "prompt": "Check whether the series of terms starting −12, −5, 2, 9 follows an AP and find term 20.",
+    "answer": "Yes. Term 20 is 121.",
+    "steps": [
+      "Successive differences are 7, including the step from −5 to 2.",
+      "There are 19 jumps to term 20. −12 + 19 × 7 = −12 + 133 = 121."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=76"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 3,
+    "exercise": "Practice Set 3.2",
+    "question": "3",
+    "prompt": "Locate term 24 when the first two terms are 12 and 16.",
+    "answer": "Term 24 is 104.",
+    "steps": [
+      "The step is 16 − 12 = 4. Start counting jumps after the first term.",
+      "12 + 23 × 4 = 12 + 92 = 104."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=76"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 3,
+    "exercise": "Practice Set 3.2",
+    "question": "4",
+    "prompt": "Find term 19 for the AP starting 7, 13, 19.",
+    "answer": "Term 19 is 115.",
+    "steps": [
+      "The value 19 is at position 3. We need position 19 instead.",
+      "The step is 6, so use 7 + 18 × 6 = 115."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=76"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 3,
+    "exercise": "Practice Set 3.2",
+    "question": "5",
+    "prompt": "Move from 9 to 4 in one AP step. What is term 27?",
+    "answer": "Term 27 is −121.",
+    "steps": [
+      "Use d = 4 − 9 = −5. The sign determines the direction.",
+      "26 steps change the value by −130. Add this to 9."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=76"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 3,
+    "exercise": "Practice Set 3.2",
+    "question": "6",
+    "prompt": "Count the multiples of five with exactly three digits.",
+    "answer": "180 numbers.",
+    "steps": [
+      "The first is 100 and the last is 995. Their difference is 895.",
+      "895 ÷ 5 gives 179 intervals. Include the starting value to count 180 numbers."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=76"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 3,
+    "exercise": "Practice Set 3.2",
+    "question": "7",
+    "prompt": "Given t₁₁ = 16 and t₂₁ = 29, calculate t₄₁.",
+    "answer": "Term 41 is 55.",
+    "steps": [
+      "Ten steps add 29 − 16 = 13. The next twenty steps therefore add 26.",
+      "Start at position 21 and add 26 to 29 to reach 55."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=76"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 3,
+    "exercise": "Practice Set 3.2",
+    "question": "8",
+    "prompt": "At what position does −151 occur if the AP starts at 11 and drops by 3?",
+    "answer": "Position 55.",
+    "steps": [
+      "The total drop is 11 − (−151) = 162. Divide by 3 to get 54 steps.",
+      "The initial 11 occupies position 1, so the destination is 1 + 54."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=76"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 3,
+    "exercise": "Practice Set 3.2",
+    "question": "9",
+    "prompt": "Count multiples of four within the range 10 to 250.",
+    "answer": "60 multiples.",
+    "steps": [
+      "The boundary multiples are 12 = 4 × 3 and 248 = 4 × 62.",
+      "Count the multipliers inclusively from 3 through 62. This gives 62 − 3 + 1 = 60."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=76"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 3,
+    "exercise": "Practice Set 3.2",
+    "question": "10",
+    "prompt": "Term 17 exceeds term 10 by seven. What is the AP step?",
+    "answer": "d = 1.",
+    "steps": [
+      "Subtract a + 9d from a + 16d. The first term cancels.",
+      "The difference is 7d = 7, so division by 7 gives d = 1."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=76"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 3,
+    "exercise": "Practice Set 3.3",
+    "question": "1",
+    "prompt": "Complete the sum calculation for 27 terms with a = 6 and d = 3.",
+    "answer": "S₂₇ = 1215.",
+    "steps": [
+      "Use Sₙ = n[2a + (n − 1)d]/2. The bracket becomes 12 + 26 × 3 = 90.",
+      "Halve 90 to get 45 and multiply by 27."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=82"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 3,
+    "exercise": "Practice Set 3.3",
+    "question": "2",
+    "prompt": "Total the first 123 positive even integers.",
+    "answer": "15,252.",
+    "steps": [
+      "The endpoints are 2 and 246. The mean of equally spaced values is their midpoint, 124.",
+      "Multiply 123 × 124 = 15,252."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=82"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 3,
+    "exercise": "Practice Set 3.3",
+    "question": "3",
+    "prompt": "Add the even numbers strictly between 1 and 350.",
+    "answer": "30,450.",
+    "steps": [
+      "Exclude 350. The list runs from 2 to 348 and contains 174 terms.",
+      "The mean is (2 + 348)/2 = 175. Multiply by 174."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=82"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 3,
+    "exercise": "Practice Set 3.3",
+    "question": "4",
+    "prompt": "Use t₁₉ = 52 and t₃₈ = 128 to find the sum through term 56.",
+    "answer": "S₅₆ = 5040.",
+    "steps": [
+      "19 gaps add 76, so d = 4. Work back 18 gaps to get a = 52 − 72 = −20.",
+      "The last term is −20 + 55 × 4 = 200. Thus S₅₆ = 28 × (−20 + 200) = 5040."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=82"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 3,
+    "exercise": "Practice Set 3.3",
+    "question": "5",
+    "prompt": "Complete the sum activity for multiples of 4 strictly below 140, starting at 4.",
+    "answer": "34 terms with sum 2380.",
+    "steps": [
+      "With a = d = 4, solve 136 = 4 + (n − 1)4 to get n = 34.",
+      "S₃₄ = 17 × (8 + 33 × 4) = 17 × 140. The activity stops at 136."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=82"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 3,
+    "exercise": "Practice Set 3.3",
+    "question": "6",
+    "prompt": "Deduce the middle term if the first 55 terms total 3300.",
+    "answer": "Term 28 is 60.",
+    "steps": [
+      "Pair terms 1 and 55, 2 and 54, and so on. Each pair averages to the middle term at position 28.",
+      "The whole list therefore has that same mean, 3300 ÷ 55 = 60."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=82"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 3,
+    "exercise": "Practice Set 3.3",
+    "question": "7",
+    "prompt": "Find three AP neighbours with total 27 and product 504.",
+    "answer": "4, 9, 14 or 14, 9, 4.",
+    "steps": [
+      "Represent them by 9 − d, 9 and 9 + d because their mean is 27 ÷ 3 = 9.",
+      "9(81 − d²) = 504 gives d² = 25. Use both signs of 5."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=83"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 3,
+    "exercise": "Practice Set 3.3",
+    "question": "8",
+    "prompt": "Four consecutive AP terms total 12. The last pair totals 14. Find all four.",
+    "answer": "−3, 1, 5, 9.",
+    "steps": [
+      "The first pair totals −2. Moving both terms forward by two steps increases the pair sum by 4d = 14 − (−2) = 16.",
+      "So d = 4. Solve a + (a + 4) = −2 to get a = −3 and add 4 successively."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=83"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 3,
+    "exercise": "Practice Set 3.3",
+    "question": "9",
+    "prompt": "Prove the doubling relation between positions 19 and 29 when term 9 vanishes.",
+    "answer": "t₂₉ = 2t₁₉.",
+    "steps": [
+      "Start from t₉ = 0. Ten steps bring us to t₁₉ = 10d.",
+      "Twenty steps from the same zero give t₂₉ = 20d, twice the earlier value. No division by d is needed."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=83"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 3,
+    "exercise": "Practice Set 3.4",
+    "question": "1",
+    "prompt": "Total the daily deposits in 2016, starting with ₹10 and increasing by ₹1 each day.",
+    "answer": "₹70,455.",
+    "steps": [
+      "2016 was a leap year. The 366th deposit is ₹(10 + 365) = ₹375.",
+      "Pair first with last. There are 183 pairs worth ₹385 each, giving ₹70,455."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=88"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 3,
+    "exercise": "Practice Set 3.4",
+    "question": "2",
+    "prompt": "Split ₹8,000 plus ₹1,360 interest into twelve repayments dropping by ₹40 each month. Find both endpoints.",
+    "answer": "First ₹1,000 and last ₹560.",
+    "steps": [
+      "The average instalment is ₹9,360 ÷ 12 = ₹780. The endpoint gap is 11 × ₹40 = ₹440.",
+      "Move ₹220 above and below the average. Check 6 × (1,000 + 560) = 9,360."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=88"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 3,
+    "exercise": "Practice Set 3.4",
+    "question": "3",
+    "prompt": "Total twelve annual contributions starting at ₹5,000 with a yearly increase of ₹2,000.",
+    "answer": "₹1,92,000 invested.",
+    "steps": [
+      "Year 12 contributes ₹(5,000 + 11 × 2,000) = ₹27,000.",
+      "Average the endpoints to get ₹16,000. Multiply by 12. This is the amount invested before any returns."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=88"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 3,
+    "exercise": "Practice Set 3.4",
+    "question": "4",
+    "prompt": "A hall starts with 20 seats per row and adds two each row. Find row 15 and the total across 27 rows.",
+    "answer": "48 seats in row 15 and 1,242 seats overall.",
+    "steps": [
+      "Row 15 has 20 + 14 × 2 = 48 seats. Row 27 has 20 + 26 × 2 = 72.",
+      "The mean is (20 + 72)/2 = 46 seats. Multiply by 27 rows."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=88"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 3,
+    "exercise": "Practice Set 3.4",
+    "question": "5",
+    "prompt": "Wednesday is −30 °C. Monday plus Saturday exceeds Tuesday plus Saturday by 5 °C. Recover the six daily AP readings.",
+    "answer": "Monday to Saturday in °C are −20, −25, −30, −35, −40, −45.",
+    "steps": [
+      "Cancel Saturday from both totals. Monday is 5 °C warmer than Tuesday, so the daily change is −5 °C.",
+      "Move back twice from Wednesday by adding 5 each time. Then move forward three times by subtracting 5."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=88"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 3,
+    "exercise": "Practice Set 3.4",
+    "question": "6",
+    "prompt": "Count the trees in 25 rows when each row has as many trees as its row number.",
+    "answer": "325 trees.",
+    "steps": [
+      "The first row contains one and the last contains 25. Their mean is 13.",
+      "The equally spaced row counts have that same average. Multiply 25 by 13."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=88"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 3,
+    "exercise": "Problem Set 3",
+    "question": "1 (1)",
+    "prompt": "Choose the classification with the correct signed step for the sequence starting −10 then −6.",
+    "answer": "Option B, AP with step 4.",
+    "steps": [
+      "The second term is larger, so the difference must be positive.",
+      "Both −6 − (−10) and −2 − (−6) equal 4. The next move to 2 adds 4 too."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=88"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 3,
+    "exercise": "Problem Set 3",
+    "question": "1 (2)",
+    "prompt": "Choose the four terms with both initial value and increment equal to −2.",
+    "answer": "Option C, −2, −4, −6, −8.",
+    "steps": [
+      "Add −2 to the starting value to obtain −4.",
+      "Continue subtracting 2 each time. Doubling the values would change the gaps."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=88"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 3,
+    "exercise": "Problem Set 3",
+    "question": "1 (3)",
+    "prompt": "Select the total of the integers from 1 through 30.",
+    "answer": "Option B, 465.",
+    "steps": [
+      "Pair the smallest with the largest, then the next smallest with the next largest. Each sum is 31.",
+      "There are 15 pairs, giving 15 × 31 = 465."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=88"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 3,
+    "exercise": "Problem Set 3",
+    "question": "1 (4)",
+    "prompt": "Recover the initial value when t₇ = 4 and the step is −4.",
+    "answer": "Option D, 28.",
+    "steps": [
+      "The seventh position lies six jumps after the first. Those jumps total −24.",
+      "Undo the decrease to get 4 + 24 = 28."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=89"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 3,
+    "exercise": "Problem Set 3",
+    "question": "1 (5)",
+    "prompt": "Find term 101 if the start is 3.5 and the common difference vanishes.",
+    "answer": "Option B, 3.5.",
+    "steps": [
+      "One hundred jumps add 100 × 0 = 0.",
+      "The starting value is unchanged at every index."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=89"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 3,
+    "exercise": "Problem Set 3",
+    "question": "1 (6)",
+    "prompt": "Select term 21 when the starting pair is −3 and 4.",
+    "answer": "Option C, 137.",
+    "steps": [
+      "The gap across zero is 4 − (−3) = 7.",
+      "Start at −3 and add twenty gaps. −3 + 140 = 137."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=89"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 3,
+    "exercise": "Problem Set 3",
+    "question": "1 (7)",
+    "prompt": "With common difference 5, calculate the increase from term 13 to term 18.",
+    "answer": "Option C, 25.",
+    "steps": [
+      "There are 18 − 13 = 5 steps.",
+      "The starting value cancels, leaving five increments of 5."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=89"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 3,
+    "exercise": "Problem Set 3",
+    "question": "1 (8)",
+    "prompt": "Select the total of the first five positive multiples of three.",
+    "answer": "Option A, 45.",
+    "steps": [
+      "Factor out 3 from the sum to leave 1 + 2 + 3 + 4 + 5.",
+      "The remaining sum is 15, so multiply by 3."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=89"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 3,
+    "exercise": "Problem Set 3",
+    "question": "1 (9)",
+    "prompt": "Choose the total of ten terms starting at 15 and falling by five.",
+    "answer": "Option A, −75.",
+    "steps": [
+      "The tenth value is 15 − 9 × 5 = −30.",
+      "Each of five endpoint pairs contributes 15 − 30 = −15."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=89"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 3,
+    "exercise": "Problem Set 3",
+    "question": "1 (10)",
+    "prompt": "An AP with endpoints 1 and 20 has sum 399. Select its length.",
+    "answer": "Option B, 38 terms.",
+    "steps": [
+      "The average equals (1 + 20)/2 = 10.5.",
+      "Divide 399 by 10.5, or equivalently 798 by 21."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=89"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 3,
+    "exercise": "Problem Set 3",
+    "question": "2",
+    "prompt": "Count back to the fourth value from the end of an AP with step 3 ending at 49.",
+    "answer": "40.",
+    "steps": [
+      "Count 49 itself as the first position from the end.",
+      "Move back three jumps, giving 49 − 3 × 3 = 40."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=89"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 3,
+    "exercise": "Problem Set 3",
+    "question": "3",
+    "prompt": "Reconstruct an AP if t₁₀ = 46 and t₅ + t₇ = 52.",
+    "answer": "1, 6, 11, 16, …",
+    "steps": [
+      "The midpoint t₆ is 52 ÷ 2 = 26. Four steps later the value has risen by 20, so d = 5.",
+      "Work back five steps from 26 to obtain a = 1."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=89"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 3,
+    "exercise": "Problem Set 3",
+    "question": "4",
+    "prompt": "Compute the first ten terms’ sum from t₄ = −15 and t₉ = −30.",
+    "answer": "S₁₀ = −195.",
+    "steps": [
+      "Five steps contribute −15, so d = −3. Work back three steps from −15 to get a = −6.",
+      "Term 10 is −33. The five endpoint pairs each total −39."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=89"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 3,
+    "exercise": "Problem Set 3",
+    "question": "5",
+    "prompt": "Find the common position and value for APs starting at 9 and 24 with steps −2 and −3.",
+    "answer": "Position 16, common value −21.",
+    "steps": [
+      "The second starts 15 higher and drops one extra unit per step. It catches up after 15 steps.",
+      "These steps reach position 16. Both 9 − 30 and 24 − 45 give −21."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=89"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 3,
+    "exercise": "Problem Set 3",
+    "question": "6",
+    "prompt": "Use t₃ + t₈ = 7 and t₇ + t₁₄ = −3 to obtain term 10.",
+    "answer": "t₁₀ = −1.",
+    "steps": [
+      "The equations are 2a + 9d = 7 and 2a + 19d = −3. Subtract to get 10d = −10.",
+      "Substitute d = −1 to get a = 8. Then t₁₀ = 8 − 9."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=89"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 3,
+    "exercise": "Problem Set 3",
+    "question": "7",
+    "prompt": "Find the length and step when an AP runs from −5 to 45 with sum 120.",
+    "answer": "6 terms and d = 10.",
+    "steps": [
+      "The mean is (−5 + 45)/2 = 20. Divide 120 by 20 to count the terms.",
+      "Six terms make five intervals. Divide the total rise of 50 by 5."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=89"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 3,
+    "exercise": "Problem Set 3",
+    "question": "8",
+    "prompt": "Which positive upper limit gives a sum of 36 when counting from one?",
+    "answer": "n = 8.",
+    "steps": [
+      "Use n(n + 1)/2 = 36, giving consecutive factors of 72.",
+      "8 × 9 = 72. The negative root cannot count terms."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=89"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 3,
+    "exercise": "Problem Set 3",
+    "question": "9",
+    "prompt": "Three AP parts total 207. The smaller pair has product 4623. Recover the parts.",
+    "answer": "67, 69 and 71.",
+    "steps": [
+      "The middle equals the mean, 207 ÷ 3 = 69. The smaller value is 4623 ÷ 69 = 67.",
+      "Reflect 67 about the middle, giving 69 + 2 = 71."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=90"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 3,
+    "exercise": "Problem Set 3",
+    "question": "10",
+    "prompt": "In a 37-term AP the middle triple totals 225 and the final triple totals 429. Determine the AP.",
+    "answer": "3, 7, 11, …, 147.",
+    "steps": [
+      "Average each triple. Term 19 is 75 and term 36 is 143. Across 17 intervals the increase is 68, so d = 4.",
+      "Work back 18 jumps to get 75 − 72 = 3. Check the last term as 3 + 36 × 4 = 147."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=90"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 3,
+    "exercise": "Problem Set 3",
+    "question": "11",
+    "prompt": "Express the sum using the first two values a, b and the final value c.",
+    "answer": "S = (a + c)(b + c − 2a) / [2(b − a)] for b ≠ a.",
+    "steps": [
+      "Use d = b − a. From c = a + (n − 1)d obtain n = (b + c − 2a)/(b − a).",
+      "Multiply the term count by the mean (a + c)/2. If b = a the terms are constant and their count must be supplied separately."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=90"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 3,
+    "exercise": "Problem Set 3",
+    "question": "12",
+    "prompt": "For distinct positive p and q with equal partial sums, prove that the sum through p + q vanishes.",
+    "answer": "Sₚ₊ᵩ = 0.",
+    "steps": [
+      "Double the difference of the two sums and factor to get (p − q)[2a + (p + q − 1)d] = 0.",
+      "The first factor is nonzero. Multiply the zero bracket by (p + q)/2 to obtain the required sum."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=90"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 3,
+    "exercise": "Problem Set 3",
+    "question": "13",
+    "prompt": "Show when equality of m times term m and n times term n forces term m + n to vanish.",
+    "answer": "For m ≠ n, term m + n is zero.",
+    "steps": [
+      "Expand m[a + (m − 1)d] − n[a + (n − 1)d] and factor to obtain (m − n)[a + (m + n − 1)d] = 0.",
+      "For distinct indices the bracket must vanish. It is exactly term m + n. Equal indices give no such conclusion, as a constant sequence of ones shows."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=90"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 3,
+    "exercise": "Problem Set 3",
+    "question": "14",
+    "prompt": "Complete the simple-interest progression for ₹1,000 at 10% a year through year 20.",
+    "answer": "Cumulative interest after 20 years is ₹2,000.",
+    "steps": [
+      "Use I = 1000 × 10 × years / 100. The first six interest totals in rupees are 100, 200, 300, 400, 500 and 600.",
+      "Both a and d are ₹100. Calculate 100 + 19 × 100 = 2,000. This already counts all years, so do not sum the cumulative amounts."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=90"
   }
 ]

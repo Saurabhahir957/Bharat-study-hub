@@ -135,7 +135,8 @@ for (const r of sets) {
 for (const r of data.Solutions) assert(ids.has(setKey(r)), setKey(r))
 const uncovered = sets.filter((s) => !data.Solutions.some((r) => setKey(s) === setKey(r))).map(setKey)
 const progress = {
-  version: 3,
+  version: 4,
+  questionCoverage: 'QUESTION_COVERAGE.json',
   additionalGuides: {
     notes: extended.notes.length,
     mcqs: extended.notes.flatMap((n) => n.quiz).length,
@@ -156,7 +157,7 @@ const progress = {
     withoutSolutions: uncovered.length,
   },
   books: manifest,
-  next: 'SSC Mathematics Part I Problem Set 2, PDF page 63. Validate current prescription separately.',
+  next: 'SSC Mathematics Part I Practice Set 4.1 Q4–7, PDF page 97. Validate current prescription separately.',
 }
 const readPyqs = new Set(
   read('data/verifiedPyqs.json')

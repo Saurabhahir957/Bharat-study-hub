@@ -23,7 +23,8 @@ const books = load('resources').filter(
 const rows = [
   '# Maharashtra coverage by class and edition',
   '',
-  summary + ' in Class 8. Class 10 counts in PROGRESS.json.',
+  summary +
+    ' in the original Class 8 collection. See the table for combined totals. Class 10 counts in PROGRESS.json.',
   '',
   'Each row records a published edition or one contents heading. A dash means no recorded material. Source status refers to the PDF response at the recorded date. Neither a publication date nor an HTTP check establishes a prescribed academic session. Session, translation, official assessment pattern and educator review remain pending throughout.',
   '',

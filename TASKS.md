@@ -1,5 +1,11 @@
 # Maharashtra-only queue · 26 December 2026
 
+## Maharashtra expansion · 27 December 2026
+
+- [x] Import 101 SSC, 19 Class 8 and 8 Class 2 answers plus five independent lesson, quiz and paper packs. Add a dry run and question inventory.
+- [ ] Next, map Practice Set 4.1 Q4–7 including Q6 (1)–(6) from PDF page 97. Check Problem Set 3 Q13 with a teacher for the distinct-index condition.
+- [ ] Extend question inventories beyond the 19 audited sets. Review unnumbered activities separately, including Class 2 illustrations. Authenticate PYQs before import.
+
 ## Biology and combined coverage
 
 - [x] Match the Gemini biology pilot to the Class 12 Balbharati chapter and integrate edited MCQs, notes, solutions, diagrams and independent practice.

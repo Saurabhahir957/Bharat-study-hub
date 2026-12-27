@@ -1,5 +1,9 @@
 # Handover
 
+## Maharashtra expansion · 27 December 2026
+
+Fetch codex/maharashtra-content-expansion. Continue Part I, 1003000608.pdf page 97, Practice Set 4.1 Q4–7. Preserve Q1–3. Check all six Q6 parts. Count exercise items separately from in-text activities. See docs/shaalaaReview.md for access limits. Use node scripts/import-expansion.mjs batch.json, then repeat with --apply before the file argument. Use { "Solutions": [...] } for existing SSC maths sets or { "notes": [], "solutions": [], "papers": [] } for other editions. Validate with npm run coverage, npm run test:study, node tests/import-expansion.mjs and sh scripts/build-preview.sh. Serve dist on port 3000 and run node tests/expansion.mjs, node tests/ssc.mjs and npm test. Do not commit cached books or staging directories.
+
 ## Biology and combined coverage
 
 Start from the newest GitHub tip. Next maths source is 1003000608.pdf page 63, Problem Set 2. For biology use 1203030421.pdf page 27 to check the Q6 arrow positions. See scripts/extended.mjs for independent Biology materials and tests/biology.mjs for the regression. Keep source PDFs outside the project.

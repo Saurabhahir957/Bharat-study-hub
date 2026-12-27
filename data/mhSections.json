@@ -1,10 +1,10 @@
 {
   "mh-903000608:1": {
-    "notes": false,
+    "notes": true,
     "reader": true,
     "solutions": 0,
-    "mcqs": 2,
-    "papers": 0,
+    "mcqs": 14,
+    "papers": 1,
     "pyqs": 0
   },
   "mh-903020456:1": {
@@ -42,7 +42,7 @@
   "mh-1003000608:2": {
     "notes": true,
     "reader": true,
-    "solutions": 73,
+    "solutions": 108,
     "mcqs": 16,
     "papers": 1,
     "pyqs": 0
@@ -50,7 +50,7 @@
   "mh-1003000608:3": {
     "notes": true,
     "reader": true,
-    "solutions": 3,
+    "solutions": 69,
     "mcqs": 6,
     "papers": 1,
     "pyqs": 0
@@ -175,6 +175,14 @@
     "papers": 0,
     "pyqs": 0
   },
+  "mh-1203020029:1": {
+    "notes": true,
+    "reader": false,
+    "solutions": 0,
+    "mcqs": 10,
+    "papers": 1,
+    "pyqs": 0
+  },
   "mh-1203020029:4": {
     "notes": false,
     "reader": true,
@@ -200,17 +208,17 @@
     "pyqs": 0
   },
   "mh-1203020415:1": {
-    "notes": false,
+    "notes": true,
     "reader": true,
     "solutions": 0,
-    "mcqs": 2,
-    "papers": 0,
+    "mcqs": 14,
+    "papers": 1,
     "pyqs": 0
   },
   "mh8-math:1": {
     "notes": true,
     "reader": false,
-    "solutions": 3,
+    "solutions": 22,
     "mcqs": 2,
     "papers": 4,
     "pyqs": 0
@@ -940,6 +948,22 @@
     "reader": false,
     "solutions": 1,
     "mcqs": 2,
+    "papers": 1,
+    "pyqs": 0
+  },
+  "mh-203030004:1": {
+    "notes": true,
+    "reader": false,
+    "solutions": 0,
+    "mcqs": 6,
+    "papers": 1,
+    "pyqs": 0
+  },
+  "mh-203030004:2": {
+    "notes": true,
+    "reader": false,
+    "solutions": 8,
+    "mcqs": 6,
     "papers": 1,
     "pyqs": 0
   }

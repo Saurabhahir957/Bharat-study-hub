@@ -1,0 +1,1146 @@
+{
+  "notes": [
+    {
+      "book": "mh-1203020029",
+      "chapter": 1,
+      "objective": "Distinguish individual economic decisions from economy-wide outcomes. Explain why the price of one product can move differently from the general price level.",
+      "concept": "Suppose floods damage tomato fields near a city. With fewer tomatoes arriving and demand unchanged, buyers may pay more. A microeconomist studies how the tomato market adjusts, how families change their purchases and how sellers respond. A macroeconomist asks how prices across a broad basket of goods and services are changing. Tomatoes have only one weight in that basket. Cheaper transport or clothing might offset their rise. Both approaches can use the same event as evidence, but they ask different questions.",
+      "definition": "Microeconomics studies particular units such as a household, firm or industry. Its scope includes product prices, payments for resources such as labour, and the allocation of scarce resources. Macroeconomics studies aggregates such as national income, total employment and the general price level. An aggregate combines many individual observations into one measure.",
+      "rule": "Identify the variable being explained. One industry's output, even across India, is a particular market outcome. Total production across the economy is an aggregate. For a fixed basket, percentage change in cost = (new cost − old cost) ÷ old cost × 100.",
+      "example": "A small teaching basket contains 1 kg of tomatoes and 2 kg of rice. Initially tomatoes cost ₹40 per kg and rice ₹50 per kg. The basket costs ₹40 + 2 × ₹50 = ₹140. Later tomatoes cost ₹60 and rice ₹45. The basket costs ₹60 + 2 × ₹45 = ₹150. Tomatoes rose by 20 ÷ 40 × 100 = 50%, but the basket rose by only 10 ÷ 140 × 100 ≈ 7.14%. This two-item illustration cannot measure inflation for the whole country.",
+      "tip": "For a distinction question, compare the two branches along the same dimensions. State the unit studied, give a price example for each and then connect them. A change in total employment can affect the customers of an individual shop.",
+      "mistake": "Do not infer that what benefits one unit automatically benefits all units. One firm can sell more by taking customers from rivals. All firms together cannot increase their combined sales merely by taking customers from one another.",
+      "recap": "Micro asks how particular units decide and prices form. Macro asks how aggregate output, employment and prices change. Look for the variable under study before using the geographic scale as a clue.",
+      "quiz": [
+        {
+          "question": "Which decision is a microeconomic question?",
+          "options": [
+            "How much bread should one bakery produce?",
+            "Why did national income fall?",
+            "Why is total employment rising?",
+            "What changed the general price level?"
+          ],
+          "correct": 0,
+          "why": "The bakery chooses its own output. Each of the other questions concerns an economy-wide measure.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "Which measure belongs most directly to macroeconomics?",
+          "options": [
+            "A tailor’s monthly rent",
+            "The price of a bus ticket",
+            "The country’s total output",
+            "The fee at one college"
+          ],
+          "correct": 2,
+          "why": "Total output combines production across the economy. The other figures describe specific transactions.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "A researcher studies the market price of mangoes across India. Why is this a microeconomic study?",
+          "options": [
+            "Fruit is sold by weight.",
+            "The question concerns one product market.",
+            "All studies covering India are microeconomic.",
+            "Only imported goods enter national accounts."
+          ],
+          "correct": 1,
+          "why": "The researcher isolates one commodity. A market can cover the entire country and still be a particular market.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "Which pair compares a microeconomic variable first and a macroeconomic variable second?",
+          "options": [
+            "National income and total employment",
+            "Average national price level and a taxi fare",
+            "One factory’s output and its wage bill",
+            "One worker’s earnings and national income"
+          ],
+          "correct": 3,
+          "why": "An individual worker is one unit. National income combines income generated across the economy.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "School bags become costlier while the cost of a broad fixed basket stays unchanged. Which explanation is possible?",
+          "options": [
+            "Every price must have risen.",
+            "The basket cannot include school bags.",
+            "Price falls elsewhere offset the extra cost.",
+            "All household incomes must have doubled."
+          ],
+          "correct": 2,
+          "why": "If school bags are included, lower spending on the same quantities of other goods can exactly balance the increase.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "One shop wins 15 customers from a rival. Each customer still spends ₹100 per day at just one of these shops. What happens to their combined daily sales if nothing else changes?",
+          "options": [
+            "They increase by ₹1,500.",
+            "They stay unchanged.",
+            "They decrease by ₹1,500.",
+            "They increase by ₹3,000."
+          ],
+          "correct": 1,
+          "why": "The first shop gains ₹1,500 and the second loses ₹1,500. The changes cancel when the two amounts are added.",
+          "difficulty": "Hard"
+        },
+        {
+          "question": "A fixed basket contains three notebooks at ₹20 each and one pen at ₹10. Later notebooks cost ₹22 each and the pen costs ₹11. What is the percentage rise in basket cost?",
+          "options": [
+            "10%",
+            "7%",
+            "3%",
+            "11%"
+          ],
+          "correct": 0,
+          "why": "The basket moves from ₹70 to ₹77. Divide the ₹7 change by the initial ₹70 and multiply by 100 to get 10%.",
+          "difficulty": "Hard"
+        },
+        {
+          "question": "Which example shows a macroeconomic change influencing a microeconomic decision?",
+          "options": [
+            "A café changes its logo.",
+            "A gardener selects a tool.",
+            "A baker compares two flour suppliers.",
+            "After an economy-wide downturn, a hotel reduces planned hiring."
+          ],
+          "correct": 3,
+          "why": "The downturn concerns the whole economy. The hiring plan is a decision made by a particular business.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "What would a microeconomist studying factor pricing most likely investigate?",
+          "options": [
+            "How a local workshop sets wages for welders",
+            "How national income changed over a decade",
+            "Why the general price level rose",
+            "Why total national output declined"
+          ],
+          "correct": 0,
+          "why": "Labour is a factor of production. Wages are the payment for its services in a particular labour market.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "A factory automates a task and employs fewer workers. What evidence would best test whether employment fell across the economy?",
+          "options": [
+            "The cost of the factory’s machine",
+            "The number of products that factory makes",
+            "Comparable national employment totals before and after",
+            "The factory manager’s salary"
+          ],
+          "correct": 2,
+          "why": "An economy-wide claim calls for comparable aggregate evidence. Hiring elsewhere may offset job losses at one factory.",
+          "difficulty": "Medium"
+        }
+      ]
+    },
+    {
+      "book": "mh-203030004",
+      "chapter": 1,
+      "objective": "Find familiar shapes in a lunch basket. Give a clue that helps a friend recognise each one.",
+      "concept": "Look at a carrot from its thick top to its narrow tip. It gets thinner, like a cone. A round tomato looks more like a ball. A straight piece cut from the middle of a cucumber is nearly as wide at one end as at the other. It looks like a cylinder. Vegetables can be bumpy or bent and still remind us of these shapes.",
+      "definition": "A cone has a round base and narrows to a point. A sphere is round like a ball. A cylinder has two flat, round ends of the same size with a curved side between them.",
+      "rule": "Look all around the object. Does it come to a point? Can you see two matching flat ends? Is it curved all over?",
+      "example": "Imagine hiding a tin in a bag. Tell a friend that it has two round ends. That rules out a ball. Add that the ends are equally wide and the side is straight from top to bottom. Your friend might guess a cylinder.",
+      "tip": "Use your hands to show the shape. Hold them apart like the ends of a tin or bring your fingertips together like the tip of a cone.",
+      "mistake": "A round top can fool us. A tin lid looks like a circle from above, but the whole tin has height as well.",
+      "recap": "Carrot to cone, round tomato to sphere, straight cucumber piece to cylinder. The shape clue matters more than the colour.",
+      "quiz": [
+        {
+          "question": "Which food is closest in shape to a ball?",
+          "options": [
+            "A slice of toast",
+            "A round orange",
+            "A carrot",
+            "A bread stick"
+          ],
+          "correct": 1,
+          "why": "An orange curves all around like a ball.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "Which part of a carrot is like the point of a cone?",
+          "options": [
+            "The leaves",
+            "The wide top",
+            "The thin tip",
+            "The whole peel"
+          ],
+          "correct": 2,
+          "why": "The carrot narrows until it reaches the tip.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "A straight piece of cucumber has two matching round cuts. What does it look like?",
+          "options": [
+            "A cylinder",
+            "A cone",
+            "A sphere",
+            "A cube"
+          ],
+          "correct": 0,
+          "why": "The cuts make two equal round ends with a curved side between them.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "A yellow lemon and a yellow lunch box have the same colour. What should you check to compare shapes?",
+          "options": [
+            "Their names",
+            "Their prices",
+            "Their taste",
+            "Their curves and corners"
+          ],
+          "correct": 3,
+          "why": "A box can have sharp corners while a lemon has a curved skin.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "You see only a round end through a hole. What is still possible?",
+          "options": [
+            "Only a cone",
+            "A cone or a cylinder",
+            "Only a cube",
+            "Only a cylinder"
+          ],
+          "correct": 1,
+          "why": "A cone has one round base and a cylinder has two. Seeing one end leaves both choices open.",
+          "difficulty": "Hard"
+        },
+        {
+          "question": "Which pair belongs in a group called ‘round all over’?",
+          "options": [
+            "A pea and a round grape",
+            "A pea and a juice can",
+            "A grape and a carrot",
+            "A can and a carrot"
+          ],
+          "correct": 0,
+          "why": "Both the pea and the round grape look like little balls. A can has flat ends and a carrot tapers.",
+          "difficulty": "Medium"
+        }
+      ]
+    },
+    {
+      "book": "mh-203030004",
+      "chapter": 2,
+      "objective": "Sort solid objects by their surfaces, edges and corners. Predict how a shape can move on a gentle slope.",
+      "concept": "Place a closed box on a table. Trace a flat face, then follow its border with your finger. At a corner three edges meet. Now try a closed round tin. It has two flat faces, but the rims are curved and have no corners. A cone has just one round rim and a tip. A ball has a smooth curved surface all over.",
+      "definition": "A face here means a flat part of a solid. An edge is a line where surfaces meet. A corner is a point such as the tip of a cone or the point where the edges of a box meet.",
+      "rule": "A flat face can slide. A curved surface can roll. Which part touches the ground matters. A cylinder can do both when you turn it.",
+      "example": "Count the edges of a cuboid without losing your place. Follow the four edges around the top. Find four more around the bottom. Four upright edges join them. Add 4 + 4 + 4 = 12. The four top corners and four bottom corners make 8.",
+      "tip": "Mark each corner with a small paper dot as you count it. Turn the box to check the hidden corners.",
+      "mistake": "A circular rim counts as one curved edge. It has no corner because there is no sharp turn anywhere along it.",
+      "recap": "A cuboid has 12 edges and 8 corners. A cylinder has 2 circular edges and no corners. A cone has 1 circular edge and 1 tip. A sphere has neither edges nor corners.",
+      "quiz": [
+        {
+          "question": "Which solid has a single tip above a round base?",
+          "options": [
+            "Cuboid",
+            "Cylinder",
+            "Cone",
+            "Sphere"
+          ],
+          "correct": 2,
+          "why": "The side of a cone narrows to one tip.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "How many corners are on a ball?",
+          "options": [
+            "Zero",
+            "One",
+            "Two",
+            "Four"
+          ],
+          "correct": 0,
+          "why": "A ball is curved all over and has no sharp point.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "How can a closed round tin roll straight down a gentle slope?",
+          "options": [
+            "Stand it on its base",
+            "Turn it upside down on its lid",
+            "Keep it in a box",
+            "Lay it on its curved side across the slope"
+          ],
+          "correct": 3,
+          "why": "With its curved side touching the slope, the tin can turn over and over.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "A box has four top edges and four bottom edges. How many more edges join the top to the bottom?",
+          "options": [
+            "Two",
+            "Four",
+            "Six",
+            "Eight"
+          ],
+          "correct": 1,
+          "why": "One edge runs down from each of the four top corners.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "Which two solids both have a flat part and a curved part?",
+          "options": [
+            "Sphere and cuboid",
+            "Sphere and cone",
+            "Cone and cylinder",
+            "Cuboid and cylinder"
+          ],
+          "correct": 2,
+          "why": "The cone and cylinder each have at least one flat round end and a curved side.",
+          "difficulty": "Hard"
+        },
+        {
+          "question": "Two separate closed cylinders stand side by side. How many circular edges are there altogether?",
+          "options": [
+            "One",
+            "Two",
+            "Three",
+            "Four"
+          ],
+          "correct": 3,
+          "why": "Each cylinder has a rim at each end. Count 2 + 2 = 4.",
+          "difficulty": "Hard"
+        }
+      ]
+    },
+    {
+      "book": "mh-903000608",
+      "chapter": 1,
+      "objective": "Translate membership rules into rosters and use a Venn diagram to explain which elements survive each set operation.",
+      "concept": "Number twelve lockers from 1 to 12. Let A contain the even numbers and B the multiples of 3. Keep the locker numbers as the universal set U. Draw two overlapping circles in a rectangle. Place 6 and 12 in the overlap first. Place 2, 4, 8 and 10 in A alone and 3 and 9 in B alone. The numbers 1, 5, 7 and 11 lie outside both circles but inside U. Every locker now occupies exactly one region.",
+      "definition": "A roster lists distinct members inside braces. Set-builder form gives a condition, as in A = {x ∈ U | x is even}. Read ∈ as “belongs to” and ⊆ as “is a subset of”. Two sets are equal if they have precisely the same members. Disjoint sets have an empty intersection. The empty set ∅ has no elements, while {0} contains one.",
+      "rule": "A ∩ B selects the overlap. A ∪ B selects either circle, including the overlap. A − B selects only the part of A outside B. The complement of A in U is U − A. For finite sets, n(A ∪ B) = n(A) + n(B) − n(A ∩ B) because adding the circle totals counts the overlap twice.",
+      "example": "Which lockers are multiples of 3 but odd? Begin with B = {3, 6, 9, 12}. Remove the numbers also in A, namely 6 and 12. This gives B − A = {3, 9}. Reverse the operation to get A − B = {2, 4, 8, 10}. As a check, the four region counts add to 4 + 2 + 2 + 4 = 12.",
+      "tip": "For a question asking for exactly one of two conditions, combine the two non-overlapping parts of the circles. In the locker problem that gives 4 + 2 = 6 lockers.",
+      "mistake": "Changing the universal set changes a complement. If locker 13 is added, it belongs to the complement of A even though the even-numbered lockers have stayed the same.",
+      "recap": "State the universe, list each element once, and fill the intersection first. Check whether the question asks for both, either, exactly one or neither. Check the direction of a difference before removing any elements.",
+      "quiz": [
+        {
+          "question": "Which rule defines a set without relying on personal taste?",
+          "options": [
+            "Interesting novels",
+            "Long journeys",
+            "Multiples of 7 below 50 among the positive integers",
+            "Beautiful flowers"
+          ],
+          "correct": 2,
+          "why": "A positive integer either is or is not divisible by 7. The other descriptions need a precise test.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "How many distinct letters belong to the set of letters in BANANA?",
+          "options": [
+            "2",
+            "3",
+            "5",
+            "6"
+          ],
+          "correct": 1,
+          "why": "Its roster is {B, A, N}. Repeated occurrences do not add new elements.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "Which roster lists all integer solutions of −2 < x ≤ 1?",
+          "options": [
+            "{−2, −1, 0, 1}",
+            "{−1, 0}",
+            "{0, 1}",
+            "{−1, 0, 1}"
+          ],
+          "correct": 3,
+          "why": "The strict inequality excludes −2. The other boundary includes 1. Zero and −1 lie between the boundaries.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "Let P = {4, 8, 12}. Which statement is true?",
+          "options": [
+            "8 ∈ P",
+            "{8} ∈ P",
+            "4 ⊆ P",
+            "12 ∉ P"
+          ],
+          "correct": 0,
+          "why": "The number 8 is an element. The set {8} is a subset, not one of the three numbers listed.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "Which set has exactly one element?",
+          "options": [
+            "The set of integers between 2 and 3, excluding both",
+            "The set of even prime numbers",
+            "The set of negative integers",
+            "The set of positive divisors of 6"
+          ],
+          "correct": 1,
+          "why": "The only even prime is 2. Every larger positive even integer has 2 as a proper divisor.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "If A = {2, 3, 5, 7} and B = {3, 6, 9}, what is A − B?",
+          "options": [
+            "{3}",
+            "{6, 9}",
+            "{2, 5, 7}",
+            "{2, 5, 6, 7, 9}"
+          ],
+          "correct": 2,
+          "why": "Begin with A and remove 3 because it also lies in B. Elements belonging only to B are never added.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "For U = {0, 1, 2, 3, 4, 5, 6}, let D be the multiples of 3 in U. What is the complement of D in U?",
+          "options": [
+            "{1, 2, 4, 5}",
+            "{0, 1, 2, 4, 5}",
+            "{3, 6}",
+            "{0, 3, 6}"
+          ],
+          "correct": 0,
+          "why": "Zero equals 3 × 0. Remove 0, 3 and 6 from U to find the complement.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "If X ⊆ Y, which equality must hold?",
+          "options": [
+            "X ∪ Y = X",
+            "X ∩ Y = Y",
+            "Y − X = ∅",
+            "X ∩ Y = X"
+          ],
+          "correct": 3,
+          "why": "Every element of X is also in Y, so intersecting X with Y retains all of X. Y may contain extra elements.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "Which pair consists of disjoint sets?",
+          "options": [
+            "Positive multiples of 2 and positive multiples of 3",
+            "Odd integers and multiples of 4",
+            "Square numbers and positive multiples of 5",
+            "Primes and positive even integers"
+          ],
+          "correct": 1,
+          "why": "Every multiple of 4 is even. The other pairs have common elements such as 6, 25 and 2 respectively.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "If n(A ∪ B) = 31, n(A) = 21 and n(B) = 16, how many elements belong to exactly one set?",
+          "options": [
+            "6",
+            "15",
+            "25",
+            "31"
+          ],
+          "correct": 2,
+          "why": "The overlap has 21 + 16 − 31 = 6 elements. Remove these from the union once to get 31 − 6 = 25.",
+          "difficulty": "Hard"
+        },
+        {
+          "question": "How many subsets of {p, q, r, s} contain p but exclude s?",
+          "options": [
+            "2",
+            "3",
+            "8",
+            "4"
+          ],
+          "correct": 3,
+          "why": "Choose independently whether to include q and r. The possibilities are {p}, {p, q}, {p, r} and {p, q, r}.",
+          "difficulty": "Hard"
+        },
+        {
+          "question": "A and B are subsets of U. If A ∪ B = U and A ∩ B = ∅, what must B be?",
+          "options": [
+            "The complement of A in U",
+            "The empty set",
+            "A itself",
+            "All of U"
+          ],
+          "correct": 0,
+          "why": "No member of A is in B, and every member of U outside A must be in B to cover U. Those two facts define the complement.",
+          "difficulty": "Hard"
+        }
+      ]
+    },
+    {
+      "book": "mh-1203020415",
+      "chapter": 1,
+      "objective": "Explain what changes when a wheel spins faster or its mass moves closer to the axle. Separate the energy of rolling into two parts.",
+      "concept": "Imagine two chalk dots on a spinning wheel, one at the rim and one halfway out. They sweep through equal angles in a second, but the rim dot travels twice as far. An arc has length s = rθ when θ is measured in radians. Dividing by the travel time gives v = rω for steady rotation. Even at constant speed each dot accelerates towards the axle because its direction changes. The inward acceleration is v²/r = rω². A separate tangential acceleration rα appears if the spin rate changes.",
+      "definition": "Moment of inertia I measures how mass is distributed about a chosen axis. For point masses, add each mass times its squared perpendicular distance from the axis. Angular momentum about a fixed spin axis is L = Iω. An external torque changes L. If the net external torque about that axis is zero, L stays constant even when I changes.",
+      "rule": "For a rigid wheel spinning about a fixed axle, net torque = Iα. Each small mass contributes kinetic energy mv²/2 = mr²ω²/2. Adding these terms gives rotational energy Iω²/2. For rolling on a stationary surface without slipping, the centre travels one circumference per turn, so v = Rω. Total kinetic energy is Mv²/2 + Iω²/2, using I about the centre.",
+      "example": "A thin hoop of mass 2 kg and radius 0.25 m rolls without slipping at 3 m/s. Its mass lies at the rim, so I = MR² = 0.125 kg·m². The angular speed is 3/0.25 = 12 rad/s. The spinning motion contributes 0.125 × 12²/2 = 9 J. Motion of the centre adds 2 × 3²/2 = 9 J. The total is 18 J. A solid disc with the same mass, radius and speed has more mass near the axle and stores less rotational energy.",
+      "tip": "Draw arrows for the real forces before writing an inward force equation. At the top of a vertical circle both string tension and weight point towards the centre. At the bottom weight points away from the centre.",
+      "mistake": "A skater pulling in her arms conserves angular momentum if external torque is negligible. Her kinetic energy can still increase because her muscles do work. Conserving both quantities would incorrectly predict no change in spin rate.",
+      "recap": "Choose the axis first. Use the distance to that axis for speeds and inertia. Use net torque for a change in spin, conservation of angular momentum for a change in mass distribution without external torque, and both energy terms for rolling.",
+      "quiz": [
+        {
+          "difficulty": "Easy",
+          "question": "A disc turns at 90 revolutions per minute. What is its angular speed in rad/s?",
+          "options": [
+            "1.5π",
+            "3π",
+            "6π",
+            "90π"
+          ],
+          "correct": 1,
+          "why": "Divide 90 by 60 to get 1.5 revolutions each second. Each revolution spans 2π radians, so the speed is 3π rad/s."
+        },
+        {
+          "difficulty": "Easy",
+          "question": "One mark on a rigid wheel is twice as far from the axle as another. Which quantity do the marks share as the wheel spins?",
+          "options": [
+            "Path length per turn",
+            "Tangential speed",
+            "Distance from the axle",
+            "Angular speed"
+          ],
+          "correct": 3,
+          "why": "Both marks complete a turn in the same time. The outer mark covers twice the distance in that time."
+        },
+        {
+          "difficulty": "Easy",
+          "question": "Which unit measures moment of inertia?",
+          "options": [
+            "kg·m²",
+            "N·m",
+            "kg·m/s",
+            "N·s"
+          ],
+          "correct": 0,
+          "why": "Each term in the moment of inertia is a mass multiplied by a squared distance from the axis."
+        },
+        {
+          "difficulty": "Easy",
+          "question": "A stone moves at constant speed in a horizontal circle. Which way does the resultant force point?",
+          "options": [
+            "Along its motion",
+            "Away from the centre",
+            "Towards the centre",
+            "Vertically upwards"
+          ],
+          "correct": 2,
+          "why": "Turning the velocity vector without changing its magnitude requires an inward acceleration v²/r. The net force points the same way."
+        },
+        {
+          "difficulty": "Medium",
+          "question": "A flywheel speeds up uniformly from 3 to 15 rad/s in 4 s. Through what angle does it turn?",
+          "options": [
+            "12 rad",
+            "36 rad",
+            "48 rad",
+            "60 rad"
+          ],
+          "correct": 1,
+          "why": "With constant acceleration the mean angular speed is (3 + 15)/2 = 9 rad/s. Multiplying by 4 s gives 36 rad."
+        },
+        {
+          "difficulty": "Medium",
+          "question": "A 0.20 kg bob moves at 6 m/s in a circle of radius 0.90 m. Find the net radial force.",
+          "options": [
+            "8 N",
+            "4 N",
+            "6.48 N",
+            "40 N"
+          ],
+          "correct": 0,
+          "why": "The required force is mv²/r = 0.20 × 36 / 0.90 = 8 N. The value 40 is the acceleration in m/s²."
+        },
+        {
+          "difficulty": "Medium",
+          "question": "Two small 0.50 kg spheres sit on a light rod at 0.20 m and 0.40 m from an axis perpendicular to the rod. Treating each as a point, find I in kg·m².",
+          "options": [
+            "0.30",
+            "0.18",
+            "0.20",
+            "0.10"
+          ],
+          "correct": 3,
+          "why": "Add 0.50 × 0.20² and 0.50 × 0.40². The two contributions are 0.02 and 0.08 kg·m²."
+        },
+        {
+          "difficulty": "Medium",
+          "question": "A rotor spins about a fixed axis with I = 0.25 kg·m² and ω = 8 rad/s. What is its kinetic energy?",
+          "options": [
+            "1 J",
+            "2 J",
+            "8 J",
+            "16 J"
+          ],
+          "correct": 2,
+          "why": "Use Iω²/2 = 0.25 × 64/2 = 8 J. Multiplying I by ω alone gives angular momentum about the axis."
+        },
+        {
+          "difficulty": "Medium",
+          "question": "A wheel of radius 0.30 m rolls without slipping along a level road at 6 m/s. What is its angular speed?",
+          "options": [
+            "1.8 rad/s",
+            "20 rad/s",
+            "10 rad/s",
+            "40 rad/s"
+          ],
+          "correct": 1,
+          "why": "The speed of the centre is Rω for pure rolling. Divide 6 m/s by 0.30 m to obtain 20 rad/s."
+        },
+        {
+          "difficulty": "Hard",
+          "question": "A skater spinning at 4 rad/s reduces her moment of inertia to 80% of its original value. External torque about the spin axis is negligible. Find her new angular speed.",
+          "options": [
+            "3.2 rad/s",
+            "4 rad/s",
+            "4.8 rad/s",
+            "5 rad/s"
+          ],
+          "correct": 3,
+          "why": "Conservation of angular momentum gives I × 4 = 0.80I × ω. Dividing by 0.80I gives 5 rad/s."
+        },
+        {
+          "difficulty": "Hard",
+          "question": "A uniform solid disc rolls without slipping. Given I about its central axle is MR²/2, what fraction of its total kinetic energy is due to rotation about that axle?",
+          "options": [
+            "1/3",
+            "1/2",
+            "2/3",
+            "1/4"
+          ],
+          "correct": 0,
+          "why": "Rotation contributes MR²ω²/4 = Mv²/4. Translation adds Mv²/2, so the fraction is (1/4)/(3/4) = 1/3."
+        },
+        {
+          "difficulty": "Hard",
+          "question": "A small ball on a light string just maintains a vertical circle of radius 0.40 m. With g = 10 m/s², what minimum speed is needed at the top?",
+          "options": [
+            "4 m/s",
+            "√20 m/s",
+            "2 m/s",
+            "8 m/s"
+          ],
+          "correct": 2,
+          "why": "At the limiting speed tension is zero at the top. Weight alone supplies mv²/r. Thus v = √(gr) = √4 = 2 m/s."
+        }
+      ]
+    }
+  ],
+  "solutions": [
+    {
+      "book": "mh-203030004",
+      "chapter": 2,
+      "exercise": "Activity · printed p. 2",
+      "question": "Let’s collect",
+      "prompt": "How could you group the objects you gathered by shape?",
+      "answer": "One possible grouping is rectangular cartons together, balls together, straight pipes together and pointed party caps together.",
+      "steps": [
+        "Put things with flat rectangular faces in one group.",
+        "Find the things round all over. Separate them from tubes with matching round ends.",
+        "Look for caps with a wide round opening and a pointed tip. Use the shape you see even if two objects have the same name."
+      ],
+      "source": "https://books.ebalbharati.in/pdfs/203030004.pdf#page=12"
+    },
+    {
+      "book": "mh-203030004",
+      "chapter": 2,
+      "exercise": "Activity · printed p. 2",
+      "question": "Cuboid · fill in",
+      "prompt": "How many edges and corners does a cuboid have?",
+      "answer": "12 edges and 8 corners.",
+      "steps": [
+        "Count 4 edges on top, 4 below and 4 joining them. That makes 12.",
+        "Count 4 corners on top and 4 below. That makes 8."
+      ],
+      "source": "https://books.ebalbharati.in/pdfs/203030004.pdf#page=12"
+    },
+    {
+      "book": "mh-203030004",
+      "chapter": 2,
+      "exercise": "Activity · printed p. 2",
+      "question": "Find out",
+      "prompt": "Which items in the collection could be cuboids?",
+      "answer": "A matchbox, a rectangular toothpaste carton and a rectangular sweets box.",
+      "steps": [
+        "Check for six flat rectangular faces.",
+        "Look at the package itself. A toothpaste tube may be curved even though its carton is a cuboid."
+      ],
+      "source": "https://books.ebalbharati.in/pdfs/203030004.pdf#page=12"
+    },
+    {
+      "book": "mh-203030004",
+      "chapter": 2,
+      "exercise": "Activity · printed p. 3",
+      "question": "Cylinder · Try this",
+      "prompt": "Compare the motion of a cylinder resting on an end and on its side.",
+      "answer": "It can slide on a flat end and roll on its curved side.",
+      "steps": [
+        "Place a closed tin upright and push gently. Its base stays flat against the surface.",
+        "Lay the tin sideways and push across its length. New parts of the curved side touch the surface as it rolls."
+      ],
+      "source": "https://books.ebalbharati.in/pdfs/203030004.pdf#page=13"
+    },
+    {
+      "book": "mh-203030004",
+      "chapter": 2,
+      "exercise": "Activity · printed p. 3",
+      "question": "Cylinder · edges and corners",
+      "prompt": "Count the circular edges and corners of a cylinder.",
+      "answer": "2 circular edges and 0 corners.",
+      "steps": [
+        "Trace one rim at the top and another at the bottom.",
+        "Both rims are smooth loops without sharp turns."
+      ],
+      "source": "https://books.ebalbharati.in/pdfs/203030004.pdf#page=13"
+    },
+    {
+      "book": "mh-203030004",
+      "chapter": 2,
+      "exercise": "Activity · printed p. 3",
+      "question": "Cone · edges and corners",
+      "prompt": "How many circular edges and corner points can you find on a cone?",
+      "answer": "1 circular edge and 1 corner point.",
+      "steps": [
+        "Trace the rim where the round base meets the curved side.",
+        "Follow the side up to the single pointed tip."
+      ],
+      "source": "https://books.ebalbharati.in/pdfs/203030004.pdf#page=13"
+    },
+    {
+      "book": "mh-203030004",
+      "chapter": 2,
+      "exercise": "Activity · printed p. 4",
+      "question": "Sphere · Try this",
+      "prompt": "How does a ball move when pushed? Does it have edges or corners?",
+      "answer": "It rolls and has no edges or corners.",
+      "steps": [
+        "Push the ball gently and watch the part touching the floor change.",
+        "Feel the smooth curve all around. There is no rim or sharp point."
+      ],
+      "source": "https://books.ebalbharati.in/pdfs/203030004.pdf#page=14"
+    },
+    {
+      "book": "mh-203030004",
+      "chapter": 2,
+      "exercise": "Activity · printed p. 5",
+      "question": "ICT Tools",
+      "prompt": "How might you draw and colour shapes in a paint program?",
+      "answer": "One example is a house with a blue rectangle for its wall and a red triangle for its roof.",
+      "steps": [
+        "Draw a rectangle, then add a triangle above it. Close each outline.",
+        "Choose a colour and use the fill tool inside each shape."
+      ],
+      "source": "https://books.ebalbharati.in/pdfs/203030004.pdf#page=15"
+    },
+    {
+      "book": "mh8-math",
+      "chapter": 1,
+      "exercise": "Practice Set 1.1",
+      "question": "1 (1)",
+      "prompt": "Plot these values on a fresh number line: 3/2, 5/2, -3/2.",
+      "answer": "From left to right: −1.5, 1.5, 2.5.",
+      "steps": [
+        "Mark 0 and the integers from −3 to 3. Divide each unit into 2 equal intervals.",
+        "For 3/2, count 3 small intervals right from zero. Label the endpoint.",
+        "For 5/2, count 5 small intervals right from zero. Label the endpoint.",
+        "For -3/2, count 3 small intervals left from zero. Label the endpoint."
+      ],
+      "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=12"
+    },
+    {
+      "book": "mh8-math",
+      "chapter": 1,
+      "exercise": "Practice Set 1.1",
+      "question": "1 (2)",
+      "prompt": "Plot these values on a fresh number line: 7/5, -2/5, -4/5.",
+      "answer": "From left to right: −0.8, −0.4, 1.4.",
+      "steps": [
+        "Mark 0 and the integers from −3 to 3. Divide each unit into 5 equal intervals.",
+        "For 7/5, count 7 small intervals right from zero. Label the endpoint.",
+        "For -2/5, count 2 small intervals left from zero. Label the endpoint.",
+        "For -4/5, count 4 small intervals left from zero. Label the endpoint."
+      ],
+      "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=12"
+    },
+    {
+      "book": "mh8-math",
+      "chapter": 1,
+      "exercise": "Practice Set 1.1",
+      "question": "1 (3)",
+      "prompt": "Plot these values on a fresh number line: -5/8, 11/8.",
+      "answer": "From left to right: −0.625, 1.375.",
+      "steps": [
+        "Mark 0 and the integers from −3 to 3. Divide each unit into 8 equal intervals.",
+        "For -5/8, count 5 small intervals left from zero. Label the endpoint.",
+        "For 11/8, count 11 small intervals right from zero. Label the endpoint."
+      ],
+      "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=12"
+    },
+    {
+      "book": "mh8-math",
+      "chapter": 1,
+      "exercise": "Practice Set 1.1",
+      "question": "1 (4)",
+      "prompt": "Plot these values on a fresh number line: 13/10, -17/10.",
+      "answer": "From left to right: −1.7, 1.3.",
+      "steps": [
+        "Mark 0 and the integers from −3 to 3. Divide each unit into 10 equal intervals.",
+        "For 13/10, count 13 small intervals right from zero. Label the endpoint.",
+        "For -17/10, count 17 small intervals left from zero. Label the endpoint."
+      ],
+      "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=12"
+    },
+    {
+      "book": "mh8-math",
+      "chapter": 1,
+      "exercise": "Practice Set 1.1",
+      "question": "2 (1)",
+      "prompt": "Read B on the printed number line.",
+      "answer": "B = −5/2.",
+      "steps": [
+        "Each unit has four equal intervals. B is two intervals to the right of −3.",
+        "Add 2/4 to −12/4 to obtain −10/4, which simplifies to −5/2."
+      ],
+      "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=12"
+    },
+    {
+      "book": "mh8-math",
+      "chapter": 1,
+      "exercise": "Practice Set 1.1",
+      "question": "2 (2)",
+      "prompt": "Locate 1¾ by its letter in the diagram.",
+      "answer": "Point C.",
+      "steps": [
+        "Write 1¾ as 2 − 1/4.",
+        "Move one small interval left from 2. The label is C."
+      ],
+      "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=12"
+    },
+    {
+      "book": "mh8-math",
+      "chapter": 1,
+      "exercise": "Practice Set 1.1",
+      "question": "2 (3)",
+      "prompt": "Does D represent 5/2 in the diagram?",
+      "answer": "False. D is at 9/4.",
+      "steps": [
+        "D is one quarter past 2, so its coordinate is 8/4 + 1/4.",
+        "The proposed 5/2 equals 10/4, one more quarter to the right."
+      ],
+      "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=12"
+    },
+    {
+      "book": "mh8-math",
+      "chapter": 1,
+      "exercise": "Practice Set 1.2",
+      "question": "1 (1)",
+      "prompt": "Which comparison sign belongs between -7 and -2?",
+      "answer": "-7 < -2",
+      "steps": [
+        "Both numbers lie left of zero.",
+        "−7 lies farther left than −2, so it is smaller."
+      ],
+      "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=13"
+    },
+    {
+      "book": "mh8-math",
+      "chapter": 1,
+      "exercise": "Practice Set 1.2",
+      "question": "1 (2)",
+      "prompt": "Which comparison sign belongs between 0 and -9/5?",
+      "answer": "0 > -9/5",
+      "steps": [
+        "Use denominator 5. Express the two numbers as 0/5 and -9/5.",
+        "Each part has equal size. Compare the signed numerators: 0 > -9."
+      ],
+      "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=13"
+    },
+    {
+      "book": "mh8-math",
+      "chapter": 1,
+      "exercise": "Practice Set 1.2",
+      "question": "1 (3)",
+      "prompt": "Which comparison sign belongs between 8/7 and 0?",
+      "answer": "8/7 > 0",
+      "steps": [
+        "Use denominator 7. Express the two numbers as 8/7 and 0/7.",
+        "Each part has equal size. Compare the signed numerators: 8 > 0."
+      ],
+      "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=13"
+    },
+    {
+      "book": "mh8-math",
+      "chapter": 1,
+      "exercise": "Practice Set 1.2",
+      "question": "1 (4)",
+      "prompt": "Which comparison sign belongs between -5/4 and 1/4?",
+      "answer": "-5/4 < 1/4",
+      "steps": [
+        "Use denominator 4. Express the two numbers as -5/4 and 1/4.",
+        "Each part has equal size. Compare the signed numerators: -5 < 1."
+      ],
+      "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=13"
+    },
+    {
+      "book": "mh8-math",
+      "chapter": 1,
+      "exercise": "Practice Set 1.2",
+      "question": "1 (5)",
+      "prompt": "Which comparison sign belongs between 40/29 and 141/29?",
+      "answer": "40/29 < 141/29",
+      "steps": [
+        "Use denominator 29. Express the two numbers as 40/29 and 141/29.",
+        "Each part has equal size. Compare the signed numerators: 40 < 141."
+      ],
+      "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=13"
+    },
+    {
+      "book": "mh8-math",
+      "chapter": 1,
+      "exercise": "Practice Set 1.2",
+      "question": "1 (6)",
+      "prompt": "Which comparison sign belongs between -17/20 and -13/20?",
+      "answer": "-17/20 < -13/20",
+      "steps": [
+        "Use denominator 20. Express the two numbers as -17/20 and -13/20.",
+        "Each part has equal size. Compare the signed numerators: -17 < -13."
+      ],
+      "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=13"
+    },
+    {
+      "book": "mh8-math",
+      "chapter": 1,
+      "exercise": "Practice Set 1.2",
+      "question": "1 (7)",
+      "prompt": "Which comparison sign belongs between 15/12 and 7/16?",
+      "answer": "15/12 > 7/16",
+      "steps": [
+        "Use denominator 48. Express the two numbers as 60/48 and 21/48.",
+        "Each part has equal size. Compare the signed numerators: 60 > 21."
+      ],
+      "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=13"
+    },
+    {
+      "book": "mh8-math",
+      "chapter": 1,
+      "exercise": "Practice Set 1.2",
+      "question": "1 (8)",
+      "prompt": "Which comparison sign belongs between -25/8 and -9/4?",
+      "answer": "-25/8 < -9/4",
+      "steps": [
+        "Use denominator 8. Express the two numbers as -25/8 and -18/8.",
+        "Each part has equal size. Compare the signed numerators: -25 < -18."
+      ],
+      "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=13"
+    },
+    {
+      "book": "mh8-math",
+      "chapter": 1,
+      "exercise": "Practice Set 1.2",
+      "question": "1 (9)",
+      "prompt": "Which comparison sign belongs between 12/15 and 3/5?",
+      "answer": "12/15 > 3/5",
+      "steps": [
+        "Use denominator 15. Express the two numbers as 12/15 and 9/15.",
+        "Each part has equal size. Compare the signed numerators: 12 > 9."
+      ],
+      "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=13"
+    },
+    {
+      "book": "mh8-math",
+      "chapter": 1,
+      "exercise": "Practice Set 1.2",
+      "question": "1 (10)",
+      "prompt": "Which comparison sign belongs between -7/11 and -3/4?",
+      "answer": "-7/11 > -3/4",
+      "steps": [
+        "Use denominator 44. Express the two numbers as -28/44 and -33/44.",
+        "Each part has equal size. Compare the signed numerators: -28 > -33."
+      ],
+      "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=13"
+    },
+    {
+      "book": "mh8-math",
+      "chapter": 1,
+      "exercise": "Practice Set 1.3",
+      "question": "1 (3)",
+      "prompt": "Find the decimal expansion of 9/14.",
+      "answer": "0.6428571428571… (428571 repeats after 6).",
+      "steps": [
+        "90 divided by 14 gives 6 with remainder 6.",
+        "Continue using 60, 40, 120, 80, 100 and 20. The digits are 4, 2, 8, 5, 7 and 1.",
+        "The remainder returns to 6, so only the six-digit block repeats."
+      ],
+      "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=14"
+    },
+    {
+      "book": "mh8-math",
+      "chapter": 1,
+      "exercise": "Practice Set 1.3",
+      "question": "1 (5)",
+      "prompt": "Express −11/13 in decimal notation.",
+      "answer": "−0.846153846153…",
+      "steps": [
+        "Divide 11 by 13 and restore the minus sign at the end.",
+        "The successive dividends 110, 60, 80, 20, 70 and 50 give digits 8, 4, 6, 1, 5 and 3.",
+        "The remainder is 11 again, so 846153 repeats."
+      ],
+      "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=14"
+    }
+  ],
+  "papers": [
+    {
+      "id": "mh-1203020029-ch1-practice",
+      "book": "mh-1203020029",
+      "chapters": [
+        1
+      ],
+      "title": "From a single market to the whole economy",
+      "minutes": 20,
+      "level": "Medium",
+      "questions": [
+        {
+          "prompt": "Classify each question and justify your choice. How is rent for a shop determined? Why has national output declined?",
+          "marks": 2,
+          "answer": "Shop rent concerns the price of using a particular property, so it is microeconomic. National output combines production across the economy, so the second question is macroeconomic.",
+          "rubric": "1 mark for each correct classification with a reason."
+        },
+        {
+          "prompt": "A fixed basket contains two bus rides and one meal. A ride rises from ₹15 to ₹20 while the meal falls from ₹70 to ₹65. Find both basket costs and the percentage change. Can this establish the national inflation rate?",
+          "marks": 4,
+          "answer": "The old basket cost 2 × ₹15 + ₹70 = ₹100. The new cost is 2 × ₹20 + ₹65 = ₹105. The rise is ₹5, or 5 ÷ 100 × 100 = 5%. Two local items do not represent the country's full spending pattern.",
+          "rubric": "1 mark each for old cost, new cost, percentage change and a reason the basket cannot establish national inflation."
+        },
+        {
+          "prompt": "A district gains 200 textile jobs while 150 retail jobs disappear. Employment in every other district and occupation is unchanged. Explain the change at industry and national levels. Why might studying just textiles mislead a policymaker?",
+          "marks": 4,
+          "answer": "Textiles gain 200 jobs and retail loses 150. The combined change is 200 − 150 = 50 additional jobs nationally. Looking at textiles alone would overstate the gain by 150 because it ignores the offsetting change in retail. A policymaker needs both sector details and the aggregate.",
+          "rubric": "1 mark for each sector change, 1 for the net national change and 1 for explaining the bias from using just one sector."
+        }
+      ]
+    },
+    {
+      "id": "mh-203030004-ch1-practice",
+      "title": "Shape hunt",
+      "book": "mh-203030004",
+      "chapters": [
+        1
+      ],
+      "minutes": 10,
+      "level": "Easy",
+      "questions": [
+        {
+          "prompt": "Draw one fruit like a sphere and one vegetable like a cone. Label each.",
+          "marks": 2,
+          "answer": "A round orange looks like a sphere. A carrot looks like a cone.",
+          "rubric": "1 mark for each suitable labelled drawing. Accept other examples."
+        },
+        {
+          "prompt": "A friend calls a whole food tin a circle. Give two clues about the whole shape.",
+          "marks": 2,
+          "answer": "It has two round ends. A curved side joins the ends.",
+          "rubric": "1 mark for the two ends and 1 for the side."
+        },
+        {
+          "prompt": "What stays the same if a green ball is painted red?",
+          "marks": 1,
+          "answer": "Its shape stays round like a sphere.",
+          "rubric": "1 mark for recognising the unchanged shape."
+        }
+      ]
+    },
+    {
+      "id": "mh-203030004-ch2-practice",
+      "title": "How solids move",
+      "book": "mh-203030004",
+      "chapters": [
+        2
+      ],
+      "minutes": 10,
+      "level": "Easy",
+      "questions": [
+        {
+          "prompt": "Name one object that rolls in many directions. Explain why.",
+          "marks": 2,
+          "answer": "A marble can roll in many directions because it curves all over.",
+          "rubric": "1 mark for a suitable object and 1 for the curved surface."
+        },
+        {
+          "prompt": "A box has four corners on the top. Count the bottom corners and find the total.",
+          "marks": 2,
+          "answer": "There are four on the bottom. Together there are 4 + 4 = 8.",
+          "rubric": "1 mark for four bottom corners and 1 for the total."
+        },
+        {
+          "prompt": "Which part of a cone should rest on the table to keep it steady?",
+          "marks": 1,
+          "answer": "Its flat circular base.",
+          "rubric": "1 mark for the base."
+        }
+      ]
+    },
+    {
+      "id": "mh-903000608-ch1-practice",
+      "book": "mh-903000608",
+      "chapters": [
+        1
+      ],
+      "title": "Sets and Venn diagrams",
+      "level": "Medium",
+      "minutes": 20,
+      "questions": [
+        {
+          "prompt": "Write the set of positive divisors of 18 in roster form. Give its cardinality.",
+          "marks": 2,
+          "answer": "The factor pairs are (1, 18), (2, 9) and (3, 6). The roster is {1, 2, 3, 6, 9, 18}, so its cardinality is 6.",
+          "rubric": "1 mark for the complete roster and 1 for the cardinality."
+        },
+        {
+          "prompt": "Give a counterexample to the claim that two sets with the same number of elements must be equal. Explain.",
+          "marks": 2,
+          "answer": "Take {2, 4} and {2, 6}. Both have two elements, yet 4 belongs only to the first set. Equality requires identical membership.",
+          "rubric": "1 mark for distinct sets of equal size and 1 for a specific membership difference."
+        },
+        {
+          "prompt": "Let U be the integers 1 through 10. Let P contain the primes in U and O the odd numbers in U. List P ∩ O, P − O and the complement of P ∪ O in U.",
+          "marks": 3,
+          "answer": "P = {2, 3, 5, 7} and O = {1, 3, 5, 7, 9}. Their intersection is {3, 5, 7}. Only 2 is prime and even, so P − O = {2}. Removing all odd numbers and 2 from U leaves {4, 6, 8, 10}.",
+          "rubric": "1 mark each for the intersection, difference and complement."
+        },
+        {
+          "prompt": "A box holds 48 cards. Of these, 29 show a star, 22 show a moon and 5 show neither. Find the number showing both symbols. Draw and label all four Venn regions.",
+          "marks": 3,
+          "answer": "The union contains 48 − 5 = 43 cards. Both symbols appear on 29 + 22 − 43 = 8 cards. Place 8 in the overlap, 21 in star only, 14 in moon only and 5 outside the circles. The total is 48.",
+          "rubric": "1 mark for the union, 1 for the overlap and 1 for all four labelled regions."
+        }
+      ]
+    },
+    {
+      "id": "mh-1203020415-ch1-practice",
+      "title": "Spinning blades and moving masses",
+      "book": "mh-1203020415",
+      "chapters": [
+        1
+      ],
+      "minutes": 20,
+      "level": "Medium",
+      "questions": [
+        {
+          "prompt": "A fan rotates steadily at 120 rpm. Find the speed of a blade tip 0.25 m from the shaft and explain why the tip accelerates.",
+          "marks": 3,
+          "answer": "120 rpm is 2 turns/s, hence ω = 4π rad/s. The tip speed is 0.25 × 4π = π m/s. The velocity continually turns, so there is acceleration towards the shaft even though the speed stays constant.",
+          "rubric": "1 mark for angular speed, 1 for tip speed with units and 1 for explaining the change in direction."
+        },
+        {
+          "prompt": "A motor supplies 6 N·m to a stationary flywheel with I = 2 kg·m². A constant opposing torque of 2 N·m acts as it turns. Find its angular speed after 5 s.",
+          "marks": 3,
+          "answer": "The net torque in the motor direction is 6 − 2 = 4 N·m. Hence α = 4/2 = 2 rad/s². Starting from rest gives ω = αt = 10 rad/s.",
+          "rubric": "1 mark each for the torque difference, angular acceleration and final angular speed."
+        },
+        {
+          "prompt": "Two identical small masses rotate at equal distances from a vertical shaft on a light horizontal rod. Both slide to half their original distance and lock there. With negligible external torque about the shaft, find the ratios of final to initial moment of inertia, angular speed and rotational kinetic energy. Explain the energy change.",
+          "marks": 4,
+          "answer": "Each term mr² falls to one quarter, so the inertia ratio is 1/4. Since Iω stays fixed, the angular speed ratio is 4. The energy ratio is (1/4) × 4² = 4. Work done pulling the masses in adds rotational kinetic energy.",
+          "rubric": "1 mark for each of three ratios with reasoning and 1 mark for identifying work as the energy source."
+        }
+      ]
+    }
+  ]
+}

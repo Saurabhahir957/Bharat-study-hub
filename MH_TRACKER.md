@@ -1,6 +1,6 @@
 # Maharashtra coverage by class and edition
 
-92 Class 8 guides, 157 selected textbook solutions, 184 MCQs, 276 other interactive prompts and 184 written questions in 129 arrangements in Class 8. Class 10 counts in PROGRESS.json.
+92 Class 8 guides, 157 selected textbook solutions, 184 MCQs, 276 other interactive prompts and 184 written questions in 129 arrangements in the original Class 8 collection. See the table for combined totals. Class 10 counts in PROGRESS.json.
 
 Each row records a published edition or one contents heading. A dash means no recorded material. Source status refers to the PDF response at the recorded date. Neither a publication date nor an HTTP check establishes a prescribed academic session. Session, translation, official assessment pattern and educator review remain pending throughout.
 
@@ -9,17 +9,17 @@ Testing distinguishes structured study room records from the earlier reader and 
 | Class | Books | Contents | Study guides | Earlier lessons | Exercise answers |
 |---|---:|---:|---:|---:|---:|
 | 1 | 1 | 48 | 0 | 0 | 0 |
-| 2 | 1 | 38 | 0 | 0 | 0 |
+| 2 | 1 | 38 | 2 | 0 | 8 |
 | 3 | 1 | 0 | 0 | 0 | 0 |
 | 4 | 1 | 0 | 0 | 0 | 0 |
 | 5 | 1 | 0 | 0 | 0 | 0 |
 | 6 | 1 | 0 | 0 | 0 | 0 |
 | 7 | 1 | 0 | 0 | 0 | 0 |
-| 8 | 20 | 207 | 92 | 0 | 157 |
-| 9 | 6 | 76 | 0 | 2 | 0 |
-| 10 | 13 | 141 | 13 | 5 | 166 |
+| 8 | 20 | 207 | 92 | 0 | 176 |
+| 9 | 6 | 76 | 1 | 2 | 0 |
+| 10 | 13 | 141 | 13 | 5 | 267 |
 | 11 | 16 | 185 | 0 | 4 | 0 |
-| 12 | 21 | 211 | 1 | 4 | 28 |
+| 12 | 21 | 211 | 3 | 4 | 28 |
 
 ## Class 1 · Mathematics · English
 
@@ -82,8 +82,8 @@ Testing distinguishes structured study room records from the earlier reader and 
 
 | Entry | Title | Solutions | Notes | Concepts | Written prompts | MCQs | Other quiz tasks | Papers | Test scope |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | Let’s find the Shapes ! | — | — | — | — | — | — | — | Index only |
-| 2 | Let’s handle geometric shapes | — | — | — | — | — | — | — | Index only |
+| 1 | Let’s find the Shapes ! | — | Draft | Draft | 3 | 6 | — | 1 | Data checks |
+| 2 | Let’s handle geometric shapes | 8 | Draft | Draft | 3 | 6 | — | 1 | Data checks |
 | 3 | Fun with Line | — | — | — | — | — | — | — | Index only |
 | 4 | Let’s identify geometrical shapes | — | — | — | — | — | — | — | Index only |
 | 5 | In the world of numbers | — | — | — | — | — | — | — | Index only |
@@ -157,7 +157,7 @@ Contents pending. No chapter coverage confirmed.
 
 | Entry | Title | Solutions | Notes | Concepts | Written prompts | MCQs | Other quiz tasks | Papers | Test scope |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | Rational and Irrational numbers | 3 | Draft | Draft | 2 | 2 | 3 | 4 | Data checks |
+| 1 | Rational and Irrational numbers | 22 | Draft | Draft | 2 | 2 | 3 | 4 | Data checks |
 | 2 | Parallel lines and transversals | 1 | Draft | Draft | 2 | 2 | 3 | 4 | Data checks |
 | 3 | Indices and Cube root | 4 | Draft | Draft | 2 | 2 | 3 | 4 | Data checks |
 | 4 | Altitudes and Medians of a triangle | 3 | Draft | Draft | 2 | 2 | 3 | 4 | Data checks |
@@ -512,7 +512,7 @@ Contents pending. No chapter coverage confirmed.
 
 | Entry | Title | Solutions | Notes | Concepts | Written prompts | MCQs | Other quiz tasks | Papers | Test scope |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | Sets | — | Draft | Draft | 1 | 2 | — | — | Reader inventory |
+| 1 | Sets | — | Draft | Draft | 5 | 12 | — | 1 | Data checks |
 | 2 | Real Numbers | — | — | — | — | — | — | — | Index only |
 | 3 | Polynomials | — | — | — | — | — | — | — | Index only |
 | 4 | Ratio and Proportion | — | — | — | — | — | — | — | Index only |
@@ -757,8 +757,8 @@ Contents pending. No chapter coverage confirmed.
 | Entry | Title | Solutions | Notes | Concepts | Written prompts | MCQs | Other quiz tasks | Papers | Test scope |
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | Linear Equations in Two Variables | 66 | Draft | Draft | 3 | 14 | — | 1 | Data checks |
-| 2 | Quadratic Equations | 73 | Draft | Draft | 3 | 14 | — | 1 | Data checks |
-| 3 | Arithmetic Progression | 3 | Draft | Draft | 3 | 4 | — | 1 | Data checks |
+| 2 | Quadratic Equations | 108 | Draft | Draft | 3 | 14 | — | 1 | Data checks |
+| 3 | Arithmetic Progression | 69 | Draft | Draft | 3 | 4 | — | 1 | Data checks |
 | 4 | Financial Planning | 3 | Draft | Draft | 2 | 4 | — | 1 | Data checks |
 | 5 | Probability | 2 | Draft | Draft | 2 | 4 | — | 1 | Data checks |
 | 6 | Statistics | 2 | Draft | Draft | 2 | 4 | — | 1 | Data checks |
@@ -1259,7 +1259,7 @@ Contents pending. No chapter coverage confirmed.
 
 | Entry | Title | Solutions | Notes | Concepts | Written prompts | MCQs | Other quiz tasks | Papers | Test scope |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | INTRODUCTION TO MICRO AND MACRO ECONOMICS | — | — | — | — | — | — | — | Index only |
+| 1 | INTRODUCTION TO MICRO AND MACRO ECONOMICS | — | Draft | Draft | 3 | 10 | — | 1 | Data checks |
 | 2 | UTILITY ANALYSIS | — | — | — | — | — | — | — | Index only |
 | 3A | Demand Analysis | — | — | — | — | — | — | — | Index only |
 | 3B | Elasticity of Demand | — | Draft | Draft | 1 | 2 | — | — | Reader inventory |
@@ -1465,7 +1465,7 @@ Contents pending. No chapter coverage confirmed.
 
 | Entry | Title | Solutions | Notes | Concepts | Written prompts | MCQs | Other quiz tasks | Papers | Test scope |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | Rotational Dynamics | — | Draft | Draft | 1 | 2 | — | — | Reader inventory |
+| 1 | Rotational Dynamics | — | Draft | Draft | 4 | 12 | — | 1 | Data checks |
 | 2 | Mechanical Properties of Fluids | — | — | — | — | — | — | — | Index only |
 | 3 | Kinetic Theory of Gases and Radiation | — | — | — | — | — | — | — | Index only |
 | 4 | Thermodynamics | — | — | — | — | — | — | — | Index only |

@@ -1,0 +1,2095 @@
+{
+  "scope": "Indexed SSC sets and exercises with answers. null means full question inventory unknown. An empty missing list covers numbered items only. In-text activities, session applicability and educator review pending.",
+  "exercises": [
+    {
+      "book": "mh-1003000608",
+      "chapter": 1,
+      "exercise": "Practice Set 1.1",
+      "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=14",
+      "mapped": [
+        "1",
+        "2 (1)",
+        "2 (2)",
+        "2 (3)",
+        "2 (4)",
+        "2 (5)",
+        "2 (6)",
+        "2 (7)",
+        "2 (8)"
+      ],
+      "missing": []
+    },
+    {
+      "book": "mh-1003000608",
+      "chapter": 1,
+      "exercise": "Practice Set 1.2",
+      "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=18",
+      "mapped": [
+        "1",
+        "2 (1)",
+        "2 (2)",
+        "2 (3)",
+        "2 (4)",
+        "2 (5)",
+        "2 (6)"
+      ],
+      "missing": []
+    },
+    {
+      "book": "mh-1003000608",
+      "chapter": 1,
+      "exercise": "Practice Set 1.3",
+      "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=26",
+      "mapped": [
+        "1",
+        "2 (1)",
+        "2 (2)",
+        "2 (3)",
+        "3 (1)",
+        "3 (2)",
+        "3 (3)",
+        "3 (4)",
+        "3 (5)",
+        "3 (6)"
+      ],
+      "missing": []
+    },
+    {
+      "book": "mh-1003000608",
+      "chapter": 1,
+      "exercise": "Practice Set 1.4",
+      "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=29",
+      "mapped": [
+        "1 (1)",
+        "1 (2)",
+        "1 (3)",
+        "1 (4)"
+      ],
+      "missing": []
+    },
+    {
+      "book": "mh-1003000608",
+      "chapter": 1,
+      "exercise": "Practice Set 1.5",
+      "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=36",
+      "mapped": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "missing": []
+    },
+    {
+      "book": "mh-1003000608",
+      "chapter": 1,
+      "exercise": "Problem Set 1",
+      "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=37",
+      "mapped": [
+        "1 (1)",
+        "1 (2)",
+        "1 (3)",
+        "1 (4)",
+        "1 (5)",
+        "2",
+        "3 (1)",
+        "3 (2)",
+        "3 (3)",
+        "3 (4)",
+        "3 (5)",
+        "4 (1)",
+        "4 (2)",
+        "4 (3)",
+        "5 (1)",
+        "5 (2)",
+        "5 (3)",
+        "5 (4)",
+        "5 (5)",
+        "6 (1)",
+        "6 (2)",
+        "6 (3)",
+        "6 (4)",
+        "6 (5)",
+        "7 (1)",
+        "7 (2)",
+        "7 (3)",
+        "7 (4)",
+        "7 (5)",
+        "7 (6)"
+      ],
+      "missing": []
+    },
+    {
+      "book": "mh-1003000608",
+      "chapter": 2,
+      "exercise": "Practice Set 2.1",
+      "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=44",
+      "mapped": [
+        "1",
+        "2 (1)",
+        "2 (2)",
+        "2 (3)",
+        "2 (4)",
+        "2 (5)",
+        "2 (6)",
+        "3 (1)",
+        "3 (2)",
+        "3 (3)",
+        "3 (4)",
+        "3 (5)",
+        "3 (6)",
+        "4 (1)",
+        "4 (2)",
+        "5",
+        "6"
+      ],
+      "missing": []
+    },
+    {
+      "book": "mh-1003000608",
+      "chapter": 2,
+      "exercise": "Practice Set 2.2",
+      "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=46",
+      "mapped": [
+        "1 (1)",
+        "1 (2)",
+        "1 (3)",
+        "1 (4)",
+        "1 (5)",
+        "1 (6)",
+        "1 (7)",
+        "1 (8)",
+        "1 (9)",
+        "1 (10)",
+        "1 (11)",
+        "1 (12)"
+      ],
+      "missing": []
+    },
+    {
+      "book": "mh-1003000608",
+      "chapter": 2,
+      "exercise": "Practice Set 2.3",
+      "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=49",
+      "mapped": [
+        "1 (1)",
+        "1 (2)",
+        "1 (3)",
+        "1 (4)",
+        "1 (5)",
+        "1 (6)"
+      ],
+      "missing": []
+    },
+    {
+      "book": "mh-1003000608",
+      "chapter": 2,
+      "exercise": "Practice Set 2.4",
+      "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=53",
+      "mapped": [
+        "1 (1)",
+        "1 (2)",
+        "1 (3)",
+        "2 (1)",
+        "2 (2)",
+        "2 (3)",
+        "2 (4)",
+        "2 (5)",
+        "2 (6)",
+        "3"
+      ],
+      "missing": []
+    },
+    {
+      "book": "mh-1003000608",
+      "chapter": 2,
+      "exercise": "Practice Set 2.5",
+      "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=59",
+      "mapped": [
+        "1 (1)",
+        "1 (2)",
+        "1 (3)",
+        "2 (1)",
+        "2 (2)",
+        "2 (3)",
+        "3 (1)",
+        "3 (2)",
+        "3 (3)",
+        "4 (1)",
+        "4 (2)",
+        "4 (3)",
+        "4 (4)",
+        "5",
+        "6 (1)",
+        "6 (2)",
+        "7 (1)",
+        "7 (2)"
+      ],
+      "missing": []
+    },
+    {
+      "book": "mh-1003000608",
+      "chapter": 2,
+      "exercise": "Practice Set 2.6",
+      "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=62",
+      "mapped": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "missing": []
+    },
+    {
+      "book": "mh-1003000608",
+      "chapter": 2,
+      "exercise": "Problem Set 2",
+      "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=63",
+      "mapped": [
+        "1 (1)",
+        "1 (2)",
+        "1 (3)",
+        "1 (4)",
+        "1 (5)",
+        "1 (6)",
+        "1 (7)",
+        "1 (8)",
+        "2 (1)",
+        "2 (2)",
+        "2 (3)",
+        "3 (1)",
+        "3 (2)",
+        "3 (3)",
+        "4",
+        "5 (1)",
+        "5 (2)",
+        "5 (3)",
+        "6 (1)",
+        "6 (2)",
+        "6 (3)",
+        "7 (1)",
+        "7 (2)",
+        "7 (3)",
+        "7 (4)",
+        "7 (5)",
+        "7 (6)",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15"
+      ],
+      "missing": []
+    },
+    {
+      "book": "mh-1003000608",
+      "chapter": 3,
+      "exercise": "Practice Set 3.1",
+      "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=71",
+      "mapped": [
+        "1 (1)",
+        "1 (2)",
+        "1 (3)",
+        "1 (4)",
+        "1 (5)",
+        "1 (6)",
+        "1 (7)",
+        "1 (8)",
+        "2 (1)",
+        "2 (2)",
+        "2 (3)",
+        "2 (4)",
+        "2 (5)",
+        "2 (6)",
+        "3 (1)",
+        "3 (2)",
+        "3 (3)",
+        "3 (4)"
+      ],
+      "missing": []
+    },
+    {
+      "book": "mh-1003000608",
+      "chapter": 3,
+      "exercise": "Practice Set 3.2",
+      "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=76",
+      "mapped": [
+        "1 (i)",
+        "1 (ii)",
+        "1 (iii)",
+        "1 (iv)",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "missing": []
+    },
+    {
+      "book": "mh-1003000608",
+      "chapter": 3,
+      "exercise": "Practice Set 3.3",
+      "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=82",
+      "mapped": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "missing": []
+    },
+    {
+      "book": "mh-1003000608",
+      "chapter": 3,
+      "exercise": "Practice Set 3.4",
+      "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=88",
+      "mapped": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "missing": []
+    },
+    {
+      "book": "mh-1003000608",
+      "chapter": 3,
+      "exercise": "Problem Set 3",
+      "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=88",
+      "mapped": [
+        "1 (1)",
+        "1 (2)",
+        "1 (3)",
+        "1 (4)",
+        "1 (5)",
+        "1 (6)",
+        "1 (7)",
+        "1 (8)",
+        "1 (9)",
+        "1 (10)",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14"
+      ],
+      "missing": []
+    },
+    {
+      "book": "mh-1003000608",
+      "chapter": 4,
+      "exercise": "Practice Set 4.1",
+      "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=97",
+      "mapped": [
+        "1",
+        "2",
+        "3"
+      ],
+      "missing": [
+        "4",
+        "5",
+        "6 (1)",
+        "6 (2)",
+        "6 (3)",
+        "6 (4)",
+        "6 (5)",
+        "6 (6)",
+        "7"
+      ]
+    },
+    {
+      "book": "mh-1003000608",
+      "chapter": 4,
+      "exercise": "Practice Set 4.2",
+      "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=103",
+      "mapped": [],
+      "missing": null
+    },
+    {
+      "book": "mh-1003000608",
+      "chapter": 4,
+      "exercise": "Practice Set 4.3",
+      "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=112",
+      "mapped": [],
+      "missing": null
+    },
+    {
+      "book": "mh-1003000608",
+      "chapter": 4,
+      "exercise": "Practice Set 4.4",
+      "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=119",
+      "mapped": [],
+      "missing": null
+    },
+    {
+      "book": "mh-1003000608",
+      "chapter": 4,
+      "exercise": "Problem Set 4A",
+      "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=119",
+      "mapped": [],
+      "missing": null
+    },
+    {
+      "book": "mh-1003000608",
+      "chapter": 4,
+      "exercise": "Problem Set 4B",
+      "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=121",
+      "mapped": [],
+      "missing": null
+    },
+    {
+      "book": "mh-1003000608",
+      "chapter": 5,
+      "exercise": "Practice Set 5.1",
+      "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=126",
+      "mapped": [
+        "1 (3)",
+        "1 (4)"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh-1003000608",
+      "chapter": 5,
+      "exercise": "Practice Set 5.2",
+      "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=127",
+      "mapped": [],
+      "missing": null
+    },
+    {
+      "book": "mh-1003000608",
+      "chapter": 5,
+      "exercise": "Practice Set 5.3",
+      "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=131",
+      "mapped": [],
+      "missing": null
+    },
+    {
+      "book": "mh-1003000608",
+      "chapter": 5,
+      "exercise": "Practice Set 5.4",
+      "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=135",
+      "mapped": [],
+      "missing": null
+    },
+    {
+      "book": "mh-1003000608",
+      "chapter": 5,
+      "exercise": "Problem Set 5",
+      "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=136",
+      "mapped": [],
+      "missing": null
+    },
+    {
+      "book": "mh-1003000608",
+      "chapter": 6,
+      "exercise": "Practice Set 6.1",
+      "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=148",
+      "mapped": [
+        "1",
+        "2"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh-1003000608",
+      "chapter": 6,
+      "exercise": "Practice Set 6.2",
+      "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=155",
+      "mapped": [],
+      "missing": null
+    },
+    {
+      "book": "mh-1003000608",
+      "chapter": 6,
+      "exercise": "Practice Set 6.3",
+      "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=159",
+      "mapped": [],
+      "missing": null
+    },
+    {
+      "book": "mh-1003000608",
+      "chapter": 6,
+      "exercise": "Practice Set 6.4",
+      "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=163",
+      "mapped": [],
+      "missing": null
+    },
+    {
+      "book": "mh-1003000608",
+      "chapter": 6,
+      "exercise": "Practice Set 6.5",
+      "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=167",
+      "mapped": [],
+      "missing": null
+    },
+    {
+      "book": "mh-1003000608",
+      "chapter": 6,
+      "exercise": "Practice Set 6.6",
+      "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=173",
+      "mapped": [],
+      "missing": null
+    },
+    {
+      "book": "mh-1003000608",
+      "chapter": 6,
+      "exercise": "Miscellaneous Problems - 6",
+      "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=174",
+      "mapped": [],
+      "missing": null
+    },
+    {
+      "book": "mh-1003000609",
+      "chapter": 1,
+      "exercise": "Practice Set 1.1",
+      "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=15",
+      "mapped": [
+        "1",
+        "2",
+        "3"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh-1003000609",
+      "chapter": 1,
+      "exercise": "Practice Set 1.2",
+      "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=23",
+      "mapped": [],
+      "missing": null
+    },
+    {
+      "book": "mh-1003000609",
+      "chapter": 1,
+      "exercise": "Practice Set 1.3",
+      "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=31",
+      "mapped": [],
+      "missing": null
+    },
+    {
+      "book": "mh-1003000609",
+      "chapter": 1,
+      "exercise": "Practice Set 1.4",
+      "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=35",
+      "mapped": [],
+      "missing": null
+    },
+    {
+      "book": "mh-1003000609",
+      "chapter": 1,
+      "exercise": "Problem Set 1",
+      "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=36",
+      "mapped": [],
+      "missing": null
+    },
+    {
+      "book": "mh-1003000609",
+      "chapter": 2,
+      "exercise": "Practice Set 2.1",
+      "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=48",
+      "mapped": [
+        "1",
+        "2"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh-1003000609",
+      "chapter": 2,
+      "exercise": "Practice Set 2.2",
+      "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=53",
+      "mapped": [],
+      "missing": null
+    },
+    {
+      "book": "mh-1003000609",
+      "chapter": 2,
+      "exercise": "Problem Set 2",
+      "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=53",
+      "mapped": [],
+      "missing": null
+    },
+    {
+      "book": "mh-1003000609",
+      "chapter": 3,
+      "exercise": "Practice Set 3.1",
+      "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=65",
+      "mapped": [
+        "1 (1)",
+        "1 (2)",
+        "1 (3)",
+        "1 (4)"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh-1003000609",
+      "chapter": 3,
+      "exercise": "Practice Set 3.2",
+      "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=68",
+      "mapped": [],
+      "missing": null
+    },
+    {
+      "book": "mh-1003000609",
+      "chapter": 3,
+      "exercise": "Practice Set 3.3",
+      "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=73",
+      "mapped": [],
+      "missing": null
+    },
+    {
+      "book": "mh-1003000609",
+      "chapter": 3,
+      "exercise": "Practice Set 3.4",
+      "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=83",
+      "mapped": [],
+      "missing": null
+    },
+    {
+      "book": "mh-1003000609",
+      "chapter": 3,
+      "exercise": "Practice Set 3.5",
+      "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=92",
+      "mapped": [],
+      "missing": null
+    },
+    {
+      "book": "mh-1003000609",
+      "chapter": 3,
+      "exercise": "Problem Set 3",
+      "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=93",
+      "mapped": [],
+      "missing": null
+    },
+    {
+      "book": "mh-1003000609",
+      "chapter": 4,
+      "exercise": "Practice Set 4.1",
+      "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=106",
+      "mapped": [
+        "1",
+        "4"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh-1003000609",
+      "chapter": 4,
+      "exercise": "Practice Set 4.2",
+      "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=108",
+      "mapped": [],
+      "missing": null
+    },
+    {
+      "book": "mh-1003000609",
+      "chapter": 4,
+      "exercise": "Problem Set 4",
+      "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=109",
+      "mapped": [],
+      "missing": null
+    },
+    {
+      "book": "mh-1003000609",
+      "chapter": 5,
+      "exercise": "Practice Set 5.1",
+      "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=117",
+      "mapped": [
+        "1 (1)",
+        "1 (4)"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh-1003000609",
+      "chapter": 5,
+      "exercise": "Practice Set 5.2",
+      "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=125",
+      "mapped": [],
+      "missing": null
+    },
+    {
+      "book": "mh-1003000609",
+      "chapter": 5,
+      "exercise": "Practice Set 5.3",
+      "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=131",
+      "mapped": [],
+      "missing": null
+    },
+    {
+      "book": "mh-1003000609",
+      "chapter": 5,
+      "exercise": "Problem Set 5",
+      "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=132",
+      "mapped": [],
+      "missing": null
+    },
+    {
+      "book": "mh-1003000609",
+      "chapter": 6,
+      "exercise": "Practice Set 6.1",
+      "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=141",
+      "mapped": [
+        "1",
+        "2"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh-1003000609",
+      "chapter": 6,
+      "exercise": "Practice Set 6.2",
+      "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=147",
+      "mapped": [],
+      "missing": null
+    },
+    {
+      "book": "mh-1003000609",
+      "chapter": 6,
+      "exercise": "Problem Set 6",
+      "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=148",
+      "mapped": [],
+      "missing": null
+    },
+    {
+      "book": "mh-1003000609",
+      "chapter": 7,
+      "exercise": "Practice Set 7.1",
+      "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=155",
+      "mapped": [
+        "1",
+        "2"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh-1003000609",
+      "chapter": 7,
+      "exercise": "Practice Set 7.2",
+      "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=158",
+      "mapped": [],
+      "missing": null
+    },
+    {
+      "book": "mh-1003000609",
+      "chapter": 7,
+      "exercise": "Practice Set 7.3",
+      "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=164",
+      "mapped": [],
+      "missing": null
+    },
+    {
+      "book": "mh-1003000609",
+      "chapter": 7,
+      "exercise": "Practice Set 7.4",
+      "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=169",
+      "mapped": [],
+      "missing": null
+    },
+    {
+      "book": "mh-1003000609",
+      "chapter": 7,
+      "exercise": "Problem Set 7",
+      "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=170",
+      "mapped": [],
+      "missing": null
+    },
+    {
+      "book": "mh8-math",
+      "chapter": 1,
+      "exercise": "Practice Set 1.3",
+      "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=14",
+      "mapped": [
+        "1 (1)",
+        "1 (2)",
+        "1 (4)",
+        "1 (3)",
+        "1 (5)"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh8-math",
+      "chapter": 2,
+      "exercise": "Practice Set 2.3",
+      "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=23",
+      "mapped": [
+        "1"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh8-math",
+      "chapter": 3,
+      "exercise": "Practice Set 3.1",
+      "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=25",
+      "mapped": [
+        "1 (1)"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh8-math",
+      "chapter": 3,
+      "exercise": "Practice Set 3.3",
+      "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=28",
+      "mapped": [
+        "1 (4)",
+        "1 (5)",
+        "3"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh8-math",
+      "chapter": 4,
+      "exercise": "Practice Set 4.1",
+      "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=32",
+      "mapped": [
+        "2",
+        "3",
+        "4"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh8-math",
+      "chapter": 5,
+      "exercise": "Practice Set 5.2",
+      "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=35",
+      "mapped": [
+        "1 (1)",
+        "1 (5)"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh8-math",
+      "chapter": 5,
+      "exercise": "Practice Set 5.3",
+      "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=37",
+      "mapped": [
+        "1 (1)"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh8-math",
+      "chapter": 5,
+      "exercise": "Practice Set 5.4",
+      "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=38",
+      "mapped": [
+        "1 (1)"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh8-math",
+      "chapter": 6,
+      "exercise": "Practice Set 6.1",
+      "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=40",
+      "mapped": [
+        "1 (1)",
+        "1 (10)"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh8-math",
+      "chapter": 6,
+      "exercise": "Practice Set 6.2",
+      "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=41",
+      "mapped": [
+        "1 (1)"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh8-math",
+      "chapter": 6,
+      "exercise": "Practice Set 6.3",
+      "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=42",
+      "mapped": [
+        "1 (1)"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh8-math",
+      "chapter": 7,
+      "exercise": "Practice Set 7.1",
+      "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=46",
+      "mapped": [
+        "2"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh8-math",
+      "chapter": 7,
+      "exercise": "Practice Set 7.2",
+      "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=48",
+      "mapped": [
+        "2 (1)"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh8-math",
+      "chapter": 7,
+      "exercise": "Practice Set 7.3",
+      "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=50",
+      "mapped": [
+        "2"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh8-math",
+      "chapter": 8,
+      "exercise": "Practice Set 8.2",
+      "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=56",
+      "mapped": [
+        "1",
+        "3"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh8-math",
+      "chapter": 8,
+      "exercise": "Practice Set 8.3",
+      "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=59",
+      "mapped": [
+        "1"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh8-math",
+      "chapter": 9,
+      "exercise": "Practice Set 9.1",
+      "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=65",
+      "mapped": [
+        "1"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh8-math",
+      "chapter": 9,
+      "exercise": "Practice Set 9.2",
+      "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=67",
+      "mapped": [
+        "1",
+        "2"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh8-math",
+      "chapter": 10,
+      "exercise": "Practice Set 10.1",
+      "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=74",
+      "mapped": [
+        "1 (7)"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh8-math",
+      "chapter": 10,
+      "exercise": "Practice Set 10.2",
+      "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=76",
+      "mapped": [
+        "1 (2)"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh8-math",
+      "chapter": 11,
+      "exercise": "Practice Set 11.1",
+      "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=79",
+      "mapped": [
+        "1"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh8-math",
+      "chapter": 12,
+      "exercise": "Practice Set 12.1",
+      "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=87",
+      "mapped": [
+        "2 (3)",
+        "2 (4)"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh8-math",
+      "chapter": 12,
+      "exercise": "Practice Set 12.2",
+      "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=89",
+      "mapped": [
+        "1",
+        "2"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh8-math",
+      "chapter": 13,
+      "exercise": "Practice Set 13.1",
+      "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=95",
+      "mapped": [
+        "1 (i)",
+        "1 (ii)",
+        "1 (iii)"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh8-math",
+      "chapter": 14,
+      "exercise": "Practice Set 14.1",
+      "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=100",
+      "mapped": [
+        "1 (1)",
+        "1 (2)"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh8-math",
+      "chapter": 14,
+      "exercise": "Practice Set 14.2",
+      "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=103",
+      "mapped": [
+        "1"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh8-math",
+      "chapter": 15,
+      "exercise": "Practice Set 15.1",
+      "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=105",
+      "mapped": [
+        "2"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh8-math",
+      "chapter": 15,
+      "exercise": "Practice Set 15.2",
+      "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=107",
+      "mapped": [
+        "3"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh8-math",
+      "chapter": 15,
+      "exercise": "Practice Set 15.3",
+      "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=109",
+      "mapped": [
+        "2"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh8-math",
+      "chapter": 15,
+      "exercise": "Practice Set 15.4",
+      "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=111",
+      "mapped": [
+        "1"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh8-math",
+      "chapter": 15,
+      "exercise": "Practice Set 15.6",
+      "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=114",
+      "mapped": [
+        "3"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh8-math",
+      "chapter": 16,
+      "exercise": "Practice Set 16.2",
+      "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=120",
+      "mapped": [
+        "1 (1)"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh8-math",
+      "chapter": 16,
+      "exercise": "Practice Set 16.3",
+      "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=122",
+      "mapped": [
+        "2",
+        "3"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh8-math",
+      "chapter": 17,
+      "exercise": "Practice Set 17.1",
+      "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=126",
+      "mapped": [
+        "2",
+        "3"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh8-math",
+      "chapter": 17,
+      "exercise": "Practice Set 17.2",
+      "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=128",
+      "mapped": [
+        "1"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh8-science",
+      "chapter": 1,
+      "exercise": "Exercises",
+      "source": "https://ebooks.ebalbharati.in/pdfs/803020012.pdf#page=15",
+      "mapped": [
+        "4 (c)",
+        "5 (c)"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh8-science",
+      "chapter": 2,
+      "exercise": "Exercises",
+      "source": "https://ebooks.ebalbharati.in/pdfs/803020012.pdf#page=23",
+      "mapped": [
+        "7 (a)",
+        "8 (d)"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh8-science",
+      "chapter": 3,
+      "exercise": "Exercises",
+      "source": "https://ebooks.ebalbharati.in/pdfs/803020012.pdf#page=32",
+      "mapped": [
+        "6",
+        "7",
+        "8"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh8-science",
+      "chapter": 4,
+      "exercise": "Exercises",
+      "source": "https://ebooks.ebalbharati.in/pdfs/803020012.pdf#page=37",
+      "mapped": [
+        "1 (d)",
+        "1 (e)"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh8-science",
+      "chapter": 5,
+      "exercise": "Exercises",
+      "source": "https://ebooks.ebalbharati.in/pdfs/803020012.pdf#page=48",
+      "mapped": [
+        "5 (e)",
+        "7"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh8-science",
+      "chapter": 6,
+      "exercise": "Exercises",
+      "source": "https://ebooks.ebalbharati.in/pdfs/803020012.pdf#page=57",
+      "mapped": [
+        "1 (b)",
+        "3 (b)"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh8-science",
+      "chapter": 7,
+      "exercise": "Exercises",
+      "source": "https://ebooks.ebalbharati.in/pdfs/803020012.pdf#page=63",
+      "mapped": [
+        "1",
+        "2 (a)"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh8-science",
+      "chapter": 8,
+      "exercise": "Exercises",
+      "source": "https://ebooks.ebalbharati.in/pdfs/803020012.pdf#page=71",
+      "mapped": [
+        "5 (c)",
+        "6 (e)"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh8-science",
+      "chapter": 9,
+      "exercise": "Exercises",
+      "source": "https://ebooks.ebalbharati.in/pdfs/803020012.pdf#page=76",
+      "mapped": [
+        "2 (c)",
+        "3"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh8-science",
+      "chapter": 10,
+      "exercise": "Exercises",
+      "source": "https://ebooks.ebalbharati.in/pdfs/803020012.pdf#page=84",
+      "mapped": [
+        "4 (a)",
+        "5"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh8-science",
+      "chapter": 11,
+      "exercise": "Exercises",
+      "source": "https://ebooks.ebalbharati.in/pdfs/803020012.pdf#page=92",
+      "mapped": [
+        "8 (fill in the blanks)"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh8-science",
+      "chapter": 12,
+      "exercise": "Exercises",
+      "source": "https://ebooks.ebalbharati.in/pdfs/803020012.pdf#page=98",
+      "mapped": [
+        "5 (a)",
+        "8 (d)"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh8-science",
+      "chapter": 13,
+      "exercise": "Exercises",
+      "source": "https://ebooks.ebalbharati.in/pdfs/803020012.pdf#page=104",
+      "mapped": [
+        "2 (a)",
+        "4 (a)"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh8-science",
+      "chapter": 14,
+      "exercise": "Exercises",
+      "source": "https://ebooks.ebalbharati.in/pdfs/803020012.pdf#page=113",
+      "mapped": [
+        "4 (a)",
+        "4 (d)"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh8-science",
+      "chapter": 15,
+      "exercise": "Exercises",
+      "source": "https://ebooks.ebalbharati.in/pdfs/803020012.pdf#page=119",
+      "mapped": [
+        "2 (b)",
+        "2 (c)"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh8-science",
+      "chapter": 16,
+      "exercise": "Exercises",
+      "source": "https://ebooks.ebalbharati.in/pdfs/803020012.pdf#page=125",
+      "mapped": [
+        "7 (a)",
+        "7 (b)"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh8-science",
+      "chapter": 17,
+      "exercise": "Exercises",
+      "source": "https://ebooks.ebalbharati.in/pdfs/803020012.pdf#page=131",
+      "mapped": [
+        "5 (a) 3",
+        "5 (b)"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh8-science",
+      "chapter": 18,
+      "exercise": "Exercises",
+      "source": "https://ebooks.ebalbharati.in/pdfs/803020012.pdf#page=138",
+      "mapped": [
+        "1 (b)",
+        "2"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh8-science",
+      "chapter": 19,
+      "exercise": "Exercises",
+      "source": "https://ebooks.ebalbharati.in/pdfs/803020012.pdf#page=144",
+      "mapped": [
+        "3 (a)",
+        "3 (c)",
+        "3 (d)"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh8-history",
+      "chapter": 1,
+      "exercise": "Exercise",
+      "source": "https://books.ebalbharati.in/pdfs/803000584.pdf#page=14",
+      "mapped": [
+        "3 (1)"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh8-history",
+      "chapter": 2,
+      "exercise": "Exercise",
+      "source": "https://books.ebalbharati.in/pdfs/803000584.pdf#page=19",
+      "mapped": [
+        "1 (1)"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh8-history",
+      "chapter": 3,
+      "exercise": "Exercise",
+      "source": "https://books.ebalbharati.in/pdfs/803000584.pdf#page=24",
+      "mapped": [
+        "3 (2)"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh8-history",
+      "chapter": 4,
+      "exercise": "Exercise",
+      "source": "https://books.ebalbharati.in/pdfs/803000584.pdf#page=30",
+      "mapped": [
+        "1 (1)"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh8-history",
+      "chapter": 5,
+      "exercise": "Exercise",
+      "source": "https://books.ebalbharati.in/pdfs/803000584.pdf#page=34",
+      "mapped": [
+        "1 (1)"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh8-history",
+      "chapter": 6,
+      "exercise": "Exercise",
+      "source": "https://books.ebalbharati.in/pdfs/803000584.pdf#page=40",
+      "mapped": [
+        "1 (A) (1)"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh8-history",
+      "chapter": 7,
+      "exercise": "Exercise",
+      "source": "https://books.ebalbharati.in/pdfs/803000584.pdf#page=45",
+      "mapped": [
+        "3 (1)"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh8-history",
+      "chapter": 8,
+      "exercise": "Exercise",
+      "source": "https://books.ebalbharati.in/pdfs/803000584.pdf#page=49",
+      "mapped": [
+        "1 (2)"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh8-history",
+      "chapter": 9,
+      "exercise": "Exercise",
+      "source": "https://books.ebalbharati.in/pdfs/803000584.pdf#page=54",
+      "mapped": [
+        "1 (1)"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh8-history",
+      "chapter": 10,
+      "exercise": "Exercise",
+      "source": "https://books.ebalbharati.in/pdfs/803000584.pdf#page=59",
+      "mapped": [
+        "1 (1)"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh8-history",
+      "chapter": 11,
+      "exercise": "Exercise",
+      "source": "https://books.ebalbharati.in/pdfs/803000584.pdf#page=65",
+      "mapped": [
+        "4 (1)"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh8-history",
+      "chapter": 12,
+      "exercise": "Exercise",
+      "source": "https://books.ebalbharati.in/pdfs/803000584.pdf#page=68",
+      "mapped": [
+        "1 (1)"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh8-history",
+      "chapter": 13,
+      "exercise": "Exercise",
+      "source": "https://books.ebalbharati.in/pdfs/803000584.pdf#page=71",
+      "mapped": [
+        "5 (1)"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh8-history",
+      "chapter": 14,
+      "exercise": "Exercise",
+      "source": "https://books.ebalbharati.in/pdfs/803000584.pdf#page=75",
+      "mapped": [
+        "1 (1)"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh8-history",
+      "chapter": 15,
+      "exercise": "Exercise",
+      "source": "https://books.ebalbharati.in/pdfs/803000584.pdf#page=80",
+      "mapped": [
+        "4 (1)"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh8-history",
+      "chapter": 16,
+      "exercise": "Exercise",
+      "source": "https://books.ebalbharati.in/pdfs/803000584.pdf#page=84",
+      "mapped": [
+        "4 (1)"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh8-history",
+      "chapter": 17,
+      "exercise": "Exercise",
+      "source": "https://books.ebalbharati.in/pdfs/803000584.pdf#page=88",
+      "mapped": [
+        "1 (1)"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh8-history",
+      "chapter": 18,
+      "exercise": "Exercise",
+      "source": "https://books.ebalbharati.in/pdfs/803000584.pdf#page=92",
+      "mapped": [
+        "2 (1)"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh8-history",
+      "chapter": 19,
+      "exercise": "Exercise",
+      "source": "https://books.ebalbharati.in/pdfs/803000584.pdf#page=95",
+      "mapped": [
+        "4 (1)"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh8-history",
+      "chapter": 20,
+      "exercise": "Exercise",
+      "source": "https://books.ebalbharati.in/pdfs/803000584.pdf#page=98",
+      "mapped": [
+        "1 (1)"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh8-geo",
+      "chapter": 1,
+      "exercise": "Exercises",
+      "source": "https://books.ebalbharati.in/pdfs/803020011.pdf#page=18",
+      "mapped": [
+        "3 (a)",
+        "4"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh8-geo",
+      "chapter": 2,
+      "exercise": "Exercises",
+      "source": "https://books.ebalbharati.in/pdfs/803020011.pdf#page=25",
+      "mapped": [
+        "2 (B)",
+        "2 (C)"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh8-geo",
+      "chapter": 3,
+      "exercise": "Exercises",
+      "source": "https://books.ebalbharati.in/pdfs/803020011.pdf#page=33",
+      "mapped": [
+        "6 (a)",
+        "6 (b)"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh8-geo",
+      "chapter": 4,
+      "exercise": "Exercises",
+      "source": "https://books.ebalbharati.in/pdfs/803020011.pdf#page=38",
+      "mapped": [
+        "3 (b)",
+        "3 (c)"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh8-geo",
+      "chapter": 5,
+      "exercise": "Exercises",
+      "source": "https://books.ebalbharati.in/pdfs/803020011.pdf#page=44",
+      "mapped": [
+        "2 (b)",
+        "3 (a)"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh8-geo",
+      "chapter": 6,
+      "exercise": "Exercises",
+      "source": "https://books.ebalbharati.in/pdfs/803020011.pdf#page=51",
+      "mapped": [
+        "3 (B)",
+        "3 (C)"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh8-geo",
+      "chapter": 7,
+      "exercise": "Exercises",
+      "source": "https://books.ebalbharati.in/pdfs/803020011.pdf#page=61",
+      "mapped": [
+        "3 (c)",
+        "4 (c)"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh8-geo",
+      "chapter": 8,
+      "exercise": "Exercises",
+      "source": "https://books.ebalbharati.in/pdfs/803020011.pdf#page=69",
+      "mapped": [
+        "2 (a)",
+        "3 (b)"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh8-geo",
+      "chapter": 9,
+      "exercise": "Exercises",
+      "source": "https://books.ebalbharati.in/pdfs/803020011.pdf#page=77",
+      "mapped": [
+        "1 (b)",
+        "3 (b)",
+        "3 (c)"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh8-geo",
+      "chapter": 10,
+      "exercise": "Election office questionnaire",
+      "source": "https://books.ebalbharati.in/pdfs/803020011.pdf#page=78",
+      "mapped": [
+        "20"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh8-english",
+      "chapter": 1,
+      "exercise": "English Workshop",
+      "source": "https://books.ebalbharati.in/pdfs/803020001.pdf#page=13",
+      "mapped": [
+        "1 A (2)"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh8-english",
+      "chapter": 2,
+      "exercise": "English Workshop",
+      "source": "https://books.ebalbharati.in/pdfs/803020001.pdf#page=20",
+      "mapped": [
+        "2 A (a)"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh8-english",
+      "chapter": 3,
+      "exercise": "English Workshop",
+      "source": "https://books.ebalbharati.in/pdfs/803020001.pdf#page=25",
+      "mapped": [
+        "3 B (b)"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh8-english",
+      "chapter": 4,
+      "exercise": "English Workshop",
+      "source": "https://books.ebalbharati.in/pdfs/803020001.pdf#page=31",
+      "mapped": [
+        "3 A · word chain example"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh8-english",
+      "chapter": 5,
+      "exercise": "English Workshop",
+      "source": "https://books.ebalbharati.in/pdfs/803020001.pdf#page=38",
+      "mapped": [
+        "1 (ii)"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh8-english",
+      "chapter": 6,
+      "exercise": "English Workshop",
+      "source": "https://books.ebalbharati.in/pdfs/803020001.pdf#page=44",
+      "mapped": [
+        "1 A (b)"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh8-english",
+      "chapter": 7,
+      "exercise": "English Workshop",
+      "source": "https://books.ebalbharati.in/pdfs/803020001.pdf#page=48",
+      "mapped": [
+        "1 · archaic forms"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh8-english",
+      "chapter": 8,
+      "exercise": "English Workshop",
+      "source": "https://books.ebalbharati.in/pdfs/803020001.pdf#page=52",
+      "mapped": [
+        "1 (d)"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh8-english",
+      "chapter": 9,
+      "exercise": "English Workshop",
+      "source": "https://books.ebalbharati.in/pdfs/803020001.pdf#page=61",
+      "mapped": [
+        "1 (a)"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh8-english",
+      "chapter": 10,
+      "exercise": "English Workshop",
+      "source": "https://books.ebalbharati.in/pdfs/803020001.pdf#page=70",
+      "mapped": [
+        "3 · first event"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh8-english",
+      "chapter": 11,
+      "exercise": "English Workshop",
+      "source": "https://books.ebalbharati.in/pdfs/803020001.pdf#page=74",
+      "mapped": [
+        "1 · triumph"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh8-english",
+      "chapter": 12,
+      "exercise": "English Workshop",
+      "source": "https://books.ebalbharati.in/pdfs/803020001.pdf#page=82",
+      "mapped": [
+        "4 (d)"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh8-english",
+      "chapter": 13,
+      "exercise": "English Workshop",
+      "source": "https://books.ebalbharati.in/pdfs/803020001.pdf#page=85",
+      "mapped": [
+        "2 (d)"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh8-english",
+      "chapter": 14,
+      "exercise": "English Workshop",
+      "source": "https://books.ebalbharati.in/pdfs/803020001.pdf#page=89",
+      "mapped": [
+        "4"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh8-english",
+      "chapter": 15,
+      "exercise": "English Workshop",
+      "source": "https://books.ebalbharati.in/pdfs/803020001.pdf#page=95",
+      "mapped": [
+        "5 A (2)"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh8-english",
+      "chapter": 16,
+      "exercise": "English Workshop",
+      "source": "https://books.ebalbharati.in/pdfs/803020001.pdf#page=99",
+      "mapped": [
+        "1 (e)"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh8-english",
+      "chapter": 17,
+      "exercise": "Reading prompt",
+      "source": "https://books.ebalbharati.in/pdfs/803020001.pdf#page=105",
+      "mapped": [
+        "Margin prompt · mathematicians"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh8-english",
+      "chapter": 18,
+      "exercise": "English Workshop",
+      "source": "https://books.ebalbharati.in/pdfs/803020001.pdf#page=113",
+      "mapped": [
+        "1 · predicament"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh-801020004",
+      "chapter": 1,
+      "exercise": "सरावसंच 1.3",
+      "source": "https://books.ebalbharati.in/pdfs/801020004.pdf#page=14",
+      "mapped": [
+        "1 (4)"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh-801020004",
+      "chapter": 2,
+      "exercise": "सरावसंच 2.3",
+      "source": "https://books.ebalbharati.in/pdfs/801020004.pdf#page=23",
+      "mapped": [
+        "1"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh-801020004",
+      "chapter": 3,
+      "exercise": "सरावसंच 3.3",
+      "source": "https://books.ebalbharati.in/pdfs/801020004.pdf#page=28",
+      "mapped": [
+        "3"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh-801020004",
+      "chapter": 4,
+      "exercise": "सरावसंच 4.1",
+      "source": "https://books.ebalbharati.in/pdfs/801020004.pdf#page=32",
+      "mapped": [
+        "3"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh-801020004",
+      "chapter": 5,
+      "exercise": "सरावसंच 5.1",
+      "source": "https://books.ebalbharati.in/pdfs/801020004.pdf#page=34",
+      "mapped": [
+        "1 (4)"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh-801020004",
+      "chapter": 6,
+      "exercise": "सरावसंच 6.1",
+      "source": "https://books.ebalbharati.in/pdfs/801020004.pdf#page=40",
+      "mapped": [
+        "1 (9)"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh-801020004",
+      "chapter": 7,
+      "exercise": "सरावसंच 7.3",
+      "source": "https://books.ebalbharati.in/pdfs/801020004.pdf#page=50",
+      "mapped": [
+        "3"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh-801020004",
+      "chapter": 8,
+      "exercise": "सरावसंच 8.2",
+      "source": "https://books.ebalbharati.in/pdfs/801020004.pdf#page=56",
+      "mapped": [
+        "4"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh-1203030421",
+      "chapter": 1,
+      "exercise": "Exercise",
+      "source": "https://books.ebalbharati.in/pdfs/1203030421.pdf#page=26",
+      "mapped": [
+        "1 (1)",
+        "1 (2)",
+        "1 (3)",
+        "1 (4)",
+        "1 (5)",
+        "1 (6)",
+        "1 (7)",
+        "2 (1)",
+        "2 (2)",
+        "2 (3)",
+        "2 (4)",
+        "2 (5)",
+        "2 (6)",
+        "2 (7)",
+        "2 (8)",
+        "2 (9)",
+        "2 (10)",
+        "3 (1)",
+        "3 (2)",
+        "3 (3)",
+        "3 (4)",
+        "4 (1)",
+        "4 (2)",
+        "4 (3)",
+        "4 (4)",
+        "5",
+        "6",
+        "7"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh-203030004",
+      "chapter": 2,
+      "exercise": "Activity · printed p. 2",
+      "source": "https://books.ebalbharati.in/pdfs/203030004.pdf#page=12",
+      "mapped": [
+        "Let’s collect",
+        "Cuboid · fill in",
+        "Find out"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh-203030004",
+      "chapter": 2,
+      "exercise": "Activity · printed p. 3",
+      "source": "https://books.ebalbharati.in/pdfs/203030004.pdf#page=13",
+      "mapped": [
+        "Cylinder · Try this",
+        "Cylinder · edges and corners",
+        "Cone · edges and corners"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh-203030004",
+      "chapter": 2,
+      "exercise": "Activity · printed p. 4",
+      "source": "https://books.ebalbharati.in/pdfs/203030004.pdf#page=14",
+      "mapped": [
+        "Sphere · Try this"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh-203030004",
+      "chapter": 2,
+      "exercise": "Activity · printed p. 5",
+      "source": "https://books.ebalbharati.in/pdfs/203030004.pdf#page=15",
+      "mapped": [
+        "ICT Tools"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh8-math",
+      "chapter": 1,
+      "exercise": "Practice Set 1.1",
+      "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=12",
+      "mapped": [
+        "1 (1)",
+        "1 (2)",
+        "1 (3)",
+        "1 (4)",
+        "2 (1)",
+        "2 (2)",
+        "2 (3)"
+      ],
+      "missing": null
+    },
+    {
+      "book": "mh8-math",
+      "chapter": 1,
+      "exercise": "Practice Set 1.2",
+      "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=13",
+      "mapped": [
+        "1 (1)",
+        "1 (2)",
+        "1 (3)",
+        "1 (4)",
+        "1 (5)",
+        "1 (6)",
+        "1 (7)",
+        "1 (8)",
+        "1 (9)",
+        "1 (10)"
+      ],
+      "missing": null
+    }
+  ]
+}

@@ -142,5 +142,106 @@
       "license": "Link only",
       "adaptation": "Maharashtra Board Curriculum Dataset, Biology chapter 1. Ten independent MCQs edited for scope and accuracy. Original explanations matched against the publisher chapter. No session, marks or official exam claims imported."
     }
-  ]
+  ],
+  "expansion": {
+    "review": "Independent drafts. Current session applicability and educator sign-off pending.",
+    "shaalaa": {
+      "policy": "https://www.shaalaa.com/robots.txt",
+      "records": 0,
+      "reason": "Crawl restriction and no redistribution permission established. See docs/shaalaaReview.md."
+    },
+    "editions": [
+      {
+        "id": "mh-1003000608",
+        "title": "Mathematics · I · English",
+        "url": "https://books.ebalbharati.in/pdfs/1003000608.pdf",
+        "grades": [
+          10
+        ],
+        "languages": [
+          "English"
+        ],
+        "rights": "Publisher link only",
+        "scope": "Problem Set 2 and chapter 3 numbered exercises, PDF pages 63–64, 71–72, 76, 82–83, 88–90. Key pages 181–182."
+      },
+      {
+        "id": "mh-1003000609",
+        "title": "Mathematics · II · English",
+        "url": "https://books.ebalbharati.in/pdfs/1003000609.pdf",
+        "grades": [
+          10
+        ],
+        "languages": [
+          "English"
+        ],
+        "rights": "Publisher link only",
+        "scope": "Heading location check only"
+      },
+      {
+        "id": "mh-1203020029",
+        "title": "Economics · English",
+        "url": "https://books.ebalbharati.in/pdfs/1203020029.pdf",
+        "grades": [
+          12
+        ],
+        "languages": [
+          "English"
+        ],
+        "rights": "Publisher link only",
+        "scope": "Chapter 1 catalogue match for original practice. No exercise alignment claimed."
+      },
+      {
+        "id": "mh-203030004",
+        "title": "Mathematics",
+        "url": "https://books.ebalbharati.in/pdfs/203030004.pdf",
+        "grades": [
+          2
+        ],
+        "languages": [
+          "English"
+        ],
+        "rights": "Publisher link only",
+        "scope": "Chapters 1–2. Selected activities, PDF pages 12–15"
+      },
+      {
+        "id": "mh-903000608",
+        "title": "Mathematics · I · English",
+        "url": "https://books.ebalbharati.in/pdfs/903000608.pdf",
+        "grades": [
+          9
+        ],
+        "languages": [
+          "English"
+        ],
+        "rights": "Publisher link only",
+        "scope": "Chapter 1 catalogue match for original practice. No exercise alignment claimed."
+      },
+      {
+        "id": "mh-1203020415",
+        "title": "Physics · English",
+        "url": "https://books.ebalbharati.in/pdfs/1203020415.pdf",
+        "grades": [
+          12
+        ],
+        "languages": [
+          "English"
+        ],
+        "rights": "Publisher link only",
+        "scope": "Chapter 1 catalogue match for original practice. No exercise alignment claimed."
+      },
+      {
+        "id": "mh8-math",
+        "title": "Mathematics · Standard Eight",
+        "url": "https://books.ebalbharati.in/pdfs/803020004.pdf",
+        "grades": [
+          8
+        ],
+        "languages": [
+          "English"
+        ],
+        "rights": "Publisher link only",
+        "scope": "Selected exercises, PDF pages 12–14"
+      }
+    ]
+  }
 }

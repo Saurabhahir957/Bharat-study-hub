@@ -1,5 +1,9 @@
 # Project status
 
+## Maharashtra expansion · 27 December 2026
+
+This branch adds 128 worked answers, five study guides, 46 MCQs and five practice papers. Combined Maharashtra totals are 479 answers, 342 MCQs, 121 entries with notes or a lesson, and 111 entries with paper coverage. The 83 editions have 906 indexed entries. 13 edition indexes are pending. No verified PYQs or signed-off chapters. See QUESTION_COVERAGE.json and SUBJECT_MATRIX.json. Historical checkpoints below describe earlier snapshots.
+
 ## Biology and combined coverage
 
 The current build covers 83 catalogued Maharashtra editions. Of 906 indexed entries, 118 have notes or reader lessons and quizzes, 106 have answers and papers. The combined inventory includes 296 four-option MCQs, 351 textbook answers and 20 quiz banks. No verified PYQs. There are still 13 missing indexes, 788 entries lacking notes and 800 lacking answers. These are catalogue gaps only. Uncatalogued books and optional subjects remain outside the counts.

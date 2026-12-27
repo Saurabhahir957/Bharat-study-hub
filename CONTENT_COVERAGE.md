@@ -20,11 +20,11 @@ The catalogue counts links. It does not count every document a destination may c
 
 ## Maharashtra study room
 
-83 textbook editions · 906 indexed headings · 118 headings with a guide or reader lesson · 118 with quizzes · 296 four-option questions · 351 worked answers · 106 with practice papers · 0 authenticated previous year questions. See [per-edition matrix](SUBJECT_MATRIX.json). Totals include reader materials and overlap the breakdown below.
+83 textbook editions · 906 indexed headings · 121 headings with a guide or reader lesson · 121 with quizzes · 342 four-option questions · 479 worked answers · 111 with practice papers · 0 authenticated previous year questions. See [per-edition matrix](SUBJECT_MATRIX.json). Totals include reader materials and overlap the breakdown below.
 
 Class 10 English mathematics · 13 guides, 72 MCQs. See PROGRESS.json for selected answers and papers. Educator review pending.
 
-92 Class 8 guides, 157 selected textbook solutions, 184 MCQs, 276 other interactive prompts and 184 written questions in 129 arrangements are tracked in MH_TRACKER.md. These are separate from the standard reader and exam counts below.
+92 Class 8 guides, 157 selected textbook solutions, 184 MCQs, 276 other interactive prompts and 184 written questions in 129 arrangements in the original Class 8 collection. See MH_TRACKER.md for combined totals. These are separate from the standard reader and exam counts below.
 
 ## Board coverage
 
@@ -88,7 +88,7 @@ Grade shortcuts are provisional. The grade, stream and language of an individual
 | Publisher book | Grade | Medium | Contents entries | Linked independent notes |
 | --- | --- | --- | --- | --- |
 | mh-902000609 · Mathematics · II · Hindi | 9 | Hindi | 9 | 0 |
-| mh-903000608 · Mathematics · I · English | 9 | English | 7 | 1 |
+| mh-903000608 · Mathematics · I · English | 9 | English | 7 | 2 |
 | mh-903010491 · History and Political Science · English | 9 | English | 10 | 0 |
 | mh-903020011 · Geography · English | 9 | English | 12 | 0 |
 | mh-903020456 · Science and Technology · English | 9 | English | 18 | 1 |
@@ -129,7 +129,7 @@ Grade shortcuts are provisional. The grade, stream and language of an individual
 | mh-1203010500 · Information Technology · English | 12 | English | 6 | 0 |
 | mh-1203010502 · Geology · English | 12 | English | 8 | 0 |
 | mh-1203020009 · History · English | 12 | English | 12 | 0 |
-| mh-1203020029 · Economics · English | 12 | English | 11 | 1 |
+| mh-1203020029 · Economics · English | 12 | English | 11 | 2 |
 | mh-1203020416 · Organisation of Commerce and Management · English | 12 | English | 8 | 0 |
 | mh-1203020417 · Secretarial Practice · English | 12 | English | 12 | 0 |
 | mh-1203020423 · Mathematics and Statistics · I · English | 12 | English | 7 | 1 |
@@ -140,7 +140,7 @@ Grade shortcuts are provisional. The grade, stream and language of an individual
 | mh-1203030419 · Mathematics and Statistics · II · English | 12 | English | 8 | 0 |
 | mh-1203030421 · Biology · English | 12 | English | 15 | 1 |
 | mh-1203040026 · English · Yuvakbharati · English | 12 | English | 26 | 0 |
-| mh-1203020415 · Physics · English | 12 | English | 16 | 1 |
+| mh-1203020415 · Physics · English | 12 | English | 16 | 2 |
 | mh-1103020009 · History · English | 11 | English | 16 | 0 |
 | mh-1203010504 · Sociology · English | 12 | English | 6 | 0 |
 | ref-38 · Mathematics · Class X contents | 10 | English | 14 | 14 |
@@ -159,7 +159,7 @@ Grade shortcuts are provisional. The grade, stream and language of an individual
 | mh-802020012 · सामान्य विज्ञान | 8 | Hindi | 19 | 0 |
 | mh-801020001 · मराठी बालभारती | 8 | Marathi | 21 | 0 |
 | mh-103030004 · Mathematics | 1 | English | 48 | 0 |
-| mh-203030004 · Mathematics | 2 | English | 38 | 0 |
+| mh-203030004 · Mathematics | 2 | English | 38 | 2 |
 | mh-801020011 · भूगोल | 8 | Marathi | 10 | 0 |
 | mh-801000584 · इतिहास व नागरिकशास्त्र | 8 | Marathi | 20 | 0 |
 

@@ -1,5 +1,9 @@
 # Maharashtra SSC Mathematics · 27 December 2026
 
+## Maharashtra expansion · 27 December 2026
+
+The independent inventory compares 246 mapped question IDs with 255 expected across 19 numbered sets in Mathematics Part I. Nine are missing in 4.1. Other sets use null for unknown inventory. Q1 (i)–(iv) in 3.2 follows the printed labels. Set 3.3 Q3 and Q5 exclude the upper endpoint in line with the printed activity and key. Problem Set 3 Q13 needs m ≠ n and includes a counterexample. Publisher key checks and worked reasoning remain subject to teacher review. Class 2 activity identifiers are editorial references. See SOURCES.json for scope by edition. No Shaalaa content or PYQs were imported.
+
 ## Biology and combined coverage
 
 The Class 12 biology pilot was compared with the publisher chapter, PDF pp. 11–27. Ten original research-file MCQs were adapted with revised explanations, including corrected scope for nucellar embryos and megaspore orientation. A new guide, interactive schematic, 28 worked entries and two independent 20-mark papers are included. Seed-label placement is pending review. No publisher PDFs, private source documents, academic-year claims or exam predictions are included.

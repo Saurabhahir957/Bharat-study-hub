@@ -1,10 +1,11 @@
 {
-  "version": 3,
+  "version": 4,
+  "questionCoverage": "QUESTION_COVERAGE.json",
   "additionalGuides": {
-    "notes": 1,
-    "mcqs": 10,
-    "solutions": 28,
-    "papers": 2
+    "notes": 6,
+    "mcqs": 56,
+    "solutions": 55,
+    "papers": 7
   },
   "curriculumMatrix": "SUBJECT_MATRIX.json",
   "review": "Independent drafts, session and educator review pending",
@@ -16,12 +17,12 @@
   "batch": {
     "notes": 13,
     "mcqs": 72,
-    "solutions": 166,
+    "solutions": 267,
     "papers": 13,
     "written": 26,
     "verifiedPYQs": 0,
     "exerciseSets": 65,
-    "withoutSolutions": 42
+    "withoutSolutions": 37
   },
   "books": {
     "mh-1003000608": {
@@ -80,5 +81,5 @@
       ]
     }
   },
-  "next": "SSC Mathematics Part I Problem Set 2, PDF page 63. Validate current prescription separately."
+  "next": "SSC Mathematics Part I Practice Set 4.1 Q4–7, PDF page 97. Validate current prescription separately."
 }
