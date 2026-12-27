@@ -1,0 +1,609 @@
+[
+  {
+    "book": "mh-1003000608",
+    "chapter": 1,
+    "exercise": "Practice Set 1.1",
+    "question": "1",
+    "prompt": "Complete the elimination for 5x + 3y = 9 and 2x − 3y = 12.",
+    "answer": "(x, y) = (3, −2)",
+    "steps": [
+      "Add the equations. The y terms cancel and 7x = 21, so x = 3.",
+      "Put 3 in the first equation. Then 15 + 3y = 9 gives 3y = −6, so y = −2.",
+      "Check the second equation. 2(3) − 3(−2) = 12."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=14"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 1,
+    "exercise": "Practice Set 1.1",
+    "question": "2 (1)",
+    "prompt": "Find a and b if 3a + 5b = 26 and a + 5b = 22.",
+    "answer": "a = 2, b = 4",
+    "steps": [
+      "Subtract the second line from the first. Equal terms in b disappear, leaving 2a = 4.",
+      "Divide by 2. With a = 2 the second line becomes 5b = 22 − 2 = 20, so b = 4."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=15"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 1,
+    "exercise": "Practice Set 1.1",
+    "question": "2 (2)",
+    "prompt": "Find the point satisfying x + 7y = 10 and 3x − 2y = 7.",
+    "answer": "x = 3, y = 1",
+    "steps": [
+      "Replace x in the second equation by 10 − 7y. Then 30 − 21y − 2y = 7.",
+      "Collect terms to get 23y = 23. So y = 1 and x = 10 − 7 = 3."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=15"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 1,
+    "exercise": "Practice Set 1.1",
+    "question": "2 (3)",
+    "prompt": "Eliminate x from 2x − 3y = 9 and 2x + y = 13.",
+    "answer": "x = 6, y = 1",
+    "steps": [
+      "Subtract the first equation from the second, keeping the minus sign on the whole expression. Then y − (−3y) = 13 − 9.",
+      "Since 4y = 4, y = 1. Substitute to get 2x = 12, so x = 6."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=15"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 1,
+    "exercise": "Practice Set 1.1",
+    "question": "2 (4)",
+    "prompt": "Solve 5m − 3n = 19 together with m − 6n = −7.",
+    "answer": "m = 5, n = 2",
+    "steps": [
+      "Multiply the second equality by 5 to obtain 5m − 30n = −35.",
+      "Subtract this from the first. Then 27n = 54 gives n = 2. Now m = 6(2) − 7 = 5."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=15"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 1,
+    "exercise": "Practice Set 1.1",
+    "question": "2 (5)",
+    "prompt": "Which pair satisfies both 5x + 2y = −3 and x + 5y = 4?",
+    "answer": "x = −1, y = 1",
+    "steps": [
+      "Five times the second equation gives 5x + 25y = 20. Subtract the first to get 23y = 20 − (−3) = 23.",
+      "This gives y = 1. Then x = 4 − 5 = −1. Check that −5 + 2 = −3."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=15"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 1,
+    "exercise": "Practice Set 1.1",
+    "question": "2 (6)",
+    "prompt": "Clear the fractions in x/3 + y = 10/3 and 2x + y/4 = 11/4, then solve.",
+    "answer": "x = 1, y = 3",
+    "steps": [
+      "Multiply the entire first line by 3 and the second by 4. This gives x + 3y = 10 and 8x + y = 11.",
+      "Triple the latter and subtract the former. Then 23x = 33 − 10 = 23. Substitute x = 1 to get y = 11 − 8 = 3."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=15"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 1,
+    "exercise": "Practice Set 1.1",
+    "question": "2 (7)",
+    "prompt": "Solve 99x + 101y = 499 and 101x + 99y = 501 without multiplying by a large number.",
+    "answer": "x = 3, y = 2",
+    "steps": [
+      "Add to get 200x + 200y = 1000, hence x + y = 5.",
+      "Subtract the first equation from the second. Then 2x − 2y = 2 gives x − y = 1.",
+      "Add the simplified equations. Now 2x = 6, so x = 3 and y = 5 − 3 = 2."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=15"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 1,
+    "exercise": "Practice Set 1.1",
+    "question": "2 (8)",
+    "prompt": "Use sums and differences to solve 49x − 57y = 172 and 57x − 49y = 252.",
+    "answer": "x = 7, y = 3",
+    "steps": [
+      "Adding gives 106(x − y) = 424, so x − y = 4.",
+      "Subtracting the first from the second gives 8(x + y) = 80, so x + y = 10.",
+      "Adding these simpler equations gives 2x = 14. Then y = 7 − 4 = 3."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=15"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 1,
+    "exercise": "Practice Set 1.2",
+    "question": "1",
+    "prompt": "Complete both sets of plotting coordinates for x + y = 3 and x − y = 4.",
+    "answer": "First line (3, 0), (−2, 5), (0, 3). Second line (4, 0), (−1, −5), (0, −4).",
+    "steps": [
+      "For the first table use y = 3 − x or x = 3 − y. In particular y = 5 requires x = −2.",
+      "For the second use y = x − 4. At x = −1, y = −5. Check that each group lies on one straight line."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=18"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 1,
+    "exercise": "Practice Set 1.2",
+    "question": "2 (1)",
+    "prompt": "Graph x + y = 6 and x − y = 4 to find their intersection.",
+    "answer": "(5, 1)",
+    "steps": [
+      "Draw a line through (0, 6), (6, 0) for the first equation. On the same axes use (0, −4), (4, 0) for the second.",
+      "Extend both lines to their crossing. Read x horizontally and y vertically to obtain (5, 1). Verify both equations with 5 + 1 = 6 and 5 − 1 = 4."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=18"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 1,
+    "exercise": "Practice Set 1.2",
+    "question": "2 (2)",
+    "prompt": "Graph x + y = 5 and x − y = 3 to find their intersection.",
+    "answer": "(4, 1)",
+    "steps": [
+      "Draw a line through (0, 5), (5, 0) for the first equation. On the same axes use (0, −3), (3, 0) for the second.",
+      "Extend both lines to their crossing. Read x horizontally and y vertically to obtain (4, 1). Verify both equations with 4 + 1 = 5 and 4 − 1 = 3."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=18"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 1,
+    "exercise": "Practice Set 1.2",
+    "question": "2 (3)",
+    "prompt": "Graph x + y = 0 and 2x − y = 9 to find their intersection.",
+    "answer": "(3, −3)",
+    "steps": [
+      "Draw a line through (0, 0), (2, −2) for the first equation. On the same axes use (2, −5), (5, 1) for the second.",
+      "Extend both lines to their crossing. Read x horizontally and y vertically to obtain (3, −3). Verify both equations with 3 − 3 = 0 and 6 + 3 = 9."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=18"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 1,
+    "exercise": "Practice Set 1.2",
+    "question": "2 (4)",
+    "prompt": "Graph 3x − y = 2 and 2x − y = 3 to find their intersection.",
+    "answer": "(−1, −5)",
+    "steps": [
+      "Draw a line through (0, −2), (1, 1) for the first equation. On the same axes use (0, −3), (2, 1) for the second.",
+      "Extend both lines to their crossing. Read x horizontally and y vertically to obtain (−1, −5). Verify both equations with −3 + 5 = 2 and −2 + 5 = 3."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=18"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 1,
+    "exercise": "Practice Set 1.2",
+    "question": "2 (5)",
+    "prompt": "Graph 3x − 4y = −7 and 5x − 2y = 0 to find their intersection.",
+    "answer": "(1, 2.5)",
+    "steps": [
+      "Draw a line through (−1, 1), (3, 4) for the first equation. On the same axes use (0, 0), (2, 5) for the second.",
+      "Extend both lines to their crossing. Read x horizontally and y vertically to obtain (1, 2.5). Verify both equations with 3 − 10 = −7 and 5 − 5 = 0."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=18"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 1,
+    "exercise": "Practice Set 1.2",
+    "question": "2 (6)",
+    "prompt": "Graph 2x − 3y = 4 and 3y − x = 4 to find their intersection.",
+    "answer": "(8, 4)",
+    "steps": [
+      "Draw a line through (2, 0), (5, 2) for the first equation. On the same axes use (−4, 0), (2, 2) for the second.",
+      "Extend both lines to their crossing. Read x horizontally and y vertically to obtain (8, 4). Verify both equations with 16 − 12 = 4 and 12 − 8 = 4."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=18"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Practice Set 2.1",
+    "question": "1",
+    "prompt": "Give two examples of a quadratic equation.",
+    "answer": "2x² − 7x + 3 = 0 and 4y² − 9 = 0",
+    "steps": [
+      "Choose a nonzero coefficient for the squared term, for example 2 or 4.",
+      "Add lower powers if desired. The second example has zero linear coefficient but still has degree two."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=44"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Practice Set 2.1",
+    "question": "2 (4)",
+    "prompt": "Is the relation x + 1/x = −2 quadratic after simplification?",
+    "answer": "Yes. The equivalent quadratic is x² + 2x + 1 = 0.",
+    "steps": [
+      "Exclude x = 0 because its reciprocal is undefined. Multiply by x to get x² + 1 = −2x.",
+      "Bring all terms to one side. The result has degree two and its only root, −1, is allowed."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=44"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Practice Set 2.1",
+    "question": "3 (2)",
+    "prompt": "Find the standard form and coefficients of (x − 1)² = 2x + 3.",
+    "answer": "x² − 4x − 2 = 0, with a = 1, b = −4 and c = −2.",
+    "steps": [
+      "Expand the square to get x² − 2x + 1. The middle term comes from two copies of −x.",
+      "Subtract 2x + 3 from both sides. Combine −2x − 2x and 1 − 3."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=44"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 3,
+    "exercise": "Practice Set 3.1",
+    "question": "1 (3)",
+    "prompt": "Test −10, −6, −2, 2, … for an arithmetic pattern.",
+    "answer": "Arithmetic progression with d = 4.",
+    "steps": [
+      "Subtract each term from the next. Start with −6 − (−10) = 4.",
+      "The next differences are −2 − (−6) = 4 and 2 − (−2) = 4. All displayed steps agree."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=71"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 3,
+    "exercise": "Practice Set 3.1",
+    "question": "2 (2)",
+    "prompt": "Build the progression starting at −3 with a step of zero.",
+    "answer": "−3, −3, −3, −3, …",
+    "steps": [
+      "Set the first term to −3. Adding zero gives the same number again.",
+      "Every later term equals −3 + (n − 1) × 0. A constant sequence qualifies as an arithmetic progression."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=71"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 3,
+    "exercise": "Practice Set 3.1",
+    "question": "2 (4)",
+    "prompt": "List the first few terms when a = −1.25 and d = 3.",
+    "answer": "−1.25, 1.75, 4.75, 7.75, …",
+    "steps": [
+      "The first jump crosses zero. Adding 3 to −1.25 gives 1.75.",
+      "Continue adding 3 twice. Check the fourth term directly as −1.25 + 3 × 3 = 7.75."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=71"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 4,
+    "exercise": "Practice Set 4.1",
+    "question": "1",
+    "prompt": "In the medicine example, split a total GST rate of 12% into the two local components.",
+    "answer": "CGST 6% and SGST 6%.",
+    "steps": [
+      "The exercise uses equal central and state shares for an intra-state sale.",
+      "Divide 12% by 2 to obtain 6% each. Both rates apply to the same taxable amount."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=97"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 4,
+    "exercise": "Practice Set 4.1",
+    "question": "2",
+    "prompt": "What state and combined rates correspond to CGST of 9% for a local sale?",
+    "answer": "SGST 9% and total GST 18%.",
+    "steps": [
+      "Match the state rate to the given central rate of 9%.",
+      "Add 9% + 9% because both components use the same tax base."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=97"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 4,
+    "exercise": "Practice Set 4.1",
+    "question": "3",
+    "prompt": "For two tins priced at ₹2,800 each before tax, how much goes to each component of the given 28% local GST?",
+    "answer": "CGST ₹784 and SGST ₹784.",
+    "steps": [
+      "The combined taxable value is 2 × ₹2,800 = ₹5,600.",
+      "Each share is 28% ÷ 2 = 14%. Multiply ₹5,600 by 14/100 to get ₹784.",
+      "Check that twice ₹784 equals ₹1,568, which is 28% of ₹5,600."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=97"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 5,
+    "exercise": "Practice Set 5.1",
+    "question": "1 (3)",
+    "prompt": "Count the possible single-card draws from a standard deck without jokers.",
+    "answer": "52 outcomes.",
+    "steps": [
+      "An outcome identifies both suit and rank. The four suits therefore give different outcomes even for the same rank.",
+      "For each of 4 suits there are 13 ranks. The count is 4 × 13 = 52."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=126"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 5,
+    "exercise": "Practice Set 5.1",
+    "question": "1 (4)",
+    "prompt": "Count the choices if one card is labelled with each integer from 10 through 20 and one is drawn.",
+    "answer": "11 outcomes.",
+    "steps": [
+      "Subtracting 10 from 20 counts 10 gaps between labels.",
+      "Include the starting label too. The inclusive count is 20 − 10 + 1 = 11."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=126"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 6,
+    "exercise": "Practice Set 6.1",
+    "question": "1",
+    "prompt": "Estimate average daily study time using the five two-hour groups and frequencies in Q1.",
+    "answer": "4.36 hours per student.",
+    "steps": [
+      "For intervals starting at 0, 2, 4, 6 and 8 hours, use the midpoints 1, 3, 5, 7 and 9 hours.",
+      "Weight them by student counts. The total is 7 × 1 + 18 × 3 + 12 × 5 + 10 × 7 + 3 × 9 = 218 student-hours.",
+      "Divide by 7 + 18 + 12 + 10 + 3 = 50 students to get 218/50 = 4.36 hours."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=148"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 6,
+    "exercise": "Practice Set 6.1",
+    "question": "2",
+    "prompt": "Use an assumed mean to estimate the toll per vehicle from the Q2 grouped data.",
+    "answer": "Approximately ₹521.43 per vehicle.",
+    "steps": [
+      "Subtract the assumed mean ₹550 from the five class centres ₹350 through ₹750. The deviations are −200, −100, 0, 100 and 200 rupees.",
+      "Multiply by the corresponding vehicle counts. The weighted sum is −16,000 − 11,000 + 0 + 7,000 + 8,000 = −12,000 rupees.",
+      "There are 80 + 110 + 120 + 70 + 40 = 420 vehicles. Add the average deviation to ₹550, giving ₹550 − ₹12,000/420 ≈ ₹521.43."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=148"
+  },
+  {
+    "book": "mh-1003000609",
+    "chapter": 1,
+    "exercise": "Practice Set 1.1",
+    "question": "1",
+    "prompt": "Compare triangle areas for base–height pairs (9, 5) and (10, 6), in that order.",
+    "answer": "3 ∶ 4",
+    "steps": [
+      "Each area is half the base times its perpendicular height. In a ratio the halves cancel.",
+      "The products give 45 ∶ 60. Divide both by 15."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=15"
+  },
+  {
+    "book": "mh-1003000609",
+    "chapter": 1,
+    "exercise": "Practice Set 1.1",
+    "question": "2",
+    "prompt": "In Fig. 1.13 compare areas ABC and ADB when perpendiculars BC and AD measure 4 and 8.",
+    "answer": "Area ABC / Area ADB = 1/2.",
+    "steps": [
+      "Use AB as the base for both triangles. Their vertices lie on opposite sides, but heights are positive lengths.",
+      "Cancel the shared factor AB/2. The ratio becomes BC/AD = 4/8."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=16"
+  },
+  {
+    "book": "mh-1003000609",
+    "chapter": 1,
+    "exercise": "Practice Set 1.1",
+    "question": "3",
+    "prompt": "In Fig. 1.14 find altitude QT when RQ = PS = 6 and PR = 12.",
+    "answer": "QT = 3 units.",
+    "steps": [
+      "Use base RQ and perpendicular PS to obtain area 6 × 6 ÷ 2 = 18 square units. An altitude may meet the extended base.",
+      "Using base PR gives 12 × QT ÷ 2 = 18, so QT = 18/6."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=16"
+  },
+  {
+    "book": "mh-1003000609",
+    "chapter": 2,
+    "exercise": "Practice Set 2.1",
+    "question": "1",
+    "prompt": "Test the six sets of lengths in Q1 for the Pythagorean property.",
+    "answer": "Triplets are (i), (iii), (iv) and (vi).",
+    "steps": [
+      "Compare the sum of the two smaller squares with the largest square. Order within each set does not matter.",
+      "For (i), (iii), (iv) and (vi) respectively, 9 + 16 = 25, 25 + 144 = 169, 576 + 4900 = 5476 and 121 + 3600 = 3721.",
+      "For (ii), 16 + 81 = 97 differs from 144. For (v), 100 + 576 = 676 differs from 729."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=48"
+  },
+  {
+    "book": "mh-1003000609",
+    "chapter": 2,
+    "exercise": "Practice Set 2.1",
+    "question": "2",
+    "prompt": "The altitude NQ divides hypotenuse MP into lengths 9 and 4. Find NQ.",
+    "answer": "NQ = 6 units.",
+    "steps": [
+      "The two smaller right triangles are similar by equal angles, so MQ/NQ = NQ/QP.",
+      "Cross-multiply to get NQ² = 9 × 4 = 36. A length takes the positive square root."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=48"
+  },
+  {
+    "book": "mh-1003000609",
+    "chapter": 3,
+    "exercise": "Practice Set 3.1",
+    "question": "1 (1)",
+    "prompt": "At contact point A, what angle does radius AC make with tangent AB?",
+    "answer": "∠CAB = 90°.",
+    "steps": [
+      "A tangent touches the circle at just one point, here A.",
+      "The radius drawn to that contact point is perpendicular to the tangent, giving a right angle."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=65"
+  },
+  {
+    "book": "mh-1003000609",
+    "chapter": 3,
+    "exercise": "Practice Set 3.1",
+    "question": "1 (2)",
+    "prompt": "Find the distance from centre C to tangent AB for radius 6 cm.",
+    "answer": "6 cm.",
+    "steps": [
+      "Distance to a line means the shortest distance, measured along a perpendicular.",
+      "CA is perpendicular to AB at A and is a radius. Its length is 6 cm."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=65"
+  },
+  {
+    "book": "mh-1003000609",
+    "chapter": 3,
+    "exercise": "Practice Set 3.1",
+    "question": "1 (3)",
+    "prompt": "Find BC when CA and the tangent segment AB are both 6 cm.",
+    "answer": "BC = 6√2 cm.",
+    "steps": [
+      "The radius meets the tangent at right angles. Opposite that right angle, BC is the hypotenuse.",
+      "BC² = 6² + 6² = 72 cm². Factor 72 as 36 × 2 before taking the square root."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=65"
+  },
+  {
+    "book": "mh-1003000609",
+    "chapter": 3,
+    "exercise": "Practice Set 3.1",
+    "question": "1 (4)",
+    "prompt": "With AB = AC in the tangent diagram, determine ∠ABC.",
+    "answer": "∠ABC = 45°.",
+    "steps": [
+      "The two equal sides give equal opposite angles at B and C.",
+      "The right angle at A leaves 180° − 90° = 90° to share equally. Divide by two."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=65"
+  },
+  {
+    "book": "mh-1003000609",
+    "chapter": 4,
+    "exercise": "Practice Set 4.1",
+    "question": "1",
+    "prompt": "Construct ABC with sides AB = 5.5 cm, BC = 6 cm and CA = 4.5 cm, then a similar LMN with BC/MN = 5/4.",
+    "answer": "LM = 4.4 cm, MN = 4.8 cm and NL = 3.6 cm.",
+    "steps": [
+      "Draw BC. Arcs from B and C of radii 5.5 and 4.5 cm meet at A. Join A to both ends.",
+      "The new triangle is smaller. Multiply each original length by 4/5.",
+      "Draw MN of length 4.8 cm. Intersect arcs from M of radius 4.4 cm and N of radius 3.6 cm at L. Join LM and LN. All three corresponding sides have the same ratio."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=106"
+  },
+  {
+    "book": "mh-1003000609",
+    "chapter": 4,
+    "exercise": "Practice Set 4.1",
+    "question": "4",
+    "prompt": "Scale AMT about A by 5/7 to construct AHE, using AM = 6.3 cm, AT = 5.6 cm and included angle 50°.",
+    "answer": "AH = 4.5 cm, AE = 4 cm and HE is parallel to MT.",
+    "steps": [
+      "Draw two rays at A separated by 50°. Mark M and T at the given distances and join MT.",
+      "Place H on AM at 6.3 × 5/7 = 4.5 cm from A. Draw a parallel to MT through H to meet AT at E.",
+      "Corresponding angles are equal, so AE/AT = AH/AM = 5/7. Check AE = 5.6 × 5/7 = 4 cm."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=106"
+  },
+  {
+    "book": "mh-1003000609",
+    "chapter": 5,
+    "exercise": "Practice Set 5.1",
+    "question": "1 (1)",
+    "prompt": "Measure the straight-line distance from (2, 3) to (4, 1).",
+    "answer": "2√2 units.",
+    "steps": [
+      "The changes are 4 − 2 = 2 horizontally and 1 − 3 = −2 vertically.",
+      "Square both changes before adding. Distance = √(4 + 4) = √8 = 2√2."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=117"
+  },
+  {
+    "book": "mh-1003000609",
+    "chapter": 5,
+    "exercise": "Practice Set 5.1",
+    "question": "1 (4)",
+    "prompt": "Find the length of LM between (5, −8) and (−7, −3).",
+    "answer": "13 units.",
+    "steps": [
+      "The horizontal change is −7 − 5 = −12. The vertical change is −3 − (−8) = 5.",
+      "Use the distance formula to obtain √(144 + 25) = √169 = 13."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=117"
+  },
+  {
+    "book": "mh-1003000609",
+    "chapter": 6,
+    "exercise": "Practice Set 6.1",
+    "question": "1",
+    "prompt": "For an acute angle with sine 7/25, calculate cosine and tangent.",
+    "answer": "cos θ = 24/25 and tan θ = 7/24.",
+    "steps": [
+      "Choose opposite side 7 and hypotenuse 25. The adjacent side measures √(625 − 49) = 24.",
+      "Cosine compares adjacent to hypotenuse. Tangent compares opposite to adjacent."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=141"
+  },
+  {
+    "book": "mh-1003000609",
+    "chapter": 6,
+    "exercise": "Practice Set 6.1",
+    "question": "2",
+    "prompt": "Given tan θ = 3/4 for acute θ, find sec θ and cos θ.",
+    "answer": "sec θ = 5/4 and cos θ = 4/5.",
+    "steps": [
+      "Use legs 3 opposite and 4 adjacent. The hypotenuse is √(9 + 16) = 5.",
+      "Divide hypotenuse by adjacent for secant. Reverse that ratio for cosine."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=141"
+  },
+  {
+    "book": "mh-1003000609",
+    "chapter": 7,
+    "exercise": "Practice Set 7.1",
+    "question": "1",
+    "prompt": "Compute the volume for a cone of radius 1.5 cm and height 5 cm.",
+    "answer": "3.75π cm³, approximately 11.79 cm³ using π ≈ 22/7.",
+    "steps": [
+      "The volume is one third of that of a cylinder with the same base and height.",
+      "Use π × 1.5² × 5 ÷ 3 = 3.75π. Cubic units come from multiplying base area by a length."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=155"
+  },
+  {
+    "book": "mh-1003000609",
+    "chapter": 7,
+    "exercise": "Practice Set 7.1",
+    "question": "2",
+    "prompt": "How much volume does a sphere 6 cm across enclose?",
+    "answer": "36π cm³, or 113.04 cm³ using π ≈ 3.14.",
+    "steps": [
+      "The given length is a diameter. Halve it to get radius 3 cm.",
+      "Use V = 4πr³/3. Substitution gives 4π × 27/3 = 36π cm³."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=155"
+  }
+]

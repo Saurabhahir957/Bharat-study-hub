@@ -1,5 +1,10 @@
 # Project status
 
+## 27 December 2026 · SSC update
+
+The current priority is Class 10 SSC English Mathematics. Both volumes have study room materials. No subject has full verified coverage. See QUALITY_REPORT.md, PROGRESS.json, MISSING_CONTENT.json and DEPLOYMENT_REPORT.md. Older Class 8 work remains available.
+
+
 | Area | Status |
 |---|---|
 | Project | Bharat Study Hub. Vite, React and TypeScript frontend, generated static routes, Node preview and private editorial server, optional PostgreSQL schema |

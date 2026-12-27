@@ -1,5 +1,10 @@
 # Handover
 
+## 27 December 2026 · SSC update
+
+Fetch main and work/maharashtra-completion-2026-12, compare tips and keep local edits. Start at Balbharati 1003000608 Practice Set 1.3, page 26 of the PDF. Check the complete set and publisher key. Add paraphrased answers through npm run study:queue, run npm run coverage, npm run test:study and the tests in QUALITY_REPORT.md. Preserve Class 8. Do not publish the unverified biology package. This priority supersedes the historical Class 8 queue below.
+
+
 The Git history before migration ends at `5c66f61`, which contains the five English-medium Class 8 banks. The same worktree also held eight documentation changes. The full pre-edit workspace and Git bundle were verified locally. Use the live checkout and normal commits for subsequent work.
 
 ## Pick up work

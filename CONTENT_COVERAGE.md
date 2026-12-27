@@ -1,4 +1,4 @@
-# Content coverage · 2026-12-26
+# Content coverage · 2026-12-27
 
 The catalogue counts links. It does not count every document a destination may contain. Reachable means the live check returned a nonempty HTTP 200 response. The other statuses need manual confirmation. No record implies comprehensive syllabus coverage, recognition today, or independent teacher approval.
 
@@ -19,6 +19,8 @@ The catalogue counts links. It does not count every document a destination may c
 - 2 additional broken references suppressed. 160 distinct tagged subject labels including spelling and course variants. 57 printable mini papers reuse the chapter exercises.
 
 ## Maharashtra study room
+
+Class 10 English mathematics · 13 guides, 52 MCQs. See PROGRESS.json for selected answers and papers. Educator review pending.
 
 92 Class 8 guides, 157 selected textbook solutions, 184 MCQs, 276 other interactive prompts and 184 written questions in 129 arrangements are tracked in MH_TRACKER.md. These are separate from the standard reader and exam counts below.
 
@@ -97,8 +99,8 @@ Grade shortcuts are provisional. The grade, stream and language of an individual
 | mh-1002030027 · Hindi · भारत महिमा व इतर पाठ · Hindi | 10 | Hindi | 22 | 0 |
 | mh-1003000265 · Science and Technology · I · English | 10 | English | 10 | 1 |
 | mh-1003000270 · Science and Technology · II · English | 10 | English | 10 | 0 |
-| mh-1003000608 · Mathematics · I · English | 10 | English | 6 | 3 |
-| mh-1003000609 · Mathematics · II · English | 10 | English | 7 | 0 |
+| mh-1003000608 · Mathematics · I · English | 10 | English | 6 | 9 |
+| mh-1003000609 · Mathematics · II · English | 10 | English | 7 | 7 |
 | mh-1003010491 · History and Political Science · English | 10 | English | 9 | 0 |
 | mh-1003020011 · Geography · English | 10 | English | 9 | 0 |
 | mh-1003030024 · English · Kumarbharati · English | 10 | English | 24 | 0 |

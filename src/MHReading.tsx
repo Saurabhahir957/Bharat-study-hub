@@ -4,7 +4,9 @@ import type { Exercise, Note, Paper } from './mhTypes'
 import { useLocal } from './ui'
 import MHQuiz, { isMarathi, type Extra } from './MHQuiz'
 import { Diagram } from './MHArt'
-import { loadUnit } from './mhLoad'
+import sets from '../data/sscSets.json'
+import SSCVisual from './SSCVisual'
+import { loadUnit, isSSC } from './mhLoad'
 function CopyText({ value, mr }: { value: string; mr: boolean }) {
   const [msg, set] = useState<'copy' | 'copied' | 'manual'>('copy')
   return (
@@ -167,6 +169,25 @@ export function Reading({
             ? 'निवडक उदाहरणे · छापण्यापूर्वी उत्तरे उघडा. मूळ प्रश्न पाहण्यासाठी पाठ्यपुस्तकाचे पान उघडा.'
             : 'Selected exercises · Open answers before printing. Use the page link for the original question.'}
         </p>
+        {isSSC(items[0]?.book) && (
+          <details className="mhsolution">
+            <summary>All textbook exercise sets · PDF links</summary>
+            <ul>
+              {sets
+                .filter((s) => s.book === items[0].book && s.chapter === items[0].chapter)
+                .map((s) => (
+                  <li key={s.exercise}>
+                    <a className="inline-link" href={s.source} target="_blank" rel="noreferrer">
+                      {s.exercise} · PDF p. {s.page} ↗
+                    </a>{' '}
+                    {items.some((x) => x.exercise === s.exercise)
+                      ? 'Selected answers below'
+                      : 'Answers pending'}
+                  </li>
+                ))}
+            </ul>
+          </details>
+        )}
         {items.map((x, i) => (
           <details key={String(open) + i} open={open} className="mhsolution">
             <summary>
@@ -237,10 +258,20 @@ export function Reading({
       <Box kind="concept" title={mr ? 'मुख्य संकल्पना' : 'Key concept'} text={note.definition} />
       <Box
         kind="formula"
-        title={mr ? 'नियम व सूत्र' : note.book === 'mh8-math' ? 'Rule & formula' : 'Remember'}
+        title={
+          mr
+            ? 'नियम व सूत्र'
+            : note.book === 'mh8-math' || isSSC(note.book)
+              ? 'Rule & formula'
+              : 'Remember'
+        }
         text={note.rule}
       />
-      <Diagram book={note.book} chapter={note.chapter} />
+      {isSSC(note.book) ? (
+        <SSCVisual note={note} />
+      ) : (
+        <Diagram book={note.book} chapter={note.chapter} />
+      )}
       <h3>{mr ? 'सोडवलेले उदाहरण' : 'Worked example'}</h3>
       <p>{note.example}</p>
       <Box kind="tip" title={mr ? 'परीक्षेसाठी सूचना' : 'Exam tip'} text={note.tip} />

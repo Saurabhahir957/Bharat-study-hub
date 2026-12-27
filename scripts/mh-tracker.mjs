@@ -1,6 +1,17 @@
 import fs from 'node:fs'
 const load = (key) => JSON.parse(fs.readFileSync('data/' + key + '.json'))
-import { notes, solutions, extras, papers, summary, regionalCoverage } from './mh-records.mjs'
+import * as batch from './study.mjs'
+import {
+  notes as prior,
+  solutions as previous,
+  extras,
+  papers as earlier,
+  summary,
+  regionalCoverage,
+} from './mh-records.mjs'
+const notes = [...prior, ...batch.notes],
+  solutions = [...previous, ...batch.solutions],
+  papers = [...earlier, ...batch.papers]
 const checks = load('checks'),
   chapters = load('chapters'),
   lessons = load('lessons')
@@ -11,13 +22,13 @@ const books = load('resources').filter(
 const rows = [
   '# Maharashtra coverage by class and edition',
   '',
-  summary + '.',
+  summary + ' in Class 8. Class 10 counts in PROGRESS.json.',
   '',
   'Each row records a published edition or one contents heading. A dash means no recorded material. Source status refers to the PDF response at the recorded date. Neither a publication date nor an HTTP check establishes a prescribed academic session. Session, translation, official assessment pattern and educator review remain pending throughout.',
   '',
-  'Testing distinguishes structured Class 8 records from the earlier reader and from titles alone. Run node tests/mh-content.mjs and see TEST_REPORT.md for the test sample. A checked data structure is not educator approval. Written questions recur across paper arrangements.',
+  'Testing distinguishes structured study room records from the earlier reader and from titles alone. Run node tests/mh-content.mjs and see TEST_REPORT.md for the test sample. A checked data structure is not educator approval. Written questions recur across paper arrangements.',
   '',
-  '| Class | Books | Contents | Class 8 guides | Earlier lessons | Exercise answers |',
+  '| Class | Books | Contents | Study guides | Earlier lessons | Exercise answers |',
   '|---|---:|---:|---:|---:|---:|',
 ]
 for (let grade = 1; grade <= 12; grade++) {

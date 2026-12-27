@@ -18,6 +18,16 @@ import { useLocal } from './ui'
 import { Cover } from './MHArt'
 import { hasGuide, hasPapers, hasAnswers } from './mhLoad'
 import './maharashtra.css'
+const questionBanks: Record<string, string> = {
+  'mh-1003000608':
+    'https://www.maa.ac.in/prashnapedhi2023/10th/eng/10th_Maths_Part_I_ENG_QueBank_MSCERT.pdf',
+  'mh-1003000609':
+    'https://www.maa.ac.in/prashnapedhi2023/10th/eng/10th_Maths_Part_II_ENG_QueBank_MSCERT.pdf',
+  'mh-1001000608':
+    'https://www.maa.ac.in/prashnapedhi2023/10th/mar/10th_Maths_Part_I_MARATHI_QueBank_MSCERT.pdf',
+  'mh-1001000609':
+    'https://www.maa.ac.in/prashnapedhi2023/10th/mar/10th_Maths_Part_II_MARATHI_QueBank_MSCERT.pdf',
+}
 const Study = lazy(() => import('./MHReading'))
 const room = (grade: number) => '/class/' + grade + '?board=MSBSHSE'
 export default function Maharashtra({ grade }: { grade: number }) {
@@ -47,6 +57,7 @@ export default function Maharashtra({ grade }: { grade: number }) {
   const book = books.find((b) => b.id === selection.id)
   const units = chapters[book?.id || ''] || []
   const n = units[selection.n - 1] ? selection.n : 0
+  const companion = lessons.find((l) => l.source === book?.id && l.title === units[n - 1]?.title)
   const key = selection.id + ':' + n
   const guided = hasGuide(selection.id, n)
   const modes = guided
@@ -115,7 +126,7 @@ export default function Maharashtra({ grade }: { grade: number }) {
         </>
       )
       return [
-        original ? (
+        original && !hasGuide(id, i + 1) ? (
           <a key={code} className="mhrow" href={'/learn/' + original.id}>
             {body}
           </a>
@@ -324,6 +335,19 @@ export default function Maharashtra({ grade }: { grade: number }) {
               <p>
                 {medium} · {book.review}
               </p>
+              {questionBanks[book.id] && (
+                <p>
+                  <a
+                    className="inline-link"
+                    href={questionBanks[book.id]}
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    MSCERT 2023 · Practice question bank ↗
+                  </a>{' '}
+                  · {medium} PDF
+                </p>
+              )}
               {units.length > 0 ? (
                 <>
                   {fields}
@@ -362,6 +386,11 @@ export default function Maharashtra({ grade }: { grade: number }) {
               </h2>
               {guided ? (
                 <>
+                  {companion && (
+                    <a className="inline-link" href={'/learn/' + companion.id}>
+                      Extra lesson and practice →
+                    </a>
+                  )}
                   <div className="mhtabs">
                     {modes.map((m) => (
                       <button key={m} aria-pressed={mode === m} onClick={() => open(book.id, n, m)}>

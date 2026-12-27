@@ -1,0 +1,652 @@
+[
+  {
+    "book": "mh-1003000608",
+    "chapter": 1,
+    "quiz": [
+      {
+        "question": "If 3x + y = 17 and x − y = 3, what is y?",
+        "options": [
+          "5",
+          "2",
+          "7",
+          "4"
+        ],
+        "correct": 1,
+        "why": "Add the equations to cancel y. Then 4x = 20, so x = 5. Substituting in x − y = 3 gives y = 2."
+      },
+      {
+        "question": "Two identical pens and three identical notebooks cost ₹96. Two such pens and one such notebook cost ₹44. What does one notebook cost?",
+        "options": [
+          "₹18",
+          "₹22",
+          "₹52",
+          "₹26"
+        ],
+        "correct": 3,
+        "why": "Subtract the second bill from the first. The pens cancel, leaving two notebooks for ₹52. Divide by two."
+      },
+      {
+        "question": "Which equation has exactly the same graph as 2x − 3y = 5?",
+        "options": [
+          "4x − 6y = 10",
+          "4x − 6y = 5",
+          "4x + 6y = 10",
+          "2x − 3y = 0"
+        ],
+        "correct": 0,
+        "why": "Multiply both sides by 2, including the constant. This changes the form but preserves every solution."
+      },
+      {
+        "question": "How many solutions satisfy both x + 2y = 7 and 3x + 6y = 18?",
+        "options": [
+          "One",
+          "Two",
+          "None",
+          "Infinitely many"
+        ],
+        "correct": 2,
+        "why": "Dividing the second equation by 3 gives x + 2y = 6. The same sum cannot equal both 6 and 7, so the lines are parallel."
+      }
+    ]
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "quiz": [
+      {
+        "question": "Which pair gives the roots of x² + x − 12 = 0?",
+        "options": [
+          "4 and −3",
+          "−4 and 3",
+          "−4 and −3",
+          "4 and 3"
+        ],
+        "correct": 1,
+        "why": "The factors are (x + 4)(x − 3). Set each factor equal to zero to obtain −4 and 3."
+      },
+      {
+        "question": "How many distinct real roots does 9x² − 12x + 4 = 0 have?",
+        "options": [
+          "One",
+          "Two",
+          "None",
+          "Infinitely many"
+        ],
+        "correct": 0,
+        "why": "The discriminant is 144 − 4 × 9 × 4 = 0. Both roots coincide at 2/3."
+      },
+      {
+        "question": "A rectangle has area 54 cm². Its length exceeds its width by 3 cm. What is its width?",
+        "options": [
+          "9 cm",
+          "−9 cm",
+          "3 cm",
+          "6 cm"
+        ],
+        "correct": 3,
+        "why": "For width w, w(w + 3) = 54, so (w − 6)(w + 9) = 0. Reject −9 because a width must be positive."
+      },
+      {
+        "question": "One root of 2x² − 7x + k = 0 is 2. What is k?",
+        "options": [
+          "−6",
+          "3",
+          "6",
+          "14"
+        ],
+        "correct": 2,
+        "why": "A root makes the expression zero. Substitute x = 2 to obtain 8 − 14 + k = 0, hence k = 6."
+      }
+    ]
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 3,
+    "quiz": [
+      {
+        "question": "What is the 12th term of the arithmetic progression 25, 21, 17, …?",
+        "options": [
+          "−23",
+          "−19",
+          "−15",
+          "69"
+        ],
+        "correct": 1,
+        "why": "There are 11 steps from the first term to the twelfth. Each step is −4, giving 25 − 44 = −19."
+      },
+      {
+        "question": "The 4th and 9th terms of an arithmetic progression are 16 and 46. What is the common difference?",
+        "options": [
+          "5",
+          "30",
+          "6",
+          "10"
+        ],
+        "correct": 2,
+        "why": "Five equal steps connect the terms. Dividing their difference, 46 − 16 = 30, by 5 gives 6."
+      },
+      {
+        "question": "An auditorium has 15 rows. The first has 12 seats, and each next row has 2 more. How many seats are there?",
+        "options": [
+          "390",
+          "405",
+          "360",
+          "420"
+        ],
+        "correct": 0,
+        "why": "The last row has 12 + 14 × 2 = 40 seats. The average row has (12 + 40)/2 = 26 seats. Multiply by 15."
+      },
+      {
+        "question": "Which number cannot occur in the arithmetic progression 7, 13, 19, …?",
+        "options": [
+          "31",
+          "49",
+          "61",
+          "66"
+        ],
+        "correct": 3,
+        "why": "Every term is 7 plus a non-negative multiple of 6. Subtracting 7 from 66 gives 59, which is not divisible by 6."
+      }
+    ]
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 4,
+    "quiz": [
+      {
+        "question": "An item marked ₹1,500 has a 20% discount before a hypothetical 5% GST. What is the final bill?",
+        "options": [
+          "₹1,275",
+          "₹1,200",
+          "₹1,260",
+          "₹1,575"
+        ],
+        "correct": 2,
+        "why": "The reduced price is ₹1,500 × 0.8 = ₹1,200. Tax on that amount is ₹60, bringing the total to ₹1,260."
+      },
+      {
+        "question": "An intra-state invoice shows total GST of ₹216 split equally between CGST and SGST. What is the SGST amount?",
+        "options": [
+          "₹54",
+          "₹108",
+          "₹216",
+          "₹432"
+        ],
+        "correct": 1,
+        "why": "The two equal components together make ₹216. Each is ₹216 ÷ 2 = ₹108."
+      },
+      {
+        "question": "A price of ₹2,240 includes GST at an assumed rate of 12%. What was the price before GST?",
+        "options": [
+          "₹1,971.20",
+          "₹2,120",
+          "₹2,240",
+          "₹2,000"
+        ],
+        "correct": 3,
+        "why": "The bill is 112% of the original price. Divide ₹2,240 by 1.12 to recover ₹2,000."
+      },
+      {
+        "question": "A share has face value ₹50 and market price ₹80. A company declares a 10% dividend on face value. What dividend is due on 30 shares?",
+        "options": [
+          "₹150",
+          "₹240",
+          "₹5",
+          "₹1,500"
+        ],
+        "correct": 0,
+        "why": "Dividend per share is 10% of ₹50, or ₹5. Multiply by 30. The market price does not enter this calculation."
+      }
+    ]
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 5,
+    "quiz": [
+      {
+        "question": "A box has 4 blue, 3 green and 5 white counters. One is chosen uniformly at random. What is the probability it is not green?",
+        "options": [
+          "1/4",
+          "2/3",
+          "5/12",
+          "3/4"
+        ],
+        "correct": 3,
+        "why": "Of the 12 counters, 9 are blue or white. Thus the probability is 9/12 = 3/4."
+      },
+      {
+        "question": "Two fair coins are tossed independently. What is the probability of exactly one head?",
+        "options": [
+          "1/2",
+          "1/3",
+          "1/4",
+          "3/4"
+        ],
+        "correct": 0,
+        "why": "The equally likely ordered outcomes are HH, HT, TH and TT. Exactly HT and TH have one head, giving 2/4."
+      },
+      {
+        "question": "An integer is chosen uniformly from 1 through 20. What is the probability it is divisible by 3 or 5?",
+        "options": [
+          "1/2",
+          "2/5",
+          "9/20",
+          "11/20"
+        ],
+        "correct": 2,
+        "why": "Six numbers are multiples of 3 and four are multiples of 5. Since 15 appears in both lists, count it once. There are 6 + 4 − 1 = 9 favourable outcomes."
+      },
+      {
+        "question": "A fair six-sided die numbered 1 to 6 is rolled. Which pair of events cannot occur together?",
+        "options": [
+          "Even and prime",
+          "Odd and divisible by 2",
+          "Less than 4 and even",
+          "Prime and greater than 4"
+        ],
+        "correct": 1,
+        "why": "Every multiple of 2 is even. The other pairs have examples in common, respectively 2, 2 and 5."
+      }
+    ]
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 6,
+    "quiz": [
+      {
+        "question": "The values 2, 4 and 8 have frequencies 3, 2 and 1 respectively. What is their mean?",
+        "options": [
+          "14/3",
+          "4",
+          "11/3",
+          "22"
+        ],
+        "correct": 2,
+        "why": "The weighted sum is 2 × 3 + 4 × 2 + 8 × 1 = 22. Divide by the total frequency 6 to get 11/3."
+      },
+      {
+        "question": "In a pie chart, 18 of 72 students prefer cycling. What central angle represents cycling?",
+        "options": [
+          "45°",
+          "90°",
+          "120°",
+          "180°"
+        ],
+        "correct": 1,
+        "why": "The share is 18/72 = 1/4. A quarter of the full 360° circle is 90°."
+      },
+      {
+        "question": "The intervals [0,10), [10,20), [20,30) and [30,40) have frequencies 5, 9, 12 and 4. Which is the median class?",
+        "options": [
+          "[0,10)",
+          "[10,20)",
+          "[30,40)",
+          "[20,30)"
+        ],
+        "correct": 3,
+        "why": "There are 30 observations. Cumulative frequencies are 5, 14, 26 and 30. Both the 15th and 16th values fall in the third interval."
+      },
+      {
+        "question": "The travel times in minutes are 8, 9, 9, 10 and 54. Which measure equals 18 minutes?",
+        "options": [
+          "Arithmetic mean",
+          "Mode",
+          "Median",
+          "Range"
+        ],
+        "correct": 0,
+        "why": "The total is 90 minutes for five journeys, giving 18 minutes. The median and mode are both 9, and the range is 46."
+      }
+    ]
+  },
+  {
+    "book": "mh-1003000609",
+    "chapter": 1,
+    "quiz": [
+      {
+        "question": "Triangles ABC and PQR are similar in that order. AB = 6 cm, BC = 9 cm and PQ = 10 cm. Find QR.",
+        "options": [
+          "12 cm",
+          "15 cm",
+          "13 cm",
+          "6 cm"
+        ],
+        "correct": 1,
+        "why": "AB corresponds to PQ. The scale factor is 10/6, so QR = 9 × 10/6 = 15 cm."
+      },
+      {
+        "question": "The areas of two similar triangles are in the ratio 25 to 49. What is the ratio of their perimeters in the same order?",
+        "options": [
+          "25 to 49",
+          "7 to 5",
+          "5 to 7",
+          "625 to 2401"
+        ],
+        "correct": 2,
+        "why": "Area scales with the square of the side ratio. Take the positive square roots of 25 and 49. Perimeters scale just like lengths."
+      },
+      {
+        "question": "In triangle ABC, D lies on AB and E on AC with DE parallel to BC. If AD = 4, DB = 6 and AE = 8, find EC.",
+        "options": [
+          "12",
+          "20",
+          "10",
+          "3"
+        ],
+        "correct": 0,
+        "why": "By proportional division, AD/DB = AE/EC. Hence 4 × EC = 6 × 8 and EC = 12."
+      },
+      {
+        "question": "Which information alone guarantees that two triangles are similar?",
+        "options": [
+          "Equal areas",
+          "One pair of equal angles",
+          "Equal perimeters",
+          "Two corresponding pairs of equal angles"
+        ],
+        "correct": 3,
+        "why": "Two angle matches force the third because the angles total 180°. This is the AA similarity test."
+      }
+    ]
+  },
+  {
+    "book": "mh-1003000609",
+    "chapter": 2,
+    "quiz": [
+      {
+        "question": "A 13 m ladder rests against a vertical wall with its foot 5 m from the wall on level ground. How high does it reach?",
+        "options": [
+          "8 m",
+          "18 m",
+          "12 m",
+          "14 m"
+        ],
+        "correct": 2,
+        "why": "The ladder is the hypotenuse. The height squared is 13² − 5² = 144, so the height is 12 m."
+      },
+      {
+        "question": "Which lengths in centimetres form a right triangle?",
+        "options": [
+          "7, 24, 25",
+          "6, 8, 11",
+          "5, 6, 8",
+          "8, 10, 12"
+        ],
+        "correct": 0,
+        "why": "By the converse of Pythagoras theorem, check the longest side. Only 7² + 24² = 49 + 576 = 625 = 25² works."
+      },
+      {
+        "question": "A square has a diagonal of 10 cm. What is its area?",
+        "options": [
+          "100 cm²",
+          "25 cm²",
+          "200 cm²",
+          "50 cm²"
+        ],
+        "correct": 3,
+        "why": "If the side is s, then s² + s² = 10². Thus the area s² equals 50 cm²."
+      },
+      {
+        "question": "The altitude to the hypotenuse of a right triangle splits the hypotenuse into segments of 4 cm and 9 cm. Find the altitude.",
+        "options": [
+          "13 cm",
+          "6 cm",
+          "5 cm",
+          "36 cm"
+        ],
+        "correct": 1,
+        "why": "The smaller right triangles are similar, so 4/h = h/9. Hence h² = 36 and h = 6 cm."
+      }
+    ]
+  },
+  {
+    "book": "mh-1003000609",
+    "chapter": 3,
+    "quiz": [
+      {
+        "question": "A chord of length 16 cm lies in a circle of radius 10 cm. How far is the chord from the centre?",
+        "options": [
+          "6 cm",
+          "8 cm",
+          "2 cm",
+          "4 cm"
+        ],
+        "correct": 0,
+        "why": "The perpendicular from the centre bisects the chord. Its distance is √(10² − 8²) = 6 cm."
+      },
+      {
+        "question": "Two tangents PA and PB touch a circle at A and B. If PA = 3x + 1 and PB = 16, find x.",
+        "options": [
+          "15",
+          "17/3",
+          "5",
+          "16"
+        ],
+        "correct": 2,
+        "why": "Tangent segments from the same external point have equal lengths. Solve 3x + 1 = 16 by subtracting 1 and dividing by 3."
+      },
+      {
+        "question": "In cyclic quadrilateral ABCD, angle A is 82°. What is angle C?",
+        "options": [
+          "82°",
+          "98°",
+          "8°",
+          "164°"
+        ],
+        "correct": 1,
+        "why": "Opposite angles of a cyclic quadrilateral sum to 180°. Subtract 82° to obtain 98°."
+      },
+      {
+        "question": "A minor arc AB subtends 116° at the centre. Point C lies on the major arc AB. Find angle ACB.",
+        "options": [
+          "116°",
+          "232°",
+          "122°",
+          "58°"
+        ],
+        "correct": 3,
+        "why": "Angle ACB intercepts the minor arc. An inscribed angle is half the central angle on the same arc, so divide 116° by 2."
+      }
+    ]
+  },
+  {
+    "book": "mh-1003000609",
+    "chapter": 4,
+    "quiz": [
+      {
+        "question": "To divide AB internally in the ratio 3 to 5 using an auxiliary ray from A, how many equal steps should you mark on the ray?",
+        "options": [
+          "5",
+          "3",
+          "8",
+          "2"
+        ],
+        "correct": 2,
+        "why": "The two parts contain 3 + 5 = 8 units altogether. Join the eighth mark to B and draw a parallel through the third mark."
+      },
+      {
+        "question": "To construct tangents from external point P to a circle with centre O, which auxiliary circle locates the contact points?",
+        "options": [
+          "Circle with diameter OP",
+          "Circle centred at O with radius OP",
+          "Circle centred at the midpoint of OP with radius OP",
+          "Circle centred at P with radius OP"
+        ],
+        "correct": 0,
+        "why": "At a contact point T, OT must be perpendicular to PT. Every intersection T with the circle on diameter OP gives angle OTP = 90°."
+      },
+      {
+        "question": "Which construction gives a tangent at a specified point T on a circle with centre O?",
+        "options": [
+          "Bisect OT perpendicularly",
+          "Extend OT beyond T",
+          "Draw a line through T parallel to OT",
+          "Draw a perpendicular to OT through T"
+        ],
+        "correct": 3,
+        "why": "The tangent must pass through T and make a right angle with the radius OT. A perpendicular at the midpoint misses T."
+      },
+      {
+        "question": "To enlarge triangle ABC about A by a factor of 5/3, mark five equal steps on an auxiliary ray as A₁ to A₅. Join A₃ to B. What locates the new point B′ on ray AB?",
+        "options": [
+          "Parallel to AB through A₅",
+          "Parallel to A₃B through A₅",
+          "Perpendicular to A₃B through A₅",
+          "Join A₅ to B"
+        ],
+        "correct": 1,
+        "why": "Parallel lines make the two triangles similar. Then AB′/AB = AA₅/AA₃ = 5/3, as required."
+      }
+    ]
+  },
+  {
+    "book": "mh-1003000609",
+    "chapter": 5,
+    "quiz": [
+      {
+        "question": "Find the distance between (−2, 3) and (4, −5).",
+        "options": [
+          "14",
+          "10",
+          "2",
+          "100"
+        ],
+        "correct": 1,
+        "why": "The coordinate differences are 6 and −8. The distance is √(6² + (−8)²) = √100 = 10."
+      },
+      {
+        "question": "The midpoint of A(−3, 5) and B is (2, 1). What are the coordinates of B?",
+        "options": [
+          "(5, −4)",
+          "(1, 7)",
+          "(7, −3)",
+          "(7, 3)"
+        ],
+        "correct": 2,
+        "why": "Double each midpoint coordinate and subtract the corresponding coordinate of A. This gives 4 − (−3) = 7 and 2 − 5 = −3."
+      },
+      {
+        "question": "Point P divides the segment from A(1, 2) to B(10, 8) internally with AP to PB equal to 2 to 1. Find P.",
+        "options": [
+          "(7, 6)",
+          "(4, 4)",
+          "(6, 7)",
+          "(5.5, 5)"
+        ],
+        "correct": 0,
+        "why": "Travel two thirds of the way from A to B. Add two thirds of (9, 6) to (1, 2), giving (7, 6)."
+      },
+      {
+        "question": "Which slope describes the line through (3, −2) and (3, 7)?",
+        "options": [
+          "0",
+          "9",
+          "1",
+          "Undefined"
+        ],
+        "correct": 3,
+        "why": "The change in x is zero while the change in y is 9. The slope would require division by zero, so the vertical line has undefined slope."
+      }
+    ]
+  },
+  {
+    "book": "mh-1003000609",
+    "chapter": 6,
+    "quiz": [
+      {
+        "question": "For acute angle θ, sin θ = 5/13. What is tan θ?",
+        "options": [
+          "12/13",
+          "13/5",
+          "5/12",
+          "12/5"
+        ],
+        "correct": 2,
+        "why": "Take opposite side 5 and hypotenuse 13. The adjacent side is √(169 − 25) = 12, so tangent is 5/12."
+      },
+      {
+        "question": "Which expression equals sin 37°?",
+        "options": [
+          "cos 53°",
+          "cos 37°",
+          "tan 53°",
+          "sin 53°"
+        ],
+        "correct": 0,
+        "why": "Sine of an angle equals cosine of its complement. Subtract 37° from 90° to obtain 53°."
+      },
+      {
+        "question": "A vertical pole casts a 6 m shadow on level ground when the Sun has elevation 60°. What is the pole height?",
+        "options": [
+          "2√3 m",
+          "6√3 m",
+          "3 m",
+          "12 m"
+        ],
+        "correct": 1,
+        "why": "The ratio of height to shadow is tan 60° = √3. Multiply the shadow length by √3."
+      },
+      {
+        "question": "For acute θ, simplify (1 − cos² θ)/sin θ.",
+        "options": [
+          "cos θ",
+          "tan θ",
+          "1",
+          "sin θ"
+        ],
+        "correct": 3,
+        "why": "Use sin² θ + cos² θ = 1. The numerator is sin² θ. Since sin θ is nonzero here, division leaves sin θ."
+      }
+    ]
+  },
+  {
+    "book": "mh-1003000609",
+    "chapter": 7,
+    "quiz": [
+      {
+        "question": "A cylinder and a cone have equal base radii and equal heights. Their combined volume is 240 cm³. What is the cone volume?",
+        "options": [
+          "80 cm³",
+          "120 cm³",
+          "60 cm³",
+          "180 cm³"
+        ],
+        "correct": 2,
+        "why": "A cone occupies one third of the matching cylinder volume. The pair therefore contains four cone volumes, giving 240 ÷ 4 = 60 cm³."
+      },
+      {
+        "question": "A solid hemisphere of radius 4 cm is painted on every face including its flat base. What area is painted?",
+        "options": [
+          "32π cm²",
+          "48π cm²",
+          "64π cm²",
+          "16π cm²"
+        ],
+        "correct": 1,
+        "why": "Add the curved area 2πr² and the circular base πr². This gives 3π × 4² = 48π cm²."
+      },
+      {
+        "question": "A solid sphere of radius 6 cm is melted into identical spheres of radius 2 cm without loss. How many are made?",
+        "options": [
+          "27",
+          "9",
+          "3",
+          "36"
+        ],
+        "correct": 0,
+        "why": "Sphere volume is proportional to the cube of radius. The large sphere contains (6/2)³ = 27 small sphere volumes."
+      },
+      {
+        "question": "A right circular cone has radius 5 cm and vertical height 12 cm. Find its curved surface area.",
+        "options": [
+          "60π cm²",
+          "90π cm²",
+          "25π cm²",
+          "65π cm²"
+        ],
+        "correct": 3,
+        "why": "The slant height is √(5² + 12²) = 13 cm. The curved area is π × radius × slant height = 65π cm². The base is excluded."
+      }
+    ]
+  }
+]

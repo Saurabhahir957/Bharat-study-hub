@@ -1,6 +1,8 @@
-import { notes as mhNotes, summary as mhSummary } from './mh-records.mjs'
+import { notes as batch } from './study.mjs'
+import { notes as prior, summary as mhSummary } from './mh-records.mjs'
 import './mh-tracker.mjs'
 import fs from 'node:fs'
+const mhNotes = [...prior, ...batch]
 const read = (t) => JSON.parse(fs.readFileSync('data/' + t + '.json', 'utf8'))
 const [boards, lessons, catalog, exams] = ['boards', 'lessons', 'resources', 'exams'].map((t) =>
   read(t).filter((x) => x.published !== false),
@@ -93,6 +95,11 @@ const coverage = [
     lessons.length +
     ' printable mini papers reuse the chapter exercises.',
   '## Maharashtra study room',
+  'Class 10 English mathematics · ' +
+    batch.length +
+    ' guides, ' +
+    batch.flatMap((n) => n.quiz).length +
+    ' MCQs. See PROGRESS.json for selected answers and papers. Educator review pending.',
   '' +
     mhSummary +
     ' are tracked in MH_TRACKER.md. These are separate from the standard reader and exam counts below.',

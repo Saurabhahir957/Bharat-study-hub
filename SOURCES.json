@@ -1,0 +1,139 @@
+{
+  "research": "Maharashtra Board Curriculum Dataset · V1.0 Batch 1 · Google Docs export",
+  "candidateStatus": "Unverified lead unless marked checked. Link only.",
+  "entries": [
+    {
+      "id": "SRC-EB-01",
+      "title": "Balbharati Std 1 Textbook PDF",
+      "scope": "Class 1 (EN/DIKSHA)",
+      "url": "https://books.ebalbharati.in/pdfs/103030001.pdf"
+    },
+    {
+      "id": "SRC-EB-02",
+      "title": "Balbharati Std 1 Learning Outcomes PDF",
+      "scope": "Class 1 (MR)",
+      "url": "https://ebooks.ebalbharati.in/pdfs/101050001.pdf"
+    },
+    {
+      "id": "SRC-EB-03",
+      "title": "Balbharati Std 2 Textbook PDF",
+      "scope": "Class 2 (DIKSHA QR)",
+      "url": "https://books.ebalbharati.in/pdfs/203000620.pdf"
+    },
+    {
+      "id": "SRC-EB-04",
+      "title": "Balbharati Std 4 Textbook PDF",
+      "scope": "Class 4 (MR)",
+      "url": "https://ebooks.ebalbharati.in/pdfs/401020001.pdf"
+    },
+    {
+      "id": "SRC-EB-05",
+      "title": "Balbharati Std 7 Textbook PDF",
+      "scope": "Class 7 (MR)",
+      "url": "https://ebooks.ebalbharati.in/pdfs/701020001.pdf"
+    },
+    {
+      "id": "SRC-EB-06",
+      "title": "English Yuvakbharati (1st Ed. 2020)",
+      "scope": "Class 12 HSC (Comp. EN)",
+      "url": "https://books.ebalbharati.in/pdfs/1203040026.pdf"
+    },
+    {
+      "id": "SRC-EB-07",
+      "title": "Yuvakbharati (Marathi)",
+      "scope": "Class 12 HSC (MR)",
+      "url": "https://books.ebalbharati.in/pdfs/1201040026.pdf"
+    },
+    {
+      "id": "SRC-SC-01",
+      "title": "SCERT NEP 2020 Portal (upd. Dec 23, 2026)",
+      "scope": "State Framework",
+      "url": "https://www.maa.ac.in/index.php?tcf=nep"
+    },
+    {
+      "id": "SRC-SC-02",
+      "title": "SCERT SSC Prashnapedhi 2023 Portal (14 PDFs)",
+      "scope": "Class 10 (7 MR + 7 EN)",
+      "url": "https://www.maa.ac.in/index.php?tcf=prashnpedhi10_2023",
+      "checked": "2026-12-27 · official 2023 question bank or index, no PYQ claim"
+    },
+    {
+      "id": "SRC-SC-03",
+      "title": "SSC Maths Part I Question Bank (EN)",
+      "scope": "Class 10 (EN)",
+      "url": "https://www.maa.ac.in/prashnapedhi2023/10th/eng/10th_Maths_Part_I_ENG_QueBank_MSCERT.pdf",
+      "checked": "2026-12-27 · official 2023 question bank or index, no PYQ claim"
+    },
+    {
+      "id": "SRC-SC-04",
+      "title": "SSC Maths Part II Question Bank (EN)",
+      "scope": "Class 10 (EN)",
+      "url": "https://www.maa.ac.in/prashnapedhi2023/10th/eng/10th_Maths_Part_II_ENG_QueBank_MSCERT.pdf",
+      "checked": "2026-12-27 · official 2023 question bank or index, no PYQ claim"
+    },
+    {
+      "id": "SRC-SC-05",
+      "title": "SSC Maths Part I Question Bank (MR)",
+      "scope": "Class 10 (MR)",
+      "url": "https://www.maa.ac.in/prashnapedhi2023/10th/mar/10th_Maths_Part_I_MARATHI_QueBank_MSCERT.pdf",
+      "checked": "2026-12-27 · official 2023 question bank or index, no PYQ claim"
+    },
+    {
+      "id": "SRC-SC-06",
+      "title": "SSC Maths Part II Question Bank (MR)",
+      "scope": "Class 10 (MR)",
+      "url": "https://www.maa.ac.in/prashnapedhi2023/10th/mar/10th_Maths_Part_II_MARATHI_QueBank_MSCERT.pdf",
+      "checked": "2026-12-27 · official 2023 question bank or index, no PYQ claim"
+    },
+    {
+      "id": "SRC-SC-07",
+      "title": "SSC Geography Question Bank (EN)",
+      "scope": "Class 10 (EN)",
+      "url": "https://www.maa.ac.in/prashnapedhi2023/10th/eng/10th_Geography_EngMed_QueBank_MSCERT.pdf"
+    },
+    {
+      "id": "SRC-SC-08",
+      "title": "SSC History & Polity Question Bank (MR)",
+      "scope": "Class 10 (MR)",
+      "url": "https://www.maa.ac.in/prashnapedhi2023/10th/mar/10th_History_Polity_MARATHI_QueBank_MSCERT.pdf"
+    },
+    {
+      "id": "SRC-SC-09",
+      "title": "SSC Science II Question Bank (Semi-EN)",
+      "scope": "Class 10 (Semi-EN)",
+      "url": "https://www.maa.ac.in/prashnapedhi2023/10th/eng/10th_Science_II_SemiENG_QueBank_MSCERT.pdf"
+    },
+    {
+      "id": "SRC-SC-10",
+      "title": "HSC Maths & Statistics (Code 40) QB",
+      "scope": "Class 12 (A/S, EN)",
+      "url": "https://www.maa.ac.in/prashnapedhi2023/12th/eng/12th_Maths_EngMed_QueBank_MSCERT.pdf"
+    },
+    {
+      "id": "SRC-MB-01",
+      "title": "MSBSHSE Sample Question Paper Portal",
+      "scope": "SSC / HSC (Mar 2024+)",
+      "url": "https://www.mahahsscboard.in/en/questionPaper"
+    },
+    {
+      "id": "SRC-MB-02",
+      "title": "MSBSHSE Quick Links Portal",
+      "scope": "State Board",
+      "url": "https://mahahsscboard.in/50/quickLinks"
+    }
+  ],
+  "textbooks": [
+    {
+      "book": "mh-1003000608",
+      "url": "https://books.ebalbharati.in/pdfs/1003000608.pdf",
+      "checked": "2026-12-27 · contents and exercise pages checked, current session pending",
+      "license": "Link only"
+    },
+    {
+      "book": "mh-1003000609",
+      "url": "https://books.ebalbharati.in/pdfs/1003000609.pdf",
+      "checked": "2026-12-27 · contents and exercise pages checked, current session pending",
+      "license": "Link only"
+    }
+  ]
+}

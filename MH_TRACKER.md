@@ -1,12 +1,12 @@
 # Maharashtra coverage by class and edition
 
-92 Class 8 guides, 157 selected textbook solutions, 184 MCQs, 276 other interactive prompts and 184 written questions in 129 arrangements.
+92 Class 8 guides, 157 selected textbook solutions, 184 MCQs, 276 other interactive prompts and 184 written questions in 129 arrangements in Class 8. Class 10 counts in PROGRESS.json.
 
 Each row records a published edition or one contents heading. A dash means no recorded material. Source status refers to the PDF response at the recorded date. Neither a publication date nor an HTTP check establishes a prescribed academic session. Session, translation, official assessment pattern and educator review remain pending throughout.
 
-Testing distinguishes structured Class 8 records from the earlier reader and from titles alone. Run node tests/mh-content.mjs and see TEST_REPORT.md for the test sample. A checked data structure is not educator approval. Written questions recur across paper arrangements.
+Testing distinguishes structured study room records from the earlier reader and from titles alone. Run node tests/mh-content.mjs and see TEST_REPORT.md for the test sample. A checked data structure is not educator approval. Written questions recur across paper arrangements.
 
-| Class | Books | Contents | Class 8 guides | Earlier lessons | Exercise answers |
+| Class | Books | Contents | Study guides | Earlier lessons | Exercise answers |
 |---|---:|---:|---:|---:|---:|
 | 1 | 1 | 48 | 0 | 0 | 0 |
 | 2 | 1 | 38 | 0 | 0 | 0 |
@@ -17,7 +17,7 @@ Testing distinguishes structured Class 8 records from the earlier reader and fro
 | 7 | 1 | 0 | 0 | 0 | 0 |
 | 8 | 20 | 207 | 92 | 0 | 157 |
 | 9 | 6 | 76 | 0 | 2 | 0 |
-| 10 | 13 | 141 | 0 | 5 | 0 |
+| 10 | 13 | 141 | 13 | 5 | 46 |
 | 11 | 16 | 185 | 0 | 4 | 0 |
 | 12 | 21 | 211 | 0 | 4 | 0 |
 
@@ -756,12 +756,12 @@ Contents pending. No chapter coverage confirmed.
 
 | Entry | Title | Solutions | Notes | Concepts | Written prompts | MCQs | Other quiz tasks | Papers | Test scope |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | Linear Equations in Two Variables | — | Draft | Draft | 1 | 2 | — | — | Reader inventory |
-| 2 | Quadratic Equations | — | Draft | Draft | 1 | 2 | — | — | Reader inventory |
-| 3 | Arithmetic Progression | — | Draft | Draft | 1 | 2 | — | — | Reader inventory |
-| 4 | Financial Planning | — | — | — | — | — | — | — | Index only |
-| 5 | Probability | — | — | — | — | — | — | — | Index only |
-| 6 | Statistics | — | — | — | — | — | — | — | Index only |
+| 1 | Linear Equations in Two Variables | 16 | Draft | Draft | 3 | 4 | — | 1 | Data checks |
+| 2 | Quadratic Equations | 3 | Draft | Draft | 3 | 4 | — | 1 | Data checks |
+| 3 | Arithmetic Progression | 3 | Draft | Draft | 3 | 4 | — | 1 | Data checks |
+| 4 | Financial Planning | 3 | Draft | Draft | 2 | 4 | — | 1 | Data checks |
+| 5 | Probability | 2 | Draft | Draft | 2 | 4 | — | 1 | Data checks |
+| 6 | Statistics | 2 | Draft | Draft | 2 | 4 | — | 1 | Data checks |
 
 ## Class 10 · Mathematics · II · English · English
 
@@ -769,13 +769,13 @@ Contents pending. No chapter coverage confirmed.
 
 | Entry | Title | Solutions | Notes | Concepts | Written prompts | MCQs | Other quiz tasks | Papers | Test scope |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | Similarity | — | — | — | — | — | — | — | Index only |
-| 2 | Pythagoras Theorem | — | — | — | — | — | — | — | Index only |
-| 3 | Circle | — | — | — | — | — | — | — | Index only |
-| 4 | Geometric Constructions | — | — | — | — | — | — | — | Index only |
-| 5 | Co-ordinate Geometry | — | — | — | — | — | — | — | Index only |
-| 6 | Trigonometry | — | — | — | — | — | — | — | Index only |
-| 7 | Mensuration | — | — | — | — | — | — | — | Index only |
+| 1 | Similarity | 3 | Draft | Draft | 2 | 4 | — | 1 | Data checks |
+| 2 | Pythagoras Theorem | 2 | Draft | Draft | 2 | 4 | — | 1 | Data checks |
+| 3 | Circle | 4 | Draft | Draft | 2 | 4 | — | 1 | Data checks |
+| 4 | Geometric Constructions | 2 | Draft | Draft | 2 | 4 | — | 1 | Data checks |
+| 5 | Co-ordinate Geometry | 2 | Draft | Draft | 2 | 4 | — | 1 | Data checks |
+| 6 | Trigonometry | 2 | Draft | Draft | 2 | 4 | — | 1 | Data checks |
+| 7 | Mensuration | 2 | Draft | Draft | 2 | 4 | — | 1 | Data checks |
 
 ## Class 10 · History and Political Science · English · English
 

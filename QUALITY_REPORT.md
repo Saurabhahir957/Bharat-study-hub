@@ -1,0 +1,14 @@
+# Maharashtra SSC Mathematics · 27 December 2026
+
+Two Balbharati English-medium books, 13 ordered chapters and 65 exercise-set starting pages were checked against publisher text. The document named Maharashtra Board Curriculum Dataset in Drive was available as a native Google Doc. Its SSC maths ordering matched. We extracted 19 registry leads and 13 JSON sections. The HSC biology pilot (including 12 proposed solutions and 10 MCQs) remains private in the ignored .cache/gemini-review.json for a later source and licensing check. It is excluded from counts, builds and commits. The secondary claims about schedules, marks, passing rules and current textbook prescription were withheld.
+
+New learner materials include 13 guides, 46 selected worked subparts, 52 MCQs, 13 recall cards, four interactive diagrams and 13 independent five-mark papers with 26 questions. Of 65 indexed sets, 51 have no worked answer here. A covered set can be partial. No official PYQs or full-syllabus mocks are claimed. See docs/sscEvidence.md for four question banks.
+
+An independent AI check covered the initial 33 exercise references, arithmetic of the notes, cards, diagram models, MCQs and written keys. We clarified one construction distractor, specified an arithmetic progression and replaced a repeated GST calculation. Thirteen additional answers for Practice Sets 1.1 and 1.2 were compared with the publisher exercises and answer key. Educator approval and academic-year applicability remain pending for all chapters.
+
+## Checks run
+
+- npm run lint, npm run typecheck, npm run coverage, node tests/mh-content.mjs, npm run test:data and npm run test:study passed. Database tests use local PGlite fixtures. npm audit found zero known vulnerabilities.
+- sh scripts/build-preview.sh built 167 routes and 404. node tests/inventory.mjs and npm run test:seo passed.
+- npm test checked 167 pages and 5,768 internal links. npm run test:sweep reported no errors. node tests/mh-ui.mjs passed including Class 8 print, search and progress. These general checks began on the first SSC build.
+- On the updated build, node tests/ssc.mjs passed all 13 English maths chapter flows at 320px, 46 solution displays, four slider changes, 52 quiz choices with explanations, reload persistence, paper keys and a scoped axe scan on Arithmetic Progression. The first test selected a hidden option, corrected to target the visible heading. Console error collection returned no errors. Chromium only for these runs. No exhaustive accessibility, live PostgreSQL or full external link audit is claimed.

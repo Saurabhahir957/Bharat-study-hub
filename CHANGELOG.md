@@ -1,5 +1,10 @@
 # Changelog
 
+## 27 December 2026 · SSC update
+
+Added Class 10 Maharashtra maths English study room, question bank and exercise links, interactive revision and a local incremental study importer.
+
+
 ## Class 8 Marathi study materials
 
 - Added learning guides, selected solutions, quiz activities and printable papers for Marathi-medium mathematics chapters 1–8.

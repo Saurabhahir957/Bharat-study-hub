@@ -22,7 +22,11 @@
     "test:sweep": "node tests/sweep.mjs",
     "editor": "node scripts/editor.mjs",
     "test:phase2": "node tests/phase2.mjs",
-    "test:editor": "node tests/editor.mjs"
+    "test:editor": "node tests/editor.mjs",
+    "study": "node scripts/study.mjs",
+    "prebuild": "npm run study",
+    "study:queue": "node scripts/study-queue.mjs",
+    "test:study": "node tests/study.mjs"
   },
   "dependencies": {
     "@fontsource-variable/plus-jakarta-sans": "^5.3.1",

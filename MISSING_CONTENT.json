@@ -1,0 +1,6079 @@
+{
+  "uncovered": [
+    "mh-1003000608:1:Practice Set 1.3",
+    "mh-1003000608:1:Practice Set 1.4",
+    "mh-1003000608:1:Practice Set 1.5",
+    "mh-1003000608:1:Problem Set 1",
+    "mh-1003000608:2:Practice Set 2.2",
+    "mh-1003000608:2:Practice Set 2.3",
+    "mh-1003000608:2:Practice Set 2.4",
+    "mh-1003000608:2:Practice Set 2.5",
+    "mh-1003000608:2:Practice Set 2.6",
+    "mh-1003000608:2:Problem Set 2",
+    "mh-1003000608:3:Practice Set 3.2",
+    "mh-1003000608:3:Practice Set 3.3",
+    "mh-1003000608:3:Practice Set 3.4",
+    "mh-1003000608:3:Problem Set 3",
+    "mh-1003000608:4:Practice Set 4.2",
+    "mh-1003000608:4:Practice Set 4.3",
+    "mh-1003000608:4:Practice Set 4.4",
+    "mh-1003000608:4:Problem Set 4A",
+    "mh-1003000608:4:Problem Set 4B",
+    "mh-1003000608:5:Practice Set 5.2",
+    "mh-1003000608:5:Practice Set 5.3",
+    "mh-1003000608:5:Practice Set 5.4",
+    "mh-1003000608:5:Problem Set 5",
+    "mh-1003000608:6:Practice Set 6.2",
+    "mh-1003000608:6:Practice Set 6.3",
+    "mh-1003000608:6:Practice Set 6.4",
+    "mh-1003000608:6:Practice Set 6.5",
+    "mh-1003000608:6:Practice Set 6.6",
+    "mh-1003000608:6:Miscellaneous Problems - 6",
+    "mh-1003000609:1:Practice Set 1.2",
+    "mh-1003000609:1:Practice Set 1.3",
+    "mh-1003000609:1:Practice Set 1.4",
+    "mh-1003000609:1:Problem Set 1",
+    "mh-1003000609:2:Practice Set 2.2",
+    "mh-1003000609:2:Problem Set 2",
+    "mh-1003000609:3:Practice Set 3.2",
+    "mh-1003000609:3:Practice Set 3.3",
+    "mh-1003000609:3:Practice Set 3.4",
+    "mh-1003000609:3:Practice Set 3.5",
+    "mh-1003000609:3:Problem Set 3",
+    "mh-1003000609:4:Practice Set 4.2",
+    "mh-1003000609:4:Problem Set 4",
+    "mh-1003000609:5:Practice Set 5.2",
+    "mh-1003000609:5:Practice Set 5.3",
+    "mh-1003000609:5:Problem Set 5",
+    "mh-1003000609:6:Practice Set 6.2",
+    "mh-1003000609:6:Problem Set 6",
+    "mh-1003000609:7:Practice Set 7.2",
+    "mh-1003000609:7:Practice Set 7.3",
+    "mh-1003000609:7:Practice Set 7.4",
+    "mh-1003000609:7:Problem Set 7"
+  ],
+  "scope": "Catalogued Maharashtra study room only. First value is chapter position followed by absent categories. All entries require full exercise, PYQ, session and educator verification. Earlier reader lessons tracked separately.",
+  "missing": [
+    {
+      "book": "mh-902000609",
+      "grade": 9,
+      "subject": "Mathematics",
+      "medium": [
+        "Hindi"
+      ],
+      "indexPending": false,
+      "chapters": [
+        [
+          1,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          2,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          3,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          4,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          5,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          6,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          7,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          8,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          9,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ]
+      ]
+    },
+    {
+      "book": "mh-903000608",
+      "grade": 9,
+      "subject": "Mathematics",
+      "medium": [
+        "English"
+      ],
+      "indexPending": false,
+      "chapters": [
+        [
+          1,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          2,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          3,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          4,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          5,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          6,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          7,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ]
+      ]
+    },
+    {
+      "book": "mh-903010491",
+      "grade": 9,
+      "subject": "History and Political Science",
+      "medium": [
+        "English"
+      ],
+      "indexPending": false,
+      "chapters": [
+        [
+          1,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          2,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          3,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          4,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          5,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          6,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          7,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          8,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          9,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          10,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ]
+      ]
+    },
+    {
+      "book": "mh-903020011",
+      "grade": 9,
+      "subject": "Geography",
+      "medium": [
+        "English"
+      ],
+      "indexPending": false,
+      "chapters": [
+        [
+          1,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          2,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          3,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          4,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          5,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          6,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          7,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          8,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          9,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          10,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          11,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          12,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ]
+      ]
+    },
+    {
+      "book": "mh-903020456",
+      "grade": 9,
+      "subject": "Science and Technology",
+      "medium": [
+        "English"
+      ],
+      "indexPending": false,
+      "chapters": [
+        [
+          1,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          2,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          3,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          4,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          5,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          6,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          7,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          8,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          9,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          10,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          11,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          12,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          13,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          14,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          15,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          16,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          17,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          18,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ]
+      ]
+    },
+    {
+      "book": "mh-903030024",
+      "grade": 9,
+      "subject": "English",
+      "medium": [
+        "English"
+      ],
+      "indexPending": false,
+      "chapters": [
+        [
+          1,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          2,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          3,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          4,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          5,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          6,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          7,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          8,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          9,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          10,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          11,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          12,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          13,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          14,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          15,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          16,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          17,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          18,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          19,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          20,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ]
+      ]
+    },
+    {
+      "book": "mh-1001000608",
+      "grade": 10,
+      "subject": "Mathematics",
+      "medium": [
+        "Marathi"
+      ],
+      "indexPending": false,
+      "chapters": [
+        [
+          1,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          2,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          3,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          4,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          5,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          6,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ]
+      ]
+    },
+    {
+      "book": "mh-1001000609",
+      "grade": 10,
+      "subject": "Mathematics",
+      "medium": [
+        "Marathi"
+      ],
+      "indexPending": false,
+      "chapters": [
+        [
+          1,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          2,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          3,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          4,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          5,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          6,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ]
+      ]
+    },
+    {
+      "book": "mh-1001030024",
+      "grade": 10,
+      "subject": "Marathi",
+      "medium": [
+        "Marathi"
+      ],
+      "indexPending": false,
+      "chapters": [
+        [
+          1,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          2,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ]
+      ]
+    },
+    {
+      "book": "mh-1002000609",
+      "grade": 10,
+      "subject": "Mathematics",
+      "medium": [
+        "Hindi"
+      ],
+      "indexPending": false,
+      "chapters": [
+        [
+          1,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          2,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          3,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          4,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          5,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          6,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ]
+      ]
+    },
+    {
+      "book": "mh-1002030024",
+      "grade": 10,
+      "subject": "Hindi",
+      "medium": [
+        "Hindi"
+      ],
+      "indexPending": false,
+      "chapters": [
+        [
+          1,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          2,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          3,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          4,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          5,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          6,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          7,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          8,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          9,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          10,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          11,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          12,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          13,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          14,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          15,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          16,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          17,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          18,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          19,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          20,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          21,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          22,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          23,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          24,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ]
+      ]
+    },
+    {
+      "book": "mh-1002030027",
+      "grade": 10,
+      "subject": "Hindi",
+      "medium": [
+        "Hindi"
+      ],
+      "indexPending": false,
+      "chapters": [
+        [
+          1,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          2,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          3,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          4,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          5,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          6,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          7,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          8,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          9,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          10,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          11,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          12,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          13,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          14,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          15,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          16,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          17,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          18,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          19,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          20,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          21,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          22,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ]
+      ]
+    },
+    {
+      "book": "mh-1003000265",
+      "grade": 10,
+      "subject": "Science and Technology",
+      "medium": [
+        "English"
+      ],
+      "indexPending": false,
+      "chapters": [
+        [
+          1,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          2,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          3,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          4,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          5,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          6,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          7,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          8,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          9,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          10,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ]
+      ]
+    },
+    {
+      "book": "mh-1003000270",
+      "grade": 10,
+      "subject": "Science and Technology",
+      "medium": [
+        "English"
+      ],
+      "indexPending": false,
+      "chapters": [
+        [
+          1,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          2,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          3,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          4,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          5,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          6,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          7,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          8,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          9,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          10,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ]
+      ]
+    },
+    {
+      "book": "mh-1003000608",
+      "grade": 10,
+      "subject": "Mathematics",
+      "medium": [
+        "English"
+      ],
+      "indexPending": false,
+      "chapters": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ],
+        [
+          6
+        ]
+      ]
+    },
+    {
+      "book": "mh-1003000609",
+      "grade": 10,
+      "subject": "Mathematics",
+      "medium": [
+        "English"
+      ],
+      "indexPending": false,
+      "chapters": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ],
+        [
+          6
+        ],
+        [
+          7
+        ]
+      ]
+    },
+    {
+      "book": "mh-1003010491",
+      "grade": 10,
+      "subject": "History and Political Science",
+      "medium": [
+        "English"
+      ],
+      "indexPending": false,
+      "chapters": [
+        [
+          1,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          2,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          3,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          4,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          5,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          6,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          7,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          8,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          9,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ]
+      ]
+    },
+    {
+      "book": "mh-1003020011",
+      "grade": 10,
+      "subject": "Geography",
+      "medium": [
+        "English"
+      ],
+      "indexPending": false,
+      "chapters": [
+        [
+          1,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          2,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          3,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          4,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          5,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          6,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          7,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          8,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          9,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ]
+      ]
+    },
+    {
+      "book": "mh-1003030024",
+      "grade": 10,
+      "subject": "English",
+      "medium": [
+        "English"
+      ],
+      "indexPending": false,
+      "chapters": [
+        [
+          1,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          2,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          3,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          4,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          5,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          6,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          7,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          8,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          9,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          10,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          11,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          12,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          13,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          14,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          15,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          16,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          17,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          18,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          19,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          20,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          21,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          22,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          23,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          24,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ]
+      ]
+    },
+    {
+      "book": "mh-1103000662",
+      "grade": 11,
+      "subject": "Information Technology",
+      "medium": [
+        "English"
+      ],
+      "indexPending": false,
+      "chapters": [
+        [
+          1,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          2,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          3,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          4,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          5,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ]
+      ]
+    },
+    {
+      "book": "mh-1103010011",
+      "grade": 11,
+      "subject": "Geography",
+      "medium": [
+        "English"
+      ],
+      "indexPending": false,
+      "chapters": [
+        [
+          1,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          2,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          3,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          4,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          5,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          6,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          7,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          8,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          9,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ]
+      ]
+    },
+    {
+      "book": "mh-1103010503",
+      "grade": 11,
+      "subject": "Political Science",
+      "medium": [
+        "English"
+      ],
+      "indexPending": false,
+      "chapters": [
+        [
+          1,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          2,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          3,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          4,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          5,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          6,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          7,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          8,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          9,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          10,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ]
+      ]
+    },
+    {
+      "book": "mh-1103020029",
+      "grade": 11,
+      "subject": "Economics",
+      "medium": [
+        "English"
+      ],
+      "indexPending": false,
+      "chapters": [
+        [
+          1,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          2,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          3,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          4,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          5,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          6,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          7,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          8,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          9,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          10,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ]
+      ]
+    },
+    {
+      "book": "mh-1103020415",
+      "grade": 11,
+      "subject": "Physics",
+      "medium": [
+        "English"
+      ],
+      "indexPending": false,
+      "chapters": [
+        [
+          1,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          2,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          3,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          4,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          5,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          6,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          7,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          8,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          9,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          10,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          11,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          12,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          13,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          14,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ]
+      ]
+    },
+    {
+      "book": "mh-1103020417",
+      "grade": 11,
+      "subject": "Secretarial Practice",
+      "medium": [
+        "English"
+      ],
+      "indexPending": false,
+      "chapters": [
+        [
+          1,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          2,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          3,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          4,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          5,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          6,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          7,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          8,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          9,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          10,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          11,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          12,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ]
+      ]
+    },
+    {
+      "book": "mh-1103020422",
+      "grade": 11,
+      "subject": "Co-operation",
+      "medium": [
+        "English"
+      ],
+      "indexPending": false,
+      "chapters": [
+        [
+          1,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          2,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          3,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          4,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          5,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          6,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          7,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          8,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          9,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          10,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ]
+      ]
+    },
+    {
+      "book": "mh-1103020423",
+      "grade": 11,
+      "subject": "Mathematics and Statistics",
+      "medium": [
+        "English"
+      ],
+      "indexPending": false,
+      "chapters": [
+        [
+          1,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          2,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          3,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          4,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          5,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          6,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          7,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          8,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          9,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ]
+      ]
+    },
+    {
+      "book": "mh-1103020424",
+      "grade": 11,
+      "subject": "Mathematics and Statistics",
+      "medium": [
+        "English"
+      ],
+      "indexPending": false,
+      "chapters": [
+        [
+          1,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          2,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          3,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          4,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          5,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          6,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          7,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          8,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          9,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ]
+      ]
+    },
+    {
+      "book": "mh-1103020425",
+      "grade": 11,
+      "subject": "Accountancy",
+      "medium": [
+        "English"
+      ],
+      "indexPending": false,
+      "chapters": [
+        [
+          1,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          2,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          3,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          4,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          5,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          6,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          7,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          8,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          9,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          10,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ]
+      ]
+    },
+    {
+      "book": "mh-1103030414",
+      "grade": 11,
+      "subject": "Chemistry",
+      "medium": [
+        "English"
+      ],
+      "indexPending": false,
+      "chapters": [
+        [
+          1,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          2,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          3,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          4,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          5,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          6,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          7,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          8,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          9,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          10,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          11,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          12,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          13,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          14,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          15,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          16,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ]
+      ]
+    },
+    {
+      "book": "mh-1103030418",
+      "grade": 11,
+      "subject": "Mathematics and Statistics",
+      "medium": [
+        "English"
+      ],
+      "indexPending": false,
+      "chapters": [
+        [
+          1,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          2,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          3,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          4,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          5,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          6,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          7,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          8,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          9,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ]
+      ]
+    },
+    {
+      "book": "mh-1103030419",
+      "grade": 11,
+      "subject": "Mathematics and Statistics",
+      "medium": [
+        "English"
+      ],
+      "indexPending": false,
+      "chapters": [
+        [
+          1,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          2,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          3,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          4,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          5,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          6,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          7,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          8,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          9,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ]
+      ]
+    },
+    {
+      "book": "mh-1103030421",
+      "grade": 11,
+      "subject": "Biology",
+      "medium": [
+        "English"
+      ],
+      "indexPending": false,
+      "chapters": [
+        [
+          1,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          2,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          3,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          4,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          5,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          6,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          7,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          8,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          9,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          10,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          11,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          12,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          13,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          14,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          15,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          16,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ]
+      ]
+    },
+    {
+      "book": "mh-1103040026",
+      "grade": 11,
+      "subject": "English",
+      "medium": [
+        "English"
+      ],
+      "indexPending": false,
+      "chapters": [
+        [
+          1,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          2,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          3,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          4,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          5,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          6,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          7,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          8,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          9,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          10,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          11,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          12,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          13,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          14,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          15,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          16,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          17,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          18,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          19,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          20,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          21,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ]
+      ]
+    },
+    {
+      "book": "mh-1201010503",
+      "grade": 12,
+      "subject": "Political Science",
+      "medium": [
+        "Marathi"
+      ],
+      "indexPending": false,
+      "chapters": [
+        [
+          1,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          2,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          3,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          4,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          5,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          6,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ]
+      ]
+    },
+    {
+      "book": "mh-1201020416",
+      "grade": 12,
+      "subject": "Organisation of Commerce and Management",
+      "medium": [
+        "Marathi"
+      ],
+      "indexPending": false,
+      "chapters": [
+        [
+          1,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          2,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          3,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          4,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          5,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          6,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          7,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          8,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ]
+      ]
+    },
+    {
+      "book": "mh-1203010011",
+      "grade": 12,
+      "subject": "Geography",
+      "medium": [
+        "English"
+      ],
+      "indexPending": false,
+      "chapters": [
+        [
+          1,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          2,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          3,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          4,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          5,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          6,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          7,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          8,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ]
+      ]
+    },
+    {
+      "book": "mh-1203010498",
+      "grade": 12,
+      "subject": "Information Technology",
+      "medium": [
+        "English"
+      ],
+      "indexPending": false,
+      "chapters": [
+        [
+          1,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          2,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          3,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          4,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          5,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          6,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ]
+      ]
+    },
+    {
+      "book": "mh-1203010499",
+      "grade": 12,
+      "subject": "Information Technology",
+      "medium": [
+        "English"
+      ],
+      "indexPending": false,
+      "chapters": [
+        [
+          1,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          2,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          3,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          4,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          5,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          6,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ]
+      ]
+    },
+    {
+      "book": "mh-1203010500",
+      "grade": 12,
+      "subject": "Information Technology",
+      "medium": [
+        "English"
+      ],
+      "indexPending": false,
+      "chapters": [
+        [
+          1,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          2,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          3,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          4,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          5,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          6,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ]
+      ]
+    },
+    {
+      "book": "mh-1203010502",
+      "grade": 12,
+      "subject": "Geology",
+      "medium": [
+        "English"
+      ],
+      "indexPending": false,
+      "chapters": [
+        [
+          1,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          2,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          3,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          4,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          5,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          6,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          7,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          8,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ]
+      ]
+    },
+    {
+      "book": "mh-1203020009",
+      "grade": 12,
+      "subject": "History",
+      "medium": [
+        "English"
+      ],
+      "indexPending": false,
+      "chapters": [
+        [
+          1,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          2,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          3,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          4,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          5,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          6,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          7,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          8,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          9,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          10,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          11,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          12,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ]
+      ]
+    },
+    {
+      "book": "mh-1203020029",
+      "grade": 12,
+      "subject": "Economics",
+      "medium": [
+        "English"
+      ],
+      "indexPending": false,
+      "chapters": [
+        [
+          1,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          2,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          3,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          4,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          5,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          6,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          7,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          8,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          9,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          10,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          11,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ]
+      ]
+    },
+    {
+      "book": "mh-1203020416",
+      "grade": 12,
+      "subject": "Organisation of Commerce and Management",
+      "medium": [
+        "English"
+      ],
+      "indexPending": false,
+      "chapters": [
+        [
+          1,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          2,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          3,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          4,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          5,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          6,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          7,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          8,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ]
+      ]
+    },
+    {
+      "book": "mh-1203020417",
+      "grade": 12,
+      "subject": "Secretarial Practice",
+      "medium": [
+        "English"
+      ],
+      "indexPending": false,
+      "chapters": [
+        [
+          1,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          2,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          3,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          4,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          5,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          6,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          7,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          8,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          9,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          10,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          11,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          12,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ]
+      ]
+    },
+    {
+      "book": "mh-1203020423",
+      "grade": 12,
+      "subject": "Mathematics and Statistics",
+      "medium": [
+        "English"
+      ],
+      "indexPending": false,
+      "chapters": [
+        [
+          1,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          2,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          3,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          4,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          5,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          6,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          7,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ]
+      ]
+    },
+    {
+      "book": "mh-1203020424",
+      "grade": 12,
+      "subject": "Mathematics and Statistics",
+      "medium": [
+        "English"
+      ],
+      "indexPending": false,
+      "chapters": [
+        [
+          1,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          2,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          3,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          4,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          5,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          6,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          7,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          8,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ]
+      ]
+    },
+    {
+      "book": "mh-1203020425",
+      "grade": 12,
+      "subject": "Accountancy",
+      "medium": [
+        "English"
+      ],
+      "indexPending": false,
+      "chapters": [
+        [
+          1,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          2,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          3,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          4,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          5,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          6,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          7,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          8,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          9,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          10,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ]
+      ]
+    },
+    {
+      "book": "mh-1203030414",
+      "grade": 12,
+      "subject": "Chemistry",
+      "medium": [
+        "English"
+      ],
+      "indexPending": false,
+      "chapters": [
+        [
+          1,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          2,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          3,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          4,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          5,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          6,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          7,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          8,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          9,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          10,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          11,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          12,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          13,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          14,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          15,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          16,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ]
+      ]
+    },
+    {
+      "book": "mh-1203030418",
+      "grade": 12,
+      "subject": "Mathematics and Statistics",
+      "medium": [
+        "English"
+      ],
+      "indexPending": false,
+      "chapters": [
+        [
+          1,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          2,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          3,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          4,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          5,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          6,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          7,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          8,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ]
+      ]
+    },
+    {
+      "book": "mh-1203030419",
+      "grade": 12,
+      "subject": "Mathematics and Statistics",
+      "medium": [
+        "English"
+      ],
+      "indexPending": false,
+      "chapters": [
+        [
+          1,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          2,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          3,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          4,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          5,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          6,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          7,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          8,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ]
+      ]
+    },
+    {
+      "book": "mh-1203030421",
+      "grade": 12,
+      "subject": "Biology",
+      "medium": [
+        "English"
+      ],
+      "indexPending": false,
+      "chapters": [
+        [
+          1,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          2,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          3,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          4,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          5,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          6,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          7,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          8,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          9,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          10,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          11,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          12,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          13,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          14,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          15,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ]
+      ]
+    },
+    {
+      "book": "mh-1203040026",
+      "grade": 12,
+      "subject": "English",
+      "medium": [
+        "English"
+      ],
+      "indexPending": false,
+      "chapters": [
+        [
+          1,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          2,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          3,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          4,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          5,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          6,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          7,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          8,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          9,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          10,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          11,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          12,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          13,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          14,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          15,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          16,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          17,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          18,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          19,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          20,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          21,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          22,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          23,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          24,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          25,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          26,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ]
+      ]
+    },
+    {
+      "book": "mh-1203020415",
+      "grade": 12,
+      "subject": "Physics",
+      "medium": [
+        "English"
+      ],
+      "indexPending": false,
+      "chapters": [
+        [
+          1,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          2,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          3,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          4,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          5,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          6,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          7,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          8,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          9,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          10,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          11,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          12,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          13,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          14,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          15,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          16,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ]
+      ]
+    },
+    {
+      "book": "mh-1103020009",
+      "grade": 11,
+      "subject": "History",
+      "medium": [
+        "English"
+      ],
+      "indexPending": false,
+      "chapters": [
+        [
+          1,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          2,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          3,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          4,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          5,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          6,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          7,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          8,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          9,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          10,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          11,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          12,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          13,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          14,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          15,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          16,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ]
+      ]
+    },
+    {
+      "book": "mh-1203010504",
+      "grade": 12,
+      "subject": "Sociology",
+      "medium": [
+        "English"
+      ],
+      "indexPending": false,
+      "chapters": [
+        [
+          1,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          2,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          3,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          4,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          5,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          6,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ]
+      ]
+    },
+    {
+      "book": "mh8-math",
+      "grade": 8,
+      "subject": "Mathematics",
+      "medium": [
+        "English"
+      ],
+      "indexPending": false,
+      "chapters": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ],
+        [
+          6
+        ],
+        [
+          7
+        ],
+        [
+          8
+        ],
+        [
+          9
+        ],
+        [
+          10
+        ],
+        [
+          11
+        ],
+        [
+          12
+        ],
+        [
+          13
+        ],
+        [
+          14
+        ],
+        [
+          15
+        ],
+        [
+          16
+        ],
+        [
+          17
+        ]
+      ]
+    },
+    {
+      "book": "mh8-science",
+      "grade": 8,
+      "subject": "General Science",
+      "medium": [
+        "English"
+      ],
+      "indexPending": false,
+      "chapters": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ],
+        [
+          6
+        ],
+        [
+          7
+        ],
+        [
+          8
+        ],
+        [
+          9
+        ],
+        [
+          10
+        ],
+        [
+          11
+        ],
+        [
+          12
+        ],
+        [
+          13
+        ],
+        [
+          14
+        ],
+        [
+          15
+        ],
+        [
+          16
+        ],
+        [
+          17
+        ],
+        [
+          18
+        ],
+        [
+          19
+        ]
+      ]
+    },
+    {
+      "book": "mh8-geo",
+      "grade": 8,
+      "subject": "Geography",
+      "medium": [
+        "English"
+      ],
+      "indexPending": false,
+      "chapters": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ],
+        [
+          6
+        ],
+        [
+          7
+        ],
+        [
+          8
+        ],
+        [
+          9
+        ],
+        [
+          10
+        ]
+      ]
+    },
+    {
+      "book": "mh8-history",
+      "grade": 8,
+      "subject": "History and Civics",
+      "medium": [
+        "English"
+      ],
+      "indexPending": false,
+      "chapters": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ],
+        [
+          6
+        ],
+        [
+          7
+        ],
+        [
+          8
+        ],
+        [
+          9
+        ],
+        [
+          10
+        ],
+        [
+          11
+        ],
+        [
+          12
+        ],
+        [
+          13
+        ],
+        [
+          14
+        ],
+        [
+          15
+        ],
+        [
+          16
+        ],
+        [
+          17
+        ],
+        [
+          18
+        ],
+        [
+          19
+        ],
+        [
+          20
+        ]
+      ]
+    },
+    {
+      "book": "mh8-english",
+      "grade": 8,
+      "subject": "English",
+      "medium": [
+        "English"
+      ],
+      "indexPending": false,
+      "chapters": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ],
+        [
+          6
+        ],
+        [
+          7
+        ],
+        [
+          8
+        ],
+        [
+          9
+        ],
+        [
+          10
+        ],
+        [
+          11
+        ],
+        [
+          12
+        ],
+        [
+          13
+        ],
+        [
+          14
+        ],
+        [
+          15
+        ],
+        [
+          16
+        ],
+        [
+          17
+        ],
+        [
+          18
+        ]
+      ]
+    },
+    {
+      "book": "mh-801020004",
+      "grade": 8,
+      "subject": "Mathematics",
+      "medium": [
+        "Marathi"
+      ],
+      "indexPending": false,
+      "chapters": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ],
+        [
+          6
+        ],
+        [
+          7
+        ],
+        [
+          8
+        ],
+        [
+          9,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          10,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          11,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          12,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          13,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          14,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          15,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          16,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          17,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ]
+      ]
+    },
+    {
+      "book": "mh-802020004",
+      "grade": 8,
+      "subject": "Mathematics",
+      "medium": [
+        "Hindi"
+      ],
+      "indexPending": false,
+      "chapters": [
+        [
+          1,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          2,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          3,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          4,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          5,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          6,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          7,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          8,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          9,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          10,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          11,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          12,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          13,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          14,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          15,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          16,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          17,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ]
+      ]
+    },
+    {
+      "book": "mh-801020012",
+      "grade": 8,
+      "subject": "General Science",
+      "medium": [
+        "Marathi"
+      ],
+      "indexPending": false,
+      "chapters": [
+        [
+          1,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          2,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          3,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          4,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          5,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          6,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          7,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          8,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          9,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          10,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          11,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          12,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          13,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          14,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          15,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          16,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          17,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          18,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          19,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ]
+      ]
+    },
+    {
+      "book": "mh-802020012",
+      "grade": 8,
+      "subject": "General Science",
+      "medium": [
+        "Hindi"
+      ],
+      "indexPending": false,
+      "chapters": [
+        [
+          1,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          2,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          3,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          4,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          5,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          6,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          7,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          8,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          9,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          10,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          11,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          12,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          13,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          14,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          15,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          16,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          17,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          18,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          19,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ]
+      ]
+    },
+    {
+      "book": "mh-801020011",
+      "grade": 8,
+      "subject": "Geography",
+      "medium": [
+        "Marathi"
+      ],
+      "indexPending": false,
+      "chapters": [
+        [
+          1,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          2,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          3,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          4,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          5,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          6,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          7,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          8,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          9,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          10,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ]
+      ]
+    },
+    {
+      "book": "mh-802020011",
+      "grade": 8,
+      "subject": "Geography",
+      "medium": [
+        "Hindi"
+      ],
+      "indexPending": true,
+      "chapters": []
+    },
+    {
+      "book": "mh-801000584",
+      "grade": 8,
+      "subject": "History and Civics",
+      "medium": [
+        "Marathi"
+      ],
+      "indexPending": false,
+      "chapters": [
+        [
+          1,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          2,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          3,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          4,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          5,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          6,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          7,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          8,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          9,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          10,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          11,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          12,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          13,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          14,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          15,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          16,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          17,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          18,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          19,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          20,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ]
+      ]
+    },
+    {
+      "book": "mh-802000584",
+      "grade": 8,
+      "subject": "History and Civics",
+      "medium": [
+        "Hindi"
+      ],
+      "indexPending": true,
+      "chapters": []
+    },
+    {
+      "book": "mh-801020001",
+      "grade": 8,
+      "subject": "Marathi",
+      "medium": [
+        "Marathi"
+      ],
+      "indexPending": false,
+      "chapters": [
+        [
+          1,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          2,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          3,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          4,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          5,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          6,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          7,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          8,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          9,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          10,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          11,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          12,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          13,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          14,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          15,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          16,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          17,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          18,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          19,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          20,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          21,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ]
+      ]
+    },
+    {
+      "book": "mh-804020004",
+      "grade": 8,
+      "subject": "Mathematics",
+      "medium": [
+        "Urdu"
+      ],
+      "indexPending": true,
+      "chapters": []
+    },
+    {
+      "book": "mh-806020004",
+      "grade": 8,
+      "subject": "Mathematics",
+      "medium": [
+        "Kannada"
+      ],
+      "indexPending": true,
+      "chapters": []
+    },
+    {
+      "book": "mh-805020004",
+      "grade": 8,
+      "subject": "Mathematics",
+      "medium": [
+        "Gujarati"
+      ],
+      "indexPending": true,
+      "chapters": []
+    },
+    {
+      "book": "mh-807020004",
+      "grade": 8,
+      "subject": "Mathematics",
+      "medium": [
+        "Sindhi"
+      ],
+      "indexPending": true,
+      "chapters": []
+    },
+    {
+      "book": "mh-809020004",
+      "grade": 8,
+      "subject": "Mathematics",
+      "medium": [
+        "Telugu"
+      ],
+      "indexPending": true,
+      "chapters": []
+    },
+    {
+      "book": "mh-811020004",
+      "grade": 8,
+      "subject": "Mathematics",
+      "medium": [
+        "Bengali"
+      ],
+      "indexPending": true,
+      "chapters": []
+    },
+    {
+      "book": "mh-103030004",
+      "grade": 1,
+      "subject": "Mathematics",
+      "medium": [
+        "English"
+      ],
+      "indexPending": false,
+      "chapters": [
+        [
+          1,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          2,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          3,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          4,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          5,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          6,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          7,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          8,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          9,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          10,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          11,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          12,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          13,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          14,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          15,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          16,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          17,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          18,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          19,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          20,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          21,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          22,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          23,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          24,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          25,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          26,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          27,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          28,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          29,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          30,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          31,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          32,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          33,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          34,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          35,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          36,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          37,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          38,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          39,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          40,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          41,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          42,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          43,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          44,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          45,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          46,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          47,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          48,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ]
+      ]
+    },
+    {
+      "book": "mh-203030004",
+      "grade": 2,
+      "subject": "Mathematics",
+      "medium": [
+        "English"
+      ],
+      "indexPending": false,
+      "chapters": [
+        [
+          1,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          2,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          3,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          4,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          5,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          6,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          7,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          8,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          9,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          10,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          11,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          12,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          13,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          14,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          15,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          16,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          17,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          18,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          19,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          20,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          21,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          22,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          23,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          24,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          25,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          26,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          27,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          28,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          29,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          30,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          31,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          32,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          33,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          34,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          35,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          36,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          37,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ],
+        [
+          38,
+          "study room notes and quiz",
+          "solutions",
+          "papers"
+        ]
+      ]
+    },
+    {
+      "book": "mh-303020004",
+      "grade": 3,
+      "subject": "Mathematics",
+      "medium": [
+        "English"
+      ],
+      "indexPending": true,
+      "chapters": []
+    },
+    {
+      "book": "mh-403020004",
+      "grade": 4,
+      "subject": "Mathematics",
+      "medium": [
+        "English"
+      ],
+      "indexPending": true,
+      "chapters": []
+    },
+    {
+      "book": "mh-503020004",
+      "grade": 5,
+      "subject": "Mathematics",
+      "medium": [
+        "English"
+      ],
+      "indexPending": true,
+      "chapters": []
+    },
+    {
+      "book": "mh-603020004",
+      "grade": 6,
+      "subject": "Mathematics",
+      "medium": [
+        "English"
+      ],
+      "indexPending": true,
+      "chapters": []
+    },
+    {
+      "book": "mh-703020004",
+      "grade": 7,
+      "subject": "Mathematics",
+      "medium": [
+        "English"
+      ],
+      "indexPending": true,
+      "chapters": []
+    }
+  ]
+}

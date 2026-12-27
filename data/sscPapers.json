@@ -1,0 +1,314 @@
+[
+  {
+    "id": "mh-1003000608-ch1",
+    "book": "mh-1003000608",
+    "title": "Linear Equations in Two Variables · Written practice",
+    "chapters": [
+      1
+    ],
+    "minutes": 12,
+    "level": "Mixed",
+    "questions": [
+      {
+        "prompt": "Do 3x − y = 4 and 6x − 2y = 11 have a common solution? Justify.",
+        "answer": "Doubling the first equation gives 6x − 2y = 8. The same expression cannot also equal 11. The lines are parallel and distinct, so there is no solution.",
+        "marks": 2,
+        "rubric": "1 mark · Compare the equations after scaling. 1 mark · Explain why the constants rule out a solution."
+      },
+      {
+        "prompt": "A hall has 24 occupied seats. Adult tickets cost ₹60 and student tickets ₹35. Receipts total ₹990. Find each ticket count and check it.",
+        "answer": "Let a and s be the adult and student counts. Then a + s = 24 and 60a + 35s = 990. Subtract 35 times the first equation from the second to get 25a = 150. Thus a = 6 and s = 18. Check 6 × 60 + 18 × 35 = 360 + 630 = 990.",
+        "marks": 3,
+        "rubric": "1 mark · Set up both equations. 1 mark · Eliminate one variable and solve. 1 mark · Give both counts and check receipts."
+      }
+    ]
+  },
+  {
+    "id": "mh-1003000608-ch2",
+    "book": "mh-1003000608",
+    "title": "Quadratic Equations · Written practice",
+    "chapters": [
+      2
+    ],
+    "minutes": 12,
+    "level": "Mixed",
+    "questions": [
+      {
+        "prompt": "Find k if x² − 12x + k = 0 has equal real roots. Give the repeated root.",
+        "answer": "Equal roots require discriminant 144 − 4k = 0, giving k = 36. Then (x − 6)² = 0, so the repeated root is 6.",
+        "marks": 2,
+        "rubric": "1 mark · Use the zero discriminant or a perfect square. 1 mark · Find k and the repeated root."
+      },
+      {
+        "prompt": "A rectangular display has area 108 cm². Its length exceeds its width by 3 cm. Solve for both dimensions.",
+        "answer": "For width w cm, w(w + 3) = 108. Factor w² + 3w − 108 = (w + 12)(w − 9) = 0. Reject −12 cm since a width must be positive. The width is 9 cm and the length is 12 cm.",
+        "marks": 3,
+        "rubric": "1 mark · Form the quadratic. 1 mark · Obtain both roots. 1 mark · Reject the negative root and state dimensions."
+      }
+    ]
+  },
+  {
+    "id": "mh-1003000608-ch3",
+    "book": "mh-1003000608",
+    "title": "Arithmetic Progression · Written practice",
+    "chapters": [
+      3
+    ],
+    "minutes": 12,
+    "level": "Mixed",
+    "questions": [
+      {
+        "prompt": "In an arithmetic progression the fourth term is 17 and the ninth is 42. Find the common difference and first term.",
+        "answer": "Five equal steps add 42 − 17 = 25, so d = 5. The fourth term is a + 3d, giving a = 17 − 15 = 2.",
+        "marks": 2,
+        "rubric": "1 mark · Find the difference using five gaps. 1 mark · Work back to the first term."
+      },
+      {
+        "prompt": "A display uses 8 tiles in the first row and 3 more in each successive row. Are 300 tiles sufficient for 12 rows? Show the surplus or shortage.",
+        "answer": "Row 12 needs 8 + 11 × 3 = 41 tiles. Pairing first and last rows gives six pairs of 49 tiles. The total is 6 × 49 = 294. The supply is sufficient with 6 spare.",
+        "marks": 3,
+        "rubric": "1 mark · Find the last term or substitute correctly into the sum formula. 1 mark · Calculate 294 tiles. 1 mark · State that 6 tiles remain."
+      }
+    ]
+  },
+  {
+    "id": "mh-1003000608-ch4",
+    "book": "mh-1003000608",
+    "title": "Financial Planning · Written practice",
+    "chapters": [
+      4
+    ],
+    "minutes": 12,
+    "level": "Mixed",
+    "questions": [
+      {
+        "prompt": "A bill of ₹3,360 includes GST at an assumed rate of 12%. Find the taxable price and GST amount.",
+        "answer": "The bill is 112% of the taxable price, so the price is 3360 × 100/112 = ₹3,000. GST is ₹3,360 − ₹3,000 = ₹360.",
+        "marks": 2,
+        "rubric": "1 mark · Reverse the inclusive percentage correctly. 1 mark · Give both rupee amounts."
+      },
+      {
+        "prompt": "A local sale has a list price of ₹3,600 and a 15% discount before GST. Assume two equal tax components of 9% each on the discounted amount. Find each tax component and the invoice total.",
+        "answer": "The discount is ₹540, so the taxable amount is ₹3,060. Each component is 3060 × 9/100 = ₹275.40. Add both to get ₹3,060 + ₹550.80 = ₹3,610.80.",
+        "marks": 3,
+        "rubric": "1 mark · Find the discounted taxable amount. 1 mark · Calculate each component. 1 mark · Add both components to obtain the total."
+      }
+    ]
+  },
+  {
+    "id": "mh-1003000608-ch5",
+    "book": "mh-1003000608",
+    "title": "Probability · Written practice",
+    "chapters": [
+      5
+    ],
+    "minutes": 12,
+    "level": "Mixed",
+    "questions": [
+      {
+        "prompt": "A teacher selects one of 30 numbered folders, 1 through 30, uniformly at random. Find the probability that its number is a multiple of 7.",
+        "answer": "The favourable numbers are 7, 14, 21 and 28. Four of the 30 equally likely folders qualify, giving 4/30 = 2/15.",
+        "marks": 2,
+        "rubric": "1 mark · Identify all four favourable numbers. 1 mark · Give the correct probability."
+      },
+      {
+        "prompt": "Of 40 pupils, 19 attend music club, 16 attend art club and 6 attend both. For one pupil chosen uniformly, find the probabilities of attending at least one club and attending neither.",
+        "answer": "Adding 19 and 16 counts the six shared pupils twice. Subtract them once to obtain 29 pupils in at least one club. The probabilities are 29/40 for at least one and (40 − 29)/40 = 11/40 for neither.",
+        "marks": 3,
+        "rubric": "1 mark · Correct for the overlap. 1 mark · Find the union probability. 1 mark · Find its complement."
+      }
+    ]
+  },
+  {
+    "id": "mh-1003000608-ch6",
+    "book": "mh-1003000608",
+    "title": "Statistics · Written practice",
+    "chapters": [
+      6
+    ],
+    "minutes": 12,
+    "level": "Mixed",
+    "questions": [
+      {
+        "prompt": "The mean of five measurements is 18 cm. Four measurements are 12, 17, 19 and 21 cm. Find the fifth.",
+        "answer": "The total must be 5 × 18 = 90 cm. The known lengths sum to 69 cm, leaving 90 − 69 = 21 cm.",
+        "marks": 2,
+        "rubric": "1 mark · Find the required total. 1 mark · Subtract the known sum with units."
+      },
+      {
+        "prompt": "Travel times in minutes fall in intervals [0,10), [10,20) and [20,30) with frequencies 3, 5 and 2. Estimate the mean and explain why the exact mean is unknown.",
+        "answer": "Use midpoints 5, 15 and 25. The weighted sum is 3 × 5 + 5 × 15 + 2 × 25 = 140. Divide by 10 to estimate 14 minutes. The table hides individual times within each interval, so the actual mean could differ.",
+        "marks": 3,
+        "rubric": "1 mark · Use class midpoints. 1 mark · Compute the weighted mean. 1 mark · Explain the limitation of grouping."
+      }
+    ]
+  },
+  {
+    "id": "mh-1003000609-ch1",
+    "book": "mh-1003000609",
+    "title": "Similarity · Written practice",
+    "chapters": [
+      1
+    ],
+    "minutes": 12,
+    "level": "Mixed",
+    "questions": [
+      {
+        "prompt": "Similar triangles have corresponding side lengths 6 cm and 10 cm. The smaller triangle has area 27 cm². Find the larger area.",
+        "answer": "Areas scale by the square of the length ratio. The larger area is 27 × (10/6)² = 27 × 25/9 = 75 cm².",
+        "marks": 2,
+        "rubric": "1 mark · Square the corresponding side ratio. 1 mark · Calculate the area with units."
+      },
+      {
+        "prompt": "In triangle ABC, D lies on AB and E on AC with DE parallel to BC. Given AD = 6 cm, DB = 4 cm and AE = 9 cm, find EC and justify the ratio.",
+        "answer": "Corresponding angles are equal because DE is parallel to BC. Thus ADE and ABC are similar by AA. Since AB = 10 cm, 6/10 = 9/AC. Therefore AC = 15 cm and EC = 15 − 9 = 6 cm.",
+        "marks": 3,
+        "rubric": "1 mark · Justify similarity or use the basic proportionality theorem. 1 mark · Set up a valid proportion. 1 mark · Calculate EC with units."
+      }
+    ]
+  },
+  {
+    "id": "mh-1003000609-ch2",
+    "book": "mh-1003000609",
+    "title": "Pythagoras Theorem · Written practice",
+    "chapters": [
+      2
+    ],
+    "minutes": 12,
+    "level": "Mixed",
+    "questions": [
+      {
+        "prompt": "A triangle has sides 10 cm, 24 cm and 26 cm. Decide whether it is right-angled and identify the hypotenuse.",
+        "answer": "10² + 24² = 100 + 576 = 676 = 26². By the converse of Pythagoras’ theorem it is right-angled, with hypotenuse 26 cm.",
+        "marks": 2,
+        "rubric": "1 mark · Compare the squares. 1 mark · Apply the converse and identify the hypotenuse."
+      },
+      {
+        "prompt": "A 13 m ladder rests against a vertical wall on level ground. Its foot is initially 5 m from the wall and then moves to 12 m away. How far does the top drop?",
+        "answer": "The ladder is the hypotenuse. Initial height = √(169 − 25) = 12 m. Final height = √(169 − 144) = 5 m. The top drops 12 − 5 = 7 m.",
+        "marks": 3,
+        "rubric": "1 mark · Compute initial height. 1 mark · Compute final height. 1 mark · Find the vertical drop."
+      }
+    ]
+  },
+  {
+    "id": "mh-1003000609-ch3",
+    "book": "mh-1003000609",
+    "title": "Circle · Written practice",
+    "chapters": [
+      3
+    ],
+    "minutes": 12,
+    "level": "Mixed",
+    "questions": [
+      {
+        "prompt": "ABCD is a cyclic quadrilateral in that order. If angle A is 112°, find angle C and explain.",
+        "answer": "Opposite angles of a cyclic quadrilateral sum to 180°. Hence angle C = 180° − 112° = 68°.",
+        "marks": 2,
+        "rubric": "1 mark · State the opposite-angle property. 1 mark · Calculate 68°."
+      },
+      {
+        "prompt": "From P outside a circle with centre O, tangents PA and PB touch the circle at A and B. OP = 17 cm and the radius is 8 cm. Find the perimeter of quadrilateral OAPB.",
+        "answer": "Radius OA is perpendicular to tangent PA. Thus PA = √(17² − 8²) = √225 = 15 cm. Tangents from P have equal lengths, so PB = 15 cm. The perimeter is 8 + 15 + 15 + 8 = 46 cm.",
+        "marks": 3,
+        "rubric": "1 mark · Identify a right angle. 1 mark · Find the length of both tangents. 1 mark · Sum the four sides."
+      }
+    ]
+  },
+  {
+    "id": "mh-1003000609-ch4",
+    "book": "mh-1003000609",
+    "title": "Geometric Constructions · Written practice",
+    "chapters": [
+      4
+    ],
+    "minutes": 12,
+    "level": "Mixed",
+    "questions": [
+      {
+        "prompt": "Describe how to construct the perpendicular bisector of a 7 cm segment AB using a ruler and compass. Explain the compass opening.",
+        "answer": "Use the same opening greater than 3.5 cm at A and B so the arcs meet at two points, one on either side of AB. Join the intersections. Both are equidistant from A and B, so their line is the perpendicular bisector.",
+        "marks": 2,
+        "rubric": "1 mark · Specify equal radii greater than half the segment. 1 mark · Join the two intersections and justify."
+      },
+      {
+        "prompt": "Construct the two tangents from P to a circle of radius 3 cm with centre O, where OP = 7 cm. Explain why your construction works.",
+        "answer": "Draw the circle and locate P. Bisect OP at M. Draw the circle with centre M and radius MO. Mark its intersections with the original circle A and B. Join PA and PB. Since OP is a diameter of the auxiliary circle, angles OAP and OBP are right angles. Each line is perpendicular to the corresponding radius, hence tangent.",
+        "marks": 3,
+        "rubric": "1 mark · Construct the circle on diameter OP. 1 mark · Locate both contacts and join them to P. 1 mark · Use the semicircle angle and tangent criterion."
+      }
+    ]
+  },
+  {
+    "id": "mh-1003000609-ch5",
+    "book": "mh-1003000609",
+    "title": "Co-ordinate Geometry · Written practice",
+    "chapters": [
+      5
+    ],
+    "minutes": 12,
+    "level": "Mixed",
+    "questions": [
+      {
+        "prompt": "The midpoint of AB is (3, −2). If A is (−1, 5), find B.",
+        "answer": "Write B = (x, y). Then (−1 + x)/2 = 3 and (5 + y)/2 = −2. Solving gives x = 7 and y = −9, so B = (7, −9).",
+        "marks": 2,
+        "rubric": "1 mark · Set up both midpoint relations. 1 mark · Find the ordered pair."
+      },
+      {
+        "prompt": "For A(1, 2), B(4, 6) and C(8, 3), use distances to prove that triangle ABC is right-angled and find its area.",
+        "answer": "AB² = 3² + 4² = 25 and BC² = 4² + (−3)² = 25. AC² = 7² + 1² = 50. Since AB² + BC² = AC², angle B is 90°. Area = ½ × 5 × 5 = 12.5 square units.",
+        "marks": 3,
+        "rubric": "1 mark · Compute the squared lengths. 1 mark · Justify the right angle at B. 1 mark · Calculate the area."
+      }
+    ]
+  },
+  {
+    "id": "mh-1003000609-ch6",
+    "book": "mh-1003000609",
+    "title": "Trigonometry · Written practice",
+    "chapters": [
+      6
+    ],
+    "minutes": 12,
+    "level": "Mixed",
+    "questions": [
+      {
+        "prompt": "For acute angle θ, cos θ = 12/13. Use an identity to find sin θ.",
+        "answer": "sin² θ = 1 − cos² θ = 1 − 144/169 = 25/169. Since θ is acute, the positive root applies. Thus sin θ = 5/13.",
+        "marks": 2,
+        "rubric": "1 mark · Apply the squared identity. 1 mark · Choose and justify the positive root."
+      },
+      {
+        "prompt": "A student stands on level ground 18 m from the foot of a vertical tower. From eye level 1.5 m above ground, the angle of elevation to the top is 30°. Give the tower height exactly and to the nearest tenth of a metre.",
+        "answer": "Let h be the total height in metres. Then tan 30° = (h − 1.5)/18. The rise above the eyes is 18/√3 = 6√3 m. Therefore h = 1.5 + 6√3 ≈ 11.9 m.",
+        "marks": 3,
+        "rubric": "1 mark · Relate the elevation to the rise above eye level. 1 mark · Find the exact total height. 1 mark · Round correctly with units."
+      }
+    ]
+  },
+  {
+    "id": "mh-1003000609-ch7",
+    "book": "mh-1003000609",
+    "title": "Mensuration · Written practice",
+    "chapters": [
+      7
+    ],
+    "minutes": 12,
+    "level": "Mixed",
+    "questions": [
+      {
+        "prompt": "A cylindrical container has internal radius 7 cm and depth 20 cm. Find its capacity in litres using π = 22/7.",
+        "answer": "Volume = πr²h = (22/7) × 49 × 20 = 3,080 cm³. Since 1,000 cm³ equals 1 litre, the capacity is 3.08 litres.",
+        "marks": 2,
+        "rubric": "1 mark · Calculate the cylindrical volume. 1 mark · Convert cubic centimetres to litres."
+      },
+      {
+        "prompt": "A solid metal sphere of radius 6 cm is melted into identical solid cones of radius 3 cm and height 8 cm. With no loss of metal, how many cones are made?",
+        "answer": "Sphere volume = (4/3)π × 6³ = 288π cm³. One cone has volume (1/3)π × 3² × 8 = 24π cm³. Conservation of volume gives 288π/(24π) = 12 cones.",
+        "marks": 3,
+        "rubric": "1 mark · Calculate the sphere volume. 1 mark · Calculate one cone volume. 1 mark · Divide the volumes to obtain the count."
+      }
+    ]
+  }
+]

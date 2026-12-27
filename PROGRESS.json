@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "review": "Independent drafts, session and educator review pending",
+  "completed": {
+    "classes": 0,
+    "subjects": 0,
+    "chapters": 0
+  },
+  "batch": {
+    "notes": 13,
+    "mcqs": 52,
+    "solutions": 46,
+    "papers": 13,
+    "written": 26,
+    "verifiedPYQs": 0,
+    "exerciseSets": 65,
+    "withoutSolutions": 51
+  },
+  "books": {
+    "mh-1003000608": {
+      "notes": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "solutions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "papers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    "mh-1003000609": {
+      "notes": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "solutions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "papers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    }
+  },
+  "next": "Reconcile remaining exercise IDs against both Class 10 maths PDFs, then validate answers and current prescription."
+}

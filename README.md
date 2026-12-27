@@ -58,3 +58,11 @@ No paid API, analytics, remote font, live database or ad client is required. Pro
 ## Shared development
 
 Start with [agent instructions](AGENTS.md), [project status](PROJECT_STATUS.md), and the [handover](HANDOVER.md). The [changelog](CHANGELOG.md) records shipped checkpoints. Run npm run lint for formatting and script syntax checks.
+
+## SSC maths study room
+
+Open /class/10?board=MSBSHSE and choose Mathematics I or II. See QUALITY_REPORT.md and PROGRESS.json for scope. Use Node 24 and run npm run study, npm run coverage and npm run test:study. The production build automatically runs the study validator.
+
+For a reviewed update place private .json files or .md files with fenced json blocks in .cache/study-inbox and run npm run study:queue. Alternatively run npm run study -- path/to/batch.json. Each object may contain arrays named Notes, Quiz, Solutions and Papers matching data/ssc*.json. Pair new notes with a quiz in the same batch. The study importer targets already indexed English Maharashtra textbooks. Add source-backed textbook and chapter records through the existing catalogue workflow first. Supply the exact exercise list in data/sscSets.json before adding solutions. Never import a research dump directly.
+
+The queue tracks file hashes in its local .checkpoint.json and retries failed files once per run. Inspect blocked entries, correct the source and rerun. Identical records are skipped. Conflicts require manual review. Version changes through Git and review diffs before publishing. This is a local authoring tool for trusted editors. Markdown is a transport for structured data and never rendered as arbitrary HTML.

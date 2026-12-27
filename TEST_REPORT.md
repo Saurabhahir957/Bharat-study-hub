@@ -1,5 +1,10 @@
 # Maharashtra release · 26 December 2026
 
+## 27 December 2026 · SSC update
+
+The SSC batch is documented in QUALITY_REPORT.md. Run node tests/ssc.mjs and node tests/ssc-capture.mjs against port 3000 after the staged build.
+
+
 The results below apply to the current build. The older Phase 2 report further down records a separate snapshot.
 
 - The staged build ran validation, TypeScript and both Vite builds, then rendered 167 routes and a custom 404. The deployment inventory and public-origin metadata test passed. The fixture produced 69 indexable routes. The actual private build disables indexing.

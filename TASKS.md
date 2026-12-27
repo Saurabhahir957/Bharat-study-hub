@@ -1,5 +1,11 @@
 # Maharashtra-only queue · 26 December 2026
 
+## 27 December 2026 · SSC update
+
+- [x] Add English SSC maths study guides for both books, exercise navigation and independent chapter tests.
+- [ ] Finish SSC English Mathematics before the next subject. Start at Part I Practice Set 1.3, PDF p. 26. Check every subpart, then the 51 sets without solutions and partial sets. Recheck prescribed editions, PYQs and educator review. Later priorities are remaining SSC subjects, HSC, Classes 11, 9, 8, 7, 6 and primary.
+
+
 [Edition and chapter tracker](MH_TRACKER.md) · [Progress](MH_PROGRESS.md)
 
 - [x] Compare six Class 8 publisher imprints and the state's published rollout schedule. Record what remains unconfirmed in [Class 8 session evidence](docs/mhClass8Session.md).

@@ -245,7 +245,7 @@ const precache = [
     (f) =>
       !f.includes('KaTeX') &&
       !f.includes('math-') &&
-      !/^\/assets\/mh/i.test(f) &&
+      !/^\/assets\/(mh|ssc)/i.test(f) &&
       !f.includes('/Maharashtra-'),
   ),
 ]
