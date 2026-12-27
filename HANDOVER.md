@@ -1,5 +1,9 @@
 # Handover
 
+## Mathematics Part I · numbered exercises
+
+Continue book mh-1003000609 from Practice Set 1.1 on PDF page 15. Key the new inventory by book as well as exercise name. Preserve the 439 existing mappings in Part I. Run node tests/expansion.mjs after a staged build.
+
 ## GST exercises · 27 December 2026
 
 On codex/maharashtra-content-expansion continue with mh-1003000608, Practice Set 4.3, PDF pages 112–113 and key page 183. Eight IDs remain in the current numbered inventory. Next verify 4.4 against the publisher before extending scripts/question-coverage.mjs. Use the staged workflow below. Retain the 283 SSC answers and the 212 other answers.

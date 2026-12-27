@@ -17,7 +17,7 @@ Testing distinguishes structured study room records from the earlier reader and 
 | 7 | 1 | 0 | 0 | 0 | 0 |
 | 8 | 20 | 207 | 92 | 0 | 176 |
 | 9 | 6 | 76 | 1 | 2 | 0 |
-| 10 | 13 | 141 | 13 | 5 | 283 |
+| 10 | 13 | 141 | 13 | 5 | 456 |
 | 11 | 16 | 185 | 0 | 4 | 0 |
 | 12 | 21 | 211 | 3 | 4 | 28 |
 
@@ -759,9 +759,9 @@ Contents pending. No chapter coverage confirmed.
 | 1 | Linear Equations in Two Variables | 66 | Draft | Draft | 3 | 14 | — | 1 | Data checks |
 | 2 | Quadratic Equations | 108 | Draft | Draft | 3 | 14 | — | 1 | Data checks |
 | 3 | Arithmetic Progression | 69 | Draft | Draft | 3 | 4 | — | 1 | Data checks |
-| 4 | Financial Planning | 19 | Draft | Draft | 2 | 4 | — | 1 | Data checks |
-| 5 | Probability | 2 | Draft | Draft | 2 | 4 | — | 1 | Data checks |
-| 6 | Statistics | 2 | Draft | Draft | 2 | 4 | — | 1 | Data checks |
+| 4 | Financial Planning | 69 | Draft | Draft | 2 | 4 | — | 1 | Data checks |
+| 5 | Probability | 65 | Draft | Draft | 2 | 4 | — | 1 | Data checks |
+| 6 | Statistics | 62 | Draft | Draft | 2 | 4 | — | 1 | Data checks |
 
 ## Class 10 · Mathematics · II · English · English
 

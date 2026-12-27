@@ -1,5 +1,9 @@
 # Maharashtra release · 26 December 2026
 
+## Mathematics Part I · numbered exercises
+
+Passed isolated dry run, coverage, curriculum checks, TypeScript, lint, test:data, test:study, mh-content, staged production build and git diff --check. Chromium tests/expansion.mjs checked all 456 SSC question and answer pairs plus cross-grade records, quiz, filtering and PDF printing.
+
 ## GST batch · 27 December 2026
 
 Passed isolated import, curriculum integrity, staged production build including typecheck, lint, test:study, test:data, npm test and git diff --check. Chromium tests/expansion.mjs checked all 283 SSC prompt and answer pairs in the rendered reader, 27 cross-grade answers, 46 quiz questions, five paper keys, filtered PDF text, navigation and mobile overflow. The site suite passed 167 routes and 6,189 links with no sampled axe findings or console errors. This is a functional check. Independent academic review remains open.

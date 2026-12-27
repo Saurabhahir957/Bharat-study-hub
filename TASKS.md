@@ -1,5 +1,10 @@
 # Maharashtra-only queue · 26 December 2026
 
+## Mathematics Part I · numbered exercises
+
+- [x] Map numbered exercises for the remaining Financial Planning, Probability and Statistics sets. Check pie-chart labels against the PDF.
+- [ ] Continue Part II from page 15. Review data issues in QUALITY_REPORT.md.
+
 ## GST exercises · 27 December 2026
 
 - [x] Add the remaining 4.1 items and all seven items for 4.2. Check against page 183 where available.

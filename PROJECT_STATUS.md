@@ -1,5 +1,9 @@
 # Project status
 
+## Mathematics Part I · numbered exercises
+
+Added 173 answers. Part I has 439 mapped answer records across 36 exercise sets. Combined SSC maths has 456 answers and Maharashtra has 668. In-text activities, individual diagram drawings, edition currency and teacher review are separate gaps.
+
 ## GST exercises · 27 December 2026
 
 Combined Maharashtra totals now include 495 worked answers, of which 283 are SSC maths. Of 65 named SSC sets, 36 still have no answers. There are 342 MCQs, 121 entries with a guide or reader lesson and 111 with practice paper coverage. All 906 indexed entries remain pending full review.

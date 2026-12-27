@@ -3765,5 +3765,2272 @@
       "HSN 9503 puzzles cost 50 × ₹100 = ₹5,000. Each local tax is ₹300. Line total ₹5,600. Sum both lines and verify against 1.12 × ₹7,000."
     ],
     "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=104"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 4,
+    "exercise": "Practice Set 4.3",
+    "question": "1 (1)",
+    "prompt": "Complete the market-price column for ₹100 face value at par.",
+    "answer": "Market value ₹100.",
+    "steps": [
+      "At par means that premium and discount are both zero.",
+      "Start from ₹100 and make no adjustment."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=112"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 4,
+    "exercise": "Practice Set 4.3",
+    "question": "1 (2)",
+    "prompt": "Recover face value from ₹575 quoted at a ₹500 premium.",
+    "answer": "Face value ₹75.",
+    "steps": [
+      "Market price equals face value plus premium.",
+      "Undo the addition with 575 − 500."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=112"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 4,
+    "exercise": "Practice Set 4.3",
+    "question": "1 (3)",
+    "prompt": "Classify the quotation of ₹5 against face value ₹10.",
+    "answer": "Discount of ₹5 per share.",
+    "steps": [
+      "The market price is below the printed value, indicating a discount.",
+      "Measure the shortfall as ₹10 − ₹5."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=112"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 4,
+    "exercise": "Practice Set 4.3",
+    "question": "2",
+    "prompt": "Compute the textbook dividend yield for 50 units bought at ₹80 with ₹100 face value and 20% dividend.",
+    "answer": "25% dividend yield.",
+    "steps": [
+      "The dividend is 20% of face value, so 50 units earn 50 × ₹20 = ₹1,000.",
+      "The amount paid was 50 × ₹80 = ₹4,000. Divide income by cost and multiply by 100."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=112"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 4,
+    "exercise": "Practice Set 4.3",
+    "question": "3",
+    "prompt": "Total the costs of the three holdings in the exercise, allowing for A’s premium.",
+    "answer": "Total ₹37,040.",
+    "steps": [
+      "A costs 200 × (₹2 + ₹18) = ₹4,000. B costs 45 × ₹500 = ₹22,500.",
+      "Add the single C unit worth ₹10,540 to ₹26,500."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=112"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 4,
+    "exercise": "Practice Set 4.3",
+    "question": "4",
+    "prompt": "How many units fit the given ₹20,000 amount at ₹5 face value plus ₹20 premium?",
+    "answer": "800 shares.",
+    "steps": [
+      "A unit costs ₹25 because the premium is added.",
+      "Divide 20,000 by 25. Check that 800 × 25 uses the entire amount."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=112"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 4,
+    "exercise": "Practice Set 4.3",
+    "question": "5",
+    "prompt": "Find the dividend yield on 150 shares priced at ₹120 with ₹100 face value and a 7% declaration.",
+    "answer": "Approximately 5.83%.",
+    "steps": [
+      "Each share earns ₹7, giving ₹1,050 on a cost of ₹18,000.",
+      "Calculate 100 × 1,050/18,000. Round only the final percentage."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=112"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 4,
+    "exercise": "Practice Set 4.3",
+    "question": "6",
+    "prompt": "Compare the two textbook dividend yields when the face values are identical.",
+    "answer": "A has the larger dividend yield in this example.",
+    "steps": [
+      "Let the common face value be F. Annual income per rupee paid is 0.16F/80 for A and 0.20F/120 for B.",
+      "The ratios simplify to F/500 and F/600. The first is larger for positive F. This comparison ignores price changes."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=113"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 4,
+    "exercise": "Practice Set 4.4",
+    "question": "1",
+    "prompt": "Find the buyer’s cost on a ₹200 quotation with 0.3% brokerage.",
+    "answer": "₹200.60.",
+    "steps": [
+      "Convert 0.3% to 0.003. The fee is ₹200 × 0.003 = ₹0.60.",
+      "The buyer pays both price and fee. This item specifies brokerage alone."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=119"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 4,
+    "exercise": "Practice Set 4.4",
+    "question": "2",
+    "prompt": "Calculate the net proceeds from ₹1,000 with 0.1% brokerage.",
+    "answer": "₹999 received.",
+    "steps": [
+      "One tenth of one percent is one thousandth. The fee is ₹1.",
+      "The seller receives the quoted amount less this fee."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=119"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 4,
+    "exercise": "Practice Set 4.4",
+    "question": "3",
+    "prompt": "Complete both contract-note rows with 0.2% brokerage and two taxes of 9% on that fee.",
+    "answer": "Purchase ₹4,510.62. Net sale ₹14,964.60.",
+    "steps": [
+      "Buy row: 100 × ₹45 = ₹4,500. Fee ₹9, CGST ₹0.81 and SGST ₹0.81. Add these charges.",
+      "Sell row: 75 × ₹200 = ₹15,000. Fee ₹30, CGST ₹2.70 and SGST ₹2.70. Deduct these charges."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=119"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 4,
+    "exercise": "Practice Set 4.4",
+    "question": "4",
+    "prompt": "Recover quantity from net receipts of ₹4,988.20 at ₹50 each after 0.2% brokerage and 18% tax on brokerage.",
+    "answer": "100 shares sold.",
+    "steps": [
+      "Per unit the fee is ₹0.10 and tax is ₹0.018. Keep three decimals during calculation.",
+      "Net proceeds per unit are ₹49.882. Divide ₹4,988.20 by ₹49.882."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=119"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 4,
+    "exercise": "Practice Set 4.4",
+    "question": "5",
+    "prompt": "Reconcile the two sale lots, dividend and three fixed trading fees in the 200-share example.",
+    "answer": "Loss of ₹8,560.",
+    "steps": [
+      "Initial value is 200 × (50 + 100) = ₹30,000. Dividend is 200 × 50 × 0.5 = ₹5,000.",
+      "Sales bring 100 × (50 − 10) + 100 × (50 + 75) = ₹16,500. Subtract three ₹20 fees from ₹21,500, then compare ₹21,440 with ₹30,000."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=119"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 4,
+    "exercise": "Problem Set 4A",
+    "question": "1 (1)",
+    "prompt": "Which option matches the nil-rate category for essentials in this textbook example?",
+    "answer": "Option C, 0% in the stated example.",
+    "steps": [
+      "The exercise places these goods in its exempt or nil-rate group.",
+      "A nil rate adds zero tax. Actual classifications depend on the item and date."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=119"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 4,
+    "exercise": "Problem Set 4A",
+    "question": "1 (2)",
+    "prompt": "Identify the Union government’s share of GST for a sale within one state.",
+    "answer": "Option B, CGST.",
+    "steps": [
+      "A local sale in the example has separate central and state components.",
+      "The central component uses the abbreviation CGST."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=119"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 4,
+    "exercise": "Problem Set 4A",
+    "question": "1 (3)",
+    "prompt": "Select the national GST rollout date in India.",
+    "answer": "Option D, 1 July 2017.",
+    "steps": [
+      "Distinguish implementation from the start of the April financial year.",
+      "The national launch took effect at the start of July 2017."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=119"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 4,
+    "exercise": "Problem Set 4A",
+    "question": "1 (4)",
+    "prompt": "Find the state share of the stipulated 18% local utensil tax.",
+    "answer": "Option B, 9%.",
+    "steps": [
+      "The two components have equal rates on the same base.",
+      "Divide 18 percentage points by two."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=119"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 4,
+    "exercise": "Problem Set 4A",
+    "question": "1 (5)",
+    "prompt": "Select the length of a GST identification number.",
+    "answer": "Option A, 15 characters.",
+    "steps": [
+      "Count two state characters, ten PAN characters and the final three characters.",
+      "2 + 10 + 3 = 15, counting both letters and digits."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=119"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 4,
+    "exercise": "Problem Set 4A",
+    "question": "1 (6)",
+    "prompt": "Classify a supply between two registered businesses.",
+    "answer": "Option B, B2B.",
+    "steps": [
+      "The supplier is a business and the recipient also acts as a business.",
+      "Read the two B symbols as the two parties in business-to-business trade."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=120"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 4,
+    "exercise": "Problem Set 4A",
+    "question": "2",
+    "prompt": "Rebuild the bill for a ₹25,000 item discounted by 10% before 28% local GST.",
+    "answer": "Bill ₹28,800 with CGST and SGST of ₹3,150 each.",
+    "steps": [
+      "The discount is ₹2,500, leaving ₹22,500 taxable.",
+      "Each 14% component is ₹3,150. Add both to the discounted value."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=120"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 4,
+    "exercise": "Problem Set 4A",
+    "question": "3",
+    "prompt": "Calculate the final dress bill after a 5% markdown on ₹1,000 and 5% tax.",
+    "answer": "₹997.50.",
+    "steps": [
+      "The discount removes ₹50 and leaves ₹950.",
+      "Tax is now 5% of ₹950 = ₹47.50. The equal percentages act on different bases."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=120"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 4,
+    "exercise": "Problem Set 4A",
+    "question": "4",
+    "prompt": "How much GST applies to the Gujarat cloth supply valued at ₹2.5 lakh at the given 5% rate?",
+    "answer": "Total GST ₹12,500.",
+    "steps": [
+      "Write 2.5 lakh as ₹2,50,000.",
+      "Multiply by 5/100. The two local halves are ₹6,250 each."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=120"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 4,
+    "exercise": "Problem Set 4A",
+    "question": "5",
+    "prompt": "Find eligible credit and net liability on panels bought at ₹85,000 and resold at ₹90,000 before 5% GST.",
+    "answer": "ITC ₹4,250 and payable GST ₹250.",
+    "steps": [
+      "Purchase tax gives a credit of 85,000 × 0.05 = ₹4,250.",
+      "Sale tax is ₹4,500. Deduct the eligible credit to get the balance."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=120"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 4,
+    "exercise": "Problem Set 4A",
+    "question": "6",
+    "prompt": "Split the security firm’s net tax on ₹64,500 at 18% after ₹1,550 eligible input tax.",
+    "answer": "ITC ₹1,550. CGST and SGST payable are ₹5,030 each.",
+    "steps": [
+      "Output tax is ₹11,610. The given eligible ₹1,550 is the credit.",
+      "Subtract ₹1,550 to obtain ₹10,060. Divide this equally between the two local heads."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=120"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 4,
+    "exercise": "Problem Set 4A",
+    "question": "7",
+    "prompt": "Extract the base and two tax amounts from an inclusive communication equipment bill of ₹84,000 at 12%.",
+    "answer": "Taxable ₹75,000, CGST ₹4,500 and SGST ₹4,500.",
+    "steps": [
+      "The bill is 112% of the base, so divide by 1.12 to recover ₹75,000.",
+      "Total tax is ₹9,000. Each local component accounts for half."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=120"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 4,
+    "exercise": "Problem Set 4A",
+    "question": "8",
+    "prompt": "Show each invoice and net liability along the ₹1,50,000 → ₹1,80,000 → ₹2,20,000 electrical goods chain at 18%.",
+    "answer": "Wholesaler pays ₹2,700 each in CGST and SGST. Retailer pays ₹3,600 each.",
+    "steps": [
+      "Each tax head is 9%. The wholesaler starts with credit of ₹13,500 per head and charges ₹16,200 per head, billing ₹2,12,400. Net per head is ₹2,700.",
+      "The retailer charges ₹19,800 per head and bills ₹2,59,600. Deduct ₹16,200 per head to obtain ₹3,600."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=120"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 4,
+    "exercise": "Problem Set 4A",
+    "question": "9 (1)",
+    "prompt": "Split the first vacuum-cleaner invoice tax on ₹14,000 at 28%.",
+    "answer": "CGST ₹1,960 and SGST ₹1,960.",
+    "steps": [
+      "The two Maharashtra locations make this a local transaction in the problem.",
+      "Each tax is 14% of ₹14,000. Together they amount to ₹3,920."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=120"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 4,
+    "exercise": "Problem Set 4A",
+    "question": "9 (2)",
+    "prompt": "Calculate the taxes on the Vasai shop’s ₹16,800 resale invoice.",
+    "answer": "CGST ₹2,352 and SGST ₹2,352.",
+    "steps": [
+      "The customer invoice uses the resale value as its base.",
+      "Multiply ₹16,800 by 0.14 for each half. Check that both halves sum to ₹4,704."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=120"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 4,
+    "exercise": "Problem Set 4A",
+    "question": "9 (3)",
+    "prompt": "What remains payable by the Vasai shop after credit?",
+    "answer": "₹392 under each tax head.",
+    "steps": [
+      "Each output component is ₹2,352 and the matching input credit is ₹1,960.",
+      "Deduct like components. Twice the difference is ₹784, equal to 28% of the ₹2,800 increase."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=120"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 4,
+    "exercise": "Problem Set 4A",
+    "question": "10 (1)",
+    "prompt": "Prepare the three local invoices and tax balances in the 12% distribution chain.",
+    "answer": "Per head the wholesaler pays ₹300, distributor ₹60 and retailer ₹30. Total GST ₹780.",
+    "steps": [
+      "Charge 6% per head. For bases ₹5,000, ₹6,000 and ₹6,500 the respective CGST and SGST amounts are ₹300, ₹360 and ₹390 each. Bills total ₹5,600, ₹6,720 and ₹7,280.",
+      "Assume no earlier credit for the first seller. Deduct the preceding invoice’s component at each later stage: 360 − 300 = 60 and 390 − 360 = 30."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=121"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 4,
+    "exercise": "Problem Set 4A",
+    "question": "10 (2)",
+    "prompt": "Determine the final customer outlay in the 12% chain.",
+    "answer": "Consumer pays ₹7,280.",
+    "steps": [
+      "Use the retailer’s ₹6,500 taxable amount.",
+      "Add 12% of ₹6,500, or ₹780. Earlier invoices are already reflected in the chain."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=121"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 4,
+    "exercise": "Problem Set 4A",
+    "question": "10 (3)",
+    "prompt": "Classify each of the three distribution invoices by buyer type.",
+    "answer": "I and II are B2B. III is B2C.",
+    "steps": [
+      "The distributor and retailer buy in business roles.",
+      "The last buyer is an end consumer. Only that final invoice is business-to-consumer."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=121"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 4,
+    "exercise": "Problem Set 4B",
+    "question": "1 (1)",
+    "prompt": "Classify a ₹75 quotation against ₹100 face value.",
+    "answer": "Option B, ₹25 discount.",
+    "steps": [
+      "The quoted value is lower than face value.",
+      "Compute the discount as 100 − 75."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=121"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 4,
+    "exercise": "Problem Set 4B",
+    "question": "1 (2)",
+    "prompt": "What does a 50% declaration on face value ₹10 pay per unit?",
+    "answer": "Option B, ₹5.",
+    "steps": [
+      "The declaration applies to face value.",
+      "Half of ₹10 is ₹5."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=121"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 4,
+    "exercise": "Problem Set 4B",
+    "question": "1 (3)",
+    "prompt": "Calculate the exercise value of 500 units at NAV ₹10.65.",
+    "answer": "Option A, ₹5,325.",
+    "steps": [
+      "Multiply the unit count by the given net asset value.",
+      "10.65 × 5 = 53.25. Multiply by another 100."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=121"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 4,
+    "exercise": "Problem Set 4B",
+    "question": "1 (4)",
+    "prompt": "Which tax rate does this chapter apply to brokerage?",
+    "answer": "Option C, 18% in the exercise.",
+    "steps": [
+      "Identify the service fee as the tax base in these examples.",
+      "The chapter combines two 9% components on that fee."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=121"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 4,
+    "exercise": "Problem Set 4B",
+    "question": "1 (5)",
+    "prompt": "Which arithmetic operation includes charges in a buyer’s cost?",
+    "answer": "Option A, add both charges.",
+    "steps": [
+      "The quoted amount goes towards the units.",
+      "Both brokerage and its tax are additional outflows for a buyer."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=121"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 4,
+    "exercise": "Problem Set 4B",
+    "question": "2",
+    "prompt": "Determine the exercise price with ₹100 face value, ₹30 premium and 0.3% brokerage.",
+    "answer": "₹130.39.",
+    "steps": [
+      "The quotation is ₹130. Calculate brokerage on that value as ₹130 × 0.003 = ₹0.39.",
+      "Add the fee. This question gives no separate tax amount."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=121"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 4,
+    "exercise": "Problem Set 4B",
+    "question": "3",
+    "prompt": "Compute the dividend percentage on the actual cost of 50 shares at ₹180 with 40% declared on ₹100.",
+    "answer": "22.22% approximately.",
+    "steps": [
+      "Income is 50 × ₹40 = ₹2,000. The purchase value is 50 × ₹180 = ₹9,000.",
+      "Divide 2,000 by 9,000 and multiply by 100."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=122"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 4,
+    "exercise": "Problem Set 4B",
+    "question": "4",
+    "prompt": "Find gross proceeds for 300 shares each quoted ₹30 below ₹100 face value.",
+    "answer": "₹21,000.",
+    "steps": [
+      "Each sells for ₹70.",
+      "Multiply ₹70 by 300. No fees are specified."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=122"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 4,
+    "exercise": "Problem Set 4B",
+    "question": "5",
+    "prompt": "Find the quantity corresponding to ₹60,000 at a quoted ₹120 per unit.",
+    "answer": "500 units.",
+    "steps": [
+      "Use the market quotation for the amount actually paid.",
+      "60,000 ÷ 120 = 500. Check by multiplication."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=122"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 4,
+    "exercise": "Problem Set 4B",
+    "question": "6",
+    "prompt": "Reconcile the two sales at ₹125 and ₹90 after a ₹10,200 purchase at ₹100 and 0.1% brokerage on each trade.",
+    "answer": "Profit ₹1,058.52.",
+    "steps": [
+      "There are 102 units. Sell 60 for ₹7,500 and 42 for ₹3,780. Gross gain is ₹11,280 − ₹10,200 = ₹1,080.",
+      "Combined fees are 0.001 × (10,200 + 7,500 + 3,780) = ₹21.48. Subtract from the gain."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=122"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 4,
+    "exercise": "Problem Set 4B",
+    "question": "7",
+    "prompt": "Compare the textbook yields on ₹100 face value at prices ₹132 and ₹144 with declarations of 12% and 16%.",
+    "answer": "B has the larger example yield, 11.11% versus 9.09%.",
+    "steps": [
+      "The first yield is 100 × 12/132 ≈ 9.09%.",
+      "The second is 100 × 16/144 ≈ 11.11%. Compare income per rupee at the given prices only."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=122"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 4,
+    "exercise": "Problem Set 4B",
+    "question": "8",
+    "prompt": "Find the quantity covered by ₹50,118 at ₹50 per unit with 0.2% fees and 18% tax on fees.",
+    "answer": "1,000 shares.",
+    "steps": [
+      "Per share, brokerage is ₹0.10 and tax is ₹0.018.",
+      "Divide ₹50,118 by ₹50.118 without rounding the intermediate cost."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=122"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 4,
+    "exercise": "Problem Set 4B",
+    "question": "9",
+    "prompt": "Total the charges on ₹30,350 of sales and ₹69,650 of purchases with 0.1% brokerage and 18% tax on the fee.",
+    "answer": "Combined charges ₹118.",
+    "steps": [
+      "Both trades attract a fee, so add their values to get ₹1,00,000.",
+      "The brokerage is ₹100. Its tax is ₹18."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=122"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 4,
+    "exercise": "Problem Set 4B",
+    "question": "10 (1)",
+    "prompt": "Compute the value of 100 units at ₹1,200 before fees.",
+    "answer": "₹1,20,000 before charges.",
+    "steps": [
+      "Each unit is priced at its market quotation.",
+      "Multiply 100 × 1,200 to obtain the base for brokerage."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=122"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 4,
+    "exercise": "Problem Set 4B",
+    "question": "10 (2)",
+    "prompt": "Find the 0.3% fee on the 100-unit purchase.",
+    "answer": "Brokerage ₹360.",
+    "steps": [
+      "Write 0.3% as 3/1,000.",
+      "Multiply ₹1,20,000 by 3/1,000."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=122"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 4,
+    "exercise": "Problem Set 4B",
+    "question": "10 (3)",
+    "prompt": "Compute the 18% tax on the fee in this contract.",
+    "answer": "Tax ₹64.80.",
+    "steps": [
+      "The service fee alone is ₹360.",
+      "Calculate 360 × 18/100."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=122"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 4,
+    "exercise": "Problem Set 4B",
+    "question": "10 (4)",
+    "prompt": "Reconcile the full cost of the 100-unit contract.",
+    "answer": "Total ₹1,20,424.80.",
+    "steps": [
+      "The two extra charges sum to ₹360 + ₹64.80 = ₹424.80.",
+      "Add ₹424.80 to the starting ₹1,20,000."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=122"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 4,
+    "exercise": "Problem Set 4B",
+    "question": "11",
+    "prompt": "Find the rounded percentage change for 22 units bought at ₹660 and sold at ₹650 after a 20% dividend on ₹100 face value and 0.1% fees.",
+    "answer": "Profit of 1% to the nearest whole percent.",
+    "steps": [
+      "The gross purchase is ₹14,520. Add ₹14.52 to get ₹14,534.52 invested. The sale returns ₹14,300 − ₹14.30 = ₹14,285.70.",
+      "Add ₹440 dividend. Gain is ₹14,725.70 − ₹14,534.52 = ₹191.18. Divide by ₹14,534.52 and multiply by 100 for approximately 1.32%."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=122"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 5,
+    "exercise": "Practice Set 5.4",
+    "question": "1 (1)",
+    "prompt": "Find the chance of at least one head with two independent fair coins.",
+    "answer": "3/4.",
+    "steps": [
+      "The equally likely ordered results are HH, HT, TH and TT.",
+      "Only TT fails. Subtract its probability 1/4 from one."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=135"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 5,
+    "exercise": "Practice Set 5.4",
+    "question": "1 (2)",
+    "prompt": "What is the chance that neither fair coin lands heads?",
+    "answer": "1/4.",
+    "steps": [
+      "No head requires both coins to show tails.",
+      "Multiply the independent probabilities 1/2 × 1/2."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=135"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 5,
+    "exercise": "Practice Set 5.4",
+    "question": "2 (1)",
+    "prompt": "For two fair dice, how likely is a total of ten or more?",
+    "answer": "6/36 = 1/6.",
+    "steps": [
+      "The ordered pairs give 36 equally likely outcomes. Totals 10, 11 and 12 have three, two and one ways respectively.",
+      "Add 3 + 2 + 1 and divide by 36."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=135"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 5,
+    "exercise": "Practice Set 5.4",
+    "question": "2 (2)",
+    "prompt": "Can two ordinary dice total 33 on one throw?",
+    "answer": "Probability 0.",
+    "steps": [
+      "Both faces are at most six.",
+      "The largest sum is 12, leaving no pair that reaches 33."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=135"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 5,
+    "exercise": "Practice Set 5.4",
+    "question": "2 (3)",
+    "prompt": "Calculate the chance that die one exceeds die two.",
+    "answer": "15/36 = 5/12.",
+    "steps": [
+      "Of the 36 pairs, six have equal scores.",
+      "Swapping the two dice pairs up the remaining 30 outcomes. Half have the first larger."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=135"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 5,
+    "exercise": "Practice Set 5.4",
+    "question": "3 (1)",
+    "prompt": "What fraction of equally likely tickets 1 through 15 show even values?",
+    "answer": "7/15.",
+    "steps": [
+      "The first even ticket is 2 and the last is 14.",
+      "The values 2 × 1 through 2 × 7 give seven successes among fifteen."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=135"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 5,
+    "exercise": "Practice Set 5.4",
+    "question": "3 (2)",
+    "prompt": "Find the probability of a multiple of five on one ticket from 1 to 15.",
+    "answer": "1/5.",
+    "steps": [
+      "The successful values are 5, 10 and 15.",
+      "Reduce three out of fifteen by dividing both numbers by three."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=135"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 5,
+    "exercise": "Practice Set 5.4",
+    "question": "4 (1)",
+    "prompt": "Form a two-digit number without replacement from 2, 3, 5, 7 and 9. How likely is an odd result?",
+    "answer": "4/5.",
+    "steps": [
+      "Five choices for tens and four for units make 20 equally likely orders.",
+      "Four odd endings each allow four other tens digits. Divide 16 by 20."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=135"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 5,
+    "exercise": "Practice Set 5.4",
+    "question": "4 (2)",
+    "prompt": "Using two distinct digits from 2, 3, 5, 7 and 9, find the chance of divisibility by five.",
+    "answer": "4/20 = 1/5.",
+    "steps": [
+      "There is no zero in the list, so the final digit must be 5.",
+      "There are four valid tens digits with that ending among 5 × 4 ordered choices."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=135"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 5,
+    "exercise": "Practice Set 5.4",
+    "question": "5 (1)",
+    "prompt": "What is the chance that a single uniformly chosen card from a standard deck is an ace?",
+    "answer": "1/13.",
+    "steps": [
+      "There is one ace in each of the four suits.",
+      "Divide four favourable cards by the 52 cards, excluding jokers."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=135"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 5,
+    "exercise": "Practice Set 5.4",
+    "question": "5 (2)",
+    "prompt": "Find the probability of selecting the spade suit from a standard deck.",
+    "answer": "1/4.",
+    "steps": [
+      "Each suit contains thirteen ranks.",
+      "Spades occupy 13 out of 52 equally likely positions."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=135"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 5,
+    "exercise": "Problem Set 5",
+    "question": "1 (1)",
+    "prompt": "Which listed value falls outside the probability scale?",
+    "answer": "Option B, 1.5.",
+    "steps": [
+      "A probability ranges from zero to one inclusive. Convert 15% to 0.15.",
+      "The fraction 2/3, 0.15 and 0.7 all fit. The remaining value exceeds one."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=136"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 5,
+    "exercise": "Problem Set 5",
+    "question": "1 (2)",
+    "prompt": "Which option gives the chance of rolling below 3 on a fair ordinary die?",
+    "answer": "Option B, 1/3.",
+    "steps": [
+      "Only faces 1 and 2 satisfy the strict inequality.",
+      "Divide the two successes by six and reduce."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=136"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 5,
+    "exercise": "Problem Set 5",
+    "question": "1 (3)",
+    "prompt": "Choose the probability that a uniform integer from 1 to 100 is prime.",
+    "answer": "Option C, 1/4.",
+    "steps": [
+      "Exclude 1. Keep 2, 3, 5 and 7, and cross out their larger multiples. Every composite up to 100 has a factor at most 10.",
+      "The prime counts by successive groups of ten are 4, 4, 2, 2, 3, 2, 2, 3, 2, 1. The total is 25 out of 100."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=136"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 5,
+    "exercise": "Problem Set 5",
+    "question": "1 (4)",
+    "prompt": "Which option gives the fraction of cards numbered 1 to 40 divisible by five?",
+    "answer": "Option A, 1/5.",
+    "steps": [
+      "The multiples begin at 5 and run through 5 × 8.",
+      "Eight of the forty labels qualify. Simplify 8/40."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=136"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 5,
+    "exercise": "Problem Set 5",
+    "question": "1 (5)",
+    "prompt": "Find the sample size when two favourable outcomes give probability one fifth.",
+    "answer": "Option A, 10 outcomes.",
+    "steps": [
+      "For equally likely outcomes write 2/n = 1/5.",
+      "Cross multiply to obtain n = 2 × 5."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=136"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 5,
+    "exercise": "Problem Set 5",
+    "question": "2",
+    "prompt": "Compare the three basket success rates given as 4/5, 0.83 and 58%.",
+    "answer": "Vasim has the highest stated probability.",
+    "steps": [
+      "Convert to percentages in the order John, Vasim and Akash: 80%, 83% and 58%.",
+      "The greatest value is 83%, three percentage points above the next."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=136"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 5,
+    "exercise": "Problem Set 5",
+    "question": "3 (1)",
+    "prompt": "Find the goalkeeper’s chance in a uniform selection of hockey captain.",
+    "answer": "1/11.",
+    "steps": [
+      "The squad consists of six defenders, four attackers and one keeper, giving eleven players.",
+      "Only one of these eleven equally likely choices selects the keeper."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=136"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 5,
+    "exercise": "Problem Set 5",
+    "question": "3 (2)",
+    "prompt": "What is the chance the hockey captain is a defender?",
+    "answer": "6/11.",
+    "steps": [
+      "Count the six possible defenders.",
+      "The four attackers and keeper remain eligible, so divide by all eleven players."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=136"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 5,
+    "exercise": "Problem Set 5",
+    "question": "4",
+    "prompt": "One card is labelled for each English letter. What is the probability of drawing a vowel?",
+    "answer": "5/26.",
+    "steps": [
+      "Use the five standard vowel letters A, E, I, O and U.",
+      "The full alphabet supplies 26 equally likely cards."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=136"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 5,
+    "exercise": "Problem Set 5",
+    "question": "5 (1)",
+    "prompt": "Select one balloon uniformly from two red, three blue and four green. Find the chance of red.",
+    "answer": "2/9.",
+    "steps": [
+      "Total stock is 2 + 3 + 4 = 9.",
+      "Two are red. Count individual balloons because colours have unequal quantities.",
+      "The printed key shows 4/9 for red. That would give 4/9 + 3/9 + 4/9 = 11/9 across all colours, which is impossible. Use the two red balloons in the question."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=136"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 5,
+    "exercise": "Problem Set 5",
+    "question": "5 (2)",
+    "prompt": "Find the chance that the chosen balloon is blue.",
+    "answer": "1/3.",
+    "steps": [
+      "Three of the nine balloons are blue.",
+      "Simplify the ratio 3/9 by dividing by three."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=136"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 5,
+    "exercise": "Problem Set 5",
+    "question": "5 (3)",
+    "prompt": "Calculate the green balloon probability.",
+    "answer": "4/9.",
+    "steps": [
+      "Four of the nine balloons are green.",
+      "Check that the three colour probabilities sum to (2 + 3 + 4)/9 = 1."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=136"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 5,
+    "exercise": "Problem Set 5",
+    "question": "6",
+    "prompt": "How likely is blue when choosing uniformly from five red, eight blue and three green pens?",
+    "answer": "8/16 = 1/2.",
+    "steps": [
+      "Count 5 + 8 + 3 = 16 pens.",
+      "Eight blue pens equal the eight non-blue pens, so both events have the same chance."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=137"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 5,
+    "exercise": "Problem Set 5",
+    "question": "7 (1)",
+    "prompt": "On the lettered die, how likely is A?",
+    "answer": "1/3.",
+    "steps": [
+      "A appears on two separate faces. Count faces rather than distinct letters.",
+      "Two of the six equally likely faces qualify."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=137"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 5,
+    "exercise": "Problem Set 5",
+    "question": "7 (2)",
+    "prompt": "On the same lettered die, find the probability of D.",
+    "answer": "1/6.",
+    "steps": [
+      "Only one face shows D.",
+      "The repeated A still accounts for two physical faces, so the denominator remains six."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=137"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 5,
+    "exercise": "Problem Set 5",
+    "question": "8 (1)",
+    "prompt": "Draw from tickets numbered 1 to 30. Find the probability of odd parity.",
+    "answer": "1/2.",
+    "steps": [
+      "Pair adjacent labels as (1, 2) through (29, 30).",
+      "Each pair contains one odd number, giving fifteen out of thirty."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=137"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 5,
+    "exercise": "Problem Set 5",
+    "question": "8 (2)",
+    "prompt": "How likely is a perfect square among the labels 1 to 30?",
+    "answer": "1/6.",
+    "steps": [
+      "The squares are 1, 4, 9, 16 and 25. The next square is 36.",
+      "Five successes divided by thirty reduce to one sixth."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=137"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 5,
+    "exercise": "Problem Set 5",
+    "question": "9",
+    "prompt": "Estimate the chance of landing in a lake of diameter 14 m within a 77 m by 50 m garden.",
+    "answer": "Approximately 1/25 or 4%.",
+    "steps": [
+      "Model the landing point as uniform over the entire garden. The lake radius is 7 m. Its area using π ≈ 22/7 is 154 m².",
+      "Divide by the garden area of 3,850 m². Both areas use the same unit, so the result is dimensionless."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=137"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 5,
+    "exercise": "Problem Set 5",
+    "question": "10 (1)",
+    "prompt": "On a uniform spinner numbered 1 through 8, what is the chance of 8?",
+    "answer": "1/8.",
+    "steps": [
+      "Eight equal sectors give eight possible results.",
+      "Only one sector carries the required label."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=137"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 5,
+    "exercise": "Problem Set 5",
+    "question": "10 (2)",
+    "prompt": "What fraction of spinner outcomes from 1 to 8 are odd?",
+    "answer": "4/8 = 1/2.",
+    "steps": [
+      "The qualifying labels are 1, 3, 5 and 7.",
+      "Four equal sectors occupy half the disc."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=137"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 5,
+    "exercise": "Problem Set 5",
+    "question": "10 (3)",
+    "prompt": "Find the chance of exceeding 2 on the eight-sector spinner.",
+    "answer": "3/4.",
+    "steps": [
+      "Exclude sectors 1 and 2 because the inequality is strict.",
+      "Six of the eight sectors remain."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=137"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 5,
+    "exercise": "Problem Set 5",
+    "question": "10 (4)",
+    "prompt": "How likely is the spinner to show a value below 9?",
+    "answer": "8/8 = 1.",
+    "steps": [
+      "The largest label is 8.",
+      "All eight sectors satisfy the condition, so the event is certain."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=137"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 5,
+    "exercise": "Problem Set 5",
+    "question": "11 (1)",
+    "prompt": "Of the six labels 0 through 5, what fraction are natural numbers under this book’s convention?",
+    "answer": "5/6.",
+    "steps": [
+      "Here the natural numbers begin at 1.",
+      "Only zero fails. Five of the six cards qualify."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=137"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 5,
+    "exercise": "Problem Set 5",
+    "question": "11 (2)",
+    "prompt": "Find the chance of drawing a value below one from cards 0 to 5.",
+    "answer": "1/6.",
+    "steps": [
+      "Only zero is smaller than 1.",
+      "One of six distinct cards carries zero."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=137"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 5,
+    "exercise": "Problem Set 5",
+    "question": "11 (3)",
+    "prompt": "Find the chance of drawing a whole number from the labels 0 through 5.",
+    "answer": "1.",
+    "steps": [
+      "Whole numbers include zero and all positive integers.",
+      "Every label qualifies, so the favourable count equals the sample size."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=137"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 5,
+    "exercise": "Problem Set 5",
+    "question": "11 (4)",
+    "prompt": "Can a card numbered from 0 to 5 give a value above five?",
+    "answer": "0.",
+    "steps": [
+      "The maximum label equals the boundary, 5.",
+      "The condition excludes equality, leaving zero successful cards."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=137"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 5,
+    "exercise": "Problem Set 5",
+    "question": "12 (1)",
+    "prompt": "Choose from three red, three white and three green balls. What is the chance of red?",
+    "answer": "1/3.",
+    "steps": [
+      "The bag contains nine individual balls.",
+      "Three of those nine are red. Reduce by three."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=138"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 5,
+    "exercise": "Problem Set 5",
+    "question": "12 (2)",
+    "prompt": "Find the probability of avoiding red in the equal three-colour bag.",
+    "answer": "2/3.",
+    "steps": [
+      "White and green make up the non-red group.",
+      "The two groups contribute three balls each, giving six successes among nine."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=138"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 5,
+    "exercise": "Problem Set 5",
+    "question": "12 (3)",
+    "prompt": "What is the chance of a red or a white ball in this bag?",
+    "answer": "2/3.",
+    "steps": [
+      "A single ball cannot be both colours here, so the events are disjoint.",
+      "Add their probabilities: 1/3 + 1/3."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=138"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 5,
+    "exercise": "Problem Set 5",
+    "question": "13",
+    "prompt": "If each position in “mathematics” gives a card, how likely is the letter m?",
+    "answer": "2/11.",
+    "steps": [
+      "There are eleven positions. Repeated letters still occupy separate cards.",
+      "Positions 1 and 6 contain m. Divide two by eleven."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=138"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 5,
+    "exercise": "Problem Set 5",
+    "question": "14",
+    "prompt": "Find the chance that a randomly selected student does not like kabaddi if 135 of 200 like it.",
+    "answer": "13/40 or 32.5%.",
+    "steps": [
+      "The complement has 200 − 135 = 65 students.",
+      "Divide 65 by 200 and reduce by 5."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=138"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 5,
+    "exercise": "Problem Set 5",
+    "question": "15 (1)",
+    "prompt": "Form a two-digit number with repetition from 0 to 4. How likely is a prime?",
+    "answer": "6/20 = 3/10.",
+    "steps": [
+      "The tens digit has four choices because zero cannot lead. Five units choices give 20 numbers.",
+      "Remove even numbers and multiples of 3 or 5. The primes left are 11, 13, 23, 31, 41 and 43."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=138"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 5,
+    "exercise": "Problem Set 5",
+    "question": "15 (2)",
+    "prompt": "With digits 0 through 4 and repetition allowed, find the chance of a two-digit multiple of four.",
+    "answer": "3/10.",
+    "steps": [
+      "The allowed blocks are 10–14, 20–24, 30–34 and 40–44.",
+      "The qualifying values are 12, 20, 24, 32, 40 and 44 among 20 options."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=138"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 5,
+    "exercise": "Problem Set 5",
+    "question": "15 (3)",
+    "prompt": "Find the fraction of those two-digit numbers divisible by eleven.",
+    "answer": "4/20 = 1/5.",
+    "steps": [
+      "Two-digit multiples of eleven repeat the same digit.",
+      "11, 22, 33 and 44 work. Exclude 00 because it is not two-digit."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=138"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 5,
+    "exercise": "Problem Set 5",
+    "question": "16",
+    "prompt": "Roll a fair die labelled 0 through 5 twice. How likely is a zero product?",
+    "answer": "11/36.",
+    "steps": [
+      "The product is nonzero only when both rolls avoid zero. Each then has five choices.",
+      "There are 36 ordered pairs and 25 nonzero products counted by pairs. Subtract to avoid counting (0,0) twice."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=138"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 5,
+    "exercise": "Problem Set 5",
+    "question": "17 (I)",
+    "prompt": "Use your own class counts to compare wearing spectacles with not wearing them.",
+    "answer": "P(wearing) = A/N and P(not wearing) = (N − A)/N. Example results are 1/5 and 4/5.",
+    "steps": [
+      "Call the class size N and the count wearing spectacles A. For an illustrative class of 30 with 6 wearers, the remaining count is 24.",
+      "Divide each group by N. The example gives 6/30 and 24/30. Replace these example counts with your observations."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=138"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 5,
+    "exercise": "Problem Set 5",
+    "question": "17 (II)",
+    "prompt": "Design an equally likely sample space for the even-number activity.",
+    "answer": "For this choice of sample space, P(A) = 2/5.",
+    "steps": [
+      "Example: choose uniformly from S = {1, 2, 3, 4, 5}. Its size is 5.",
+      "The even event A = {2, 4} has size 2. Divide n(A) by n(S)."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=138"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 5,
+    "exercise": "Practice Set 5.1",
+    "question": "1 (1)",
+    "prompt": "How many distinct holiday choices does Vanita have if she visits just one place on her list?",
+    "answer": "8 possible destinations.",
+    "steps": [
+      "Assign one outcome to each place, even when its name has several words. For example, Lonar Sarovar counts as one destination.",
+      "There are four places up to and including Tadoba and four more after it. Add 4 + 4 because she chooses just one."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=126"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 5,
+    "exercise": "Practice Set 5.1",
+    "question": "1 (2)",
+    "prompt": "Count the outcomes of choosing a single day of the week.",
+    "answer": "7 outcomes.",
+    "steps": [
+      "A week consists of five weekdays and two weekend days. Each day can be identified by name.",
+      "The two groups have no days in common, so n(S) = 5 + 2 = 7."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=126"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 5,
+    "exercise": "Practice Set 5.2",
+    "question": "1 (1)",
+    "prompt": "List the possible joint results of tossing one coin and rolling a six-sided die.",
+    "answer": "S = {H1, H2, H3, H4, H5, H6, T1, T2, T3, T4, T5, T6}, n(S) = 12.",
+    "steps": [
+      "Use H for heads and T for tails. Write the letter first, so H4 means heads together with a four.",
+      "Match each letter with each number from 1 to 6. There are two rows of six outcomes, giving 2 × 6 = 12."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=127"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 5,
+    "exercise": "Practice Set 5.2",
+    "question": "1 (2)",
+    "prompt": "Which two-digit numbers can you build from 2, 3 and 5 if the digits must differ?",
+    "answer": "S = {23, 25, 32, 35, 52, 53}, n(S) = 6.",
+    "steps": [
+      "Group results by the tens digit. Starting with 2 leaves 3 and 5 as possible units, giving 23 and 25.",
+      "Starting with 3 gives 32 and 35. Starting with 5 gives 52 and 53. Reversing the digits gives a different number, so count all 3 × 2 choices."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=127"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 5,
+    "exercise": "Practice Set 5.2",
+    "question": "2",
+    "prompt": "Write the set of possible colours indicated by the spinner in the figure.",
+    "answer": "S = {red, orange, yellow, blue, green, purple}, n(S) = 6.",
+    "steps": [
+      "Begin at the top red sector and trace the labelled sectors clockwise until you reach red again.",
+      "Each colour occurs once in the set. Count the labels, not all possible angles at which the pointer can stop."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=128"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 5,
+    "exercise": "Practice Set 5.2",
+    "question": "3",
+    "prompt": "Which weekdays correspond to dates divisible by five on the March 2019 calendar?",
+    "answer": "S = {Tuesday, Sunday, Friday, Wednesday, Monday, Saturday}, n(S) = 6.",
+    "steps": [
+      "The qualifying dates start at 5 and end at 30. The next multiple, 35, falls outside the month.",
+      "Read each calendar column heading. 5 → Tuesday, 10 → Sunday, 15 → Friday, 20 → Wednesday, 25 → Monday, 30 → Saturday. The six weekdays are all different."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=128"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 5,
+    "exercise": "Practice Set 5.2",
+    "question": "4 (a)",
+    "prompt": "List the two-boy road safety committee available from B₁, B₂, G₁ and G₂.",
+    "answer": "{B₁B₂}, one committee.",
+    "steps": [
+      "The two boys are B₁ and B₂. Both must be included to fill the two places.",
+      "The committee has no separate roles, so reversing the order names the same pair."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=128"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 5,
+    "exercise": "Practice Set 5.2",
+    "question": "4 (b)",
+    "prompt": "Which committee can fill both road safety places with girls?",
+    "answer": "{G₁G₂}, one committee.",
+    "steps": [
+      "Choose the two girls from the four candidates. Once G₁ is chosen, only G₂ can take the remaining place.",
+      "Check that G₂G₁ has the same members. List this pair once."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=128"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 5,
+    "exercise": "Practice Set 5.2",
+    "question": "4 (c)",
+    "prompt": "List the mixed road safety committees and combine all three groups into one sample space.",
+    "answer": "Mixed pairs = {B₁G₁, B₁G₂, B₂G₁, B₂G₂}. S = {B₁B₂, G₁G₂, B₁G₁, B₁G₂, B₂G₁, B₂G₂}, n(S) = 6.",
+    "steps": [
+      "B₁ can serve with either girl. Repeat for B₂, giving 2 × 2 = 4 mixed pairs.",
+      "Add the one boys-only pair and the one girls-only pair. These categories do not overlap, so there are 4 + 1 + 1 = 6 committees."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=128"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 5,
+    "exercise": "Practice Set 5.3",
+    "question": "1 (1)",
+    "prompt": "For one roll, form the sample space and the events for even, odd and prime faces respectively.",
+    "answer": "A = {2, 4, 6}, n(A) = 3. B = {1, 3, 5}, n(B) = 3. C = {2, 3, 5}, n(C) = 3.",
+    "steps": [
+      "The six faces give S = {1, 2, 3, 4, 5, 6}, n(S) = 6. Divide the faces into even and odd numbers.",
+      "For C, keep numbers with exactly two positive divisors. This includes the even prime 2 and excludes 1, which has only one divisor."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=131"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 5,
+    "exercise": "Practice Set 5.3",
+    "question": "1 (2)",
+    "prompt": "For two dice, list results with a sum divisible by 6, a sum of at least 10, and matching faces.",
+    "answer": "A = {(1, 5), (2, 4), (3, 3), (4, 2), (5, 1), (6, 6)}, n(A) = 6. B = {(4, 6), (5, 5), (5, 6), (6, 4), (6, 5), (6, 6)}, n(B) = 6. C = {(1, 1), (2, 2), (3, 3), (4, 4), (5, 5), (6, 6)}, n(C) = 6.",
+    "steps": [
+      "Mark the dice first and second. S = {(x, y) | x and y each belong to {1, 2, 3, 4, 5, 6}}, n(S) = 6 × 6 = 36. The order distinguishes (1, 5) from (5, 1).",
+      "A allows totals 6 and 12. Five pairs give 6 and one pair gives 12. B allows totals 10, 11 and 12 with 3, 2 and 1 pairs respectively.",
+      "For C, the second die must match the first, leaving one pair for each first face."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=131"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 5,
+    "exercise": "Practice Set 5.3",
+    "question": "1 (3)",
+    "prompt": "For three coins, record the events of at least two heads, zero heads and a head in the middle position.",
+    "answer": "A = {HHH, HHT, HTH, THH}, n(A) = 4. B = {TTT}, n(B) = 1. C = {HHH, HHT, THH, THT}, n(C) = 4.",
+    "steps": [
+      "Label the coins by position. S = {HHH, HHT, HTH, HTT, THH, THT, TTH, TTT}, n(S) = 2 × 2 × 2 = 8.",
+      "A includes HHH as well as the three possible positions for a single tail. B has only the all-tails result.",
+      "For C, fix H in the second place and vary the other two letters independently. That gives 2 × 2 = 4 strings."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=132"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 5,
+    "exercise": "Practice Set 5.3",
+    "question": "1 (4)",
+    "prompt": "Build two-digit numbers from 0 through 5 without repeated digits. Separate even numbers, multiples of 3 and values above 50.",
+    "answer": "A = {10, 12, 14, 20, 24, 30, 32, 34, 40, 42, 50, 52, 54}, n(A) = 13. B = {12, 15, 21, 24, 30, 42, 45, 51, 54}, n(B) = 9. C = {51, 52, 53, 54}, n(C) = 4.",
+    "steps": [
+      "The tens digit has five choices because zero cannot lead. The units digit has five remaining choices, including zero. S = {10, 12, 13, 14, 15, 20, 21, 23, 24, 25, 30, 31, 32, 34, 35, 40, 41, 42, 43, 45, 50, 51, 52, 53, 54}, n(S) = 25.",
+      "A requires a final 0, 2 or 4. These endings allow five, four and four possible tens digits respectively.",
+      "For B, check which digit sums are divisible by 3. For C, the tens digit must be 5. Exclude 50 because equality fails the strict inequality and exclude 55 because it repeats a digit."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=132"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 5,
+    "exercise": "Practice Set 5.3",
+    "question": "1 (5)",
+    "prompt": "Choose two of three men and two women. List teams with at least one woman, exactly one woman, and no women.",
+    "answer": "A = {M₁W₁, M₁W₂, M₂W₁, M₂W₂, M₃W₁, M₃W₂, W₁W₂}, n(A) = 7. B = {M₁W₁, M₁W₂, M₂W₁, M₂W₂, M₃W₁, M₃W₂}, n(B) = 6. C = {M₁M₂, M₁M₃, M₂M₃}, n(C) = 3.",
+    "steps": [
+      "Label members M₁ to M₃ and W₁ to W₂. S = {M₁M₂, M₁M₃, M₂M₃, M₁W₁, M₁W₂, M₂W₁, M₂W₂, M₃W₁, M₃W₂, W₁W₂}. Each pair has two orderings, so n(S) = 5 × 4 ÷ 2 = 10.",
+      "Start with B. Each man can pair with either woman, making six teams. A also includes the two-woman team.",
+      "The three remaining pairs consist of two men. Check n(A) + n(C) = 7 + 3 = 10."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=132"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 5,
+    "exercise": "Practice Set 5.3",
+    "question": "1 (6)",
+    "prompt": "Combine a coin toss and a die roll. List heads with odd, either coin face with even, and tails with a number above seven.",
+    "answer": "A = {H1, H3, H5}, n(A) = 3. B = {H2, H4, H6, T2, T4, T6}, n(B) = 6. C = ∅, n(C) = 0.",
+    "steps": [
+      "Write the coin face first. S = {H1, H2, H3, H4, H5, H6, T1, T2, T3, T4, T5, T6}, n(S) = 12.",
+      "A allows only H with one of three odd faces. B allows H or T with each of three even faces, so its count doubles.",
+      "The greatest possible roll is 6. Even when the coin shows tails, the numerical condition in C cannot be met."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=132"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 6,
+    "exercise": "Practice Set 6.1",
+    "question": "3",
+    "prompt": "Use class midpoints to estimate the amount of milk bought per customer.",
+    "answer": "Estimated mean = 2.82 litres per customer.",
+    "steps": [
+      "Represent each one-litre range by its centre. From the smallest range upward these are 1.5, 2.5, 3.5, 4.5 and 5.5 litres.",
+      "Multiply each midpoint by its customer count. The estimated total is 17 × 1.5 + 13 × 2.5 + 10 × 3.5 + 7 × 4.5 + 3 × 5.5 = 141 litres.",
+      "The frequencies add to 50. Divide 141 by 50, since the question asks for the amount per customer."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=148"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 6,
+    "exercise": "Practice Set 6.1",
+    "question": "4",
+    "prompt": "Estimate the average value of orange production per farm using an assumed mean.",
+    "answer": "₹35,312.50 per farm using unrounded midpoint arithmetic.",
+    "steps": [
+      "Work in thousands of rupees. Choose the central midpoint 37.5 as the assumed mean. The five midpoints from 27.5 to 47.5 differ from it by −10, −5, 0, 5 and 10.",
+      "Weight these differences by the farm counts. The sum is −200 − 125 + 0 + 50 + 100 = −175 for 80 farms.",
+      "The estimate is 37.5 − 175/80 = 35.3125 thousand rupees. Multiply by 1,000 to convert to rupees. The key gives ₹35,310, corresponding to rounding 35.3125 to 35.31 before conversion."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=148"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 6,
+    "exercise": "Practice Set 6.1",
+    "question": "5",
+    "prompt": "Estimate the average drought-relief collection per worker using step deviations.",
+    "answer": "₹987.50 per worker.",
+    "steps": [
+      "Take A = ₹1,250 and class width h = ₹500. The midpoints range from ₹250 to ₹2,250. Each step deviation u = (midpoint − A)/h is a whole number from −2 through 2.",
+      "Use the workers as weights. Σfu = 35 × (−2) + 28 × (−1) + 32 × 0 + 15 × 1 + 10 × 2 = −63.",
+      "Apply A + h × Σfu/N. With N = 120 the estimate is 1,250 + 500 × (−63/120) = 1,250 − 262.50. Keep the fraction until the final calculation."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=148"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 6,
+    "exercise": "Practice Set 6.1",
+    "question": "6",
+    "prompt": "Use the step-deviation method to estimate one worker’s weekly wage.",
+    "answer": "Approximately ₹3,066.67 a week.",
+    "steps": [
+      "Use ₹3,500 as the reference and ₹1,000 as one step. The four wage midpoints ₹1,500, ₹2,500, ₹3,500 and ₹4,500 give step deviations −2, −1, 0 and 1.",
+      "The weighted sum in steps is 25 × (−2) + 45 × (−1) + 50 × 0 + 30 × 1 = −65. There are 150 workers.",
+      "Convert the average step deviation to rupees. The mean is 3,500 + 1,000 × (−65/150) = 3,066.666… . Round to the nearest paise."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=148"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 6,
+    "exercise": "Practice Set 6.2",
+    "question": "1",
+    "prompt": "Locate the median daily work time in the grouped software-company data.",
+    "answer": "11.4 hours, or 11 hours 24 minutes.",
+    "steps": [
+      "Add the worker counts cumulatively to obtain 150, 650, 950 and 1,000. The halfway position 1,000/2 = 500 falls in the 10–12 hour group.",
+      "There are 150 workers in earlier groups, so the halfway point is (500 − 150)/500 = 0.7 of the way through this group.",
+      "Interpolate from the lower boundary. The median is 10 + 0.7 × 2 = 11.4 hours. Multiply the fractional hour by 60 to obtain 24 minutes."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=155"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 6,
+    "exercise": "Practice Set 6.2",
+    "question": "2",
+    "prompt": "Use the yield groups to estimate the median number of mangoes per tree.",
+    "answer": "About 184 mangoes per tree.",
+    "steps": [
+      "The cumulative tree counts are 33, 63, 153, 233 and 250. Half the total is 125. The first count to reach 125 is 153, in the 150–200 group.",
+      "Before this group there are 63 trees, and the group itself has 90 trees. The estimated fraction through the group is (125 − 63)/90.",
+      "Add that fraction of the width 50 to 150. This gives 150 + 50 × 62/90 ≈ 184.44, or about 184 whole mangoes."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=155"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 6,
+    "exercise": "Practice Set 6.2",
+    "question": "3",
+    "prompt": "Estimate the median expressway speed and identify the boundary convention needed for the printed table.",
+    "answer": "Approximately 74.56 km/h under the intended whole-number grouping.",
+    "steps": [
+      "The printed class labels have inconsistent endpoints. To reproduce the key’s numerical result, treat the speeds as grouped by whole km/h in consecutive bands 60–64, 65–69, 70–74, 75–79, 80–84 and 85–89, retaining the listed frequencies.",
+      "The running totals are 10, 44, 99, 184, 194 and 200. The halfway position 100 lies in the fourth band. Its continuous boundaries are 74.5 and 79.5 km/h.",
+      "Interpolate using 74.5 + (100 − 99) × 5/85 ≈ 74.56. The quantity measured is speed, so use km/h even though the key labels the result as vehicles."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=155"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 6,
+    "exercise": "Practice Set 6.2",
+    "question": "4",
+    "prompt": "Estimate the median output per bulb factory and convert the result to individual bulbs.",
+    "answer": "52,750 bulbs.",
+    "steps": [
+      "Accumulate the factory counts to get 12, 47, 67, 82, 90, 97 and 105. The halfway position 52.5 is in the 50–60 thousand group.",
+      "The group has 20 factories and 47 precede it. Interpolate in thousands of bulbs using 50 + (52.5 − 47) × 10/20 = 52.75.",
+      "Each unit on this scale stands for 1,000 bulbs. Multiply 52.75 by 1,000."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=156"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 6,
+    "exercise": "Practice Set 6.3",
+    "question": "1",
+    "prompt": "Estimate the most common milk-fat percentage, using litres as frequencies.",
+    "answer": "Modal fat content ≈ 4.33%.",
+    "steps": [
+      "The largest volume is 80 litres, so the modal class is 4–5% fat. The preceding and following classes contain 70 and 60 litres.",
+      "The two frequency gaps from the peak are 80 − 70 = 10 and 80 − 60 = 20. Move 10/(10 + 20) of the class width above 4%.",
+      "The estimate is 4 + 1 × 10/30 ≈ 4.33. Report a percentage because litres measure how much milk falls in each group, not its fat content."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=159"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 6,
+    "exercise": "Practice Set 6.3",
+    "question": "2",
+    "prompt": "Calculate the grouped mode of household electricity consumption.",
+    "answer": "72 units of electricity.",
+    "steps": [
+      "The 60–80 unit group contains 100 families, more than any other group. The adjacent counts are 70 and 80.",
+      "The increase into the modal class is 30 and the drop out is 20. The estimated peak lies 30/(30 + 20) of the way across the class.",
+      "Add 20 × 30/50 = 12 units to the lower boundary of 60. The result falls inside the modal class."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=159"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 6,
+    "exercise": "Practice Set 6.3",
+    "question": "3",
+    "prompt": "Estimate the most frequent volume of milk supplied to a hotel.",
+    "answer": "Approximately 9.94 litres.",
+    "steps": [
+      "The peak of 35 hotels occurs in the 9–11 litre group. The previous and next groups contain 20 and 18 hotels.",
+      "The frequency differences are 35 − 20 = 15 and 35 − 18 = 17. The class width is 2 litres.",
+      "The grouped mode is 9 + 2 × 15/(15 + 17) = 9.9375 litres. Round only after interpolation."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=159"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 6,
+    "exercise": "Practice Set 6.3",
+    "question": "4",
+    "prompt": "Use continuous age boundaries to estimate the modal age among the hospital patients.",
+    "answer": "Approximately 12.31 years.",
+    "steps": [
+      "The 10–14 age band has the highest count, 50. For ages recorded in whole years, use the boundary midway between 9 and 10, namely 9.5. The upper boundary is 14.5, giving width 5.",
+      "The neighbouring groups have 32 and 36 patients. Their gaps below the peak are 18 and 14.",
+      "Estimate the mode as 9.5 + 5 × 18/(18 + 14) = 12.3125 years. Using 10 as the lower boundary would shift the result by half a year."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=159"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 6,
+    "exercise": "Practice Set 6.4",
+    "question": "1",
+    "prompt": "Construct the histogram of student heights and check the total attendance.",
+    "answer": "From 135 cm in steps of 5 cm, the adjacent bars have heights 4, 12, 16 and 8 students.",
+    "steps": [
+      "Mark 135, 140, 145, 150 and 155 on the horizontal height axis. A break before 135 saves space. Use four students per vertical division.",
+      "Draw rectangles from the baseline over each interval with no gaps. The tallest is over 145–150. Check that the counts sum to 40."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=163"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 6,
+    "exercise": "Practice Set 6.4",
+    "question": "2",
+    "prompt": "Convert the jowar yield groups into continuous intervals and draw the farmer histogram.",
+    "answer": "Bar boundaries in quintals per acre are 1.5, 3.5, 5.5, 7.5, 9.5 and 11.5. The respective farmer counts are 30, 50, 55, 40 and 20.",
+    "steps": [
+      "A gap of one separates the printed upper and next lower limits. Extend each class by half a unit on either side so the bars meet.",
+      "Use yield on the horizontal axis and five farmers per vertical division. Draw the five adjacent bars 6, 10, 11, 8 and 4 divisions high."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=163"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 6,
+    "exercise": "Practice Set 6.4",
+    "question": "3",
+    "prompt": "Represent the investment distribution of the 210 households using touching bars.",
+    "answer": "For consecutive ₹5,000 intervals starting at ₹10,000, use bar heights 30, 50, 60, 55 and 15 families.",
+    "steps": [
+      "Label the horizontal axis in thousands of rupees and mark 10, 15, 20, 25, 30 and 35 at equal distances.",
+      "Take one vertical division as five families. Draw rectangles 6, 10, 12, 11 and 3 divisions high. Their frequencies sum to 210, so every family is counted."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=163"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 6,
+    "exercise": "Practice Set 6.4",
+    "question": "4",
+    "prompt": "Build the exam preparation time histogram using a scale of two students per vertical division.",
+    "answer": "Above 60–80, 80–100, 100–120, 120–140 and 140–160 minutes, plot 14, 20, 24, 22 and 16 students respectively.",
+    "steps": [
+      "Each group spans twenty minutes. Mark the boundaries from 60 through 160 evenly and use a break before 60.",
+      "Draw the adjacent rectangles 7, 10, 12, 11 and 8 divisions high. The highest bar represents 100–120 minutes."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=163"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 6,
+    "exercise": "Practice Set 6.5",
+    "question": "1 (1)",
+    "prompt": "Which marks interval contains the largest group in Figure 6.6?",
+    "answer": "60–70 marks, with 60 students.",
+    "steps": [
+      "The highest labelled vertex is (65, 60). Its first coordinate is the class midpoint.",
+      "Consecutive midpoints differ by 10. Move five marks to either side of 65 to recover the limits."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=167"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 6,
+    "exercise": "Practice Set 6.5",
+    "question": "1 (2)",
+    "prompt": "Identify the two zero-frequency groups closing the marks polygon.",
+    "answer": "20–30 and 90–100 marks.",
+    "steps": [
+      "The first and last positive frequencies occur at class marks 35 and 85.",
+      "Extend the midpoint pattern by ten on each side. The closing points at 25 and 95 each represent a width of ten."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=167"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 6,
+    "exercise": "Practice Set 6.5",
+    "question": "1 (3)",
+    "prompt": "Read the class mark for a frequency of fifty in Figure 6.6.",
+    "answer": "55 marks.",
+    "steps": [
+      "Locate 50 on the vertical student scale. Look for the labelled vertex at that height.",
+      "The point is (55, 50). Read its horizontal coordinate, since the question asks for the midpoint."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=167"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 6,
+    "exercise": "Practice Set 6.5",
+    "question": "1 (4)",
+    "prompt": "Find the boundaries of the group centred at 85 in the marks polygon.",
+    "answer": "Lower limit 80, upper limit 90.",
+    "steps": [
+      "Compare consecutive class marks 75 and 85. The difference gives a width of 10.",
+      "Subtract and add half this width to the centre. Check that (80 + 90) ÷ 2 = 85."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=167"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 6,
+    "exercise": "Practice Set 6.5",
+    "question": "1 (5)",
+    "prompt": "How many students fall in the 80–90 marks group of Figure 6.6?",
+    "answer": "15 students.",
+    "steps": [
+      "Average the limits to obtain a class mark of 85.",
+      "Follow the vertical line at 85 to the point (85, 15). Its second coordinate gives the count."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=167"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 6,
+    "exercise": "Practice Set 6.5",
+    "question": "2",
+    "prompt": "Plot the household electricity bill polygon, including its closing points.",
+    "answer": "Join (−100, 0), (100, 240), (300, 300), (500, 450), (700, 350), (900, 160), (1100, 0).",
+    "steps": [
+      "Plot bill in rupees horizontally and number of families vertically. Each bill interval spans ₹200, so the first midpoint is ₹100.",
+      "Move ₹200 at a time and plot each corresponding frequency. Add zero-height vertices one interval beyond the two ends. The negative closing coordinate is a plotting aid, not a recorded bill."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=167"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 6,
+    "exercise": "Practice Set 6.5",
+    "question": "3",
+    "prompt": "Construct the percentage result polygon and identify its peak.",
+    "answer": "Join (25, 0), (35, 7), (45, 33), (55, 45), (65, 65), (75, 47), (85, 18), (95, 5), (105, 0).",
+    "steps": [
+      "Use percentage midpoints along the horizontal axis and student counts on the vertical axis. Mark successive centres ten percentage points apart.",
+      "Close with two imaginary empty classes. The point at 105 is purely for closure. The peak at 65 corresponds to 65 students in the 60–70% class."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=167"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 6,
+    "exercise": "Practice Set 6.6",
+    "question": "1",
+    "prompt": "Calculate the four donor age sectors for a pie diagram.",
+    "answer": "20–25 years 144°, 25–30 years 108°, 30–35 years 63°, 35–40 years 45°.",
+    "steps": [
+      "The total is 80 + 60 + 35 + 25 = 200 donors. Each donor represents 360° ÷ 200 = 1.8°.",
+      "Multiply each count by 1.8°. Draw a radius then turn successively through the four angles. Label each wedge with the age interval. The angles sum to 360°."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=173"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 6,
+    "exercise": "Practice Set 6.6",
+    "question": "2",
+    "prompt": "Partition a circle according to the six subject scores.",
+    "answer": "English 45°, Marathi 63°, Science 72°, Mathematics 81°, Social Science 54° and Hindi 45°.",
+    "steps": [
+      "All six scores sum to 400 marks. Every mark therefore occupies 360° ÷ 400 = 0.9°.",
+      "Multiply each score by 0.9° and measure successive angles from the centre. The two equal scores should give matching sectors."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=173"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 6,
+    "exercise": "Practice Set 6.6",
+    "question": "3",
+    "prompt": "Draw sectors for the number of trees planted by each school standard.",
+    "answer": "Standards 5 through 10 receive 40°, 50°, 75°, 50°, 70° and 75° respectively.",
+    "steps": [
+      "Sum the counts. The result is 360 trees, so a single tree represents exactly one degree in this chart.",
+      "Mark successive boundaries at 40°, 90°, 165°, 215°, 285° and 360° from a starting radius. Put the class labels inside the sectors."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=174"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 6,
+    "exercise": "Practice Set 6.6",
+    "question": "4",
+    "prompt": "Turn fruit demand percentages into pie chart angles.",
+    "answer": "Mango 108°, sweet lime 54°, apples 90°, cheeku 72° and oranges 36°.",
+    "steps": [
+      "One percent is 360° ÷ 100 = 3.6°. For instance mango takes 30 × 3.6° = 108°.",
+      "Scale the remaining percentages in the same way and draw each sector next to the previous one. The apple sector occupies a quarter circle."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=174"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 6,
+    "exercise": "Practice Set 6.6",
+    "question": "5 (1)",
+    "prompt": "Estimate the construction workforce from Figure 6.13 for a town with 10,000 workers.",
+    "answer": "2,000 construction workers.",
+    "steps": [
+      "Measure the construction slice at the centre. Its intended share is one fifth of a turn, or 72°.",
+      "Multiply 10,000 by 72/360. A protractor reading may differ slightly due to the drawn lines."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=174"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 6,
+    "exercise": "Practice Set 6.6",
+    "question": "5 (2)",
+    "prompt": "Use the administration slice of Figure 6.13 to find its workforce.",
+    "answer": "1,000 workers in administration.",
+    "steps": [
+      "The administration sector spans about 36°. Divide by 360° to get one tenth.",
+      "A tenth of the 10,000 workers is 10,000 ÷ 10 = 1,000."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=174"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 6,
+    "exercise": "Practice Set 6.6",
+    "question": "5 (3)",
+    "prompt": "Convert the production sector in Figure 6.13 to a percentage.",
+    "answer": "25% of the workforce.",
+    "steps": [
+      "The production wedge occupies a right angle, about 90°.",
+      "The fraction 90/360 reduces to 1/4. Multiplying by 100 gives the percentage."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=174"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 6,
+    "exercise": "Practice Set 6.6",
+    "question": "6 (1)",
+    "prompt": "Infer the family investment total if the shares sector in Figure 6.14 represents ₹2,000.",
+    "answer": "Total ₹12,000.",
+    "steps": [
+      "The shares wedge measures about 60°. That is 60/360 = 1/6 of the total.",
+      "Six equal amounts of ₹2,000 cover the full chart. The classroom chart uses approximate sector readings."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=174"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 6,
+    "exercise": "Practice Set 6.6",
+    "question": "6 (2)",
+    "prompt": "Calculate the amount corresponding to the bank sector of Figure 6.14.",
+    "answer": "₹3,000 deposited in the bank.",
+    "steps": [
+      "The bank sector is a quarter circle, about 90°. The shares sector gives a total of ₹12,000.",
+      "Multiply ₹12,000 by 90/360, or divide by four."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=174"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 6,
+    "exercise": "Practice Set 6.6",
+    "question": "6 (3)",
+    "prompt": "Find the difference between the property and mutual fund amounts in Figure 6.14.",
+    "answer": "Property exceeds the mutual fund by ₹2,000.",
+    "steps": [
+      "Compare the two central angles. The property sector is larger by approximately 60°, the same angle as the shares sector.",
+      "Equal angles represent equal amounts. The excess is therefore the given ₹2,000 assigned to shares."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=174"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 6,
+    "exercise": "Practice Set 6.6",
+    "question": "6 (4)",
+    "prompt": "What amount does the postal sector represent in Figure 6.14?",
+    "answer": "₹1,000.",
+    "steps": [
+      "The postal wedge spans about 30°, half of the shares sector.",
+      "Halve the given ₹2,000 to get ₹1,000. This also equals 30/360 of the ₹12,000 total."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=174"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 6,
+    "exercise": "Miscellaneous Problems - 6",
+    "question": "1 (1)",
+    "prompt": "Which central angle displays a blood group accounting for 40% of the sample?",
+    "answer": "Option D, 144°.",
+    "steps": [
+      "A complete sample occupies 360°. Express 40% as 2/5.",
+      "Divide 360° by five and take two such portions, giving 2 × 72°."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=174"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 6,
+    "exercise": "Miscellaneous Problems - 6",
+    "question": "1 (2)",
+    "prompt": "A ₹45,000 component covers 75° in a construction budget chart. Recover the entire cost.",
+    "answer": "Option A, ₹2,16,000.",
+    "steps": [
+      "One degree represents ₹45,000 ÷ 75 = ₹600.",
+      "Scale to 360 degrees. The full value is 600 × 360 rupees."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=175"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 6,
+    "exercise": "Miscellaneous Problems - 6",
+    "question": "1 (3)",
+    "prompt": "Which measure of central tendency uses running frequency totals to locate its class?",
+    "answer": "Option B, median.",
+    "steps": [
+      "A running count tells us how many observations have been reached by each upper boundary.",
+      "Compare this count with half the total to locate the middle class. The mean instead uses weighted values and the mode uses a peak frequency."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=175"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 6,
+    "exercise": "Miscellaneous Problems - 6",
+    "question": "1 (4)",
+    "prompt": "Select the scaled deviation used to compute the grouped mean about an assumed mean A.",
+    "answer": "Option C, uᵢ = (xᵢ − A)/g.",
+    "steps": [
+      "Subtract the assumed mean from each class mark to obtain its signed deviation.",
+      "Divide by the common factor g. Restoring the units gives xᵢ = A + guᵢ."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=175"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 6,
+    "exercise": "Miscellaneous Problems - 6",
+    "question": "1 (5)",
+    "prompt": "Locate the median mileage group for the sample of cars.",
+    "answer": "Option C, 16–18 km per litre.",
+    "steps": [
+      "Add the four frequencies to get 50. Half the total is 25.",
+      "Cumulative frequencies are 11, 23, 43 and 50. Positions 25 and 26 lie after 23 and before 43, in the third class."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=175"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 6,
+    "exercise": "Miscellaneous Problems - 6",
+    "question": "1 (6)",
+    "prompt": "Choose the polygon point for the group planting four to six trees.",
+    "answer": "Option C, (5, 8).",
+    "steps": [
+      "Find the centre of the class as (4 + 6)/2 = 5 trees.",
+      "The corresponding count is eight students. Plot the midpoint horizontally and frequency vertically."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=175"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 6,
+    "exercise": "Miscellaneous Problems - 6",
+    "question": "2",
+    "prompt": "Estimate the average grape-season income using the grouped farmer counts.",
+    "answer": "₹52,500 per farmer.",
+    "steps": [
+      "Use class marks 25, 35, 45, 55, 65 and 75 in thousands of rupees. Multiply each by the number of farmers in its group.",
+      "The products 250, 385, 675, 880, 1170 and 1050 add to 4410. Divide by 84 farmers and multiply by ₹1,000."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=175"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 6,
+    "exercise": "Miscellaneous Problems - 6",
+    "question": "3",
+    "prompt": "Find the mean size of the farm pond loans.",
+    "answer": "₹65,400 per loan.",
+    "steps": [
+      "Use 45, 55, 65, 75 and 85 as midpoint amounts in thousands. Multiplication by the respective pond counts gives 585, 1100, 1560, 2700 and 595.",
+      "The weighted sum is 6540 for 100 ponds. Convert 65.4 thousand rupees back to rupees."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=175"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 6,
+    "exercise": "Miscellaneous Problems - 6",
+    "question": "4",
+    "prompt": "Calculate the grouped mean of the factory workers’ weekly earnings.",
+    "answer": "₹4,250 a week.",
+    "steps": [
+      "Use midpoint wages of ₹1,000, ₹3,000, ₹5,000 and ₹7,000. Their weighted contributions are ₹15,000, ₹1,05,000, ₹2,50,000 and ₹1,40,000.",
+      "Divide ₹5,10,000 by the 120 workers. Dividing by four groups would ignore their different sizes."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=176"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 6,
+    "exercise": "Miscellaneous Problems - 6",
+    "question": "5",
+    "prompt": "Estimate average flood relief per family from the grouped payments.",
+    "answer": "₹72,400 per family.",
+    "steps": [
+      "In thousands of rupees, pair centres 55, 65, 75, 85 and 95 with the family counts. The products are 385, 845, 1500, 510 and 380.",
+      "The total estimate is 3620 thousand rupees. Divide by 50 and convert to rupees."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=176"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 6,
+    "exercise": "Miscellaneous Problems - 6",
+    "question": "6",
+    "prompt": "Estimate the midpoint of the ordered daily distances for the bus fleet.",
+    "answer": "Median distance 223.125 km, about 223.13 km.",
+    "steps": [
+      "The running counts are 40, 100, 180, 230 and 250. Half the total is 125, so the median class is 220–230 km.",
+      "Interpolate 25 positions into a class of 80 spread across 10 km. Compute 220 + (125 − 100) × 10/80."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=176"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 6,
+    "exercise": "Miscellaneous Problems - 6",
+    "question": "7",
+    "prompt": "Estimate the median item price from the grouped demand figures.",
+    "answer": "Median price ₹32.",
+    "steps": [
+      "There are 400 articles. The first group accounts for 140 and the first two together account for 240, placing the halfway point in ₹20–40.",
+      "Interpolate 60 out of 100 articles across ₹20. This gives ₹20 + (200 − 140) × ₹20/100."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=176"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 6,
+    "exercise": "Miscellaneous Problems - 6",
+    "question": "8",
+    "prompt": "Use the grouped customer counts to estimate the most common quantity of sweets requested.",
+    "answer": "Mode approximately 397.06 g.",
+    "steps": [
+      "The modal class is 250–500 g with frequency 60. The preceding and following frequencies are 10 and 25.",
+      "The frequency rises by 50 then falls by 35. Add the fraction 50/(50 + 35) of the 250 g width to the lower boundary of 250 g."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=176"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 6,
+    "exercise": "Miscellaneous Problems - 6",
+    "question": "9",
+    "prompt": "Construct the household electricity consumption histogram.",
+    "answer": "Consecutive 20-unit bars from 50 to 170 have heights 150, 400, 460, 540, 600 and 350 families.",
+    "steps": [
+      "Use horizontal boundaries 50, 70, 90, 110, 130, 150 and 170. Mark a break before 50 and label the vertical axis in families.",
+      "Choose 100 families per major vertical division with ten subdivisions. Raise touching bars to the listed counts. The maximum occurs at 130–150 units."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=176"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 6,
+    "exercise": "Miscellaneous Problems - 6",
+    "question": "10",
+    "prompt": "Draw a frequency polygon for the time a handloom worker needs to weave a saree.",
+    "answer": "Join (7, 0), (9, 5), (11, 16), (13, 30), (15, 40), (17, 35), (19, 14), (21, 0).",
+    "steps": [
+      "Mark the midpoint of each two-day interval on the horizontal axis. Plot worker counts vertically.",
+      "The tallest point is above 15 days. Close the polygon by extending the midpoints two days before and after the observed groups at height zero."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=177"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 6,
+    "exercise": "Miscellaneous Problems - 6",
+    "question": "11",
+    "prompt": "Display the experiment duration data as both a histogram and a polygon.",
+    "answer": "Polygon vertices are (19, 0), (21, 8), (23, 16), (25, 22), (27, 18), (29, 14), (31, 12), (33, 0).",
+    "steps": [
+      "Draw touching bars from 20 to 32 minutes in two-minute intervals. The successive heights in students are 8, 16, 22, 18, 14 and 12.",
+      "Mark the centre of each upper edge and connect those points in order. Add a zero-frequency midpoint one interval beyond each end."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=177"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 6,
+    "exercise": "Miscellaneous Problems - 6",
+    "question": "12",
+    "prompt": "Prepare the polygon for blood donor ages given in inclusive five-year groups.",
+    "answer": "Join (17, 0), (22, 38), (27, 46), (32, 35), (37, 24), (42, 15), (47, 12), (52, 0).",
+    "steps": [
+      "The first inclusive range 20–24 has continuous limits 19.5 and 24.5. The midpoint is 22 and each following midpoint advances by five.",
+      "Use years on the horizontal axis and donors on the vertical. Join the six plotted counts to each other and to the two closing points."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=177"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 6,
+    "exercise": "Miscellaneous Problems - 6",
+    "question": "13",
+    "prompt": "Construct the rainfall frequency polygon for the 150 towns.",
+    "answer": "Join (−10, 0), (10, 14), (30, 12), (50, 36), (70, 48), (90, 40), (110, 0).",
+    "steps": [
+      "Each interval spans 20 cm. Plot the first midpoint at 10 cm and increase by 20 cm for each subsequent group.",
+      "Pair the centres with town counts totalling 150. Close with zero-frequency points on either side. The negative endpoint only closes the graph."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=177"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 6,
+    "exercise": "Miscellaneous Problems - 6",
+    "question": "14 (1)",
+    "prompt": "Estimate the five vehicle angles in Figure 6.15 from their proportions.",
+    "answer": "Cars 108°, tempos about 43°, buses about 29°, auto-rickshaws 36° and two-wheelers 144°.",
+    "steps": [
+      "For the indicated shares of about 30%, 12%, 8%, 10% and 40%, multiply each percentage number by 3.6°.",
+      "The two fractional angles are 43.2° and 28.8°. Round to the nearest degree for a protractor reading and check that the total remains 360°."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=177"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 6,
+    "exercise": "Miscellaneous Problems - 6",
+    "question": "14 (2)",
+    "prompt": "Recover total traffic from the 1,200 two-wheelers in Figure 6.15.",
+    "answer": "3,000 vehicles.",
+    "steps": [
+      "The two-wheeler sector occupies 144° out of 360°, or 2/5 of the circle.",
+      "Divide 1,200 by 2 to find one fifth. Five groups of 600 make the full count."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=177"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 6,
+    "exercise": "Miscellaneous Problems - 6",
+    "question": "15",
+    "prompt": "Convert the five noise sources to sectors in a pie chart.",
+    "answer": "Construction 36°, traffic 180°, aircraft take-offs 32.4°, industry 72° and trains 39.6°.",
+    "steps": [
+      "Every percentage point occupies 3.6°. Traffic accounts for half the chart, so draw its diameter first.",
+      "Divide the remaining half using the other four angles. Their sum is 180°. Retain decimals until the final drawing."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=177"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 6,
+    "exercise": "Miscellaneous Problems - 6",
+    "question": "16 (1)",
+    "prompt": "Estimate how many of the thousand surveyed students chose cricket in Figure 6.16.",
+    "answer": "225 students.",
+    "steps": [
+      "The cricket sector represents about 81° out of 360°, a fraction of 0.225.",
+      "Multiply 0.225 by the sample of 1,000 students."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=178"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 6,
+    "exercise": "Miscellaneous Problems - 6",
+    "question": "16 (2)",
+    "prompt": "Read the football preference count from the same 1,000-student survey.",
+    "answer": "175 students.",
+    "steps": [
+      "The football wedge is about 63° at the centre. As a fraction of the chart, 63/360 = 7/40.",
+      "Divide 1,000 by 40 to obtain 25 and multiply by seven."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=178"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 6,
+    "exercise": "Miscellaneous Problems - 6",
+    "question": "16 (3)",
+    "prompt": "How many responses belong to the other games sector of Figure 6.16?",
+    "answer": "200 students.",
+    "steps": [
+      "The labelled other games slice occupies about 72°. Count only this slice, excluding separately named sports.",
+      "72° is one fifth of a circle. One fifth of 1,000 equals 200."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=178"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 6,
+    "exercise": "Miscellaneous Problems - 6",
+    "question": "17",
+    "prompt": "Calculate the sector angles for the health survey of 180 women.",
+    "answer": "Low haemoglobin 100°, cataract 20°, respiratory disorders 50°, healthy group 190°.",
+    "steps": [
+      "Following the exercise grouping, 180 − 50 − 10 − 25 = 95 women remain in the healthy category.",
+      "Each person represents 360° ÷ 180 = 2°. Draw the first three angles consecutively. The remaining sector should be slightly larger than a semicircle."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=178"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 6,
+    "exercise": "Miscellaneous Problems - 6",
+    "question": "18",
+    "prompt": "Represent the 120 planted trees by species in a pie chart.",
+    "answer": "Karanj 60°, Behada 84°, Arjun 72°, Bakul 66° and Kadunimb 78°.",
+    "steps": [
+      "Each tree accounts for 360° ÷ 120 = 3°. Multiply the five tree counts by three.",
+      "Measure successive angles from a starting radius and label each species. The angles total 360° and the widest slice corresponds to Behada."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=178"
   }
 ]

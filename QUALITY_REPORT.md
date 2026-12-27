@@ -1,5 +1,9 @@
 # Maharashtra SSC Mathematics · 27 December 2026
 
+## Mathematics Part I · numbered exercises
+
+PDF pages 174, 177 and 178 visually confirm all four interpreted pie charts. Graph answers give construction steps and coordinates. Problem Set 5 Q5(1) uses two red balloons among nine. The printed key gives 4/9 which would make the probabilities sum to 11/9. Statistics 6.1 Q4 retains precision through currency conversion. 6.2 Q3 identifies ambiguous class boundaries. Several multi-part activities share one record. Counts are inventory records, not independent academic approval.
+
 ## GST exercises · 27 December 2026
 
 The inventory now has 262 mapped items across the first 20 sets. Practice Set 4.3 has eight outstanding IDs. Unknown inventories remain null. Practice Set 4.2 Q6–7 use illustrative local invoices without real tax IDs. The supplied rates are specific to these textbook problems. Checked the totals by adding both line items and separately multiplying the taxable amounts by the given rates. Independent materials remain pending educator review.
