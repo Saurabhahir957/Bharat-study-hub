@@ -227,12 +227,90 @@
     "book": "mh-1003000608",
     "chapter": 2,
     "exercise": "Practice Set 2.1",
+    "question": "2 (1)",
+    "prompt": "Does x² + 5x − 2 = 0 have degree two?",
+    "answer": "Yes, it is quadratic.",
+    "steps": [
+      "The equation is already a polynomial equal to zero. Its powers are 2, 1 and 0.",
+      "The leading coefficient is 1, so the squared term remains and the degree is two."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=44"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Practice Set 2.1",
+    "question": "2 (2)",
+    "prompt": "Classify y² = 5y − 10 by degree.",
+    "answer": "Quadratic.",
+    "steps": [
+      "Bring the right side to the left, reversing both signs. This gives y² − 5y + 10 = 0.",
+      "The nonzero term of highest degree is y². Whether the equation has real roots is a separate question."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=44"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Practice Set 2.1",
+    "question": "2 (3)",
+    "prompt": "Does y² + 1/y = 2 reduce to a quadratic?",
+    "answer": "No. Clearing the denominator gives a cubic equation.",
+    "steps": [
+      "Exclude y = 0 because of the reciprocal. Multiply every term by y.",
+      "The result y³ + 1 = 2y has standard form y³ − 2y + 1 = 0. Its highest power is three."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=44"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Practice Set 2.1",
     "question": "2 (4)",
     "prompt": "Is the relation x + 1/x = −2 quadratic after simplification?",
     "answer": "Yes. The equivalent quadratic is x² + 2x + 1 = 0.",
     "steps": [
       "Exclude x = 0 because its reciprocal is undefined. Multiply by x to get x² + 1 = −2x.",
       "Bring all terms to one side. The result has degree two and its only root, −1, is allowed."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=44"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Practice Set 2.1",
+    "question": "2 (5)",
+    "prompt": "Classify (m + 2)(m − 5) = 0.",
+    "answer": "Quadratic.",
+    "steps": [
+      "Multiply the brackets to get m² − 5m + 2m − 10 = 0.",
+      "The linear terms combine, leaving m² − 3m − 10 = 0. The m² term does not cancel."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=44"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Practice Set 2.1",
+    "question": "2 (6)",
+    "prompt": "Does m³ + 3m² − 2 = 3m³ simplify to a quadratic?",
+    "answer": "No. The equation has degree three.",
+    "steps": [
+      "Move all terms to the right to obtain 0 = 3m³ − m³ − 3m² + 2.",
+      "The cubic terms leave 2m³. Because this term survives, the degree is three."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=44"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Practice Set 2.1",
+    "question": "3 (1)",
+    "prompt": "Put 2y = 10 − y² in standard form and identify the coefficients.",
+    "answer": "y² + 2y − 10 = 0. The coefficients are (1, 2, −10).",
+    "steps": [
+      "Add y² to both sides, then subtract 10.",
+      "Read coefficients in descending powers of y. The squared term has an implicit 1."
     ],
     "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=44"
   },
@@ -248,6 +326,270 @@
       "Subtract 2x + 3 from both sides. Combine −2x − 2x and 1 − 3."
     ],
     "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=44"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Practice Set 2.1",
+    "question": "3 (3)",
+    "prompt": "Identify a, b and c after rearranging x² + 5x = −(3 − x).",
+    "answer": "x² + 4x + 3 = 0. Thus a = 1, b = 4, c = 3.",
+    "steps": [
+      "Distribute the negative sign on the right to get −3 + x.",
+      "Subtract x from both sides and add 3. The two linear terms combine to 4x."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=44"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Practice Set 2.1",
+    "question": "3 (4)",
+    "prompt": "Express 3m² = 2m² − 9 with zero on the right.",
+    "answer": "m² + 9 = 0, with a = 1, b = 0 and c = 9.",
+    "steps": [
+      "Subtract 2m² from both sides. This leaves m² = −9.",
+      "Add 9. No term in m occurs, so its coefficient is zero."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=44"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Practice Set 2.1",
+    "question": "3 (5)",
+    "prompt": "Find the standard form and coefficients for the printed relation P(3 + 6p) = −5.",
+    "answer": "6p² + 3p + 5 = 0, with a = 6, b = 3 and c = 5.",
+    "steps": [
+      "The question prints uppercase P outside the brackets and lowercase p inside. The textbook answer key uses p for both, so treat them as the same variable here.",
+      "Expand p(3 + 6p) to get 3p + 6p². Add 5 to both sides and arrange in descending powers of p."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=44"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Practice Set 2.1",
+    "question": "3 (6)",
+    "prompt": "Give the standard form and coefficients of x² − 9 = 13.",
+    "answer": "x² − 22 = 0, with a = 1, b = 0 and c = −22.",
+    "steps": [
+      "Subtract 13 from both sides. Combine −9 and −13 to get −22.",
+      "Write the left side as x² + 0x − 22 so the missing coefficient is visible."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=44"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Practice Set 2.1",
+    "question": "4 (1)",
+    "prompt": "Test 1 and −1 in x² + 4x − 5 = 0.",
+    "answer": "Only 1 is a root among these candidates.",
+    "steps": [
+      "At 1 the expression is 1 + 4 − 5 = 0.",
+      "At −1 it is (−1)² + 4(−1) − 5 = −8. A root must make the expression zero."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=44"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Practice Set 2.1",
+    "question": "4 (2)",
+    "prompt": "Which of 2 and 5/2 satisfies 2m² − 5m = 0?",
+    "answer": "5/2 is a root and 2 is not.",
+    "steps": [
+      "Factor the expression as m(2m − 5). At m = 2 the result is 2(4 − 5) = −2.",
+      "With m = 5/2 the second factor becomes 5 − 5 = 0. The product is zero."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=44"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Practice Set 2.1",
+    "question": "5",
+    "prompt": "Find k so that 3 solves kx² − 10x + 3 = 0.",
+    "answer": "k = 3",
+    "steps": [
+      "Substitute x = 3 to obtain 9k − 30 + 3 = 0.",
+      "Rearrange to 9k = 27. Divide by 9 and check that 27 − 30 + 3 = 0."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=44"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Practice Set 2.1",
+    "question": "6",
+    "prompt": "Choose k so that −7/5 is a root of 5m² + 2m + k = 0.",
+    "answer": "k = −7",
+    "steps": [
+      "Square the entire fraction. The first term becomes 5 × 49/25 = 49/5 and the second term becomes −14/5.",
+      "The equation is 35/5 + k = 0. Hence k must cancel 7."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=44"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Practice Set 2.2",
+    "question": "1 (1)",
+    "prompt": "Factor x² − 15x + 54 and find its zeros.",
+    "answer": "x = 6 or x = 9",
+    "steps": [
+      "The numbers −6 and −9 multiply to 54 and add to −15.",
+      "Write (x − 6)(x − 9) = 0. A product can be zero only if at least one factor is zero."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=46"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Practice Set 2.2",
+    "question": "1 (2)",
+    "prompt": "Find the roots of x² + x − 20 = 0 by factoring.",
+    "answer": "x = −5 or x = 4",
+    "steps": [
+      "The constant is negative, so the two numbers must have opposite signs. Choose 5 and −4 since their sum is 1.",
+      "The product (x + 5)(x − 4) is zero when x + 5 = 0 or x − 4 = 0."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=46"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Practice Set 2.2",
+    "question": "1 (3)",
+    "prompt": "Solve 2y² + 27y + 13 = 0 by grouping.",
+    "answer": "y = −13 or y = −1/2",
+    "steps": [
+      "The leading coefficient times the constant is 26. Split 27y into 26y + y.",
+      "Group the terms as 2y(y + 13) + (y + 13) = 0.",
+      "Factor out y + 13. Either y + 13 = 0 or 2y + 1 = 0."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=46"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Practice Set 2.2",
+    "question": "1 (4)",
+    "prompt": "Use factors to solve 5m² = 22m + 15.",
+    "answer": "m = 5 or m = −3/5",
+    "steps": [
+      "Rewrite as 5m² − 22m − 15 = 0. The pair −25 and 3 has sum −22 and product −75.",
+      "Group 5m² − 25m + 3m − 15 into 5m(m − 5) + 3(m − 5).",
+      "Set each factor of (5m + 3)(m − 5) to zero."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=46"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Practice Set 2.2",
+    "question": "1 (5)",
+    "prompt": "Solve 2x² − 2x + 1/2 = 0 and identify any repeated root.",
+    "answer": "x = 1/2 is a double root.",
+    "steps": [
+      "Multiply by 2 to remove the fraction. This gives 4x² − 4x + 1 = 0.",
+      "The expression is (2x − 1)². Both factors are identical, so 2x = 1 gives the same root twice."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=46"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Practice Set 2.2",
+    "question": "1 (6)",
+    "prompt": "Find the allowed roots of 6x − 2/x = 1.",
+    "answer": "x = 2/3 or x = −1/2",
+    "steps": [
+      "Exclude zero before multiplying by x. Move the right side to the left to obtain 6x² − x − 2 = 0.",
+      "Split −x into 3x − 4x. Group as 3x(2x + 1) − 2(2x + 1) = 0.",
+      "The factors 3x − 2 and 2x + 1 yield two nonzero roots. Both are allowed."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=46"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Practice Set 2.2",
+    "question": "1 (7)",
+    "prompt": "Complete the factorisation of √2 x² + 7x + 5√2 = 0.",
+    "answer": "x = −5/√2 or x = −√2",
+    "steps": [
+      "The product of the leading coefficient and constant is 10, so split 7x as 5x + 2x.",
+      "The result is x(√2 x + 5) + √2(√2 x + 5) = 0 because √2 × √2 = 2.",
+      "Now (√2 x + 5)(x + √2) = 0. Set each bracket to zero and isolate x."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=46"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Practice Set 2.2",
+    "question": "1 (8)",
+    "prompt": "Factor 3x² − 2√6 x + 2 = 0 as a square.",
+    "answer": "x = √6/3 is a double root.",
+    "steps": [
+      "The outer terms are (√3 x)² and (√2)². The middle term is −2(√3 x)(√2).",
+      "Thus (√3 x − √2)² = 0. Solve √3 x = √2 and multiply numerator and denominator of √2/√3 by √3."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=47"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Practice Set 2.2",
+    "question": "1 (9)",
+    "prompt": "Solve 2m(m − 24) = 50 using factors.",
+    "answer": "m = 25 or m = −1",
+    "steps": [
+      "Divide by 2, expand and subtract 25 to get m² − 24m − 25 = 0.",
+      "The numbers −25 and 1 have sum −24 and product −25. Therefore (m − 25)(m + 1) = 0."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=47"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Practice Set 2.2",
+    "question": "1 (10)",
+    "prompt": "Find both solutions to 25m² = 9.",
+    "answer": "m = 3/5 or m = −3/5",
+    "steps": [
+      "Subtract 9 to obtain (5m)² − 3² = 0.",
+      "The difference of squares factors as (5m − 3)(5m + 3). This gives 5m = 3 or 5m = −3."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=47"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Practice Set 2.2",
+    "question": "1 (11)",
+    "prompt": "Solve 7m² = 21m without losing a possible zero root.",
+    "answer": "m = 0 or m = 3",
+    "steps": [
+      "Bring the terms together and factor out 7m to get 7m(m − 3) = 0.",
+      "Either 7m = 0 or m − 3 = 0. Dividing by m at the start would discard the first solution."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=47"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 2,
+    "exercise": "Practice Set 2.2",
+    "question": "1 (12)",
+    "prompt": "Find both roots of m² − 11 = 0.",
+    "answer": "m = √11 or m = −√11",
+    "steps": [
+      "Write 11 as (√11)². Then m² − (√11)² = (m − √11)(m + √11).",
+      "Either bracket can be zero. Squaring each candidate gives 11, so both work."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=47"
   },
   {
     "book": "mh-1003000608",

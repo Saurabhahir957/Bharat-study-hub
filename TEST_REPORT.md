@@ -1,5 +1,9 @@
 # Maharashtra release · 26 December 2026
 
+## Subject sections and quizzes
+
+Passed npm run lint, npm run test:data, npm run test:study, npm audit (zero findings), node tests/mh-content.mjs, node tests/curriculum.mjs, production build (167 routes), inventory and SEO. Chromium passed tests/sections.mjs, tests/mh-ui.mjs, tests/mh-marathi.mjs and tests/ssc.mjs (122 SSC solutions and 72 original SSC quiz answers). The initial accessibility harness needed an explicit browser context. The corrected run passed. node tests/curriculum.mjs --strict fails on real gaps, including 789 entries lacking notes or a quiz, 801 without solutions and 46 of 65 inventoried sets without worked answers.
+
 ## Chapter 1 exercise checkpoint
 
 npm run lint, npm run test:study, npm run test:data, node tests/mh-content.mjs and the staged production build passed. node tests/ssc-linear.mjs checked all six exercise filters, all 66 Chapter 1 solution panels and source URLs, collapse and expand controls and overflow at 320, 768 and 1440 pixels.

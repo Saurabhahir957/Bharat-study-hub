@@ -1,0 +1,738 @@
+{
+  "Which is irrational?": {
+    "option": "22/7",
+    "difficulty": "Easy"
+  },
+  "Which fraction terminates?": {
+    "option": "7/15",
+    "difficulty": "Medium"
+  },
+  "A corresponding angle to 72° on parallel lines is…": {
+    "option": "144°",
+    "difficulty": "Easy"
+  },
+  "A transversal crosses parallel lines. An interior angle is 121°. The same-side interior partner is…": {
+    "option": "61°",
+    "difficulty": "Medium"
+  },
+  "What is ∛(−125)?": {
+    "option": "−15",
+    "difficulty": "Easy"
+  },
+  "What is 2³ × 2⁴?": {
+    "option": "64",
+    "difficulty": "Easy"
+  },
+  "A 9 cm median has what length from vertex to centroid?": {
+    "option": "9 cm",
+    "difficulty": "Medium"
+  },
+  "Which construction requires a right angle?": {
+    "option": "A line joining two vertices",
+    "difficulty": "Easy"
+  },
+  "Expand (x + 4)².": {
+    "option": "x² + 8x + 8",
+    "difficulty": "Medium"
+  },
+  "Evaluate 49 × 51.": {
+    "option": "2500",
+    "difficulty": "Medium"
+  },
+  "Factor x² − 25.": {
+    "option": "(x − 25)(x + 25)",
+    "difficulty": "Easy"
+  },
+  "What remains inside brackets after taking 4y from 8y² + 12y?": {
+    "option": "2y + 4",
+    "difficulty": "Medium"
+  },
+  "Five identical pens cost ₹60. What do eight cost?": {
+    "option": "₹84",
+    "difficulty": "Medium"
+  },
+  "If xy = 36 and x = 9, find y.": {
+    "option": "324",
+    "difficulty": "Easy"
+  },
+  "Three angles of a quadrilateral measure 80°, 90° and 110°. Find the fourth.": {
+    "option": "70°",
+    "difficulty": "Medium"
+  },
+  "Which line is a diagonal of ABCD in order?": {
+    "option": "BC",
+    "difficulty": "Easy"
+  },
+  "A 20% discount on ₹450 saves…": {
+    "option": "₹180",
+    "difficulty": "Easy"
+  },
+  "A 3% commission on ₹2000 is…": {
+    "option": "₹30",
+    "difficulty": "Easy"
+  },
+  "Divide x² − 4 by x − 2.": {
+    "option": "x + 4",
+    "difficulty": "Medium"
+  },
+  "What remainder comes from dividing x² + 3 by x?": {
+    "option": "x + 3",
+    "difficulty": "Easy"
+  },
+  "Find the mean of 2, 2, 8.": {
+    "option": "12",
+    "difficulty": "Easy"
+  },
+  "How often does 6 occur in 6, 5, 6, 6?": {
+    "option": "2",
+    "difficulty": "Easy"
+  },
+  "Solve 4x − 7 = 13.": {
+    "option": "6.5",
+    "difficulty": "Medium"
+  },
+  "Solve 3(x + 2) = 21.": {
+    "option": "19/3",
+    "difficulty": "Medium"
+  },
+  "Which test uses all three lengths?": {
+    "option": "SAS",
+    "difficulty": "Easy"
+  },
+  "If ABC matches PQR in order, BC corresponds to…": {
+    "option": "AB",
+    "difficulty": "Easy"
+  },
+  "₹500 grows by 10% each year for two years. Find the balance.": {
+    "option": "₹610",
+    "difficulty": "Hard"
+  },
+  "What is the gain when ₹800 becomes ₹882?": {
+    "option": "₹80",
+    "difficulty": "Easy"
+  },
+  "For a trapezium with parallel sides 6 and 10 cm and height 4 cm, find the area.": {
+    "option": "40 cm²",
+    "difficulty": "Medium"
+  },
+  "Which unit measures floor area?": {
+    "option": "m/s",
+    "difficulty": "Easy"
+  },
+  "What volume has a cube of edge 4 cm?": {
+    "option": "48 cm³",
+    "difficulty": "Easy"
+  },
+  "A cube has 6 faces of 9 cm² each. What is its area?": {
+    "option": "36 cm²",
+    "difficulty": "Easy"
+  },
+  "Which chord is longest?": {
+    "option": "A chord half a radius from the centre",
+    "difficulty": "Easy"
+  },
+  "A perpendicular from the centre cuts a 14 cm chord. Find each part.": {
+    "option": "3.5 cm",
+    "difficulty": "Easy"
+  },
+  "Which feature separates yeast from bacteria?": {
+    "option": "Having a cell membrane",
+    "difficulty": "Medium"
+  },
+  "Why does the five-kingdom model exclude viruses?": {
+    "option": "They have no genetic material",
+    "difficulty": "Medium"
+  },
+  "In dengue transmission, what role can a mosquito play?": {
+    "option": "Antibody",
+    "difficulty": "Easy"
+  },
+  "Which condition does not spread through ordinary contact?": {
+    "option": "Chickenpox",
+    "difficulty": "Medium"
+  },
+  "A bench exerts 90 N over 0.03 m². What pressure does it exert?": {
+    "option": "300 Pa",
+    "difficulty": "Medium"
+  },
+  "Why do wide tyres help a vehicle cross soft ground?": {
+    "option": "They concentrate the load on a smaller patch",
+    "difficulty": "Medium"
+  },
+  "A charge of 18 C passes a point in 3 s. Find the average current.": {
+    "option": "9 A",
+    "difficulty": "Medium"
+  },
+  "What happens to the poles of a coil if the current reverses?": {
+    "option": "They stay at the same ends",
+    "difficulty": "Medium"
+  },
+  "An atom has Z = 12 and A = 25. How many neutrons does it have?": {
+    "option": "25",
+    "difficulty": "Easy"
+  },
+  "Two isotopes of carbon differ in which count?": {
+    "option": "Electrons in neutral atoms",
+    "difficulty": "Medium"
+  },
+  "How many oxygen atoms are represented in one molecule of CO₂?": {
+    "option": "4",
+    "difficulty": "Easy"
+  },
+  "Which sample has a variable composition?": {
+    "option": "Pure distilled water",
+    "difficulty": "Easy"
+  },
+  "Which property is needed to draw aluminium into wire?": {
+    "option": "Malleability",
+    "difficulty": "Easy"
+  },
+  "Which example shows that a nonmetal can conduct electricity?": {
+    "option": "Copper",
+    "difficulty": "Medium"
+  },
+  "Which action directly reduces traffic noise near a school?": {
+    "option": "Replacing traffic signs with larger signs",
+    "difficulty": "Easy"
+  },
+  "Why can decay of a large algal bloom harm fish?": {
+    "option": "Decay permanently increases dissolved oxygen",
+    "difficulty": "Medium"
+  },
+  "Which activity is an example of preparedness?": {
+    "option": "Distributing relief after a flood",
+    "difficulty": "Medium"
+  },
+  "Why might the same flood affect two settlements differently?": {
+    "option": "Every settlement has identical drainage and housing",
+    "difficulty": "Medium"
+  },
+  "Which structure regulates movement across the cell boundary?": {
+    "option": "Mitochondrion",
+    "difficulty": "Easy"
+  },
+  "Which structure is usually absent in an underground root cell but common in a green leaf cell?": {
+    "option": "Nucleus",
+    "difficulty": "Easy"
+  },
+  "Which blood vessels carry blood away from the heart?": {
+    "option": "Lymph vessels",
+    "difficulty": "Easy"
+  },
+  "Where does most gas exchange between air and blood occur?": {
+    "option": "Nasal cavity",
+    "difficulty": "Easy"
+  },
+  "Which observation supports the presence of an acid?": {
+    "option": "Colourless phenolphthalein turns pink",
+    "difficulty": "Easy"
+  },
+  "What forms when hydrochloric acid exactly neutralises sodium hydroxide?": {
+    "option": "Sodium metal and chlorine gas",
+    "difficulty": "Medium"
+  },
+  "Which change creates a new substance?": {
+    "option": "Salt dissolving in water",
+    "difficulty": "Easy"
+  },
+  "How many oxygen atoms does 3CO₂ represent?": {
+    "option": "5",
+    "difficulty": "Medium"
+  },
+  "Which Fahrenheit reading equals 20 °C?": {
+    "option": "72 °F",
+    "difficulty": "Medium"
+  },
+  "Why are small gaps left between some bridge sections?": {
+    "option": "To keep the metal at a fixed temperature",
+    "difficulty": "Easy"
+  },
+  "A string completes 600 vibrations in 3 s. Find its frequency.": {
+    "option": "597 Hz",
+    "difficulty": "Easy"
+  },
+  "Why does sound fail to cross a perfect vacuum?": {
+    "option": "The sound waves reflect from air inside the vacuum",
+    "difficulty": "Easy"
+  },
+  "A book is 30 cm in front of a plane mirror. What is its distance from its image?": {
+    "option": "90 cm",
+    "difficulty": "Medium"
+  },
+  "A light ray travels along the normal towards a mirror. What is the reflection angle?": {
+    "option": "180°",
+    "difficulty": "Medium"
+  },
+  "Which property makes glass useful in a clear window?": {
+    "option": "Electrical insulation",
+    "difficulty": "Easy"
+  },
+  "Which material category can generally be softened and reshaped repeatedly by heating?": {
+    "option": "Fully cured epoxy resin",
+    "difficulty": "Easy"
+  },
+  "In a chain of leaves → caterpillar → bird, which is the primary consumer?": {
+    "option": "A fungus decomposing fallen leaves",
+    "difficulty": "Easy"
+  },
+  "What role do decomposers play?": {
+    "option": "Produce food through photosynthesis",
+    "difficulty": "Easy"
+  },
+  "Which process powers the Sun during its main sequence stage?": {
+    "option": "Splitting uranium nuclei",
+    "difficulty": "Medium"
+  },
+  "Which remnant is expected for a star like the Sun?": {
+    "option": "A brown dwarf",
+    "difficulty": "Medium"
+  },
+  "Local time at 70° E is noon. What is it at 73° E?": {
+    "option": "11.57 am",
+    "difficulty": "Medium"
+  },
+  "Why do railway clocks in Pune and Nagpur agree?": {
+    "option": "Their local solar noons always coincide",
+    "difficulty": "Easy"
+  },
+  "Which layer lies immediately below the crust?": {
+    "option": "Oceanic crust",
+    "difficulty": "Easy"
+  },
+  "Which evidence supports a liquid outer core?": {
+    "option": "Direct S waves pass through it unchanged",
+    "difficulty": "Medium"
+  },
+  "Air contains half its saturation amount of vapour. What is its relative humidity?": {
+    "option": "25%",
+    "difficulty": "Easy"
+  },
+  "Where do droplets outside a cold glass come from?": {
+    "option": "Oxygen gas condensing at room temperature",
+    "difficulty": "Easy"
+  },
+  "Which feature forms a broad flat part of a deep basin?": {
+    "option": "Mid-ocean ridge",
+    "difficulty": "Easy"
+  },
+  "Why can an underwater peak be invisible from a ship?": {
+    "option": "All submarine peaks lie beyond the horizon",
+    "difficulty": "Easy"
+  },
+  "A current at 17 °C enters water at 24 °C. How is it classified locally?": {
+    "option": "Equal in temperature to the surrounding water",
+    "difficulty": "Easy"
+  },
+  "What supplies much of the push for surface currents?": {
+    "option": "Rain falling directly on the ocean",
+    "difficulty": "Easy"
+  },
+  "A park covers 12 hectares of a 60-hectare neighbourhood. What share does it occupy?": {
+    "option": "5%",
+    "difficulty": "Medium"
+  },
+  "Which factor makes a flat site attractive for a large factory?": {
+    "option": "Flat ground eliminates the need for road access",
+    "difficulty": "Easy"
+  },
+  "A district has 90,000 residents in 300 km². Find its density.": {
+    "option": "270 people per km²",
+    "difficulty": "Medium"
+  },
+  "There are 70 arrivals and 110 departures. What is net migration?": {
+    "option": "−180",
+    "difficulty": "Medium"
+  },
+  "Which industry is agro-based?": {
+    "option": "Aluminium smelting",
+    "difficulty": "Easy"
+  },
+  "Why might a fruit-processing unit locate near orchards?": {
+    "option": "To lengthen the journey of fresh fruit",
+    "difficulty": "Easy"
+  },
+  "At 1 : 200,000, what ground distance does 3 cm represent?": {
+    "option": "600 km",
+    "difficulty": "Medium"
+  },
+  "Which scale shows a single school campus in greater detail on the same size sheet?": {
+    "option": "1 : 100,000",
+    "difficulty": "Medium"
+  },
+  "Which is primary evidence for a study of trees in the school grounds?": {
+    "option": "A tree census quoted in a newspaper",
+    "difficulty": "Easy"
+  },
+  "Why repeat a pedestrian count on another day?": {
+    "option": "To make the first count unnecessary",
+    "difficulty": "Medium"
+  },
+  "Which item best records a speaker’s tone?": {
+    "option": "A list of the topics discussed",
+    "difficulty": "Easy"
+  },
+  "Which detail helps date a letter?": {
+    "option": "The envelope’s width",
+    "difficulty": "Easy"
+  },
+  "Which goods drew European buyers to Indian weavers?": {
+    "option": "Machine tools",
+    "difficulty": "Easy"
+  },
+  "What made Diwani rights valuable to the Company?": {
+    "option": "Control over every Indian army",
+    "difficulty": "Medium"
+  },
+  "Who faced competition from imported cloth?": {
+    "option": "Railway guards",
+    "difficulty": "Easy"
+  },
+  "Which system dealt directly with individual cultivators for assessment?": {
+    "option": "Mahalwari settlement through village communities",
+    "difficulty": "Medium"
+  },
+  "Where did the major May uprising begin?": {
+    "option": "Kanpur",
+    "difficulty": "Easy"
+  },
+  "What changed in 1858?": {
+    "option": "The partition of Bengal took place",
+    "difficulty": "Easy"
+  },
+  "In which city did the Phules open their 1848 girls’ school?": {
+    "option": "Mumbai",
+    "difficulty": "Easy"
+  },
+  "What was a central aim of Satyashodhak Samaj?": {
+    "option": "Establishing a new hereditary monarchy",
+    "difficulty": "Easy"
+  },
+  "What was the first Congress session’s location?": {
+    "option": "Calcutta",
+    "difficulty": "Easy"
+  },
+  "Which action illustrates Swadeshi?": {
+    "option": "Preferring imported cloth over local cloth",
+    "difficulty": "Easy"
+  },
+  "Which example best shows non-co-operation?": {
+    "option": "Volunteering for a colonial recruitment campaign",
+    "difficulty": "Medium"
+  },
+  "Why was the movement suspended in 1922?": {
+    "option": "The Salt March began",
+    "difficulty": "Easy"
+  },
+  "Where did Gandhi break the salt law?": {
+    "option": "Champaran",
+    "difficulty": "Easy"
+  },
+  "Which demand did the Lahore Congress adopt in 1929?": {
+    "option": "Continuation of British rule without reform",
+    "difficulty": "Easy"
+  },
+  "Which city hosted the August resolution?": {
+    "option": "Wardha",
+    "difficulty": "Easy"
+  },
+  "Who led the INA from 1943?": {
+    "option": "Dadabhai Naoroji",
+    "difficulty": "Easy"
+  },
+  "Who belonged to the HSRA?": {
+    "option": "Lord Mountbatten",
+    "difficulty": "Easy"
+  },
+  "Which event occurred in 1925?": {
+    "option": "Non-Co-operation Movement began",
+    "difficulty": "Medium"
+  },
+  "Which resource was central at Mahad?": {
+    "option": "Timber",
+    "difficulty": "Easy"
+  },
+  "Which article abolishes untouchability?": {
+    "option": "19",
+    "difficulty": "Easy"
+  },
+  "Which mission arrived in 1946?": {
+    "option": "The Hunter Commission",
+    "difficulty": "Easy"
+  },
+  "Which province was partitioned in 1947?": {
+    "option": "Orissa",
+    "difficulty": "Medium"
+  },
+  "Which leader helped integrate princely states?": {
+    "option": "Lord Cornwallis",
+    "difficulty": "Easy"
+  },
+  "Which territory was French?": {
+    "option": "Daman",
+    "difficulty": "Easy"
+  },
+  "Which city was central to the demand?": {
+    "option": "Hyderabad",
+    "difficulty": "Easy"
+  },
+  "Who became Maharashtra’s first Chief Minister?": {
+    "option": "Morarji Desai",
+    "difficulty": "Easy"
+  },
+  "Who elects Lok Sabha representatives?": {
+    "option": "The Union Cabinet",
+    "difficulty": "Easy"
+  },
+  "What tests majority support?": {
+    "option": "Annual budget estimates alone",
+    "difficulty": "Easy"
+  },
+  "Which house is directly elected?": {
+    "option": "Both houses",
+    "difficulty": "Easy"
+  },
+  "Who chairs Rajya Sabha by office?": {
+    "option": "Chief Justice of India",
+    "difficulty": "Easy"
+  },
+  "Who leads Union ministers?": {
+    "option": "The Leader of the Opposition",
+    "difficulty": "Easy"
+  },
+  "Who appoints Union ministers on prime ministerial advice?": {
+    "option": "The Vice-President",
+    "difficulty": "Easy"
+  },
+  "Which court heads India’s judiciary?": {
+    "option": "High Court",
+    "difficulty": "Easy"
+  },
+  "Which case is generally civil?": {
+    "option": "A prosecution for kidnapping",
+    "difficulty": "Easy"
+  },
+  "Who heads state ministers?": {
+    "option": "The district magistrate",
+    "difficulty": "Easy"
+  },
+  "Who appoints the Chief Minister?": {
+    "option": "The state’s Chief Justice",
+    "difficulty": "Easy"
+  },
+  "Which task is administrative?": {
+    "option": "Amending the Constitution in Parliament",
+    "difficulty": "Medium"
+  },
+  "What promotes accountability?": {
+    "option": "Destroying records of decisions",
+    "difficulty": "Easy"
+  },
+  "What repeats in “Let us learn. Let us lead.”?": {
+    "option": "learn and lead",
+    "difficulty": "Easy"
+  },
+  "Which modal expresses ability in “I can swim”?": {
+    "option": "Must",
+    "difficulty": "Easy"
+  },
+  "Which word introduces a reason?": {
+    "option": "Meanwhile",
+    "difficulty": "Easy"
+  },
+  "Choose the past tense of find.": {
+    "option": "Founded",
+    "difficulty": "Easy"
+  },
+  "Which action most clearly suggests generosity?": {
+    "option": "Keeping all the supplies for oneself",
+    "difficulty": "Easy"
+  },
+  "Which phrase signals an interpretation?": {
+    "option": "On the second floor",
+    "difficulty": "Easy"
+  },
+  "Which is a measurement?": {
+    "option": "It seemed taller",
+    "difficulty": "Easy"
+  },
+  "Which word signals uncertainty?": {
+    "option": "Undoubtedly",
+    "difficulty": "Easy"
+  },
+  "Which is first person?": {
+    "option": "You sing",
+    "difficulty": "Easy"
+  },
+  "Which noun names a profession?": {
+    "option": "Paintbrush",
+    "difficulty": "Easy"
+  },
+  "Which action shares responsibility?": {
+    "option": "One person makes every decision",
+    "difficulty": "Easy"
+  },
+  "Choose the noun naming equal status.": {
+    "option": "Equalise",
+    "difficulty": "Easy"
+  },
+  "Choose an imperative.": {
+    "option": "They walked carefully",
+    "difficulty": "Easy"
+  },
+  "Which word softens a request?": {
+    "option": "Immediately",
+    "difficulty": "Easy"
+  },
+  "Which list is parallel?": {
+    "option": "Reading and wrote and to share",
+    "difficulty": "Medium"
+  },
+  "Which pronoun includes the speaker and can include listeners?": {
+    "option": "You",
+    "difficulty": "Easy"
+  },
+  "Which line personifies a gate?": {
+    "option": "It swings on its hinges",
+    "difficulty": "Easy"
+  },
+  "Which detail is literal?": {
+    "option": "A laughing window",
+    "difficulty": "Easy"
+  },
+  "Which is an abstract idea?": {
+    "option": "Spoon",
+    "difficulty": "Easy"
+  },
+  "What best supports a symbolic reading?": {
+    "option": "The number of letters in its name",
+    "difficulty": "Medium"
+  },
+  "Which detail appeals to hearing?": {
+    "option": "Smooth silk",
+    "difficulty": "Easy"
+  },
+  "Which word tells when?": {
+    "option": "Playground",
+    "difficulty": "Easy"
+  },
+  "What remains unresolved in the example?": {
+    "option": "Whether Mira looked away",
+    "difficulty": "Medium"
+  },
+  "Which change delays a reveal?": {
+    "option": "Opening with the solution",
+    "difficulty": "Easy"
+  },
+  "Which detail appeals to touch?": {
+    "option": "A rose’s scent",
+    "difficulty": "Easy"
+  },
+  "What is the mood of the example?": {
+    "option": "Terrified",
+    "difficulty": "Medium"
+  },
+  "Which word identifies a question in a speech tag?": {
+    "option": "Replied",
+    "difficulty": "Easy"
+  },
+  "Where does a spoken question’s question mark go?": {
+    "option": "After the closing quotation mark only",
+    "difficulty": "Medium"
+  },
+  "Which sentence is passive?": {
+    "option": "They were testing it",
+    "difficulty": "Medium"
+  },
+  "Which is a past participle of write?": {
+    "option": "Writes",
+    "difficulty": "Easy"
+  },
+  "Which word imitates a noise?": {
+    "option": "Quiet",
+    "difficulty": "Easy"
+  },
+  "Which phrase repeats an initial sound?": {
+    "option": "Tall pine",
+    "difficulty": "Medium"
+  },
+  "Who writes an autobiography?": {
+    "option": "A newspaper reporter writing about someone else",
+    "difficulty": "Easy"
+  },
+  "Which word marks a later event?": {
+    "option": "Earlier",
+    "difficulty": "Easy"
+  },
+  "Which word can replace baffled in the example?": {
+    "option": "Reassured",
+    "difficulty": "Medium"
+  },
+  "Which word links the confusion to its result?": {
+    "option": "Although",
+    "difficulty": "Medium"
+  },
+  "कोणती संख्या अपरिमेय आहे?": {
+    "option": "3/8",
+    "difficulty": "Easy"
+  },
+  "कोणत्या अपूर्णांकाचे दशांश लेखन संपते?": {
+    "option": "2/3",
+    "difficulty": "Medium"
+  },
+  "समांतर रेषांवरील एका संगत कोनाचे माप 74° आहे. दुसऱ्याचे किती?": {
+    "option": "148°",
+    "difficulty": "Easy"
+  },
+  "समांतर रेषांमधील छेदिकेच्या एकाच बाजूचा एक आंतरकोन 121° आहे. दुसरा किती?": {
+    "option": "60°",
+    "difficulty": "Medium"
+  },
+  "5² × 5³ किती?": {
+    "option": "5¹",
+    "difficulty": "Easy"
+  },
+  "−125 चे घनमूळ किती?": {
+    "option": "−125",
+    "difficulty": "Easy"
+  },
+  "△PQR मध्ये PS ही मध्यगा असून QR = 18 सेमी आहे. QS किती?": {
+    "option": "18 सेमी",
+    "difficulty": "Easy"
+  },
+  "15 सेमी लांबीच्या मध्यगेवर शिरोबिंदूपासून गुरुत्वमध्य किती दूर आहे?": {
+    "option": "12 सेमी",
+    "difficulty": "Medium"
+  },
+  "(x + 5)² चा विस्तार कोणता?": {
+    "option": "x² + 10x + 5",
+    "difficulty": "Medium"
+  },
+  "51 × 49 चे मूल्य किती?": {
+    "option": "2601",
+    "difficulty": "Medium"
+  },
+  "6x + 18 मधून 6 बाहेर काढल्यास काय मिळते?": {
+    "option": "6(x + 2)",
+    "difficulty": "Easy"
+  },
+  "y² − 49 चे अवयव कोणते?": {
+    "option": "(y + 7)²",
+    "difficulty": "Medium"
+  },
+  "4 वह्यांची किंमत 60 रुपये आहे. त्याच दराने 7 वह्यांची किंमत किती?": {
+    "option": "75 रुपये",
+    "difficulty": "Medium"
+  },
+  "x व y यांचे व्यस्तचलन आहे. x तिप्पट केल्यास y किती होईल?": {
+    "option": "मूळ किमतीच्या दुप्पट",
+    "difficulty": "Medium"
+  },
+  "चौकोनाचे तीन कोन 80°, 95° व 100° आहेत. चौथा कोन किती?": {
+    "option": "105°",
+    "difficulty": "Medium"
+  },
+  "ABCD या क्रमाने शिरोबिंदू असलेल्या चौकोनाचा कर्ण कोणता?": {
+    "option": "AD",
+    "difficulty": "Easy"
+  }
+}

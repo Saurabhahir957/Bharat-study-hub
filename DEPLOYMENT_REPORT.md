@@ -1,5 +1,9 @@
 # SSC study room release
 
+## Subject sections and quizzes
+
+The staged preview build produced 117 separate study chunks and 167 routes. Test /class/10?board=MSBSHSE&book=mh-1003000608&mode=Test on port 3000. The Cloud gateway remains personal. No public hosting change.
+
 ## Chapter 1 exercise checkpoint
 
 The existing preview serves the 167-route build with the exercise selector at /class/10?board=MSBSHSE&book=mh-1003000608&chapter=1&mode=Solutions. The most recent local rollback directory is .cache/release-3gW2IwdY/previous-dist. No public hosting configuration was changed.

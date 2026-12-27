@@ -1,5 +1,6 @@
 {
-  "version": 1,
+  "version": 2,
+  "curriculumMatrix": "SUBJECT_MATRIX.json",
   "review": "Independent drafts, session and educator review pending",
   "completed": {
     "classes": 0,
@@ -8,13 +9,13 @@
   },
   "batch": {
     "notes": 13,
-    "mcqs": 52,
-    "solutions": 96,
+    "mcqs": 72,
+    "solutions": 122,
     "papers": 13,
     "written": 26,
     "verifiedPYQs": 0,
     "exerciseSets": 65,
-    "withoutSolutions": 47
+    "withoutSolutions": 46
   },
   "books": {
     "mh-1003000608": {
@@ -73,5 +74,5 @@
       ]
     }
   },
-  "next": "Reconcile remaining exercise IDs against both Class 10 maths PDFs, then validate answers and current prescription."
+  "next": "SSC Mathematics Part I Practice Set 2.3, PDF page 49. Validate current prescription separately."
 }

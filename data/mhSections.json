@@ -1,0 +1,938 @@
+{
+  "mh-903000608:1": {
+    "notes": false,
+    "reader": true,
+    "solutions": 0,
+    "mcqs": 2,
+    "papers": 0,
+    "pyqs": 0
+  },
+  "mh-903020456:1": {
+    "notes": false,
+    "reader": true,
+    "solutions": 0,
+    "mcqs": 2,
+    "papers": 0,
+    "pyqs": 0
+  },
+  "mh-1001000608:3": {
+    "notes": false,
+    "reader": true,
+    "solutions": 0,
+    "mcqs": 2,
+    "papers": 0,
+    "pyqs": 0
+  },
+  "mh-1003000265:1": {
+    "notes": false,
+    "reader": true,
+    "solutions": 0,
+    "mcqs": 2,
+    "papers": 0,
+    "pyqs": 0
+  },
+  "mh-1003000608:1": {
+    "notes": true,
+    "reader": true,
+    "solutions": 66,
+    "mcqs": 16,
+    "papers": 1,
+    "pyqs": 0
+  },
+  "mh-1003000608:2": {
+    "notes": true,
+    "reader": true,
+    "solutions": 29,
+    "mcqs": 16,
+    "papers": 1,
+    "pyqs": 0
+  },
+  "mh-1003000608:3": {
+    "notes": true,
+    "reader": true,
+    "solutions": 3,
+    "mcqs": 6,
+    "papers": 1,
+    "pyqs": 0
+  },
+  "mh-1003000608:4": {
+    "notes": true,
+    "reader": false,
+    "solutions": 3,
+    "mcqs": 4,
+    "papers": 1,
+    "pyqs": 0
+  },
+  "mh-1003000608:5": {
+    "notes": true,
+    "reader": false,
+    "solutions": 2,
+    "mcqs": 4,
+    "papers": 1,
+    "pyqs": 0
+  },
+  "mh-1003000608:6": {
+    "notes": true,
+    "reader": false,
+    "solutions": 2,
+    "mcqs": 4,
+    "papers": 1,
+    "pyqs": 0
+  },
+  "mh-1003000609:1": {
+    "notes": true,
+    "reader": false,
+    "solutions": 3,
+    "mcqs": 4,
+    "papers": 1,
+    "pyqs": 0
+  },
+  "mh-1003000609:2": {
+    "notes": true,
+    "reader": false,
+    "solutions": 2,
+    "mcqs": 4,
+    "papers": 1,
+    "pyqs": 0
+  },
+  "mh-1003000609:3": {
+    "notes": true,
+    "reader": false,
+    "solutions": 4,
+    "mcqs": 4,
+    "papers": 1,
+    "pyqs": 0
+  },
+  "mh-1003000609:4": {
+    "notes": true,
+    "reader": false,
+    "solutions": 2,
+    "mcqs": 4,
+    "papers": 1,
+    "pyqs": 0
+  },
+  "mh-1003000609:5": {
+    "notes": true,
+    "reader": false,
+    "solutions": 2,
+    "mcqs": 4,
+    "papers": 1,
+    "pyqs": 0
+  },
+  "mh-1003000609:6": {
+    "notes": true,
+    "reader": false,
+    "solutions": 2,
+    "mcqs": 4,
+    "papers": 1,
+    "pyqs": 0
+  },
+  "mh-1003000609:7": {
+    "notes": true,
+    "reader": false,
+    "solutions": 2,
+    "mcqs": 4,
+    "papers": 1,
+    "pyqs": 0
+  },
+  "mh-1103000662:2": {
+    "notes": false,
+    "reader": true,
+    "solutions": 0,
+    "mcqs": 2,
+    "papers": 0,
+    "pyqs": 0
+  },
+  "mh-1103020415:1": {
+    "notes": false,
+    "reader": true,
+    "solutions": 0,
+    "mcqs": 2,
+    "papers": 0,
+    "pyqs": 0
+  },
+  "mh-1103020425:3": {
+    "notes": false,
+    "reader": true,
+    "solutions": 0,
+    "mcqs": 2,
+    "papers": 0,
+    "pyqs": 0
+  },
+  "mh-1103030414:1": {
+    "notes": false,
+    "reader": true,
+    "solutions": 0,
+    "mcqs": 2,
+    "papers": 0,
+    "pyqs": 0
+  },
+  "mh-1203010011:1": {
+    "notes": false,
+    "reader": true,
+    "solutions": 0,
+    "mcqs": 2,
+    "papers": 0,
+    "pyqs": 0
+  },
+  "mh-1203020029:4": {
+    "notes": false,
+    "reader": true,
+    "solutions": 0,
+    "mcqs": 2,
+    "papers": 0,
+    "pyqs": 0
+  },
+  "mh-1203020423:1": {
+    "notes": false,
+    "reader": true,
+    "solutions": 0,
+    "mcqs": 2,
+    "papers": 0,
+    "pyqs": 0
+  },
+  "mh-1203020415:1": {
+    "notes": false,
+    "reader": true,
+    "solutions": 0,
+    "mcqs": 2,
+    "papers": 0,
+    "pyqs": 0
+  },
+  "mh8-math:1": {
+    "notes": true,
+    "reader": false,
+    "solutions": 3,
+    "mcqs": 2,
+    "papers": 4,
+    "pyqs": 0
+  },
+  "mh8-math:2": {
+    "notes": true,
+    "reader": false,
+    "solutions": 1,
+    "mcqs": 2,
+    "papers": 4,
+    "pyqs": 0
+  },
+  "mh8-math:3": {
+    "notes": true,
+    "reader": false,
+    "solutions": 4,
+    "mcqs": 2,
+    "papers": 4,
+    "pyqs": 0
+  },
+  "mh8-math:4": {
+    "notes": true,
+    "reader": false,
+    "solutions": 3,
+    "mcqs": 2,
+    "papers": 4,
+    "pyqs": 0
+  },
+  "mh8-math:5": {
+    "notes": true,
+    "reader": false,
+    "solutions": 4,
+    "mcqs": 2,
+    "papers": 4,
+    "pyqs": 0
+  },
+  "mh8-math:6": {
+    "notes": true,
+    "reader": false,
+    "solutions": 4,
+    "mcqs": 2,
+    "papers": 4,
+    "pyqs": 0
+  },
+  "mh8-math:7": {
+    "notes": true,
+    "reader": false,
+    "solutions": 3,
+    "mcqs": 2,
+    "papers": 4,
+    "pyqs": 0
+  },
+  "mh8-math:8": {
+    "notes": true,
+    "reader": false,
+    "solutions": 3,
+    "mcqs": 2,
+    "papers": 4,
+    "pyqs": 0
+  },
+  "mh8-math:9": {
+    "notes": true,
+    "reader": false,
+    "solutions": 3,
+    "mcqs": 2,
+    "papers": 4,
+    "pyqs": 0
+  },
+  "mh8-math:10": {
+    "notes": true,
+    "reader": false,
+    "solutions": 2,
+    "mcqs": 2,
+    "papers": 4,
+    "pyqs": 0
+  },
+  "mh8-math:11": {
+    "notes": true,
+    "reader": false,
+    "solutions": 1,
+    "mcqs": 2,
+    "papers": 4,
+    "pyqs": 0
+  },
+  "mh8-math:12": {
+    "notes": true,
+    "reader": false,
+    "solutions": 4,
+    "mcqs": 2,
+    "papers": 4,
+    "pyqs": 0
+  },
+  "mh8-math:13": {
+    "notes": true,
+    "reader": false,
+    "solutions": 3,
+    "mcqs": 2,
+    "papers": 4,
+    "pyqs": 0
+  },
+  "mh8-math:14": {
+    "notes": true,
+    "reader": false,
+    "solutions": 3,
+    "mcqs": 2,
+    "papers": 4,
+    "pyqs": 0
+  },
+  "mh8-math:15": {
+    "notes": true,
+    "reader": false,
+    "solutions": 5,
+    "mcqs": 2,
+    "papers": 4,
+    "pyqs": 0
+  },
+  "mh8-math:16": {
+    "notes": true,
+    "reader": false,
+    "solutions": 3,
+    "mcqs": 2,
+    "papers": 4,
+    "pyqs": 0
+  },
+  "mh8-math:17": {
+    "notes": true,
+    "reader": false,
+    "solutions": 3,
+    "mcqs": 2,
+    "papers": 4,
+    "pyqs": 0
+  },
+  "mh8-science:1": {
+    "notes": true,
+    "reader": false,
+    "solutions": 2,
+    "mcqs": 2,
+    "papers": 4,
+    "pyqs": 0
+  },
+  "mh8-science:2": {
+    "notes": true,
+    "reader": false,
+    "solutions": 2,
+    "mcqs": 2,
+    "papers": 4,
+    "pyqs": 0
+  },
+  "mh8-science:3": {
+    "notes": true,
+    "reader": false,
+    "solutions": 3,
+    "mcqs": 2,
+    "papers": 4,
+    "pyqs": 0
+  },
+  "mh8-science:4": {
+    "notes": true,
+    "reader": false,
+    "solutions": 2,
+    "mcqs": 2,
+    "papers": 4,
+    "pyqs": 0
+  },
+  "mh8-science:5": {
+    "notes": true,
+    "reader": false,
+    "solutions": 2,
+    "mcqs": 2,
+    "papers": 4,
+    "pyqs": 0
+  },
+  "mh8-science:6": {
+    "notes": true,
+    "reader": false,
+    "solutions": 2,
+    "mcqs": 2,
+    "papers": 4,
+    "pyqs": 0
+  },
+  "mh8-science:7": {
+    "notes": true,
+    "reader": false,
+    "solutions": 2,
+    "mcqs": 2,
+    "papers": 4,
+    "pyqs": 0
+  },
+  "mh8-science:8": {
+    "notes": true,
+    "reader": false,
+    "solutions": 2,
+    "mcqs": 2,
+    "papers": 4,
+    "pyqs": 0
+  },
+  "mh8-science:9": {
+    "notes": true,
+    "reader": false,
+    "solutions": 2,
+    "mcqs": 2,
+    "papers": 4,
+    "pyqs": 0
+  },
+  "mh8-science:10": {
+    "notes": true,
+    "reader": false,
+    "solutions": 2,
+    "mcqs": 2,
+    "papers": 4,
+    "pyqs": 0
+  },
+  "mh8-science:11": {
+    "notes": true,
+    "reader": false,
+    "solutions": 1,
+    "mcqs": 2,
+    "papers": 4,
+    "pyqs": 0
+  },
+  "mh8-science:12": {
+    "notes": true,
+    "reader": false,
+    "solutions": 2,
+    "mcqs": 2,
+    "papers": 4,
+    "pyqs": 0
+  },
+  "mh8-science:13": {
+    "notes": true,
+    "reader": false,
+    "solutions": 2,
+    "mcqs": 2,
+    "papers": 4,
+    "pyqs": 0
+  },
+  "mh8-science:14": {
+    "notes": true,
+    "reader": false,
+    "solutions": 2,
+    "mcqs": 2,
+    "papers": 4,
+    "pyqs": 0
+  },
+  "mh8-science:15": {
+    "notes": true,
+    "reader": false,
+    "solutions": 2,
+    "mcqs": 2,
+    "papers": 4,
+    "pyqs": 0
+  },
+  "mh8-science:16": {
+    "notes": true,
+    "reader": false,
+    "solutions": 2,
+    "mcqs": 2,
+    "papers": 4,
+    "pyqs": 0
+  },
+  "mh8-science:17": {
+    "notes": true,
+    "reader": false,
+    "solutions": 2,
+    "mcqs": 2,
+    "papers": 4,
+    "pyqs": 0
+  },
+  "mh8-science:18": {
+    "notes": true,
+    "reader": false,
+    "solutions": 2,
+    "mcqs": 2,
+    "papers": 4,
+    "pyqs": 0
+  },
+  "mh8-science:19": {
+    "notes": true,
+    "reader": false,
+    "solutions": 3,
+    "mcqs": 2,
+    "papers": 4,
+    "pyqs": 0
+  },
+  "mh8-geo:1": {
+    "notes": true,
+    "reader": false,
+    "solutions": 2,
+    "mcqs": 2,
+    "papers": 4,
+    "pyqs": 0
+  },
+  "mh8-geo:2": {
+    "notes": true,
+    "reader": false,
+    "solutions": 2,
+    "mcqs": 2,
+    "papers": 4,
+    "pyqs": 0
+  },
+  "mh8-geo:3": {
+    "notes": true,
+    "reader": false,
+    "solutions": 2,
+    "mcqs": 2,
+    "papers": 4,
+    "pyqs": 0
+  },
+  "mh8-geo:4": {
+    "notes": true,
+    "reader": false,
+    "solutions": 2,
+    "mcqs": 2,
+    "papers": 4,
+    "pyqs": 0
+  },
+  "mh8-geo:5": {
+    "notes": true,
+    "reader": false,
+    "solutions": 2,
+    "mcqs": 2,
+    "papers": 4,
+    "pyqs": 0
+  },
+  "mh8-geo:6": {
+    "notes": true,
+    "reader": false,
+    "solutions": 2,
+    "mcqs": 2,
+    "papers": 4,
+    "pyqs": 0
+  },
+  "mh8-geo:7": {
+    "notes": true,
+    "reader": false,
+    "solutions": 2,
+    "mcqs": 2,
+    "papers": 4,
+    "pyqs": 0
+  },
+  "mh8-geo:8": {
+    "notes": true,
+    "reader": false,
+    "solutions": 2,
+    "mcqs": 2,
+    "papers": 4,
+    "pyqs": 0
+  },
+  "mh8-geo:9": {
+    "notes": true,
+    "reader": false,
+    "solutions": 3,
+    "mcqs": 2,
+    "papers": 4,
+    "pyqs": 0
+  },
+  "mh8-geo:10": {
+    "notes": true,
+    "reader": false,
+    "solutions": 1,
+    "mcqs": 2,
+    "papers": 4,
+    "pyqs": 0
+  },
+  "mh8-history:1": {
+    "notes": true,
+    "reader": false,
+    "solutions": 1,
+    "mcqs": 2,
+    "papers": 4,
+    "pyqs": 0
+  },
+  "mh8-history:2": {
+    "notes": true,
+    "reader": false,
+    "solutions": 1,
+    "mcqs": 2,
+    "papers": 4,
+    "pyqs": 0
+  },
+  "mh8-history:3": {
+    "notes": true,
+    "reader": false,
+    "solutions": 1,
+    "mcqs": 2,
+    "papers": 4,
+    "pyqs": 0
+  },
+  "mh8-history:4": {
+    "notes": true,
+    "reader": false,
+    "solutions": 1,
+    "mcqs": 2,
+    "papers": 4,
+    "pyqs": 0
+  },
+  "mh8-history:5": {
+    "notes": true,
+    "reader": false,
+    "solutions": 1,
+    "mcqs": 2,
+    "papers": 4,
+    "pyqs": 0
+  },
+  "mh8-history:6": {
+    "notes": true,
+    "reader": false,
+    "solutions": 1,
+    "mcqs": 2,
+    "papers": 4,
+    "pyqs": 0
+  },
+  "mh8-history:7": {
+    "notes": true,
+    "reader": false,
+    "solutions": 1,
+    "mcqs": 2,
+    "papers": 4,
+    "pyqs": 0
+  },
+  "mh8-history:8": {
+    "notes": true,
+    "reader": false,
+    "solutions": 1,
+    "mcqs": 2,
+    "papers": 4,
+    "pyqs": 0
+  },
+  "mh8-history:9": {
+    "notes": true,
+    "reader": false,
+    "solutions": 1,
+    "mcqs": 2,
+    "papers": 4,
+    "pyqs": 0
+  },
+  "mh8-history:10": {
+    "notes": true,
+    "reader": false,
+    "solutions": 1,
+    "mcqs": 2,
+    "papers": 4,
+    "pyqs": 0
+  },
+  "mh8-history:11": {
+    "notes": true,
+    "reader": false,
+    "solutions": 1,
+    "mcqs": 2,
+    "papers": 4,
+    "pyqs": 0
+  },
+  "mh8-history:12": {
+    "notes": true,
+    "reader": false,
+    "solutions": 1,
+    "mcqs": 2,
+    "papers": 4,
+    "pyqs": 0
+  },
+  "mh8-history:13": {
+    "notes": true,
+    "reader": false,
+    "solutions": 1,
+    "mcqs": 2,
+    "papers": 4,
+    "pyqs": 0
+  },
+  "mh8-history:14": {
+    "notes": true,
+    "reader": false,
+    "solutions": 1,
+    "mcqs": 2,
+    "papers": 4,
+    "pyqs": 0
+  },
+  "mh8-history:15": {
+    "notes": true,
+    "reader": false,
+    "solutions": 1,
+    "mcqs": 2,
+    "papers": 4,
+    "pyqs": 0
+  },
+  "mh8-history:16": {
+    "notes": true,
+    "reader": false,
+    "solutions": 1,
+    "mcqs": 2,
+    "papers": 4,
+    "pyqs": 0
+  },
+  "mh8-history:17": {
+    "notes": true,
+    "reader": false,
+    "solutions": 1,
+    "mcqs": 2,
+    "papers": 4,
+    "pyqs": 0
+  },
+  "mh8-history:18": {
+    "notes": true,
+    "reader": false,
+    "solutions": 1,
+    "mcqs": 2,
+    "papers": 4,
+    "pyqs": 0
+  },
+  "mh8-history:19": {
+    "notes": true,
+    "reader": false,
+    "solutions": 1,
+    "mcqs": 2,
+    "papers": 4,
+    "pyqs": 0
+  },
+  "mh8-history:20": {
+    "notes": true,
+    "reader": false,
+    "solutions": 1,
+    "mcqs": 2,
+    "papers": 4,
+    "pyqs": 0
+  },
+  "mh8-english:1": {
+    "notes": true,
+    "reader": false,
+    "solutions": 1,
+    "mcqs": 2,
+    "papers": 4,
+    "pyqs": 0
+  },
+  "mh8-english:2": {
+    "notes": true,
+    "reader": false,
+    "solutions": 1,
+    "mcqs": 2,
+    "papers": 4,
+    "pyqs": 0
+  },
+  "mh8-english:3": {
+    "notes": true,
+    "reader": false,
+    "solutions": 1,
+    "mcqs": 2,
+    "papers": 4,
+    "pyqs": 0
+  },
+  "mh8-english:4": {
+    "notes": true,
+    "reader": false,
+    "solutions": 1,
+    "mcqs": 2,
+    "papers": 4,
+    "pyqs": 0
+  },
+  "mh8-english:5": {
+    "notes": true,
+    "reader": false,
+    "solutions": 1,
+    "mcqs": 2,
+    "papers": 4,
+    "pyqs": 0
+  },
+  "mh8-english:6": {
+    "notes": true,
+    "reader": false,
+    "solutions": 1,
+    "mcqs": 2,
+    "papers": 4,
+    "pyqs": 0
+  },
+  "mh8-english:7": {
+    "notes": true,
+    "reader": false,
+    "solutions": 1,
+    "mcqs": 2,
+    "papers": 4,
+    "pyqs": 0
+  },
+  "mh8-english:8": {
+    "notes": true,
+    "reader": false,
+    "solutions": 1,
+    "mcqs": 2,
+    "papers": 4,
+    "pyqs": 0
+  },
+  "mh8-english:9": {
+    "notes": true,
+    "reader": false,
+    "solutions": 1,
+    "mcqs": 2,
+    "papers": 4,
+    "pyqs": 0
+  },
+  "mh8-english:10": {
+    "notes": true,
+    "reader": false,
+    "solutions": 1,
+    "mcqs": 2,
+    "papers": 4,
+    "pyqs": 0
+  },
+  "mh8-english:11": {
+    "notes": true,
+    "reader": false,
+    "solutions": 1,
+    "mcqs": 2,
+    "papers": 4,
+    "pyqs": 0
+  },
+  "mh8-english:12": {
+    "notes": true,
+    "reader": false,
+    "solutions": 1,
+    "mcqs": 2,
+    "papers": 4,
+    "pyqs": 0
+  },
+  "mh8-english:13": {
+    "notes": true,
+    "reader": false,
+    "solutions": 1,
+    "mcqs": 2,
+    "papers": 4,
+    "pyqs": 0
+  },
+  "mh8-english:14": {
+    "notes": true,
+    "reader": false,
+    "solutions": 1,
+    "mcqs": 2,
+    "papers": 4,
+    "pyqs": 0
+  },
+  "mh8-english:15": {
+    "notes": true,
+    "reader": false,
+    "solutions": 1,
+    "mcqs": 2,
+    "papers": 4,
+    "pyqs": 0
+  },
+  "mh8-english:16": {
+    "notes": true,
+    "reader": false,
+    "solutions": 1,
+    "mcqs": 2,
+    "papers": 4,
+    "pyqs": 0
+  },
+  "mh8-english:17": {
+    "notes": true,
+    "reader": false,
+    "solutions": 1,
+    "mcqs": 2,
+    "papers": 4,
+    "pyqs": 0
+  },
+  "mh8-english:18": {
+    "notes": true,
+    "reader": false,
+    "solutions": 1,
+    "mcqs": 2,
+    "papers": 4,
+    "pyqs": 0
+  },
+  "mh-801020004:1": {
+    "notes": true,
+    "reader": false,
+    "solutions": 1,
+    "mcqs": 2,
+    "papers": 1,
+    "pyqs": 0
+  },
+  "mh-801020004:2": {
+    "notes": true,
+    "reader": false,
+    "solutions": 1,
+    "mcqs": 2,
+    "papers": 1,
+    "pyqs": 0
+  },
+  "mh-801020004:3": {
+    "notes": true,
+    "reader": false,
+    "solutions": 1,
+    "mcqs": 2,
+    "papers": 1,
+    "pyqs": 0
+  },
+  "mh-801020004:4": {
+    "notes": true,
+    "reader": false,
+    "solutions": 1,
+    "mcqs": 2,
+    "papers": 1,
+    "pyqs": 0
+  },
+  "mh-801020004:5": {
+    "notes": true,
+    "reader": false,
+    "solutions": 1,
+    "mcqs": 2,
+    "papers": 1,
+    "pyqs": 0
+  },
+  "mh-801020004:6": {
+    "notes": true,
+    "reader": false,
+    "solutions": 1,
+    "mcqs": 2,
+    "papers": 1,
+    "pyqs": 0
+  },
+  "mh-801020004:7": {
+    "notes": true,
+    "reader": false,
+    "solutions": 1,
+    "mcqs": 2,
+    "papers": 1,
+    "pyqs": 0
+  },
+  "mh-801020004:8": {
+    "notes": true,
+    "reader": false,
+    "solutions": 1,
+    "mcqs": 2,
+    "papers": 1,
+    "pyqs": 0
+  }
+}

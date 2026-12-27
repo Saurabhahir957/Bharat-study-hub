@@ -6,7 +6,7 @@ import MHQuiz, { isMarathi, type Extra } from './MHQuiz'
 import { Diagram } from './MHArt'
 import sets from '../data/sscSets.json'
 import SSCVisual from './SSCVisual'
-import { loadUnit, isSSC } from './mhLoad'
+import { loadUnit, isSSC, type Unit } from './mhLoad'
 function CopyText({ value, mr }: { value: string; mr: boolean }) {
   const [msg, set] = useState<'copy' | 'copied' | 'manual'>('copy')
   return (
@@ -143,8 +143,10 @@ export function Reading({
   note,
   mode,
   items,
+  insight,
   extra,
 }: {
+  insight?: Unit['insight']
   extra?: Extra
   note?: Note
   mode: string
@@ -275,6 +277,33 @@ export function Reading({
       )}
       <h3>{note.objective}</h3>
       <p>{note.concept}</p>
+      {insight && (
+        <section>
+          <h3>{insight.heading}</h3>
+          {insight.paragraphs.map((line) => (
+            <p key={line}>{line}</p>
+          ))}
+          <table className="mhCompare">
+            <thead>
+              <tr>
+                {insight.columns.map((col) => (
+                  <th key={col} scope="col">
+                    {col}
+                  </th>
+                ))}
+              </tr>
+            </thead>
+            <tbody>
+              {insight.rows.map(([label, value]) => (
+                <tr key={label}>
+                  <th scope="row">{label}</th>
+                  <td>{value}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </section>
+      )}
       <Box kind="concept" title={mr ? 'मुख्य संकल्पना' : 'Key concept'} text={note.definition} />
       <Box
         kind="formula"

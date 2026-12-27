@@ -1,5 +1,9 @@
 # Maharashtra SSC Mathematics · 27 December 2026
 
+## Subject sections and quizzes
+
+Chapter IDs combine publisher edition ID and one-based position. An order digest guards against silent reassignment of exercise references. The new matrix tracks all 83 catalogued books including 13 missing indexes. Four-choice MCQs include 184 revised Class 8 items, 72 SSC maths items and 30 existing reader questions. The 26 new quadratic answers include a note on the printed P/p inconsistency. All instructional content remains independent and unreviewed. The audit of existing official links and Gemini leads is in docs/curriculumReview.md.
+
 ## Chapter 1 exercise checkpoint
 
 The first follow-up (7e93564) added 20 answers. Problem Set 1 adds 30 more, including five graphical solutions and five applications of Cramer’s rule. Chapter 1 has 66 worked entries, counting the graph table as one and subparts individually. Both books have 96 in total. Printed signs and fraction layouts were checked against the publisher PDF, with results compared to its key. No new PYQs or educator approvals.

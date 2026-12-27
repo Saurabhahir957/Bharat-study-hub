@@ -1,0 +1,59 @@
+.studySections {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+  margin: 20px 0;
+}
+.studySections button {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 52px;
+  padding: 10px 14px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  color: var(--ink);
+  text-align: start;
+  line-height: 1.35;
+  font-size: 0.91rem;
+  overflow-wrap: anywhere;
+}
+.studySections svg {
+  flex: none;
+  color: var(--action);
+}
+.studySections button:hover {
+  border-color: var(--action);
+  background: var(--subtle);
+}
+.studySections button[aria-pressed='true'] {
+  background: var(--tint);
+  color: var(--action);
+  border-color: currentColor;
+  box-shadow: inset 0 -3px currentColor;
+}
+@media (max-width: 850px) {
+  .studySections {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+  .studySections button {
+    gap: 7px;
+    padding: 9px;
+    font-size: 0.875rem;
+  }
+}
+@media (max-width: 380px) {
+  .studySections button {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 4px;
+  }
+}
+@media print {
+  .studySections {
+    display: none;
+  }
+}

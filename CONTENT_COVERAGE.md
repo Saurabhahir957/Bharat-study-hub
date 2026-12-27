@@ -20,7 +20,7 @@ The catalogue counts links. It does not count every document a destination may c
 
 ## Maharashtra study room
 
-Class 10 English mathematics · 13 guides, 52 MCQs. See PROGRESS.json for selected answers and papers. Educator review pending.
+Class 10 English mathematics · 13 guides, 72 MCQs. See PROGRESS.json for selected answers and papers. Educator review pending.
 
 92 Class 8 guides, 157 selected textbook solutions, 184 MCQs, 276 other interactive prompts and 184 written questions in 129 arrangements are tracked in MH_TRACKER.md. These are separate from the standard reader and exam counts below.
 

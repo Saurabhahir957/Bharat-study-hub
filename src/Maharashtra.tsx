@@ -16,7 +16,9 @@ import {
 import { sources, chapters, lessons, grades, uniq } from './catalog'
 import { useLocal } from './ui'
 import { Cover } from './MHArt'
-import { hasGuide, hasPapers, hasAnswers } from './mhLoad'
+import StudySections from './StudySections'
+const StudyExtras = lazy(() => import('./StudyExtras'))
+import { flags, unitId, hasGuide, hasPapers, hasAnswers } from './mhLoad'
 import './maharashtra.css'
 const questionBanks: Record<string, string> = {
   'mh-1003000608':
@@ -58,17 +60,39 @@ export default function Maharashtra({ grade }: { grade: number }) {
   const units = chapters[book?.id || ''] || []
   const n = units[selection.n - 1] ? selection.n : 0
   const companion = lessons.find((l) => l.source === book?.id && l.title === units[n - 1]?.title)
-  const key = selection.id + ':' + n
+  const key = unitId(selection.id, n)
   const guided = hasGuide(selection.id, n)
-  const modes = guided
-    ? [
-        'Notes',
-        ...(hasAnswers(selection.id, n) ? ['Solutions'] : []),
-        'Quiz',
-        ...(hasPapers(selection.id, n) ? ['Papers'] : []),
-      ]
-    : ['Textbook']
-  const mode = modes.includes(selection.mode) ? selection.mode : modes[0]
+  const modes = [
+    'Notes',
+    'Solutions',
+    ...(guided ? ['Quiz'] : []),
+    'Papers',
+    'Test',
+    'Important',
+    'Revision',
+    'PYQ',
+    'Textbook',
+  ]
+  const mode =
+    modes.includes(selection.mode) || (!n && selection.mode === 'Full') ? selection.mode : 'Notes'
+  function status(id: string, pos: number) {
+    const entry = flags(id, pos)
+    if (mode === 'Textbook') return 'Publisher PDF'
+    if (mode === 'PYQ') return entry?.pyqs ? entry.pyqs + ' questions' : 'Verification pending'
+    if (mode === 'Solutions')
+      return entry?.solutions ? entry.solutions + ' worked answers' : 'Answers pending'
+    if (mode === 'Papers') return entry?.papers ? entry.papers + ' practice papers' : 'Papers pending'
+    if (mode === 'Test') return entry?.mcqs ? entry.mcqs + ' practice questions' : 'Quiz pending'
+    if (mode === 'Important')
+      return entry?.papers || entry?.reader ? 'Written practice' : 'Questions pending'
+    if (mode === 'Revision')
+      return entry?.notes || entry?.reader ? 'Recap and recall' : 'Revision pending'
+    return entry?.notes
+      ? 'Notes · Quiz' + (entry.papers ? ' · Papers' : '')
+      : entry?.reader
+        ? 'Open lesson'
+        : 'Textbook only'
+  }
   function open(id = '', n = 0, mode = 'Notes') {
     const next = books.find((b) => b.id === id)
     if (next) choose(next.languages[0])
@@ -76,7 +100,7 @@ export default function Maharashtra({ grade }: { grade: number }) {
     history.pushState(
       updated,
       '',
-      room(grade) + (id ? '&book=' + id : '') + (n ? '&chapter=' + n + '&mode=' + mode : ''),
+      room(grade) + (id ? '&book=' + id : '') + (n ? '&chapter=' + n : '') + (id ? '&mode=' + mode : ''),
     )
     if (n) resume(id + ':' + n)
     setShelf(false)
@@ -94,7 +118,8 @@ export default function Maharashtra({ grade }: { grade: number }) {
   const q = query.trim().toLowerCase()
   const visible = books.filter(
     (b) =>
-      onlySaved || (b.languages.includes(medium) && (!stream || b.stream.split(' / ').includes(stream))),
+      onlySaved ||
+      (b.languages.includes(medium) && (!stream || !b.stream || b.stream.split(' / ').includes(stream))),
   )
   const streams = uniq(books.flatMap((b) => b.stream.split(' / ')).filter(Boolean))
   const prior = books.find((b) => b.id === last.split(':')[0]),
@@ -103,7 +128,7 @@ export default function Maharashtra({ grade }: { grade: number }) {
     (chapters[id] || []).flatMap((u, i) => {
       const code = id + ':' + (i + 1)
       if (!u.title.toLowerCase().includes(q) || (onlySaved && !saved.includes(code))) return []
-      const original = lessons.find((l) => l.source === id && l.title === u.title)
+
       const body = (
         <>
           <span className="mhnum">{u.no}</span>
@@ -111,13 +136,7 @@ export default function Maharashtra({ grade }: { grade: number }) {
             {u.title}
             <small>
               {!book && books.find((b) => b.id === id)?.subject + ' · '}
-              {hasGuide(id, i + 1)
-                ? hasPapers(id, i + 1)
-                  ? 'Notes · Quiz · Papers'
-                  : 'Notes · Quiz'
-                : original
-                  ? 'Open lesson'
-                  : 'Textbook only'}
+              {status(id, i + 1)}
             </small>
           </span>
           {done.includes(code) && <CheckCircle2 aria-label="Completed" size={18} />}
@@ -126,15 +145,13 @@ export default function Maharashtra({ grade }: { grade: number }) {
         </>
       )
       return [
-        original && !hasGuide(id, i + 1) ? (
-          <a key={code} className="mhrow" href={'/learn/' + original.id}>
-            {body}
-          </a>
-        ) : (
-          <button key={code} className="mhrow" onClick={() => open(id, i + 1)}>
-            {body}
-          </button>
-        ),
+        <button
+          key={code}
+          className="mhrow"
+          onClick={() => open(id, i + 1, book && mode !== 'Full' ? mode : 'Notes')}
+        >
+          {body}
+        </button>,
       ]
     })
   const found = book ? rows(book.id) : visible.flatMap((b) => rows(b.id))
@@ -178,21 +195,6 @@ export default function Maharashtra({ grade }: { grade: number }) {
         <>
           <div className="mhcontrols">
             {fields}
-            <label>
-              Medium
-              <select
-                disabled={onlySaved}
-                value={medium}
-                onChange={(e) => {
-                  choose(e.target.value)
-                  filter('')
-                }}
-              >
-                {media.map((m) => (
-                  <option key={m}>{m}</option>
-                ))}
-              </select>
-            </label>
             {!!streams.length && (
               <label>
                 Stream
@@ -204,6 +206,20 @@ export default function Maharashtra({ grade }: { grade: number }) {
                 </select>
               </label>
             )}
+            <label>
+              Medium
+              <select
+                disabled={onlySaved}
+                value={medium}
+                onChange={(e) => {
+                  choose(e.target.value)
+                }}
+              >
+                {media.map((m) => (
+                  <option key={m}>{m}</option>
+                ))}
+              </select>
+            </label>
             <button
               className="outline"
               aria-pressed={onlySaved}
@@ -272,6 +288,7 @@ export default function Maharashtra({ grade }: { grade: number }) {
                           <Cover subject={b.subject} />
                         </div>
                         <strong>{grade > 8 ? b.title : b.subject}</strong>
+                        {streams.length > 0 && <small>{b.stream || 'Stream unconfirmed'}</small>}
                         <small>
                           {count
                             ? count + (b.id === 'mh8-english' ? ' lessons' : ' chapters')
@@ -323,7 +340,10 @@ export default function Maharashtra({ grade }: { grade: number }) {
               <ArrowLeft size={16} /> Subjects
             </button>
             {n > 0 && (
-              <button className="inline-link" onClick={() => open(book.id)}>
+              <button
+                className="inline-link"
+                onClick={() => open(book.id, 0, mode === 'Quiz' ? 'Test' : mode)}
+              >
                 {book.subject} · Chapters
               </button>
             )}
@@ -348,6 +368,29 @@ export default function Maharashtra({ grade }: { grade: number }) {
                   · {medium} PDF
                 </p>
               )}
+              <StudySections
+                mode={mode === 'Full' ? 'Test' : mode}
+                onSelect={(m) => open(book.id, 0, m)}
+              />
+              {mode === 'Test' && units.some((_, i) => flags(book.id, i + 1)?.mcqs) && (
+                <button className="btn" onClick={() => open(book.id, 0, 'Full')}>
+                  Full Subject Quiz
+                </button>
+              )}
+              {mode === 'Full' && (
+                <>
+                  <p>All available chapters in this book · {medium}</p>
+                  <Suspense fallback={<p>Loading…</p>}>
+                    <StudyExtras book={book.id} chapter={0} mode="Test" />
+                  </Suspense>
+                </>
+              )}
+              {mode === 'PYQ' && (
+                <Suspense fallback={<p>Loading…</p>}>
+                  <StudyExtras book={book.id} chapter={0} mode="PYQ" />
+                </Suspense>
+              )}
+              {mode === 'Textbook' && <p>Use the publisher PDF above to read this edition.</p>}
               {units.length > 0 ? (
                 <>
                   {fields}
@@ -384,32 +427,43 @@ export default function Maharashtra({ grade }: { grade: number }) {
               <h2 dir="auto" lang={medium === 'Marathi' ? 'mr' : medium === 'Hindi' ? 'hi' : undefined}>
                 {units[n - 1].title}
               </h2>
-              {guided ? (
+              {
                 <>
                   {companion && (
                     <a className="inline-link" href={'/learn/' + companion.id}>
                       Extra lesson and practice →
                     </a>
                   )}
-                  <div className="mhtabs">
-                    {modes.map((m) => (
-                      <button key={m} aria-pressed={mode === m} onClick={() => open(book.id, n, m)}>
-                        {m}
-                      </button>
-                    ))}
-                  </div>
+                  {(guided || companion) && (
+                    <div className="mhtabs">
+                      {modes.map((m) => (
+                        <button key={m} aria-pressed={mode === m} onClick={() => open(book.id, n, m)}>
+                          {m === 'Test' ? 'Interactive Quiz' : m}
+                        </button>
+                      ))}
+                    </div>
+                  )}
                   <Suspense fallback={<p role="status">Loading lesson…</p>}>
-                    <Study key={key + mode} book={book.id} chapter={n} mode={mode} />
+                    {mode === 'Textbook' ? (
+                      <p>
+                        Open the publisher PDF above and find entry {units[n - 1].no} in the contents.
+                      </p>
+                    ) : (guided && (mode === 'Notes' || mode === 'Quiz')) ||
+                      (mode === 'Papers' && hasPapers(book.id, n)) ||
+                      (mode === 'Solutions' && hasAnswers(book.id, n)) ? (
+                      <Study key={key + mode} book={book.id} chapter={n} mode={mode} />
+                    ) : (
+                      <StudyExtras key={key + mode} book={book.id} chapter={n} mode={mode} />
+                    )}
                   </Suspense>
                 </>
-              ) : (
-                <p>
-                  Read this entry in the linked Balbharati textbook. Independent notes, solutions and
-                  quizzes for this edition are pending.
-                </p>
-              )}
+              }
               <div className="mhbar print-hide">
-                <button className="outline" disabled={n === 1} onClick={() => open(book.id, n - 1)}>
+                <button
+                  className="outline"
+                  disabled={n === 1}
+                  onClick={() => open(book.id, n - 1, mode)}
+                >
                   Previous
                 </button>
                 <button
@@ -424,7 +478,7 @@ export default function Maharashtra({ grade }: { grade: number }) {
                 <button
                   className="outline"
                   disabled={n === units.length}
-                  onClick={() => open(book.id, n + 1)}
+                  onClick={() => open(book.id, n + 1, mode)}
                 >
                   Next <ArrowRight size={15} />
                 </button>

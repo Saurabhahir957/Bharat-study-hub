@@ -12,7 +12,8 @@
           "4"
         ],
         "correct": 1,
-        "why": "Add the equations to cancel y. Then 4x = 20, so x = 5. Substituting in x − y = 3 gives y = 2."
+        "why": "Add the equations to cancel y. Then 4x = 20, so x = 5. Substituting in x − y = 3 gives y = 2.",
+        "difficulty": "Medium"
       },
       {
         "question": "Two identical pens and three identical notebooks cost ₹96. Two such pens and one such notebook cost ₹44. What does one notebook cost?",
@@ -23,7 +24,8 @@
           "₹26"
         ],
         "correct": 3,
-        "why": "Subtract the second bill from the first. The pens cancel, leaving two notebooks for ₹52. Divide by two."
+        "why": "Subtract the second bill from the first. The pens cancel, leaving two notebooks for ₹52. Divide by two.",
+        "difficulty": "Medium"
       },
       {
         "question": "Which equation has exactly the same graph as 2x − 3y = 5?",
@@ -34,7 +36,8 @@
           "2x − 3y = 0"
         ],
         "correct": 0,
-        "why": "Multiply both sides by 2, including the constant. This changes the form but preserves every solution."
+        "why": "Multiply both sides by 2, including the constant. This changes the form but preserves every solution.",
+        "difficulty": "Easy"
       },
       {
         "question": "How many solutions satisfy both x + 2y = 7 and 3x + 6y = 18?",
@@ -45,7 +48,128 @@
           "Infinitely many"
         ],
         "correct": 2,
-        "why": "Dividing the second equation by 3 gives x + 2y = 6. The same sum cannot equal both 6 and 7, so the lines are parallel."
+        "why": "Dividing the second equation by 3 gives x + 2y = 6. The same sum cannot equal both 6 and 7, so the lines are parallel.",
+        "difficulty": "Medium"
+      },
+      {
+        "question": "Which point on 3x − 2y = 12 lies on the y-axis?",
+        "options": [
+          "(4, 0)",
+          "(0, 6)",
+          "(0, −6)",
+          "(−4, 0)"
+        ],
+        "correct": 2,
+        "why": "Every point on the y-axis has x = 0. Substitute zero to get −2y = 12, giving y = −6.",
+        "difficulty": "Easy"
+      },
+      {
+        "question": "What is the determinant of the coefficient rows (2, −3) and (4, 1)?",
+        "options": [
+          "14",
+          "−10",
+          "10",
+          "−14"
+        ],
+        "correct": 0,
+        "why": "Subtract the product of the other diagonal from the main diagonal product. This gives 2 × 1 − (−3) × 4 = 2 + 12 = 14.",
+        "difficulty": "Easy"
+      },
+      {
+        "question": "For 2x + y = 8 and x − 3y = 4, which rows form the determinant Dx in Cramer’s rule?",
+        "options": [
+          "(2, 8) and (1, 4)",
+          "(8, 1) and (4, −3)",
+          "(8, 2) and (4, 1)",
+          "(1, 8) and (−3, 4)"
+        ],
+        "correct": 1,
+        "why": "Replace the x column by the constants 8 and 4. Keep the y coefficients 1 and −3 in the second column. Replacing y instead would give Dy.",
+        "difficulty": "Medium"
+      },
+      {
+        "question": "A class has 32 pupils. The number of girls g exceeds the number of boys b by 6. Which pair models this?",
+        "options": [
+          "g − b = 32 and g + b = 6",
+          "g + b = 32 and b − g = 6",
+          "g + b = 6 and b − g = 32",
+          "g + b = 32 and g − b = 6"
+        ],
+        "correct": 3,
+        "why": "The total is the sum g + b. Since there are more girls, the positive difference 6 must equal g − b.",
+        "difficulty": "Easy"
+      },
+      {
+        "question": "For which k do 2x + 3y = 7 and 6x + ky = 21 have infinitely many common solutions?",
+        "options": [
+          "3",
+          "6",
+          "9",
+          "12"
+        ],
+        "correct": 2,
+        "why": "Multiplying the entire first equation by 3 gives 6x + 9y = 21. Both equations then describe the same line, so every point on it satisfies both.",
+        "difficulty": "Medium"
+      },
+      {
+        "question": "Which operation eliminates y directly from 3x + 2y = 11 (I) and 5x − 3y = 9 (II)?",
+        "options": [
+          "3 × (I) + 2 × (II)",
+          "2 × (I) + 3 × (II)",
+          "3 × (I) − 2 × (II)",
+          "(I) + (II)"
+        ],
+        "correct": 0,
+        "why": "The least common multiple of 2 and 3 is 6. Adding three copies of I to two copies of II produces 6y − 6y = 0.",
+        "difficulty": "Medium"
+      },
+      {
+        "question": "For nonzero x and y, 1/x + 1/y = 5/6 and 1/x − 1/y = 1/6. What is xy?",
+        "options": [
+          "1/6",
+          "5",
+          "1",
+          "6"
+        ],
+        "correct": 3,
+        "why": "Add the equations to get 2/x = 1, so x = 2. Subtract them to obtain 2/y = 4/6, giving y = 3. Multiply the original variables, not their reciprocals.",
+        "difficulty": "Hard"
+      },
+      {
+        "question": "A two-digit number is 36 greater than its reversal. Its digits total 10. What is the number?",
+        "options": [
+          "37",
+          "73",
+          "82",
+          "64"
+        ],
+        "correct": 1,
+        "why": "With tens digit a and units digit b, the difference is 9(a − b) = 36. Thus a − b = 4 and a + b = 10. Adding gives a = 7, then b = 3.",
+        "difficulty": "Hard"
+      },
+      {
+        "question": "Two runners start 18 km apart. Running toward each other, they meet in 1 hour. Running in the same direction, the faster runner catches the slower in 3 hours. What is the slower speed?",
+        "options": [
+          "6 km/h",
+          "9 km/h",
+          "12 km/h",
+          "3 km/h"
+        ],
+        "correct": 0,
+        "why": "Their speeds add to 18 km/h when approaching. Their difference is 18 ÷ 3 = 6 km/h in the chase. Subtract the difference from the sum and halve to obtain (18 − 6)/2 = 6 km/h.",
+        "difficulty": "Hard"
+      },
+      {
+        "question": "If 2x + 5y = 13 and 5x + 2y = 22, what is x + y without finding x and y separately?",
+        "options": [
+          "7",
+          "9",
+          "5",
+          "35"
+        ],
+        "correct": 2,
+        "why": "Adding gives 7x + 7y = 35. Factor 7 from the left and divide both sides by 7. This gives the required sum directly.",
+        "difficulty": "Medium"
       }
     ]
   },
@@ -62,7 +186,8 @@
           "4 and 3"
         ],
         "correct": 1,
-        "why": "The factors are (x + 4)(x − 3). Set each factor equal to zero to obtain −4 and 3."
+        "why": "The factors are (x + 4)(x − 3). Set each factor equal to zero to obtain −4 and 3.",
+        "difficulty": "Easy"
       },
       {
         "question": "How many distinct real roots does 9x² − 12x + 4 = 0 have?",
@@ -73,7 +198,8 @@
           "Infinitely many"
         ],
         "correct": 0,
-        "why": "The discriminant is 144 − 4 × 9 × 4 = 0. Both roots coincide at 2/3."
+        "why": "The discriminant is 144 − 4 × 9 × 4 = 0. Both roots coincide at 2/3.",
+        "difficulty": "Medium"
       },
       {
         "question": "A rectangle has area 54 cm². Its length exceeds its width by 3 cm. What is its width?",
@@ -84,7 +210,8 @@
           "6 cm"
         ],
         "correct": 3,
-        "why": "For width w, w(w + 3) = 54, so (w − 6)(w + 9) = 0. Reject −9 because a width must be positive."
+        "why": "For width w, w(w + 3) = 54, so (w − 6)(w + 9) = 0. Reject −9 because a width must be positive.",
+        "difficulty": "Medium"
       },
       {
         "question": "One root of 2x² − 7x + k = 0 is 2. What is k?",
@@ -95,7 +222,128 @@
           "14"
         ],
         "correct": 2,
-        "why": "A root makes the expression zero. Substitute x = 2 to obtain 8 − 14 + k = 0, hence k = 6."
+        "why": "A root makes the expression zero. Substitute x = 2 to obtain 8 − 14 + k = 0, hence k = 6.",
+        "difficulty": "Medium"
+      },
+      {
+        "question": "Which equation is quadratic after simplifying both sides?",
+        "options": [
+          "x² + 2 = x² + x",
+          "3x(x − 1) = 2",
+          "x³ = x + 1",
+          "7x − 5 = 2"
+        ],
+        "correct": 1,
+        "why": "The product expands to 3x² − 3x − 2 = 0. Its squared term remains. In the first option, the two x² terms cancel.",
+        "difficulty": "Easy"
+      },
+      {
+        "question": "What is the coefficient of x in standard form when x² = 8 − 3x is written with leading coefficient 1?",
+        "options": [
+          "−3",
+          "8",
+          "−8",
+          "3"
+        ],
+        "correct": 3,
+        "why": "Add 3x and subtract 8 from both sides. The equation becomes x² + 3x − 8 = 0, so the coefficient of x is positive 3.",
+        "difficulty": "Easy"
+      },
+      {
+        "question": "What must be added to x² − 14x to make it a perfect square?",
+        "options": [
+          "49",
+          "7",
+          "196",
+          "−49"
+        ],
+        "correct": 0,
+        "why": "Half the linear coefficient is −7. Squaring it gives 49, and x² − 14x + 49 equals (x − 7)².",
+        "difficulty": "Medium"
+      },
+      {
+        "question": "Which value solves 2x² + 3x − 2 = 0?",
+        "options": [
+          "2",
+          "−1/2",
+          "1/2",
+          "−1"
+        ],
+        "correct": 2,
+        "why": "At x = 1/2 the left side is 1/2 + 3/2 − 2 = 0. A value is a root only when substitution gives zero.",
+        "difficulty": "Easy"
+      },
+      {
+        "question": "What is the product of the roots of 4x² − 11x − 3 = 0?",
+        "options": [
+          "11/4",
+          "−3/4",
+          "3/4",
+          "−11/4"
+        ],
+        "correct": 1,
+        "why": "For ax² + bx + c = 0 the product is c/a. The constant is −3 and the leading coefficient is 4. The value 11/4 is the sum instead.",
+        "difficulty": "Medium"
+      },
+      {
+        "question": "Which monic quadratic equation has roots −2 and 7?",
+        "options": [
+          "x² − 5x − 14 = 0",
+          "x² + 5x − 14 = 0",
+          "x² − 9x + 14 = 0",
+          "x² − 5x + 14 = 0"
+        ],
+        "correct": 0,
+        "why": "Use the factors x + 2 and x − 7. Their product is x² − 7x + 2x − 14 = x² − 5x − 14.",
+        "difficulty": "Medium"
+      },
+      {
+        "question": "How many real solutions does 3x² + 2x + 5 = 0 have?",
+        "options": [
+          "Two distinct solutions",
+          "One repeated solution",
+          "Infinitely many",
+          "None"
+        ],
+        "correct": 3,
+        "why": "The discriminant is 2² − 4 × 3 × 5 = −56. Its square root is not real, so there is no real solution.",
+        "difficulty": "Medium"
+      },
+      {
+        "question": "For which positive k does x² − kx + 16 = 0 have equal roots?",
+        "options": [
+          "4",
+          "16",
+          "8",
+          "32"
+        ],
+        "correct": 2,
+        "why": "Equal roots require k² − 64 = 0. Both 8 and −8 solve this condition, but only 8 satisfies the positive restriction.",
+        "difficulty": "Hard"
+      },
+      {
+        "question": "Two consecutive positive even integers have product 168. What is their sum?",
+        "options": [
+          "26",
+          "24",
+          "28",
+          "42"
+        ],
+        "correct": 0,
+        "why": "Write the smaller integer as n. Then n(n + 2) = 168 gives (n − 12)(n + 14) = 0. Positivity rules out −14. The numbers are 12 and 14.",
+        "difficulty": "Hard"
+      },
+      {
+        "question": "The roots of x² − 6x + 2 = 0 are a and b. Find a² + b² without solving for the roots.",
+        "options": [
+          "32",
+          "34",
+          "36",
+          "40"
+        ],
+        "correct": 0,
+        "why": "The sum a + b is 6 and the product ab is 2. Expand (a + b)² and subtract 2ab to obtain 36 − 4 = 32.",
+        "difficulty": "Hard"
       }
     ]
   },
@@ -112,7 +360,8 @@
           "69"
         ],
         "correct": 1,
-        "why": "There are 11 steps from the first term to the twelfth. Each step is −4, giving 25 − 44 = −19."
+        "why": "There are 11 steps from the first term to the twelfth. Each step is −4, giving 25 − 44 = −19.",
+        "difficulty": "Easy"
       },
       {
         "question": "The 4th and 9th terms of an arithmetic progression are 16 and 46. What is the common difference?",
@@ -123,7 +372,8 @@
           "10"
         ],
         "correct": 2,
-        "why": "Five equal steps connect the terms. Dividing their difference, 46 − 16 = 30, by 5 gives 6."
+        "why": "Five equal steps connect the terms. Dividing their difference, 46 − 16 = 30, by 5 gives 6.",
+        "difficulty": "Medium"
       },
       {
         "question": "An auditorium has 15 rows. The first has 12 seats, and each next row has 2 more. How many seats are there?",
@@ -134,7 +384,8 @@
           "420"
         ],
         "correct": 0,
-        "why": "The last row has 12 + 14 × 2 = 40 seats. The average row has (12 + 40)/2 = 26 seats. Multiply by 15."
+        "why": "The last row has 12 + 14 × 2 = 40 seats. The average row has (12 + 40)/2 = 26 seats. Multiply by 15.",
+        "difficulty": "Medium"
       },
       {
         "question": "Which number cannot occur in the arithmetic progression 7, 13, 19, …?",
@@ -145,7 +396,8 @@
           "66"
         ],
         "correct": 3,
-        "why": "Every term is 7 plus a non-negative multiple of 6. Subtracting 7 from 66 gives 59, which is not divisible by 6."
+        "why": "Every term is 7 plus a non-negative multiple of 6. Subtracting 7 from 66 gives 59, which is not divisible by 6.",
+        "difficulty": "Medium"
       }
     ]
   },
@@ -162,7 +414,8 @@
           "₹1,575"
         ],
         "correct": 2,
-        "why": "The reduced price is ₹1,500 × 0.8 = ₹1,200. Tax on that amount is ₹60, bringing the total to ₹1,260."
+        "why": "The reduced price is ₹1,500 × 0.8 = ₹1,200. Tax on that amount is ₹60, bringing the total to ₹1,260.",
+        "difficulty": "Medium"
       },
       {
         "question": "An intra-state invoice shows total GST of ₹216 split equally between CGST and SGST. What is the SGST amount?",
@@ -173,7 +426,8 @@
           "₹432"
         ],
         "correct": 1,
-        "why": "The two equal components together make ₹216. Each is ₹216 ÷ 2 = ₹108."
+        "why": "The two equal components together make ₹216. Each is ₹216 ÷ 2 = ₹108.",
+        "difficulty": "Easy"
       },
       {
         "question": "A price of ₹2,240 includes GST at an assumed rate of 12%. What was the price before GST?",
@@ -184,7 +438,8 @@
           "₹2,000"
         ],
         "correct": 3,
-        "why": "The bill is 112% of the original price. Divide ₹2,240 by 1.12 to recover ₹2,000."
+        "why": "The bill is 112% of the original price. Divide ₹2,240 by 1.12 to recover ₹2,000.",
+        "difficulty": "Medium"
       },
       {
         "question": "A share has face value ₹50 and market price ₹80. A company declares a 10% dividend on face value. What dividend is due on 30 shares?",
@@ -195,7 +450,8 @@
           "₹1,500"
         ],
         "correct": 0,
-        "why": "Dividend per share is 10% of ₹50, or ₹5. Multiply by 30. The market price does not enter this calculation."
+        "why": "Dividend per share is 10% of ₹50, or ₹5. Multiply by 30. The market price does not enter this calculation.",
+        "difficulty": "Medium"
       }
     ]
   },
@@ -212,7 +468,8 @@
           "3/4"
         ],
         "correct": 3,
-        "why": "Of the 12 counters, 9 are blue or white. Thus the probability is 9/12 = 3/4."
+        "why": "Of the 12 counters, 9 are blue or white. Thus the probability is 9/12 = 3/4.",
+        "difficulty": "Easy"
       },
       {
         "question": "Two fair coins are tossed independently. What is the probability of exactly one head?",
@@ -223,7 +480,8 @@
           "3/4"
         ],
         "correct": 0,
-        "why": "The equally likely ordered outcomes are HH, HT, TH and TT. Exactly HT and TH have one head, giving 2/4."
+        "why": "The equally likely ordered outcomes are HH, HT, TH and TT. Exactly HT and TH have one head, giving 2/4.",
+        "difficulty": "Easy"
       },
       {
         "question": "An integer is chosen uniformly from 1 through 20. What is the probability it is divisible by 3 or 5?",
@@ -234,7 +492,8 @@
           "11/20"
         ],
         "correct": 2,
-        "why": "Six numbers are multiples of 3 and four are multiples of 5. Since 15 appears in both lists, count it once. There are 6 + 4 − 1 = 9 favourable outcomes."
+        "why": "Six numbers are multiples of 3 and four are multiples of 5. Since 15 appears in both lists, count it once. There are 6 + 4 − 1 = 9 favourable outcomes.",
+        "difficulty": "Hard"
       },
       {
         "question": "A fair six-sided die numbered 1 to 6 is rolled. Which pair of events cannot occur together?",
@@ -245,7 +504,8 @@
           "Prime and greater than 4"
         ],
         "correct": 1,
-        "why": "Every multiple of 2 is even. The other pairs have examples in common, respectively 2, 2 and 5."
+        "why": "Every multiple of 2 is even. The other pairs have examples in common, respectively 2, 2 and 5.",
+        "difficulty": "Easy"
       }
     ]
   },
@@ -262,7 +522,8 @@
           "22"
         ],
         "correct": 2,
-        "why": "The weighted sum is 2 × 3 + 4 × 2 + 8 × 1 = 22. Divide by the total frequency 6 to get 11/3."
+        "why": "The weighted sum is 2 × 3 + 4 × 2 + 8 × 1 = 22. Divide by the total frequency 6 to get 11/3.",
+        "difficulty": "Medium"
       },
       {
         "question": "In a pie chart, 18 of 72 students prefer cycling. What central angle represents cycling?",
@@ -273,7 +534,8 @@
           "180°"
         ],
         "correct": 1,
-        "why": "The share is 18/72 = 1/4. A quarter of the full 360° circle is 90°."
+        "why": "The share is 18/72 = 1/4. A quarter of the full 360° circle is 90°.",
+        "difficulty": "Easy"
       },
       {
         "question": "The intervals [0,10), [10,20), [20,30) and [30,40) have frequencies 5, 9, 12 and 4. Which is the median class?",
@@ -284,7 +546,8 @@
           "[20,30)"
         ],
         "correct": 3,
-        "why": "There are 30 observations. Cumulative frequencies are 5, 14, 26 and 30. Both the 15th and 16th values fall in the third interval."
+        "why": "There are 30 observations. Cumulative frequencies are 5, 14, 26 and 30. Both the 15th and 16th values fall in the third interval.",
+        "difficulty": "Medium"
       },
       {
         "question": "The travel times in minutes are 8, 9, 9, 10 and 54. Which measure equals 18 minutes?",
@@ -295,7 +558,8 @@
           "Range"
         ],
         "correct": 0,
-        "why": "The total is 90 minutes for five journeys, giving 18 minutes. The median and mode are both 9, and the range is 46."
+        "why": "The total is 90 minutes for five journeys, giving 18 minutes. The median and mode are both 9, and the range is 46.",
+        "difficulty": "Easy"
       }
     ]
   },
@@ -312,7 +576,8 @@
           "6 cm"
         ],
         "correct": 1,
-        "why": "AB corresponds to PQ. The scale factor is 10/6, so QR = 9 × 10/6 = 15 cm."
+        "why": "AB corresponds to PQ. The scale factor is 10/6, so QR = 9 × 10/6 = 15 cm.",
+        "difficulty": "Medium"
       },
       {
         "question": "The areas of two similar triangles are in the ratio 25 to 49. What is the ratio of their perimeters in the same order?",
@@ -323,7 +588,8 @@
           "625 to 2401"
         ],
         "correct": 2,
-        "why": "Area scales with the square of the side ratio. Take the positive square roots of 25 and 49. Perimeters scale just like lengths."
+        "why": "Area scales with the square of the side ratio. Take the positive square roots of 25 and 49. Perimeters scale just like lengths.",
+        "difficulty": "Medium"
       },
       {
         "question": "In triangle ABC, D lies on AB and E on AC with DE parallel to BC. If AD = 4, DB = 6 and AE = 8, find EC.",
@@ -334,7 +600,8 @@
           "3"
         ],
         "correct": 0,
-        "why": "By proportional division, AD/DB = AE/EC. Hence 4 × EC = 6 × 8 and EC = 12."
+        "why": "By proportional division, AD/DB = AE/EC. Hence 4 × EC = 6 × 8 and EC = 12.",
+        "difficulty": "Medium"
       },
       {
         "question": "Which information alone guarantees that two triangles are similar?",
@@ -345,7 +612,8 @@
           "Two corresponding pairs of equal angles"
         ],
         "correct": 3,
-        "why": "Two angle matches force the third because the angles total 180°. This is the AA similarity test."
+        "why": "Two angle matches force the third because the angles total 180°. This is the AA similarity test.",
+        "difficulty": "Easy"
       }
     ]
   },
@@ -362,7 +630,8 @@
           "14 m"
         ],
         "correct": 2,
-        "why": "The ladder is the hypotenuse. The height squared is 13² − 5² = 144, so the height is 12 m."
+        "why": "The ladder is the hypotenuse. The height squared is 13² − 5² = 144, so the height is 12 m.",
+        "difficulty": "Easy"
       },
       {
         "question": "Which lengths in centimetres form a right triangle?",
@@ -373,7 +642,8 @@
           "8, 10, 12"
         ],
         "correct": 0,
-        "why": "By the converse of Pythagoras theorem, check the longest side. Only 7² + 24² = 49 + 576 = 625 = 25² works."
+        "why": "By the converse of Pythagoras theorem, check the longest side. Only 7² + 24² = 49 + 576 = 625 = 25² works.",
+        "difficulty": "Easy"
       },
       {
         "question": "A square has a diagonal of 10 cm. What is its area?",
@@ -384,7 +654,8 @@
           "50 cm²"
         ],
         "correct": 3,
-        "why": "If the side is s, then s² + s² = 10². Thus the area s² equals 50 cm²."
+        "why": "If the side is s, then s² + s² = 10². Thus the area s² equals 50 cm².",
+        "difficulty": "Medium"
       },
       {
         "question": "The altitude to the hypotenuse of a right triangle splits the hypotenuse into segments of 4 cm and 9 cm. Find the altitude.",
@@ -395,7 +666,8 @@
           "36 cm"
         ],
         "correct": 1,
-        "why": "The smaller right triangles are similar, so 4/h = h/9. Hence h² = 36 and h = 6 cm."
+        "why": "The smaller right triangles are similar, so 4/h = h/9. Hence h² = 36 and h = 6 cm.",
+        "difficulty": "Medium"
       }
     ]
   },
@@ -412,7 +684,8 @@
           "4 cm"
         ],
         "correct": 0,
-        "why": "The perpendicular from the centre bisects the chord. Its distance is √(10² − 8²) = 6 cm."
+        "why": "The perpendicular from the centre bisects the chord. Its distance is √(10² − 8²) = 6 cm.",
+        "difficulty": "Medium"
       },
       {
         "question": "Two tangents PA and PB touch a circle at A and B. If PA = 3x + 1 and PB = 16, find x.",
@@ -423,7 +696,8 @@
           "16"
         ],
         "correct": 2,
-        "why": "Tangent segments from the same external point have equal lengths. Solve 3x + 1 = 16 by subtracting 1 and dividing by 3."
+        "why": "Tangent segments from the same external point have equal lengths. Solve 3x + 1 = 16 by subtracting 1 and dividing by 3.",
+        "difficulty": "Easy"
       },
       {
         "question": "In cyclic quadrilateral ABCD, angle A is 82°. What is angle C?",
@@ -434,7 +708,8 @@
           "164°"
         ],
         "correct": 1,
-        "why": "Opposite angles of a cyclic quadrilateral sum to 180°. Subtract 82° to obtain 98°."
+        "why": "Opposite angles of a cyclic quadrilateral sum to 180°. Subtract 82° to obtain 98°.",
+        "difficulty": "Easy"
       },
       {
         "question": "A minor arc AB subtends 116° at the centre. Point C lies on the major arc AB. Find angle ACB.",
@@ -445,7 +720,8 @@
           "58°"
         ],
         "correct": 3,
-        "why": "Angle ACB intercepts the minor arc. An inscribed angle is half the central angle on the same arc, so divide 116° by 2."
+        "why": "Angle ACB intercepts the minor arc. An inscribed angle is half the central angle on the same arc, so divide 116° by 2.",
+        "difficulty": "Easy"
       }
     ]
   },
@@ -462,7 +738,8 @@
           "2"
         ],
         "correct": 2,
-        "why": "The two parts contain 3 + 5 = 8 units altogether. Join the eighth mark to B and draw a parallel through the third mark."
+        "why": "The two parts contain 3 + 5 = 8 units altogether. Join the eighth mark to B and draw a parallel through the third mark.",
+        "difficulty": "Easy"
       },
       {
         "question": "To construct tangents from external point P to a circle with centre O, which auxiliary circle locates the contact points?",
@@ -473,7 +750,8 @@
           "Circle centred at P with radius OP"
         ],
         "correct": 0,
-        "why": "At a contact point T, OT must be perpendicular to PT. Every intersection T with the circle on diameter OP gives angle OTP = 90°."
+        "why": "At a contact point T, OT must be perpendicular to PT. Every intersection T with the circle on diameter OP gives angle OTP = 90°.",
+        "difficulty": "Medium"
       },
       {
         "question": "Which construction gives a tangent at a specified point T on a circle with centre O?",
@@ -484,7 +762,8 @@
           "Draw a perpendicular to OT through T"
         ],
         "correct": 3,
-        "why": "The tangent must pass through T and make a right angle with the radius OT. A perpendicular at the midpoint misses T."
+        "why": "The tangent must pass through T and make a right angle with the radius OT. A perpendicular at the midpoint misses T.",
+        "difficulty": "Easy"
       },
       {
         "question": "To enlarge triangle ABC about A by a factor of 5/3, mark five equal steps on an auxiliary ray as A₁ to A₅. Join A₃ to B. What locates the new point B′ on ray AB?",
@@ -495,7 +774,8 @@
           "Join A₅ to B"
         ],
         "correct": 1,
-        "why": "Parallel lines make the two triangles similar. Then AB′/AB = AA₅/AA₃ = 5/3, as required."
+        "why": "Parallel lines make the two triangles similar. Then AB′/AB = AA₅/AA₃ = 5/3, as required.",
+        "difficulty": "Hard"
       }
     ]
   },
@@ -512,7 +792,8 @@
           "100"
         ],
         "correct": 1,
-        "why": "The coordinate differences are 6 and −8. The distance is √(6² + (−8)²) = √100 = 10."
+        "why": "The coordinate differences are 6 and −8. The distance is √(6² + (−8)²) = √100 = 10.",
+        "difficulty": "Easy"
       },
       {
         "question": "The midpoint of A(−3, 5) and B is (2, 1). What are the coordinates of B?",
@@ -523,7 +804,8 @@
           "(7, 3)"
         ],
         "correct": 2,
-        "why": "Double each midpoint coordinate and subtract the corresponding coordinate of A. This gives 4 − (−3) = 7 and 2 − 5 = −3."
+        "why": "Double each midpoint coordinate and subtract the corresponding coordinate of A. This gives 4 − (−3) = 7 and 2 − 5 = −3.",
+        "difficulty": "Medium"
       },
       {
         "question": "Point P divides the segment from A(1, 2) to B(10, 8) internally with AP to PB equal to 2 to 1. Find P.",
@@ -534,7 +816,8 @@
           "(5.5, 5)"
         ],
         "correct": 0,
-        "why": "Travel two thirds of the way from A to B. Add two thirds of (9, 6) to (1, 2), giving (7, 6)."
+        "why": "Travel two thirds of the way from A to B. Add two thirds of (9, 6) to (1, 2), giving (7, 6).",
+        "difficulty": "Medium"
       },
       {
         "question": "Which slope describes the line through (3, −2) and (3, 7)?",
@@ -545,7 +828,8 @@
           "Undefined"
         ],
         "correct": 3,
-        "why": "The change in x is zero while the change in y is 9. The slope would require division by zero, so the vertical line has undefined slope."
+        "why": "The change in x is zero while the change in y is 9. The slope would require division by zero, so the vertical line has undefined slope.",
+        "difficulty": "Easy"
       }
     ]
   },
@@ -562,7 +846,8 @@
           "12/5"
         ],
         "correct": 2,
-        "why": "Take opposite side 5 and hypotenuse 13. The adjacent side is √(169 − 25) = 12, so tangent is 5/12."
+        "why": "Take opposite side 5 and hypotenuse 13. The adjacent side is √(169 − 25) = 12, so tangent is 5/12.",
+        "difficulty": "Medium"
       },
       {
         "question": "Which expression equals sin 37°?",
@@ -573,7 +858,8 @@
           "sin 53°"
         ],
         "correct": 0,
-        "why": "Sine of an angle equals cosine of its complement. Subtract 37° from 90° to obtain 53°."
+        "why": "Sine of an angle equals cosine of its complement. Subtract 37° from 90° to obtain 53°.",
+        "difficulty": "Easy"
       },
       {
         "question": "A vertical pole casts a 6 m shadow on level ground when the Sun has elevation 60°. What is the pole height?",
@@ -584,7 +870,8 @@
           "12 m"
         ],
         "correct": 1,
-        "why": "The ratio of height to shadow is tan 60° = √3. Multiply the shadow length by √3."
+        "why": "The ratio of height to shadow is tan 60° = √3. Multiply the shadow length by √3.",
+        "difficulty": "Medium"
       },
       {
         "question": "For acute θ, simplify (1 − cos² θ)/sin θ.",
@@ -595,7 +882,8 @@
           "sin θ"
         ],
         "correct": 3,
-        "why": "Use sin² θ + cos² θ = 1. The numerator is sin² θ. Since sin θ is nonzero here, division leaves sin θ."
+        "why": "Use sin² θ + cos² θ = 1. The numerator is sin² θ. Since sin θ is nonzero here, division leaves sin θ.",
+        "difficulty": "Medium"
       }
     ]
   },
@@ -612,7 +900,8 @@
           "180 cm³"
         ],
         "correct": 2,
-        "why": "A cone occupies one third of the matching cylinder volume. The pair therefore contains four cone volumes, giving 240 ÷ 4 = 60 cm³."
+        "why": "A cone occupies one third of the matching cylinder volume. The pair therefore contains four cone volumes, giving 240 ÷ 4 = 60 cm³.",
+        "difficulty": "Medium"
       },
       {
         "question": "A solid hemisphere of radius 4 cm is painted on every face including its flat base. What area is painted?",
@@ -623,7 +912,8 @@
           "16π cm²"
         ],
         "correct": 1,
-        "why": "Add the curved area 2πr² and the circular base πr². This gives 3π × 4² = 48π cm²."
+        "why": "Add the curved area 2πr² and the circular base πr². This gives 3π × 4² = 48π cm².",
+        "difficulty": "Medium"
       },
       {
         "question": "A solid sphere of radius 6 cm is melted into identical spheres of radius 2 cm without loss. How many are made?",
@@ -634,7 +924,8 @@
           "36"
         ],
         "correct": 0,
-        "why": "Sphere volume is proportional to the cube of radius. The large sphere contains (6/2)³ = 27 small sphere volumes."
+        "why": "Sphere volume is proportional to the cube of radius. The large sphere contains (6/2)³ = 27 small sphere volumes.",
+        "difficulty": "Hard"
       },
       {
         "question": "A right circular cone has radius 5 cm and vertical height 12 cm. Find its curved surface area.",
@@ -645,7 +936,8 @@
           "65π cm²"
         ],
         "correct": 3,
-        "why": "The slant height is √(5² + 12²) = 13 cm. The curved area is π × radius × slant height = 65π cm². The base is excluded."
+        "why": "The slant height is √(5² + 12²) = 13 cm. The curved area is π × radius × slant height = 65π cm². The base is excluded.",
+        "difficulty": "Medium"
       }
     ]
   }

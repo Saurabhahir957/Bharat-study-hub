@@ -134,7 +134,8 @@ for (const r of sets) {
 for (const r of data.Solutions) assert(ids.has(setKey(r)), setKey(r))
 const uncovered = sets.filter((s) => !data.Solutions.some((r) => setKey(s) === setKey(r))).map(setKey)
 const progress = {
-  version: 1,
+  version: 2,
+  curriculumMatrix: 'SUBJECT_MATRIX.json',
   review: 'Independent drafts, session and educator review pending',
   completed: { classes: 0, subjects: 0, chapters: 0 },
   batch: {
@@ -148,8 +149,13 @@ const progress = {
     withoutSolutions: uncovered.length,
   },
   books: manifest,
-  next: 'Reconcile remaining exercise IDs against both Class 10 maths PDFs, then validate answers and current prescription.',
+  next: 'SSC Mathematics Part I Practice Set 2.3, PDF page 49. Validate current prescription separately.',
 }
+const readPyqs = new Set(
+  read('data/verifiedPyqs.json')
+    .filter((q) => q.verification === 'verified')
+    .map((q) => q.chapterId),
+)
 const missing = read('data/resources.json')
   .filter(
     (b) =>
@@ -163,6 +169,7 @@ const missing = read('data/resources.json')
       if (![...oldAnswers, ...data.Solutions].some(match)) gaps.push('solutions')
       if (![...oldPapers, ...data.Papers].some((p) => p.book === b.id && p.chapters.includes(i + 1)))
         gaps.push('papers')
+      if (!readPyqs.has(b.id + ':' + (i + 1))) gaps.push('verified PYQs')
       return [i + 1, ...gaps]
     })
     return {

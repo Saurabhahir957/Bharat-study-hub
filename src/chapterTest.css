@@ -1,0 +1,28 @@
+.mhq.chapterTest form,
+.mhq.chapterTest .mhqChoices,
+.mhq.chapterTest article,
+.mhq.chapterTest h3 {
+  margin-block: 1rem;
+}
+.mhq.chapterTest form label {
+  flex: 1 1 14rem;
+}
+.mhq.chapterTest fieldset button {
+  display: block;
+  width: 100%;
+  margin-block: 0.45rem;
+}
+.mhq.chapterTest fieldset button[aria-pressed='true'] {
+  border-color: var(--action);
+  box-shadow: inset 0 0 0 1px var(--action);
+  background: var(--tint);
+  font-weight: 800;
+  color: var(--action);
+}
+.mhq.chapterTest button:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+.mhq.chapterTest article {
+  break-inside: avoid;
+}

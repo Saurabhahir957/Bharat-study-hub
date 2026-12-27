@@ -457,3 +457,29 @@ body:has(.mhfocus) :is(header, footer, .bottom, .crumb, .mhhead, .print-hide, .i
     max-width: 112px;
   }
 }
+.mhCompare {
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
+  font-size: 0.94em;
+  overflow-wrap: anywhere;
+  text-align: start;
+}
+.mhCompare th,
+.mhCompare td {
+  padding: 0.55em;
+  border: 1px solid var(--line);
+  text-align: start;
+  vertical-align: top;
+}
+.mhCompare thead {
+  background: var(--subtle);
+}
+.mhCompare th:first-child {
+  width: 37%;
+}
+@media (max-width: 760px) {
+  .mhtabs {
+    position: static;
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "mh8-english:1": {
+    "heading": "How a repeated opening changes meaning",
+    "paragraphs": [
+      "Read this original pair of lines aloud. “I will whisper my first line to the mirror. I will speak my last line to the hall.” Pause at the end of each sentence. Which words stay the same, and what changes?",
+      "The repeated opening “I will” gives each line the sound of a promise. This pattern of repeating words at the beginning of successive lines or clauses is called anaphora. The move from a private mirror to a public hall suggests growing confidence without naming the feeling.",
+      "Try rewriting the lines with “I might”. Both will and might are modal verbs followed by the base form of a verb. Might leaves more room for doubt. Write two lines of your own about mastering a skill. Give the reader a small action in the first line and a bolder one in the second."
+    ],
+    "columns": ["Language choice", "What the reader can infer"],
+    "rows": [
+      ["Whisper", "A quiet voice suggests a cautious beginning."],
+      ["Speak to the hall", "The speaker expects to address an audience."],
+      ["I will", "The speaker makes a firm commitment."],
+      ["I might", "The action is possible but uncertain."]
+    ]
+  },
+  "mh8-history:1": {
+    "heading": "Build a timeline from different sources",
+    "paragraphs": [
+      "Imagine a village with a bridge. A sign on the bridge gives the year 1936, but a former pupil remembers first walking across it in 1937. Would you cross out one of the dates? First work out which event each source describes.",
+      "In this fictional investigation, the council approved construction in 1935. The plaque records an opening ceremony in 1936. The pupil started school in 1937. The dates can all be accurate because approval, opening and one person’s first crossing are different events.",
+      "To test when the public first used the bridge, look for a dated notice allowing traffic or a contemporary account of a crossing. A ceremony alone cannot establish the first day of public access. Record the source of each claim beside it."
+    ],
+    "columns": ["Evidence in the example", "What it supports"],
+    "rows": [
+      ["1935 · Written council minutes", "Permission was granted. Construction might have begun later."],
+      ["1936 · Inscribed plaque", "The inscription commemorates a ceremony that year."],
+      ["1937 · Oral recollection", "The pupil describes a personal experience. Check it against the school register."]
+    ]
+  },
+  "mh8-geo:1": {
+    "heading": "Read longitude like a time scale",
+    "paragraphs": [
+      "Imagine a map with north at the top. Draw three vertical meridians, placing 72°30′ E on the left, 82°30′ E in the middle and 92°30′ E on the right. The middle line is the reference for Indian Standard Time. The symbol ′ here denotes minutes of angle, so 30′ is half a degree.",
+      "A mean solar day lasts 24 hours. Dividing 360° by 24 gives 15° per hour. Dividing 60 minutes by 15 gives four minutes of time for each degree of longitude. The two outer meridians are each 10° from the middle one, so their local mean times differ from the reference by 40 minutes.",
+      "At 23:40 IST on Monday, the eastern location has already reached Tuesday in local mean time. A railway clock there still displays Monday, 23:40 IST. In a time problem, state the date whenever your calculation crosses midnight."
+    ],
+    "columns": ["Longitude at Monday 23:40 IST", "Local mean time"],
+    "rows": [
+      ["72°30′ E · 10° west of the reference", "Subtract 40 minutes to get Monday 23:00."],
+      ["82°30′ E · reference meridian", "Monday 23:40."],
+      ["92°30′ E · 10° east of the reference", "Add 40 minutes to get Tuesday 00:20."]
+    ]
+  },
+  "mh8-science:1": {
+    "heading": "Classify a microbe using more than its size",
+    "paragraphs": [
+      "Suppose a diagram shows a single cell with a nucleus enclosed by a membrane. This feature rules out bacteria, but both yeast and Amoeba remain possible. Look for another clue before choosing a group.",
+      "A typical yeast cell has a cell wall and absorbs dissolved nutrients. Amoeba lacks a rigid cell wall. It can extend parts of its cell around a food particle and enclose it in a food vacuole. These temporary extensions are called pseudopodia, meaning false feet.",
+      "A missing label on a drawing is weak evidence. If a diagram does not show a nucleus, check the description before deciding that the cell lacks one. Viruses require a separate comparison because they have no cellular structure and depend on host cells to reproduce."
+    ],
+    "columns": ["Example", "Useful distinguishing features"],
+    "rows": [
+      ["Bacterium", "A cell with genetic material but no membrane-bound nucleus."],
+      ["Yeast", "A fungus with a nucleus and cell wall. Many yeasts form buds."],
+      ["Amoeba", "A single-celled protist with a nucleus and temporary extensions for movement and feeding."],
+      ["Virus", "Genetic material inside a protective coat. It needs a host cell to make more virus particles."]
+    ]
+  },
+  "mh8-math:1": {
+    "heading": "Turn a recurring decimal back into a fraction",
+    "paragraphs": [
+      "Let x = 0.272727…, where the two digits 27 repeat forever. Multiply by 100 to shift the decimal point two places. Now 100x = 27.272727… . The parts after the decimal point match exactly.",
+      "Subtract x from 100x. The recurring tails cancel, leaving 99x = 27. Divide by 99 and simplify by 9 to obtain x = 3/11. A shift of one place would leave the repeated digits out of step.",
+      "Compare this with 0.27. The decimal stops after two places, so its exact value is 27/100. Both numbers are rational, but 3/11 is slightly larger. A calculator displaying only two decimal places might hide the difference."
+    ],
+    "columns": ["Number", "Reason for classification"],
+    "rows": [
+      ["0.27", "Rational because it equals 27/100."],
+      ["0.272727… with 27 repeating", "Rational because it equals 3/11."],
+      ["√49", "Rational because it equals 7, or 7/1."],
+      ["√2", "Irrational. Its decimal never terminates or settles into a repeating block."]
+    ]
+  },
+  "mh-1003000608:2": {
+    "heading": "Derive the quadratic formula by completing a square",
+    "paragraphs": [
+      "Start with ax² + bx + c = 0, where a ≠ 0. Multiply every term by 4a and move the constant to the right. This gives 4a²x² + 4abx = −4ac. The first two terms match the start of the expansion of (2ax + b)².",
+      "Add b² to both sides to complete the square. Now (2ax + b)² = b² − 4ac. The right side is the discriminant D. For D ≥ 0, take both possible square roots to obtain 2ax + b = ±√D. Subtract b and divide the whole right side by 2a. Thus x = (−b ± √D)/(2a).",
+      "For 2x² − 3x − 2 = 0, take a = 2, b = −3 and c = −2. Then D = (−3)² − 4(2)(−2) = 25. The roots are (3 + 5)/4 = 2 and (3 − 5)/4 = −1/2. Check by expanding (2x + 1)(x − 2). The middle term is −4x + x = −3x.",
+      "A frequent mistake is dividing only the square-root term by 2a. Keep the entire numerator in brackets. When b is negative, write it in brackets before squaring."
+    ],
+    "columns": ["Discriminant", "Real roots and graph"],
+    "rows": [
+      ["D > 0", "Two distinct roots. The parabola crosses the horizontal axis twice."],
+      ["D = 0", "One repeated root at −b/(2a). The parabola touches the horizontal axis."],
+      ["D < 0", "No real roots. The square of a real number cannot be negative."]
+    ]
+  }
+}

@@ -15,7 +15,7 @@
     "audit:links": "python3 scripts/verify.py",
     "admin": "node scripts/admin.mjs",
     "test": "node tests/verify.mjs",
-    "coverage": "node scripts/coverage.mjs",
+    "coverage": "node scripts/coverage.mjs && node scripts/curriculum.mjs",
     "test:data": "node scripts/admin.mjs validate && node tests/admin.mjs && node tests/database.mjs",
     "capture": "node tests/capture.mjs",
     "test:seo": "node tests/public-seo.mjs",
@@ -24,9 +24,11 @@
     "test:phase2": "node tests/phase2.mjs",
     "test:editor": "node tests/editor.mjs",
     "study": "node scripts/study.mjs",
-    "prebuild": "npm run study",
+    "prebuild": "node scripts/curriculum.mjs && node tests/curriculum.mjs",
     "study:queue": "node scripts/study-queue.mjs",
-    "test:study": "node tests/study.mjs"
+    "test:study": "node tests/study.mjs",
+    "predev": "node scripts/curriculum.mjs",
+    "test:curriculum": "node scripts/curriculum.mjs && node tests/curriculum.mjs"
   },
   "dependencies": {
     "@fontsource-variable/plus-jakarta-sans": "^5.3.1",

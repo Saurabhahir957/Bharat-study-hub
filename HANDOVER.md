@@ -1,5 +1,9 @@
 # Handover
 
+## Subject sections and quizzes
+
+Run npm run coverage, npm run test:curriculum and sh scripts/build-preview.sh. Verify with node tests/sections.mjs. Continue SSC Mathematics I Practice Set 2.3, page 49. Retain the 29 existing quadratic answers. Do not change data/editionOrder.json without migrating affected IDs. The prior Gemini extraction is documented in QUALITY_REPORT.md. Keep unverified claims out of builds.
+
 ## Chapter 1 exercise checkpoint
 
 Resume Class 10 Mathematics Part I, book mh-1003000608, Practice Set 2.1 on PDF p. 44. Retain Q1, Q2 (4) and Q3 (2). Check the answer key and subsequent page before adding the remaining items. Run npm run study:queue, npm run coverage, sh scripts/build-preview.sh and node tests/ssc-linear.mjs. Verify the remote tip after pushing.

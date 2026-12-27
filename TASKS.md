@@ -1,9 +1,14 @@
 # Maharashtra-only queue · 26 December 2026
 
+## Subject sections and quizzes
+
+- [x] Add all eight subject sections, four-option quiz setup, chapter loading, exercise sets 2.1 and 2.2, subject matrix and strict completion gate.
+- [ ] Group matching subject volumes for full quizzes. Continue Practice Set 2.3 on p. 49. Verify missing subjects, indexes and exercise inventories per docs/curriculumReview.md. Authenticate past papers before importing any question.
+
 ## Chapter 1 exercise checkpoint
 
 - [x] Add answers for Chapter 1 Practice Sets 1.1–1.5 and Problem Set 1, with filters for all six sets.
-- [ ] Compare every question on PDF p. 44 with the three answers already in Practice Set 2.1. Fill the gaps, then move to 2.2 on PDF p. 46.
+- [x] Compare every question on PDF p. 44 with the three answers already in Practice Set 2.1. Fill the gaps, then move to 2.2 on PDF p. 46.
 
 ## 27 December 2026 · SSC update
 

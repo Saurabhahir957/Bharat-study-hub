@@ -1,5 +1,9 @@
 # Maharashtra study rooms
 
+## Subject sections and quizzes
+
+Run npm run coverage before tests to generate individual chapter payloads. npm run dev and npm run build do this automatically. data/chapters.json is the ordered index. Every study record resolves to an edition ID and one-based position. data/editionOrder.json protects those mappings from accidental reordering. Inspect SUBJECT_MATRIX.json and run node tests/curriculum.mjs --strict to see the remaining completion blockers. The normal integrity test permits explicitly missing material.
+
 Start at /class/8 or /boards/msbshse. See [coverage](MH_TRACKER.md), [remaining work](TASKS.md) and [verification](TEST_REPORT.md). Use [RESUME.md](RESUME.md) for data checks and the staged preview build.
 
 # Bharat Study Hub

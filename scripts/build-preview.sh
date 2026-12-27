@@ -4,7 +4,7 @@ set -eu
 cd "$(dirname "$0")/.."
 mkdir -p .cache
 work=$(mktemp -d .cache/release-XXXXXXXX)
-cp -R data scripts src public package.json tsconfig.json index.html vite.config.ts "$work"
+cp -R data scripts src tests public package.json tsconfig.json index.html vite.config.ts "$work"
 ln -s "$PWD/node_modules" "$work/node_modules"
 (cd "$work" && npm run build)
 test -s "$work/dist/class/8/index.html"
