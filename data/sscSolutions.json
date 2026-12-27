@@ -3557,5 +3557,213 @@
       "Both a and d are ₹100. Calculate 100 + 19 × 100 = 2,000. This already counts all years, so do not sum the cumulative amounts."
     ],
     "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=90"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 4,
+    "exercise": "Practice Set 4.1",
+    "question": "4",
+    "prompt": "Find the billed cost of a watch strap priced at ₹586 before the given 18% GST.",
+    "answer": "₹691.48.",
+    "steps": [
+      "GST is 586 × 18/100 = ₹105.48. The quoted ₹586 excludes this tax.",
+      "Add the two amounts. Check with 586 × 1.18 = 691.48."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=97"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 4,
+    "exercise": "Practice Set 4.1",
+    "question": "5",
+    "prompt": "Separate the taxable price and the two local taxes from a toy car bill of ₹1,770 including 18% GST.",
+    "answer": "Taxable price ₹1,500, CGST ₹135 and SGST ₹135.",
+    "steps": [
+      "The invoice represents 118% of the base price. Divide ₹1,770 by 1.18 to obtain ₹1,500.",
+      "Tax is the difference, ₹270. Each half is ₹135. Subtracting 18% of the final bill would use the wrong base."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=97"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 4,
+    "exercise": "Practice Set 4.1",
+    "question": "6 (1)",
+    "prompt": "An intrastate air conditioner invoice shows 14% CGST. Find the state rate.",
+    "answer": "SGST is 14%.",
+    "steps": [
+      "For the local sale in this exercise the central and state shares are equal.",
+      "The given 14% is already one share. Match it directly."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=97"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 4,
+    "exercise": "Practice Set 4.1",
+    "question": "6 (2)",
+    "prompt": "Combine the central and state rates on the air conditioner.",
+    "answer": "GST is 28%.",
+    "steps": [
+      "Both 14% rates apply to the same taxable amount.",
+      "Add 14% + 14%. Applying the second tax to a tax-inclusive subtotal would overcharge."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=97"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 4,
+    "exercise": "Practice Set 4.1",
+    "question": "6 (3)",
+    "prompt": "Recover the pre-tax price from the air conditioner bill of ₹51,200 at the combined rate.",
+    "answer": "Taxable value ₹40,000.",
+    "steps": [
+      "Treat the price before tax as 100 parts. The bill represents 128 parts.",
+      "One part is ₹51,200 ÷ 128 = ₹400. Multiply by 100."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=97"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 4,
+    "exercise": "Practice Set 4.1",
+    "question": "6 (4)",
+    "prompt": "Calculate the tax included in the air conditioner invoice.",
+    "answer": "Total GST ₹11,200.",
+    "steps": [
+      "Remove the taxable ₹40,000 from ₹51,200.",
+      "Verify by multiplying ₹40,000 by 28/100."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=97"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 4,
+    "exercise": "Practice Set 4.1",
+    "question": "6 (5)",
+    "prompt": "Isolate the central component of the air conditioner tax.",
+    "answer": "CGST ₹5,600.",
+    "steps": [
+      "Use the taxable ₹40,000 rather than the amount collected.",
+      "10% gives ₹4,000 and another 4% gives ₹1,600. Combine them."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=97"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 4,
+    "exercise": "Practice Set 4.1",
+    "question": "6 (6)",
+    "prompt": "Find the state component and reconcile the air conditioner bill.",
+    "answer": "SGST ₹5,600.",
+    "steps": [
+      "Subtract central tax of ₹5,600 from total tax of ₹11,200.",
+      "Rebuild the invoice as ₹40,000 + ₹5,600 + ₹5,600 = ₹51,200."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=97"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 4,
+    "exercise": "Practice Set 4.1",
+    "question": "7",
+    "prompt": "Apply the 5% discount to the ₹40,000 washing machine, then charge the stated 28% GST. Find both local taxes and the bill.",
+    "answer": "CGST ₹5,320, SGST ₹5,320 and final price ₹48,640.",
+    "steps": [
+      "Discount is ₹2,000. The taxable price falls to ₹38,000.",
+      "Each component is 14% of ₹38,000 = ₹5,320. Add the two components to the discounted price."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=97"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 4,
+    "exercise": "Practice Set 4.2",
+    "question": "1",
+    "prompt": "Calculate net tax when the store collected ₹1,22,500 and paid eligible purchase tax of ₹1,00,500 in July.",
+    "answer": "₹22,000 payable.",
+    "steps": [
+      "Use the output tax collected on sales as the starting liability.",
+      "Deduct eligible input tax once. ₹1,22,500 − ₹1,00,500 = ₹22,000."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=103"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 4,
+    "exercise": "Practice Set 4.2",
+    "question": "2",
+    "prompt": "A registered firm paid ₹12,500 in eligible purchase tax and collected ₹14,750. Find its credit and remaining liability.",
+    "answer": "Input tax credit ₹12,500 and net GST ₹2,250.",
+    "steps": [
+      "The credit comes from tax paid to the supplier. It is independent of the tax collected from customers.",
+      "Deduct that credit from output tax. ₹14,750 − ₹12,500 = ₹2,250."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=103"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 4,
+    "exercise": "Practice Set 4.2",
+    "question": "3",
+    "prompt": "Trace an intrastate supply chain with successive tax amounts of ₹3,800, ₹4,100 and ₹4,500. Find the two sellers’ net payments.",
+    "answer": "First seller ₹300 (₹150 each), second seller ₹400 (₹200 each).",
+    "steps": [
+      "The first seller offsets ₹3,800 against ₹4,100. Divide the net ₹300 equally between CGST and SGST.",
+      "The next seller claims ₹4,100 against ₹4,500. Split the ₹400 balance equally. The last buyer has no onward sale specified."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=103"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 4,
+    "exercise": "Practice Set 4.2",
+    "question": "4",
+    "prompt": "A Chandigarh agency buys cylinders at ₹24,500 and sells locally at ₹26,500 before tax. Split the net tax at the stated 5% rate.",
+    "answer": "₹100 net, comprising ₹50 CGST and ₹50 UTGST.",
+    "steps": [
+      "Purchase tax is ₹1,225 and sale tax is ₹1,325. Subtract the eligible credit.",
+      "The two local components split the remaining ₹100 equally. Chandigarh uses UTGST for the territorial share."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=103"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 4,
+    "exercise": "Practice Set 4.2",
+    "question": "5",
+    "prompt": "Cosmetics costing ₹6,000 before tax sell locally for ₹10,000 before tax at 18%. Which amounts appear on the customer invoice?",
+    "answer": "The invoice shows ₹900 CGST and ₹900 SGST.",
+    "steps": [
+      "The selling price determines the invoice, so output tax is ₹10,000 × 0.18 = ₹1,800.",
+      "Split this evenly. The ₹1,080 purchase credit affects the seller’s net liability only."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=103"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 4,
+    "exercise": "Practice Set 4.2",
+    "question": "6",
+    "prompt": "Draft the local consumer bill for one ₹200 battery at 12% and one ₹750 headphone set at 18%.",
+    "answer": "Taxable ₹950, CGST ₹79.50, SGST ₹79.50, invoice total ₹1,109.",
+    "steps": [
+      "Classroom B2C example MH-01 dated 1 July 2019. Illustrative supplier Study Electronics, Pune, Maharashtra. GSTIN omitted for this non-commercial exercise. Battery HSN 8507, quantity 1 at ₹200. Charge 6% per component, or ₹12 each. Line total ₹224.",
+      "Headphones HSN 8518, quantity 1 at ₹750. Charge 9% per component, or ₹67.50 each. Line total ₹885. Add line totals to check the bill."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=103"
+  },
+  {
+    "book": "mh-1003000608",
+    "chapter": 4,
+    "exercise": "Practice Set 4.2",
+    "question": "7",
+    "prompt": "Prepare a local business invoice for 100 pencil boxes at ₹20 and 50 puzzles at ₹100, both taxed at 12% in this exercise.",
+    "answer": "Taxable ₹7,000, CGST ₹420, SGST ₹420, invoice total ₹7,840.",
+    "steps": [
+      "Classroom B2B example MH-02 dated 2 July 2019. Illustrative supplier Study Supplies, Pune, Maharashtra and buyer Example Stationery, Nashik, Maharashtra. Registration IDs omitted for this non-commercial exercise. HSN 3924 boxes cost 100 × ₹20 = ₹2,000. Each local tax is ₹120. Line total ₹2,240.",
+      "HSN 9503 puzzles cost 50 × ₹100 = ₹5,000. Each local tax is ₹300. Line total ₹5,600. Sum both lines and verify against 1.12 × ₹7,000."
+    ],
+    "source": "https://books.ebalbharati.in/pdfs/1003000608.pdf#page=104"
   }
 ]

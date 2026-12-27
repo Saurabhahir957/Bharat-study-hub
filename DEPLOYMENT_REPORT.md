@@ -1,5 +1,9 @@
 # SSC study room release
 
+## GST exercises · 27 December 2026
+
+Branch codex/maharashtra-content-expansion. Build via sh scripts/build-preview.sh and serve with npm start. The preview serves the staged dist locally, with indexing disabled. Main and unrelated branches were left unchanged.
+
 ## Reader and browser checks · 27 December 2026
 
 Staged production build rendered 167 routes plus 404 with preview indexing disabled. Chromium verified the local server on port 3000. The separate branch is not merged to main. No public production deployment or external preview availability is claimed.

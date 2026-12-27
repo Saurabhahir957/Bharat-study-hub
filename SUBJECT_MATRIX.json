@@ -6,7 +6,7 @@
     "notes": 121,
     "quizChapters": 121,
     "mcqs": 342,
-    "solutions": 479,
+    "solutions": 495,
     "paperChapters": 111,
     "verifiedPYQs": 0
   },
@@ -2669,7 +2669,7 @@
           "no": "4",
           "notes": true,
           "reader": false,
-          "solutions": 3,
+          "solutions": 19,
           "mcqs": 4,
           "papers": 1,
           "pyqs": 0,

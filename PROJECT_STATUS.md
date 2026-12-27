@@ -1,5 +1,9 @@
 # Project status
 
+## GST exercises · 27 December 2026
+
+Combined Maharashtra totals now include 495 worked answers, of which 283 are SSC maths. Of 65 named SSC sets, 36 still have no answers. There are 342 MCQs, 121 entries with a guide or reader lesson and 111 with practice paper coverage. All 906 indexed entries remain pending full review.
+
 ## Reader and browser checks · 27 December 2026
 
 Reader links now resolve Maharashtra editions across grades. Search within Solutions by set number, question, prompt or answer. Printing opens filtered answers and restores collapsed rows. The matching source index is available during lesson hydration.

@@ -1,5 +1,9 @@
 # Handover
 
+## GST exercises · 27 December 2026
+
+On codex/maharashtra-content-expansion continue with mh-1003000608, Practice Set 4.3, PDF pages 112–113 and key page 183. Eight IDs remain in the current numbered inventory. Next verify 4.4 against the publisher before extending scripts/question-coverage.mjs. Use the staged workflow below. Retain the 283 SSC answers and the 212 other answers.
+
 ## Reader and browser checks · 27 December 2026
 
 The reader regression in tests/expansion.mjs covers the companion link, deep links without board, printing and filtered counts. Keep the lesson-specific index in src/prerender.tsx to prevent hydration errors. Next content batch is 4.1.

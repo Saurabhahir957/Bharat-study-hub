@@ -76,7 +76,14 @@ try {
   assert.equal(await p.locator('[data-answer][open]').count(), 0)
   await rows.locator('summary').click()
   await see('Term 41 is 55.')
-  await p.screenshot({ path: out + '/desktop.png' })
+  for (const [name, width] of [
+    ['desktop', 1366],
+    ['mobile', 375],
+  ]) {
+    await p.setViewportSize({ width, height: 920 })
+    await rows.evaluate((el) => el.scrollIntoView({ block: 'center', behavior: 'instant' }))
+    await p.screenshot({ path: out + '/' + name + '.png' })
+  }
   await search.fill('missingzz')
   await click('Clear filters')
   assert.equal(await rows.count(), 69)
@@ -85,6 +92,21 @@ try {
   await search.fill('common value')
   assert.equal(await rows.count(), 1)
   await fit()
+  const ssc = read('sscSolutions')
+  for (const unit of new Map(ssc.map((r) => [r.book + ':' + r.chapter, r])).values()) {
+    await go(unit, 'Solutions')
+    await click('Expand all')
+    const actual = await rows.evaluateAll((els) => els.map((el) => el.innerText))
+    const expected = ssc.filter((a) => a.book === unit.book && a.chapter === unit.chapter)
+    assert.equal(actual.length, expected.length)
+    for (const a of expected)
+      assert(
+        actual.some((text) => text.includes(a.prompt) && text.includes(a.answer)),
+        a.prompt,
+      )
+    await fit()
+  }
+  console.log('PASS visible SSC question and answer pairs', ssc.length)
   assert.deepEqual(errors, [])
   console.log(
     'PASS no-board deep links, question search, exercise filters, print content and restored state',

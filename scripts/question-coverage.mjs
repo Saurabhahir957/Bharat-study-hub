@@ -25,6 +25,8 @@ const parts = {
   'Practice Set 3.4': Array(6).fill(0),
   'Problem Set 3': [10, ...Array(13).fill(0)],
   'Practice Set 4.1': [0, 0, 0, 0, 0, 6, 0],
+  'Practice Set 4.2': Array(7).fill(0),
+  'Practice Set 4.3': [3, 0, 0, 0, 0, 0],
 }
 const groups = new Map()
 function group({ book, chapter, exercise, source }) {

@@ -1,5 +1,9 @@
 # Maharashtra SSC Mathematics · 27 December 2026
 
+## GST exercises · 27 December 2026
+
+The inventory now has 262 mapped items across the first 20 sets. Practice Set 4.3 has eight outstanding IDs. Unknown inventories remain null. Practice Set 4.2 Q6–7 use illustrative local invoices without real tax IDs. The supplied rates are specific to these textbook problems. Checked the totals by adding both line items and separately multiplying the taxable amounts by the given rates. Independent materials remain pending educator review.
+
 ## Maharashtra expansion · 27 December 2026
 
 The independent inventory compares 246 mapped question IDs with 255 expected across 19 numbered sets in Mathematics Part I. Nine are missing in 4.1. Other sets use null for unknown inventory. Q1 (i)–(iv) in 3.2 follows the printed labels. Set 3.3 Q3 and Q5 exclude the upper endpoint in line with the printed activity and key. Problem Set 3 Q13 needs m ≠ n and includes a counterexample. Publisher key checks and worked reasoning remain subject to teacher review. Class 2 activity identifiers are editorial references. See SOURCES.json for scope by edition. No Shaalaa content or PYQs were imported.

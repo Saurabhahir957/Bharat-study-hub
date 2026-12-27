@@ -1,5 +1,10 @@
 # Maharashtra-only queue · 26 December 2026
 
+## GST exercises · 27 December 2026
+
+- [x] Add the remaining 4.1 items and all seven items for 4.2. Check against page 183 where available.
+- [ ] Next, verify and solve 4.3 on PDF pages 112–113, then inventory 4.4. Keep textbook examples distinct from current financial advice. Unnumbered activities and PYQs remain open.
+
 ## Reader and browser checks · 27 December 2026
 
 - [x] Route textbook chapters to the study room, resolve missing board parameters and restore companion lesson links. Test search and PDF print selection.

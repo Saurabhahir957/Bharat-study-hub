@@ -1,5 +1,9 @@
 # Maharashtra release · 26 December 2026
 
+## GST batch · 27 December 2026
+
+Passed isolated import, curriculum integrity, staged production build including typecheck, lint, test:study, test:data, npm test and git diff --check. Chromium tests/expansion.mjs checked all 283 SSC prompt and answer pairs in the rendered reader, 27 cross-grade answers, 46 quiz questions, five paper keys, filtered PDF text, navigation and mobile overflow. The site suite passed 167 routes and 6,189 links with no sampled axe findings or console errors. This is a functional check. Independent academic review remains open.
+
 ## Reader and browser checks · 27 December 2026
 
 Passed npm run typecheck, npm run lint, npm run test:study, npm run test:data, node tests/mh-content.mjs, node tests/import-expansion.mjs, npm run coverage, npm run build via sh scripts/build-preview.sh, npm test and git diff --check. Chromium passed tests/sections.mjs, tests/mh-ui.mjs, tests/ssc.mjs and tests/expansion.mjs. Verified 267 SSC answers, 72 SSC quiz responses, 27 other new answers, 46 new quiz responses and five new marking keys. PDF text included the selected answer and excluded an unrelated answer. The first npm test caught React error 418 on the companion reader. Including the lesson edition index fixed the mismatch. Rerun passed all 167 route checks and 6,189 internal link checks with no console errors or sampled axe findings. Checks do not establish all external link availability or academic sign-off.
