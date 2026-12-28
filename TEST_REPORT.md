@@ -1,5 +1,9 @@
 # Maharashtra release · 26 December 2026
 
+## SSC Science and Technology I · chapters 3–10
+
+Production build, formatting, data and database fixtures, study import, SSC inventory, Science I, Maharashtra content, inventory and public metadata checks passed. The science test checks chapter counts and source ranges and independently calculates selected results. Chromium exported ten chapter PDFs containing all 263 answer prefixes. Combined output had 142 nonempty pages. PDF text checks do not constitute independent academic review. Browser checks passed for 167 routes and 6,189 internal link checks, Maharashtra navigation, 290 expansion answers, 146 quiz selections, 15 notes and paper keys, and the 849 SSC mathematics answers. No reported page errors or findings in sampled axe checks.
+
 ## Science I · 28 December 2026
 
 Passed staged npm run build with typecheck, npm run lint, npm run test:study, npm run test:data, npm test, npm run test:seo and git diff --check. Also passed science, ssc-inventory, mh-content, inventory and expansion tests. The site suite checked 167 routes and 6,189 internal links with no sampled axe or console errors. The expansion browser run checked all 849 SSC mathematics answers and 88 extension answers including 61 Science I entries, seven guides, 66 MCQs and seven marking keys. Printed Gravitation PDF includes first and last responses. Source URL checks cover matching page anchors, not fresh network probes of all third-party resources. Browser coverage is Chromium only.

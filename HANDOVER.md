@@ -1,5 +1,9 @@
 # Handover
 
+## SSC Science and Technology I · chapters 3–10
+
+Continue on codex/maharashtra-content-expansion after fetching origin and preserving local work. Science I chapter-end exercise counts in order are 18, 43, 31, 24, 22, 9, 14, 38, 49 and 15. No listed gaps in these groups. Next check in-text activities and begin mh-1003000270 Science II chapter 1 from the Balbharati English PDF. Add a separate book-specific inventory in scripts/question-coverage.mjs because both books reuse Exercise labels. Keep PDFs outside Git. Use node scripts/import-expansion.mjs batch.json and then node scripts/import-expansion.mjs --apply batch.json. Run node tests/science.mjs, npm run test:study, npm run test:data, sh scripts/build-preview.sh, npm test and node tests/expansion.mjs against localhost:3000. Never publish to main implicitly.
+
 ## Science I · 28 December 2026
 
 Continue on codex/maharashtra-content-expansion. Start mh-1003000265 chapter 3, publisher PDF page 55. Inspect every continuation page, add a chapter-specific shape in scripts/question-coverage.mjs and import independent material via node scripts/import-expansion.mjs batch.json, then --apply before the filename. Keep the publisher PDF outside tracked paths. Run node tests/science.mjs, node tests/ssc-inventory.mjs, npm run coverage, sh scripts/build-preview.sh and node tests/expansion.mjs. The latter expects a matching paper for each new note.

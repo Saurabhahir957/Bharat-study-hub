@@ -157,7 +157,7 @@ const progress = {
     withoutSolutions: uncovered.length,
   },
   books: manifest,
-  next: 'Review SSC diagram assumptions and in-text activities. Next inventory Class 10 Science and Technology Part I, chapter 3, PDF page 55.',
+  next: 'Review SSC diagram assumptions and in-text activities. Check Science I diagrams and activities, then inventory Class 10 Science and Technology Part II, chapter 1.',
 }
 const readPyqs = new Set(
   read('data/verifiedPyqs.json')

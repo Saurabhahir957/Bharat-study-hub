@@ -6,6 +6,14 @@ const data = read('data/maharashtraExpansion.json')
 for (const [chapter, count, page] of [
   [1, 18, 24],
   [2, 43, 38],
+  [3, 31, 55],
+  [4, 24, 70],
+  [5, 22, 81],
+  [6, 9, 89],
+  [7, 14, 102],
+  [8, 38, 118],
+  [9, 49, 143],
+  [10, 15, 154],
 ]) {
   const items = data.solutions.filter((a) => a.book === book && a.chapter === chapter)
   assert.equal(items.length, count)
@@ -19,7 +27,7 @@ for (const [chapter, count, page] of [
   )
   for (const a of items)
     assert(
-      [page, page + 1].some(
+      ([6, 7, 10].includes(chapter) ? [page] : [page, page + 1]).some(
         (p) => a.source === 'https://books.ebalbharati.in/pdfs/1003000265.pdf#page=' + p,
       ),
     )
@@ -43,6 +51,13 @@ assert(answer(1, '5 (g)').includes((solar / 1e30).toFixed(2) + ' × 10³⁰ kg')
 assert(answer(1, '5 (c)').includes((49 / 6).toFixed(2) + ' N'))
 assert(answer(1, '4').includes(Math.sqrt(8).toFixed(2)))
 assert(answer(2, '3 (a)').includes(String(2 + 8 + 2)))
+assert(answer(4, '12 (b)').includes((8 / 11).toFixed(2) + ' A'))
+assert(answer(4, '12 (c)').includes((0.5 * 0.5 - 0.6 / 3).toFixed(2) + ' kWh'))
+assert(answer(5, '9 (b)').includes((200000 / 341).toFixed(1) + ' g'))
+assert(answer(6, '4 (b)').includes(String(9 / 8)))
+assert(answer(7, '8 (i)').includes((1 / 1.5).toFixed(2) + ' m'))
+assert(answer(7, '8 (iii)').includes(String(2 + 2.5 + 1.7) + ' D'))
+assert(answer(10, '5 (a)').includes(String(11.2 * Math.sqrt(8 / 2)) + ' km/s'))
 console.log(
-  'PASS 61 science IDs and publisher page ranges, quiz and paper counts, orbital scaling, lunar weight, Earth–Moon force, solar mass and atomic number',
+  'PASS science IDs and publisher page ranges, quiz and paper counts, orbital scaling, lunar weight, Earth–Moon force, solar mass and atomic number',
 )

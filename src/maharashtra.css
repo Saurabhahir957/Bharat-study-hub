@@ -520,3 +520,26 @@ body:has(.mhfocus) :is(header, footer, .bottom, .crumb, .mhhead, .print-hide, .i
 .mhread .answer-chart svg text {
   fill: white;
 }
+.science-figure {
+  max-width: 390px;
+  margin: 1rem auto;
+  break-inside: avoid;
+  text-align: center;
+}
+.science-figure svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-bottom: 0.6rem;
+}
+.science-figure svg text {
+  fill: currentColor;
+  stroke: none;
+  font-size: 13px;
+  text-anchor: middle;
+  font-weight: 650;
+}
+.science-figure figcaption {
+  font-size: 0.9em;
+  line-height: 1.55;
+}

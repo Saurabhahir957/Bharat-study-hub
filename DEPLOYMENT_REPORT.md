@@ -1,5 +1,9 @@
 # SSC study room release
 
+## SSC Science and Technology I · chapters 3–10
+
+Built 167 routes plus the 404 page with indexing disabled. Previous build retained for rollback. Local Chromium opened /class/10?board=MSBSHSE&book=mh-1003000265&chapter=4&mode=Solutions on port 3000. No public release or change to main.
+
 ## Science I · 28 December 2026
 
 Production build staged for the existing local preview on port 3000. Query links use /class/10?board=MSBSHSE&book=mh-1003000265&chapter=1&mode=Solutions. This branch does not change main or configure a public host. The preview is excluded from indexing.

@@ -2,10 +2,10 @@
   "version": 4,
   "questionCoverage": "QUESTION_COVERAGE.json",
   "additionalGuides": {
-    "notes": 8,
-    "mcqs": 76,
-    "solutions": 116,
-    "papers": 9
+    "notes": 16,
+    "mcqs": 156,
+    "solutions": 318,
+    "papers": 17
   },
   "curriculumMatrix": "SUBJECT_MATRIX.json",
   "review": "Independent drafts, session and educator review pending",
@@ -81,5 +81,5 @@
       ]
     }
   },
-  "next": "Review SSC diagram assumptions and in-text activities. Next inventory Class 10 Science and Technology Part I, chapter 3, PDF page 55."
+  "next": "Review SSC diagram assumptions and in-text activities. Check Science I diagrams and activities, then inventory Class 10 Science and Technology Part II, chapter 1."
 }

@@ -76,7 +76,7 @@ const geometry = {
 }
 const inventories = { 'mh-1003000608': parts, 'mh-1003000609': geometry }
 // The science volume repeats the heading "Exercise" in each chapter.
-const letters = (n) => Array.from('abcdefgh').slice(0, n)
+const letters = (n) => Array.from('abcdefghijklmnopqrstuvwxyz').slice(0, n)
 const science = [
   {
     chapter: 1,
@@ -103,6 +103,55 @@ const science = [
       letters(8),
     ],
   },
+  {
+    chapter: 3,
+    page: 55,
+    shape: [letters(4), letters(5), letters(4), letters(4), 0, letters(4), letters(4), letters(4), 0],
+  },
+  {
+    chapter: 4,
+    page: 70,
+    shape: [letters(3), letters(2), 0, 0, 0, 0, letters(4), 0, 0, letters(2), letters(3), letters(4)],
+  },
+  {
+    chapter: 5,
+    page: 81,
+    shape: [letters(3), 0, 0, 0, 0, letters(3), letters(4), ['i', 'ii', 'iii', 'iv'], letters(4)],
+  },
+  { chapter: 6, page: 89, shape: [letters(2), letters(2), ['A', 'B', 'C'], letters(2)] },
+  { chapter: 7, page: 102, shape: [0, 0, 0, letters(3), 0, letters(2), 0, ['i', 'ii', 'iii', 'iv']] },
+  {
+    chapter: 8,
+    page: 118,
+    shape: [
+      letters(6),
+      letters(4),
+      letters(3),
+      letters(4),
+      letters(5),
+      0,
+      0,
+      letters(4),
+      letters(5),
+      letters(4),
+      0,
+    ],
+  },
+  {
+    chapter: 9,
+    page: 143,
+    shape: [
+      letters(4),
+      letters(4),
+      letters(3),
+      letters(10),
+      letters(6),
+      letters(7),
+      letters(8),
+      letters(7),
+    ],
+  },
+  { chapter: 10, page: 154, shape: [letters(2), ['a', 'b', 'd', 'e'], letters(5), 0, letters(3)] },
 ]
 const scienceId = 'mh-1003000265'
 const groups = new Map()

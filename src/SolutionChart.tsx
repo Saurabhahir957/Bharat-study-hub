@@ -1,3 +1,4 @@
+import ScienceFigures from './ScienceFigures'
 import type { Exercise } from './mhTypes'
 
 type Distribution = [title: string, labels: string[], values: number[]]
@@ -34,6 +35,7 @@ function point(degrees: number, radius: number) {
   return [100 + radius * Math.sin(angle), 100 - radius * Math.cos(angle)]
 }
 export default function SolutionChart({ item }: { item: Exercise }) {
+  if (item.book === 'mh-1003000265') return <ScienceFigures item={item} />
   if (item.book === 'mh-1003000609') return <Geometry item={item} />
   if (item.book !== 'mh-1003000608' || item.chapter !== 6) return null
   const dataset =

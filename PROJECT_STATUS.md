@@ -1,5 +1,9 @@
 # Project status
 
+## SSC Science and Technology I · chapters 3–10
+
+Maharashtra catalogue across 83 editions now has 1,324 answer records, 442 four-option MCQs and 130 indexed entries with notes. No verified PYQs. In English SSC Science I all 10 chapter-end exercise lists have numbered mappings. Their 263 answers, 100 MCQs and 10 practice papers are independent drafts. No subject or grade has full review.
+
 ## Science I · 28 December 2026
 
 Class 10 Science and Technology I has 18 Gravitation and 43 periodic classification answer records, two notes, 20 original MCQs and two independent ten-mark papers. Across Maharashtra the site has 1,122 worked answers, 362 four-option questions and 113 indexed entries with paper coverage. None of the 906 indexed entries has full sign-off.

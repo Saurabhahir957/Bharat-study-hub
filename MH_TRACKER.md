@@ -17,7 +17,7 @@ Testing distinguishes structured study room records from the earlier reader and 
 | 7 | 1 | 0 | 0 | 0 | 0 |
 | 8 | 20 | 207 | 92 | 0 | 176 |
 | 9 | 6 | 76 | 1 | 2 | 0 |
-| 10 | 13 | 141 | 15 | 5 | 910 |
+| 10 | 13 | 141 | 23 | 5 | 1112 |
 | 11 | 16 | 185 | 0 | 4 | 0 |
 | 12 | 21 | 211 | 3 | 4 | 28 |
 
@@ -724,14 +724,14 @@ Contents pending. No chapter coverage confirmed.
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | Gravitation | 18 | Draft | Draft | 5 | 10 | — | 1 | Data checks |
 | 2 | Periodic Classification of Element | 43 | Draft | Draft | 4 | 10 | — | 1 | Data checks |
-| 3 | Chemical reactions and equations | — | — | — | — | — | — | — | Index only |
-| 4 | Effects of electric current | — | — | — | — | — | — | — | Index only |
-| 5 | Heat | — | — | — | — | — | — | — | Index only |
-| 6 | Refraction of light | — | — | — | — | — | — | — | Index only |
-| 7 | Lenses | — | — | — | — | — | — | — | Index only |
-| 8 | Metallurgy | — | — | — | — | — | — | — | Index only |
-| 9 | Carbon compounds | — | — | — | — | — | — | — | Index only |
-| 10 | Space Missions | — | — | — | — | — | — | — | Index only |
+| 3 | Chemical reactions and equations | 31 | Draft | Draft | 4 | 10 | — | 1 | Data checks |
+| 4 | Effects of electric current | 24 | Draft | Draft | 4 | 10 | — | 1 | Data checks |
+| 5 | Heat | 22 | Draft | Draft | 4 | 10 | — | 1 | Data checks |
+| 6 | Refraction of light | 9 | Draft | Draft | 4 | 10 | — | 1 | Data checks |
+| 7 | Lenses | 14 | Draft | Draft | 4 | 10 | — | 1 | Data checks |
+| 8 | Metallurgy | 38 | Draft | Draft | 4 | 10 | — | 1 | Data checks |
+| 9 | Carbon compounds | 49 | Draft | Draft | 4 | 10 | — | 1 | Data checks |
+| 10 | Space Missions | 15 | Draft | Draft | 4 | 10 | — | 1 | Data checks |
 
 ## Class 10 · Science and Technology · II · English · English
 

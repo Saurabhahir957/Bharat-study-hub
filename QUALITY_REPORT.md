@@ -1,5 +1,9 @@
 # Maharashtra SSC Mathematics · 27 December 2026
 
+## SSC Science and Technology I · chapters 3–10
+
+The chapter-end lists were checked against Balbharati 1003000265. Chapter 10 Q2 skips c in print. The ID check preserves that gap. Answers group some subparts and omit separate projects. Check chapter 3 Q7(c) formal balancing versus silver reactivity, chapter 4 Q10 hand rules and Q12(b) rounding (8/11 A), chapter 5 Q9(b) division (200000/341 g), chapter 6 Q2(b) partial internal reflection in a primary rainbow and chapter 9 Q1(d) structural ambiguity. The diagrams are schematic and need teacher review. Practice papers are original and carry no official assessment claim.
+
 ## Science I · 28 December 2026
 
 The exercises are from the linked English edition, not an official solution manual. Chapter 1 Q4 was checked visually for the square-root symbol. Numerical answers use the constants in the exercise. Chapter 2 Q4(d) uses inverse Pauling electronegativity as an explicit convention. Direct comparison of diagonal elements from trend arrows alone is inconclusive. Q5(a) uses a simplified shell model. These need teacher confirmation. Counts exclude projects and unnumbered activities. No student measurements are collected.

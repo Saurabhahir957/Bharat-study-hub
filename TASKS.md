@@ -1,10 +1,17 @@
 # Maharashtra-only queue · 26 December 2026
 
+## SSC Science and Technology I · chapters 3–10
+
+- [x] Add chapters 3–10 with 202 answers, eight study notes, 80 MCQs, eight 10-mark practice papers and 18 diagrams.
+- [x] Compare question ID sequences and page ranges for all ten chapter-end exercises.
+- [ ] Review in-text activities and projects separately. Check the diagram labels and scientific caveats in QUALITY_REPORT.md with an educator. Verify edition and session.
+- [ ] Inventory Science II chapter 1, then add original solutions for verified references. Expand quiz depth and source actual exam papers separately.
+
 ## Science I · 28 December 2026
 
 - [x] Match Science I exercises on PDF pages 24–25 and 38–39 with chapter-specific question labels, including nested subparts.
 - [ ] Review comparison criteria in chapter 2 Q4(d) and Q5(a). Check the two projects separately. Avoid collecting personal data for the mass exercise.
-- [ ] Next verify chapter 3 Chemical Reactions and Equations from PDF page 55, including continuation pages.
+- [x] Verify chapter 3 Chemical Reactions and Equations from PDF page 55, including continuation pages.
 
 ## SSC Mathematics Part II · seven chapters
 

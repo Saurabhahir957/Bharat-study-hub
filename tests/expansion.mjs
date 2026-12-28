@@ -47,6 +47,14 @@ try {
   for (const n of [...new Map(solutions.map((a) => [a.book + ':' + a.chapter, a])).values()]) {
     await go(n, 'Solutions')
     await click('Expand all')
+    if (n.book === 'mh-1003000265') {
+      const count = { 4: 4, 5: 2, 6: 1, 7: 2, 8: 4, 9: 4, 10: 1 }[n.chapter]
+      if (count) {
+        const figures = p.locator('.science-figure svg[aria-label]')
+        assert.equal(await figures.count(), count)
+        await figures.last().screenshot({ path: out + '/science-' + n.chapter + '.png' })
+      }
+    }
     for (const a of solutions.filter((a) => a.book === n.book && a.chapter === n.chapter)) {
       const row = p.locator('[data-answer]').filter({ hasText: a.prompt })
       await row.getByText(a.answer, { exact: true }).waitFor()
