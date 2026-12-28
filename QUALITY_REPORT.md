@@ -1,5 +1,9 @@
 # Maharashtra SSC Mathematics · 27 December 2026
 
+## Class 10 Science and Technology II · English
+
+Science II numbered answers sometimes consolidate tables and lists. Projects and separate classroom activities are excluded. Chapter 1 Q2(d) interprets the misprint as embryology. Chapter 2 Q1(a) distinguishes older ATP accounting from current estimates. Retain the second printed Q5 as 5 (diagram) and chapter 4 repeated f as 6 (f continued). Check chapter 3 Q2(c) gland wording, chapter 6 Q11 lower-left identification (tentative), chapter 8 Q2(c) and Q8(c) growth hormone versus somatostatin, and chapter 9 Q3 crossword alternatives. Chapter 10 Q5 gives model situations. Diagrams are study aids and do not exhaust required drawings. No official answer key or educator approval is implied.
+
 ## SSC Science and Technology I · chapters 3–10
 
 The chapter-end lists were checked against Balbharati 1003000265. Chapter 10 Q2 skips c in print. The ID check preserves that gap. Answers group some subparts and omit separate projects. Check chapter 3 Q7(c) formal balancing versus silver reactivity, chapter 4 Q10 hand rules and Q12(b) rounding (8/11 A), chapter 5 Q9(b) division (200000/341 g), chapter 6 Q2(b) partial internal reflection in a primary rainbow and chapter 9 Q1(d) structural ambiguity. The diagrams are schematic and need teacher review. Practice papers are original and carry no official assessment claim.

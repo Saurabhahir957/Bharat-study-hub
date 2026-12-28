@@ -1,5 +1,9 @@
 # SSC study room release
 
+## Class 10 Science and Technology II · English
+
+Private preview path /class/10?board=MSBSHSE&book=mh-1003000270&chapter=1&mode=Solutions on port 3000. Keep preview indexing disabled. No merge into main or public release. Build staged successfully. Chromium opened the solutions for all ten chapters against this local endpoint.
+
 ## SSC Science and Technology I · chapters 3–10
 
 Built 167 routes plus the 404 page with indexing disabled. Previous build retained for rollback. Local Chromium opened /class/10?board=MSBSHSE&book=mh-1003000265&chapter=4&mode=Solutions on port 3000. No public release or change to main.

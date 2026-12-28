@@ -61,3 +61,58 @@ assert(answer(10, '5 (a)').includes(String(11.2 * Math.sqrt(8 / 2)) + ' km/s'))
 console.log(
   'PASS science IDs and publisher page ranges, quiz and paper counts, orbital scaling, lunar weight, Earth–Moon force, solar mass and atomic number',
 )
+
+const second = 'mh-1003000270'
+const contents = read('data/chapters.json')[second]
+const groups = read('QUESTION_COVERAGE.json').exercises.filter((g) => g.book === second)
+assert.equal(contents.length, 10)
+assert.equal(groups.length, contents.length)
+const stems = new Set()
+for (const [chapter, count, first, splitAfter] of [
+  [1, 23, 20, 2],
+  [2, 26, 31, 5],
+  [3, 31, 44, 1],
+  [4, 17, 56, 7],
+  [5, 29, 69, 4],
+  [6, 24, 85, 7],
+  [7, 27, 96, 7],
+  [8, 24, 109, 1],
+  [9, 25, 118, 7],
+  [10, 27, 129, 5],
+]) {
+  const items = data.solutions.filter((a) => a.book === second && a.chapter === chapter)
+  const g = groups.find((g) => g.chapter === chapter)
+  assert.equal(items.length, count, 'Science II chapter ' + chapter)
+  assert.deepEqual(g.missing, [])
+  assert.deepEqual(
+    g.mapped,
+    items.map((a) => a.question),
+  )
+  for (const item of items) {
+    const page = first + Number(parseInt(item.question, 10) > splitAfter)
+    assert.equal(item.source, 'https://books.ebalbharati.in/pdfs/1003000270.pdf#page=' + page)
+    assert(item.steps.length > 0 && item.answer.trim())
+  }
+  const notes = data.notes.filter((n) => n.book === second && n.chapter === chapter)
+  assert.equal(notes.length, 1)
+  assert(notes[0].quiz.length >= 10)
+  for (const q of notes[0].quiz) {
+    const key = q.question.toLowerCase().trim()
+    assert(!stems.has(key))
+    stems.add(key)
+    assert(q.options.length === 4 && q.options[q.correct] && q.why.trim())
+  }
+  const paper = data.papers.find(
+    (p) => p.book === second && p.chapters.length === 1 && p.chapters[0] === chapter,
+  )
+  assert.equal(
+    paper.questions.reduce((n, q) => n + q.marks, 0),
+    10,
+  )
+}
+const array = data.solutions.find((a) => a.book === second && a.chapter === 5 && a.question === '14 (b)')
+assert(array.answer.includes((72 / 18) * (9 / 3) + ' panels'))
+assert(array.answer.includes(72 * 9 + ' W'))
+console.log(
+  'PASS Science II exercise IDs, exact source pages, unique quiz prompts, chapter papers and solar array',
+)

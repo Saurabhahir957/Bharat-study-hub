@@ -1,5 +1,9 @@
 # Changelog
 
+## Class 10 Science and Technology II · English
+
+Added SSC Science II exercise inventory, 253 original responses, 100 MCQs, ten notes, 40 written questions in ten marked practice papers, and 16 diagram placements. Separated identically named exercises by volume and chapter.
+
 ## SSC Science and Technology I · chapters 3–10
 
 Added 202 Science I answers across eight chapters, chapter practice and 18 SVG illustrations. Expanded question inventories and browser regression checks.

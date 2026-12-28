@@ -1,5 +1,11 @@
 # Maharashtra release · 26 December 2026
 
+## Class 10 Science and Technology II · English
+
+Both isolated content imports succeeded before application. node tests/science.mjs checked the exact PDF page for every Science II answer, ordered chapter mappings, MCQ prompt uniqueness, marks totals and solar panel calculation. Compared all earlier expansion records with 9ede571 and confirmed preservation. Build via sh scripts/build-preview.sh passed typecheck and rendered 167 routes plus the error page. Local Chromium generated a 134-page export, with every Part II answer prefix present and no blank pages.
+
+Passed npm run lint, npm run typecheck, npm run test:data (local PostgreSQL fixtures), npm run test:study, npm run test:seo, npm test, node tests/ssc-inventory.mjs, node tests/inventory.mjs, node tests/mh-content.mjs, node tests/mh-ui.mjs and node tests/expansion.mjs. Chromium verified 543 expansion answers and links, 246 quiz responses, 25 notes and marking keys plus 849 SSC maths answers. The suite checked 167 routes, 6,189 internal links and 12 Maharashtra class pages at four widths. Sampled axe checks reported no issues. No external deployment test or teacher sign-off.
+
 ## SSC Science and Technology I · chapters 3–10
 
 Production build, formatting, data and database fixtures, study import, SSC inventory, Science I, Maharashtra content, inventory and public metadata checks passed. The science test checks chapter counts and source ranges and independently calculates selected results. Chromium exported ten chapter PDFs containing all 263 answer prefixes. Combined output had 142 nonempty pages. PDF text checks do not constitute independent academic review. Browser checks passed for 167 routes and 6,189 internal link checks, Maharashtra navigation, 290 expansion answers, 146 quiz selections, 15 notes and paper keys, and the 849 SSC mathematics answers. No reported page errors or findings in sampled axe checks.

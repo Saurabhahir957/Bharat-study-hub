@@ -1,5 +1,9 @@
 # Project status
 
+## Class 10 Science and Technology II · English
+
+Science II now has 253 answer records in ten chapter-end exercises, ten guides, 100 MCQs and ten original papers. Maharashtra catalogue totals are 1,577 answer records, 542 MCQs, 140 chapter entries with notes and 0 verified PYQs. Teacher sign-off and current session verification remain open.
+
 ## SSC Science and Technology I · chapters 3–10
 
 Maharashtra catalogue across 83 editions now has 1,324 answer records, 442 four-option MCQs and 130 indexed entries with notes. No verified PYQs. In English SSC Science I all 10 chapter-end exercise lists have numbered mappings. Their 263 answers, 100 MCQs and 10 practice papers are independent drafts. No subject or grade has full review.

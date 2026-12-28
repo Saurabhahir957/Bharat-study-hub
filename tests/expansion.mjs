@@ -47,6 +47,11 @@ try {
   for (const n of [...new Map(solutions.map((a) => [a.book + ':' + a.chapter, a])).values()]) {
     await go(n, 'Solutions')
     await click('Expand all')
+    if (n.book === 'mh-1003000270') {
+      const diagrams = p.locator('.science-figure svg[aria-label]')
+      assert.equal(await diagrams.count(), [1, 1, 2, 1, 6, 1, 1, 1, 1, 1][n.chapter - 1])
+      await diagrams.last().screenshot({ path: out + '/part-two-' + n.chapter + '.png' })
+    }
     if (n.book === 'mh-1003000265') {
       const count = { 4: 4, 5: 2, 6: 1, 7: 2, 8: 4, 9: 4, 10: 1 }[n.chapter]
       if (count) {

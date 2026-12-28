@@ -1,5 +1,11 @@
 # Maharashtra-only queue · 26 December 2026
 
+## Class 10 Science and Technology II · English
+
+- [x] Check the ten English Science II chapter-end exercise lists and map the printed IDs. Add study notes, quizzes, papers and answer illustrations.
+- [ ] Confirm the lower-left image in chapter 6 Q11 and the ambiguous items in QUALITY_REPORT.md against teacher guidance. Expand drawing guides, in-text activities and project coverage separately.
+- [ ] Expand quiz depth, locate authentic PYQs and verify the current prescribed edition. Cross-check English Kumarbharati next.
+
 ## SSC Science and Technology I · chapters 3–10
 
 - [x] Add chapters 3–10 with 202 answers, eight study notes, 80 MCQs, eight 10-mark practice papers and 18 diagrams.

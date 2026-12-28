@@ -1,5 +1,9 @@
 # Handover
 
+## Class 10 Science and Technology II · English
+
+Fetch origin, preserve local changes and stay on codex/maharashtra-content-expansion. The Science II edition mh-1003000270 now has chapter-end counts 23, 26, 31, 17, 29, 24, 27, 24, 25 and 27. Start by resolving Q11 on PDF page 86 with a confirmed source. Check classroom activities separately. The next English-medium book to inventory is SSC English Kumarbharati. Use a separate book key, never reuse Science question IDs. Keep the source PDF outside Git. Dry-run node scripts/import-expansion.mjs batch.json before adding --apply. Use node tests/science.mjs, sh scripts/build-preview.sh and node tests/expansion.mjs against the matching build.
+
 ## SSC Science and Technology I · chapters 3–10
 
 Continue on codex/maharashtra-content-expansion after fetching origin and preserving local work. Science I chapter-end exercise counts in order are 18, 43, 31, 24, 22, 9, 14, 38, 49 and 15. No listed gaps in these groups. Next check in-text activities and begin mh-1003000270 Science II chapter 1 from the Balbharati English PDF. Add a separate book-specific inventory in scripts/question-coverage.mjs because both books reuse Exercise labels. Keep PDFs outside Git. Use node scripts/import-expansion.mjs batch.json and then node scripts/import-expansion.mjs --apply batch.json. Run node tests/science.mjs, npm run test:study, npm run test:data, sh scripts/build-preview.sh, npm test and node tests/expansion.mjs against localhost:3000. Never publish to main implicitly.

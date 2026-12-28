@@ -2,10 +2,10 @@
   "version": 4,
   "questionCoverage": "QUESTION_COVERAGE.json",
   "additionalGuides": {
-    "notes": 16,
-    "mcqs": 156,
-    "solutions": 318,
-    "papers": 17
+    "notes": 26,
+    "mcqs": 256,
+    "solutions": 571,
+    "papers": 27
   },
   "curriculumMatrix": "SUBJECT_MATRIX.json",
   "review": "Independent drafts, session and educator review pending",
@@ -81,5 +81,5 @@
       ]
     }
   },
-  "next": "Review SSC diagram assumptions and in-text activities. Check Science I diagrams and activities, then inventory Class 10 Science and Technology Part II, chapter 1."
+  "next": "Review SSC Science activities, illustrations and exercise caveats for both volumes. Check English Kumarbharati against the official index next."
 }

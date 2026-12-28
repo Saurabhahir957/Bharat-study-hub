@@ -153,7 +153,55 @@ const science = [
   },
   { chapter: 10, page: 154, shape: [letters(2), ['a', 'b', 'd', 'e'], letters(5), 0, letters(3)] },
 ]
-const scienceId = 'mh-1003000265'
+// English Science II, Balbharati 1003000270. Keep repeated print labels distinct.
+const scienceII = [
+  { chapter: 1, page: 20, shape: [0, letters(4), letters(5), letters(5), 0, 0, letters(6)] },
+  {
+    chapter: 2,
+    page: 31,
+    shape: [letters(6), letters(6), letters(3), letters(5), [...letters(5), 'diagram']],
+  },
+  { chapter: 3, page: 44, shape: [5, letters(7), 0, letters(4), 0, letters(4), letters(5), 0, 0, 0, 0] },
+  { chapter: 4, page: 56, shape: [0, 0, letters(5), 0, 0, [...letters(6), 'f continued'], 0] },
+  {
+    chapter: 5,
+    page: 69,
+    shape: [
+      0,
+      0,
+      0,
+      0,
+      letters(5),
+      letters(2),
+      0,
+      letters(2),
+      letters(2),
+      letters(4),
+      letters(4),
+      0,
+      0,
+      letters(2),
+      0,
+    ],
+  },
+  { chapter: 6, page: 85, shape: [letters(4), 0, 0, 0, letters(4), letters(5), letters(4), 0, 0, 0, 0] },
+  { chapter: 7, page: 96, shape: [letters(4), letters(4), letters(8), 0, letters(3), 0, 0, letters(5)] },
+  {
+    chapter: 8,
+    page: 109,
+    shape: [letters(4), letters(4), letters(2), letters(2), letters(5), 0, 0, letters(4), 0],
+  },
+  { chapter: 9, page: 118, shape: [letters(3), letters(4), 6, 0, letters(4), letters(6), 0] },
+  {
+    chapter: 10,
+    page: 129,
+    shape: [0, letters(4), letters(5), 0, 0, 0, letters(6), 0, ['A', 'B'], 0, letters(4)],
+  },
+]
+const sciences = new Map([
+  ['mh-1003000265', science],
+  ['mh-1003000270', scienceII],
+])
 const groups = new Map()
 function group({ book, chapter, exercise, source }) {
   const key = JSON.stringify([book, chapter, exercise])
@@ -161,13 +209,14 @@ function group({ book, chapter, exercise, source }) {
   return groups.get(key)
 }
 for (const s of read('sscSets')) group(s)
-for (const s of science)
-  group({
-    book: scienceId,
-    chapter: s.chapter,
-    exercise: 'Exercise',
-    source: read('resources').find((b) => b.id === scienceId).url + '#page=' + s.page,
-  })
+for (const [scienceId, units] of sciences)
+  for (const s of units)
+    group({
+      book: scienceId,
+      chapter: s.chapter,
+      exercise: 'Exercise',
+      source: read('resources').find((b) => b.id === scienceId).url + '#page=' + s.page,
+    })
 for (const a of [...old.solutions, ...extra.solutions, ...ssc.solutions]) {
   const g = group(a)
   assert(!g.mapped.includes(a.question), JSON.stringify(a))
@@ -176,8 +225,8 @@ for (const a of [...old.solutions, ...extra.solutions, ...ssc.solutions]) {
 const exercises = [...groups.values()]
 for (const g of exercises) {
   const shape =
-    g.book === scienceId && g.exercise === 'Exercise'
-      ? science.find((s) => s.chapter === g.chapter)?.shape
+    sciences.has(g.book) && g.exercise === 'Exercise'
+      ? sciences.get(g.book).find((s) => s.chapter === g.chapter)?.shape
       : inventories[g.book]?.[g.exercise]
   if (!shape) continue
   const expected = shape.flatMap((n, i) =>
@@ -193,7 +242,7 @@ for (const g of exercises) {
 }
 assert.equal(
   exercises.filter((g) => g.missing !== null).length,
-  Object.keys(parts).length + Object.keys(geometry).length + science.length,
+  Object.keys(parts).length + Object.keys(geometry).length + science.length + scienceII.length,
 )
 fs.writeFileSync(
   'QUESTION_COVERAGE.json',

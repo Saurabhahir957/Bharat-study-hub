@@ -20,7 +20,7 @@ The catalogue counts links. It does not count every document a destination may c
 
 ## Maharashtra study room
 
-83 textbook editions · 906 indexed headings · 130 headings with a guide or reader lesson · 130 with quizzes · 442 four-option questions · 1324 worked answers · 121 with practice papers · 0 authenticated previous year questions. See [per-edition matrix](SUBJECT_MATRIX.json). Totals include reader materials and overlap the breakdown below.
+83 textbook editions · 906 indexed headings · 140 headings with a guide or reader lesson · 140 with quizzes · 542 four-option questions · 1577 worked answers · 131 with practice papers · 0 authenticated previous year questions. See [per-edition matrix](SUBJECT_MATRIX.json). Totals include reader materials and overlap the breakdown below.
 
 Class 10 English mathematics · 13 guides, 72 MCQs. See PROGRESS.json for selected answers and papers. Educator review pending.
 
@@ -100,7 +100,7 @@ Grade shortcuts are provisional. The grade, stream and language of an individual
 | mh-1002030024 · Hindi · Hindi | 10 | Hindi | 24 | 0 |
 | mh-1002030027 · Hindi · भारत महिमा व इतर पाठ · Hindi | 10 | Hindi | 22 | 0 |
 | mh-1003000265 · Science and Technology · I · English | 10 | English | 10 | 11 |
-| mh-1003000270 · Science and Technology · II · English | 10 | English | 10 | 0 |
+| mh-1003000270 · Science and Technology · II · English | 10 | English | 10 | 10 |
 | mh-1003000608 · Mathematics · I · English | 10 | English | 6 | 9 |
 | mh-1003000609 · Mathematics · II · English | 10 | English | 7 | 7 |
 | mh-1003010491 · History and Political Science · English | 10 | English | 9 | 0 |
