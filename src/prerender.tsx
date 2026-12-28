@@ -1,3 +1,4 @@
+import { pathToFileURL } from 'node:url'
 import { renderToString } from 'react-dom/server'
 import { readFileSync, writeFileSync, readdirSync, mkdirSync } from 'node:fs'
 import { App } from './App'
@@ -140,11 +141,11 @@ for (const path of [...routes, '/404']) {
       '/diagrams',
     ].includes(path)
   const desc = l
-    ? l.objective + ' · ' + l.subject + ' practice and worked examples.'
+    ? l.objective + ' Â· ' + l.subject + ' practice and worked examples.'
     : path === '/'
-      ? 'Free study notes, textbook links, worksheets and exam practice for Indian students in Classes 1–12.'
+      ? 'Free study notes, textbook links, worksheets and exam practice for Indian students in Classes 1â€“12.'
       : (routeTitles[path] || 'This page is unavailable') +
-        ' · Free learning resources for school students across India.'
+        ' Â· Free learning resources for school students across India.'
   const meta =
     '<title>' +
     escape(title) +
@@ -262,7 +263,7 @@ writeFileSync(
     ';\n' +
     read('scripts/worker.js'),
 )
-const { headers } = await import(process.cwd() + '/scripts/headers.mjs')
+const { headers } = await import(pathToFileURL(process.cwd() + '/scripts/headers.mjs').href)
 writeFileSync(
   'dist/_headers',
   '/*\n' +
