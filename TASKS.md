@@ -1,5 +1,11 @@
 # Maharashtra-only queue · 26 December 2026
 
+## Science I · 28 December 2026
+
+- [x] Match Science I exercises on PDF pages 24–25 and 38–39 with chapter-specific question labels, including nested subparts.
+- [ ] Review comparison criteria in chapter 2 Q4(d) and Q5(a). Check the two projects separately. Avoid collecting personal data for the mass exercise.
+- [ ] Next verify chapter 3 Chemical Reactions and Equations from PDF page 55, including continuation pages.
+
 ## SSC Mathematics Part II · seven chapters
 
 - [x] Map the remaining 29 Part II exercise sets, run the inventory and check the reader.

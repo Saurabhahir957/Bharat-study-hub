@@ -1,0 +1,48 @@
+import fs from 'node:fs'
+import assert from 'node:assert/strict'
+const read = (p) => JSON.parse(fs.readFileSync(p, 'utf8'))
+const book = 'mh-1003000265'
+const data = read('data/maharashtraExpansion.json')
+for (const [chapter, count, page] of [
+  [1, 18, 24],
+  [2, 43, 38],
+]) {
+  const items = data.solutions.filter((a) => a.book === book && a.chapter === chapter)
+  assert.equal(items.length, count)
+  const group = read('QUESTION_COVERAGE.json').exercises.find(
+    (x) => x.book === book && x.chapter === chapter && x.exercise === 'Exercise',
+  )
+  assert.deepEqual(group.missing, [])
+  assert.deepEqual(
+    group.mapped,
+    items.map((a) => a.question),
+  )
+  for (const a of items)
+    assert(
+      [page, page + 1].some(
+        (p) => a.source === 'https://books.ebalbharati.in/pdfs/1003000265.pdf#page=' + p,
+      ),
+    )
+  const note = data.notes.find((n) => n.book === book && n.chapter === chapter)
+  assert(note.quiz.length >= 10)
+  const paper = data.papers.find((p) => p.book === book && p.chapters.includes(chapter))
+  assert.equal(
+    paper.questions.reduce((sum, q) => sum + q.marks, 0),
+    10,
+  )
+}
+const answer = (ch, id) =>
+  data.solutions.find((a) => a.book === book && a.chapter === ch && a.question === id).answer
+const G = 6.7e-11
+const earth = 6e24
+const moon = 7.4e22
+const force = (G * earth * moon) / 3.84e8 ** 2
+const solar = (3.5e22 * 1.5e11 ** 2) / (G * earth)
+assert(answer(1, '5 (f)').includes((force / 1e20).toFixed(0) + ' × 10²⁰ N'))
+assert(answer(1, '5 (g)').includes((solar / 1e30).toFixed(2) + ' × 10³⁰ kg'))
+assert(answer(1, '5 (c)').includes((49 / 6).toFixed(2) + ' N'))
+assert(answer(1, '4').includes(Math.sqrt(8).toFixed(2)))
+assert(answer(2, '3 (a)').includes(String(2 + 8 + 2)))
+console.log(
+  'PASS 61 science IDs and publisher page ranges, quiz and paper counts, orbital scaling, lunar weight, Earth–Moon force, solar mass and atomic number',
+)

@@ -17,7 +17,7 @@ Testing distinguishes structured study room records from the earlier reader and 
 | 7 | 1 | 0 | 0 | 0 | 0 |
 | 8 | 20 | 207 | 92 | 0 | 176 |
 | 9 | 6 | 76 | 1 | 2 | 0 |
-| 10 | 13 | 141 | 13 | 5 | 849 |
+| 10 | 13 | 141 | 15 | 5 | 910 |
 | 11 | 16 | 185 | 0 | 4 | 0 |
 | 12 | 21 | 211 | 3 | 4 | 28 |
 
@@ -722,8 +722,8 @@ Contents pending. No chapter coverage confirmed.
 
 | Entry | Title | Solutions | Notes | Concepts | Written prompts | MCQs | Other quiz tasks | Papers | Test scope |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | Gravitation | — | Draft | Draft | 1 | 2 | — | — | Reader inventory |
-| 2 | Periodic Classification of Element | — | — | — | — | — | — | — | Index only |
+| 1 | Gravitation | 18 | Draft | Draft | 5 | 10 | — | 1 | Data checks |
+| 2 | Periodic Classification of Element | 43 | Draft | Draft | 4 | 10 | — | 1 | Data checks |
 | 3 | Chemical reactions and equations | — | — | — | — | — | — | — | Index only |
 | 4 | Effects of electric current | — | — | — | — | — | — | — | Index only |
 | 5 | Heat | — | — | — | — | — | — | — | Index only |

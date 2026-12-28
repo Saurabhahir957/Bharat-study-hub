@@ -24,11 +24,19 @@
     "pyqs": 0
   },
   "mh-1003000265:1": {
-    "notes": false,
+    "notes": true,
     "reader": true,
-    "solutions": 0,
-    "mcqs": 2,
-    "papers": 0,
+    "solutions": 18,
+    "mcqs": 12,
+    "papers": 1,
+    "pyqs": 0
+  },
+  "mh-1003000265:2": {
+    "notes": true,
+    "reader": false,
+    "solutions": 43,
+    "mcqs": 10,
+    "papers": 1,
     "pyqs": 0
   },
   "mh-1003000608:1": {

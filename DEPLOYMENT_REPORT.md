@@ -1,5 +1,9 @@
 # SSC study room release
 
+## Science I · 28 December 2026
+
+Production build staged for the existing local preview on port 3000. Query links use /class/10?board=MSBSHSE&book=mh-1003000265&chapter=1&mode=Solutions. This branch does not change main or configure a public host. The preview is excluded from indexing.
+
 ## GST exercises · 27 December 2026
 
 Branch codex/maharashtra-content-expansion. Build via sh scripts/build-preview.sh and serve with npm start. The preview serves the staged dist locally, with indexing disabled. Main and unrelated branches were left unchanged.

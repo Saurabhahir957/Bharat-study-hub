@@ -1,5 +1,9 @@
 # Maharashtra release · 26 December 2026
 
+## Science I · 28 December 2026
+
+Passed staged npm run build with typecheck, npm run lint, npm run test:study, npm run test:data, npm test, npm run test:seo and git diff --check. Also passed science, ssc-inventory, mh-content, inventory and expansion tests. The site suite checked 167 routes and 6,189 internal links with no sampled axe or console errors. The expansion browser run checked all 849 SSC mathematics answers and 88 extension answers including 61 Science I entries, seven guides, 66 MCQs and seven marking keys. Printed Gravitation PDF includes first and last responses. Source URL checks cover matching page anchors, not fresh network probes of all third-party resources. Browser coverage is Chromium only.
+
 ## SSC Mathematics Part II · seven chapters
 
 Passed isolated imports, inventory, staged build with typecheck, lint, test:data, test:study, mh-content, test:seo, npm test, mh-ui, expansion and diff checks. The Class 8 chapter sweep now returns from Solutions to Notes before Next and includes the extended bank. All 84 English guides passed. Chromium verified all 849 SSC maths prompts, answers and source hrefs. Seven pie charts sum to 360 degrees each. The publisher files were consulted locally only.

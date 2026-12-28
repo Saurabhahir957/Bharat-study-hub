@@ -1,5 +1,9 @@
 # Maharashtra SSC Mathematics · 27 December 2026
 
+## Science I · 28 December 2026
+
+The exercises are from the linked English edition, not an official solution manual. Chapter 1 Q4 was checked visually for the square-root symbol. Numerical answers use the constants in the exercise. Chapter 2 Q4(d) uses inverse Pauling electronegativity as an explicit convention. Direct comparison of diagonal elements from trend arrows alone is inconclusive. Q5(a) uses a simplified shell model. These need teacher confirmation. Counts exclude projects and unnumbered activities. No student measurements are collected.
+
 ## SSC Mathematics Part II · seven chapters
 
 Part II answers explain possible printing or interpretation issues in Problem Set 1 Q12, Problem Set 3 Q1(5) and Q2(3), Problem Set 5 Q4 and Q21, Problem Set 6 Q8, Practice Set 7.3 Q2 and Q6, and Practice Set 7.4 Q1. Check these with an educator. Example: PDF page 149 gives a 30 degree elevation, so the rise across 15 m is 15 tan 30° = 5√3 m. The printed key uses 15√3 m. Counts represent mapped answers and some combine several parts.

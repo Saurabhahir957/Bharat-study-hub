@@ -1,5 +1,9 @@
 # Project status
 
+## Science I · 28 December 2026
+
+Class 10 Science and Technology I has 18 Gravitation and 43 periodic classification answer records, two notes, 20 original MCQs and two independent ten-mark papers. Across Maharashtra the site has 1,122 worked answers, 362 four-option questions and 113 indexed entries with paper coverage. None of the 906 indexed entries has full sign-off.
+
 ## SSC Mathematics Part II · seven chapters
 
 Added 393 geometry answers and 13 original figures. The two English maths volumes have 849 answer records across 65 indexed exercise sets. Maharashtra total 1,061. Numbered coverage does not imply all activities, diagrams or educator approval.

@@ -1,4 +1,4 @@
-# Content coverage · 2026-12-27
+# Content coverage · 2026-12-28
 
 The catalogue counts links. It does not count every document a destination may contain. Reachable means the live check returned a nonempty HTTP 200 response. The other statuses need manual confirmation. No record implies comprehensive syllabus coverage, recognition today, or independent teacher approval.
 
@@ -20,7 +20,7 @@ The catalogue counts links. It does not count every document a destination may c
 
 ## Maharashtra study room
 
-83 textbook editions · 906 indexed headings · 121 headings with a guide or reader lesson · 121 with quizzes · 342 four-option questions · 1061 worked answers · 111 with practice papers · 0 authenticated previous year questions. See [per-edition matrix](SUBJECT_MATRIX.json). Totals include reader materials and overlap the breakdown below.
+83 textbook editions · 906 indexed headings · 122 headings with a guide or reader lesson · 122 with quizzes · 362 four-option questions · 1122 worked answers · 113 with practice papers · 0 authenticated previous year questions. See [per-edition matrix](SUBJECT_MATRIX.json). Totals include reader materials and overlap the breakdown below.
 
 Class 10 English mathematics · 13 guides, 72 MCQs. See PROGRESS.json for selected answers and papers. Educator review pending.
 
@@ -99,7 +99,7 @@ Grade shortcuts are provisional. The grade, stream and language of an individual
 | mh-1002000609 · Mathematics · II · Hindi | 10 | Hindi | 6 | 0 |
 | mh-1002030024 · Hindi · Hindi | 10 | Hindi | 24 | 0 |
 | mh-1002030027 · Hindi · भारत महिमा व इतर पाठ · Hindi | 10 | Hindi | 22 | 0 |
-| mh-1003000265 · Science and Technology · I · English | 10 | English | 10 | 1 |
+| mh-1003000265 · Science and Technology · I · English | 10 | English | 10 | 3 |
 | mh-1003000270 · Science and Technology · II · English | 10 | English | 10 | 0 |
 | mh-1003000608 · Mathematics · I · English | 10 | English | 6 | 9 |
 | mh-1003000609 · Mathematics · II · English | 10 | English | 7 | 7 |

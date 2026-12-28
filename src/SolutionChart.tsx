@@ -158,7 +158,7 @@ function Tangents({
           <text x="155" y="6">
             {external}
           </text>
-          <text x="69" y="18">
+          <text x="78" y="19">
             M
           </text>
           <text x={x - 5} y={-y - 9}>
@@ -226,7 +226,7 @@ function Roofs({ angle, width, height }: { angle: number; width: number; height:
           <text x={end + 28} y={top / 2}>
             rise
           </text>
-          <text x="21" y="-3">
+          <text x="26" y="-3">
             {angle}°
           </text>
         </g>

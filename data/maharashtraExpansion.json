@@ -621,6 +621,274 @@
           "why": "At the limiting speed tension is zero at the top. Weight alone supplies mv²/r. Thus v = √(gr) = √4 = 2 m/s."
         }
       ]
+    },
+    {
+      "book": "mh-1003000265",
+      "chapter": 1,
+      "quiz": [
+        {
+          "question": "Which observation best illustrates inertia?",
+          "options": [
+            "A loaded trolley resists a change of speed",
+            "A compass points north",
+            "An echo returns",
+            "A prism splits light"
+          ],
+          "correct": 0,
+          "why": "For the same applied resultant force a larger mass accelerates less.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "Which unit belongs to G in SI?",
+          "options": [
+            "m/s²",
+            "N/kg",
+            "N m²/kg²",
+            "kg/m³"
+          ],
+          "correct": 2,
+          "why": "Solving for G gives force times distance squared divided by two masses.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "Ignoring drag, when is a tossed ball in free fall?",
+          "options": [
+            "Only while descending",
+            "Only at the peak",
+            "Only while rising",
+            "Throughout the flight after release"
+          ],
+          "correct": 3,
+          "why": "Free fall specifies the acting force, independent of velocity direction.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "A 2 kg object experiences a pull of 12 N. What is g?",
+          "options": [
+            "24 m/s²",
+            "6 m/s²",
+            "10 m/s²",
+            "0.17 m/s²"
+          ],
+          "correct": 1,
+          "why": "Divide the weight by mass to get 12/2 = 6 m/s².",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "At three times the original centre distance, what fraction of the same planet’s pull remains?",
+          "options": [
+            "1/3",
+            "1/6",
+            "1/9",
+            "3"
+          ],
+          "correct": 2,
+          "why": "The denominator scales as the square of three, giving nine.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "What stays fixed in uniform circular motion?",
+          "options": [
+            "Velocity vector",
+            "Direction of travel",
+            "Direction of the inward force",
+            "Speed"
+          ],
+          "correct": 3,
+          "why": "Tangential velocity turns continuously but its magnitude stays fixed.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "A ball leaves the hand vertically at 30 m/s. Take g = 10 m/s². When is the peak?",
+          "options": [
+            "3 s",
+            "6 s",
+            "9 s",
+            "30 s"
+          ],
+          "correct": 0,
+          "why": "Set 0 = 30 − 10t. The extra three seconds to return are not part of ascent.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "An orbit’s radius increases by a factor of four about the same star. How does its period change?",
+          "options": [
+            "Fourfold",
+            "Eightfold",
+            "Sixteenfold",
+            "Twofold"
+          ],
+          "correct": 1,
+          "why": "The squared period increases by 4³ = 64, so the period increases by eight.",
+          "difficulty": "Hard"
+        },
+        {
+          "question": "Which change leaves surface gravity unchanged for a spherical planet?",
+          "options": [
+            "Mass doubles at fixed radius",
+            "Both mass and radius double",
+            "Mass quadruples and radius doubles",
+            "Mass halves and radius doubles"
+          ],
+          "correct": 2,
+          "why": "The factor four in the numerator cancels the square of two in the denominator.",
+          "difficulty": "Hard"
+        },
+        {
+          "question": "Why does a freely orbiting astronaut feel weightless?",
+          "options": [
+            "The astronaut loses mass",
+            "Gravity stops at the atmosphere",
+            "A shield blocks gravity",
+            "Cabin and astronaut accelerate together"
+          ],
+          "correct": 3,
+          "why": "With both in free fall there is no supporting floor force in the ideal model.",
+          "difficulty": "Medium"
+        }
+      ],
+      "objective": "Explain why falling and orbiting are connected, and calculate how weight changes between worlds.",
+      "concept": "A ball released from a balcony falls towards Earth. Give it horizontal speed and its path curves forward as gravity pulls downward. A satellite is falling too. High enough above the atmosphere, it moves sideways so fast that Earth’s surface curves away beneath it. For a circular orbit, the inward pull changes the velocity’s direction without changing its magnitude.",
+      "definition": "Mass measures inertia. Gravitational weight is a pull, W = mg. The universal constant G appears in every pairwise gravitational force. Local g instead describes the acceleration of a freely falling test mass at a particular location. A scale in a freely falling cabin reads zero because it no longer pushes on its passenger.",
+      "rule": "For spherical bodies outside one another, F = GMm/r², where r is centre-to-centre distance. Divide by m to get g = GM/r². Equating this to v²/r gives circular speed v = √(GM/r). For a circular path T = 2πr/v, so T² = 4π²r³/(GM). For ellipses replace r in the period law by the semi-major axis.",
+      "example": "A probe rises to an altitude equal to one planetary radius. Its distance from the centre changes from R to 2R. The acceleration becomes GM/(2R)² = g₀/4. A 12 kg probe on a planet with surface acceleration 8 m/s² experiences a pull of 12 × 2 = 24 N there. Its mass stays 12 kg.",
+      "tip": "For vertical motion choose one positive direction first. With upward positive, v = u − gt and displacement = ut − gt²/2 near the surface. At the top v is zero but acceleration still points down.",
+      "mistake": "Do not add altitude twice or substitute it alone for orbital radius. If altitude is h, use R + h. The near-surface constant-g approximation is unsuitable for a journey many planetary radii long.",
+      "recap": "Inside a symmetric planet the surface formula needs modification. At the exact centre opposite pulls cancel. Outside, doubling distance quarters the pull. For circular motion gravity supplies the inward force, while escape requires enough energy to avoid returning."
+    },
+    {
+      "book": "mh-1003000265",
+      "chapter": 2,
+      "quiz": [
+        {
+          "question": "Which nuclear count fixes an element’s identity?",
+          "options": [
+            "Neutrons",
+            "Protons",
+            "Protons plus neutrons",
+            "Occupied shells"
+          ],
+          "correct": 1,
+          "why": "Changing the proton count changes atomic number and the element.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "A neutral atom has shells 2,8,5. Which period contains it?",
+          "options": [
+            "2",
+            "5",
+            "3",
+            "15"
+          ],
+          "correct": 2,
+          "why": "Three occupied shells place it in the third row.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "Which is a pair of isotopes?",
+          "options": [
+            "Same Z and different neutron counts",
+            "Same mass and different Z",
+            "Different proton counts only",
+            "Different elements in one group"
+          ],
+          "correct": 0,
+          "why": "Isotopes share atomic number while neutron counts vary.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "Which pair has matching outer electron counts?",
+          "options": [
+            "Li and Mg",
+            "C and O",
+            "Na and Ar",
+            "F and Cl"
+          ],
+          "correct": 3,
+          "why": "The two halogens each have seven outer electrons.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "Why does radius generally increase from Li to K?",
+          "options": [
+            "The nucleus loses protons",
+            "More shells become occupied",
+            "Every electron enters the first shell",
+            "The atoms lose all shielding"
+          ],
+          "correct": 1,
+          "why": "The valence shell moves farther out and inner shells shield it.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "Which atom is expected to form a −1 ion most readily among these?",
+          "options": [
+            "2,8,1",
+            "2,8,2",
+            "2,8,7",
+            "2,8,8"
+          ],
+          "correct": 2,
+          "why": "One electron completes the octet for 2,8,7.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "Which comparison illustrates a mass-ordering difficulty resolved by atomic number?",
+          "options": [
+            "Chlorine-35 and chlorine-37 belong together",
+            "A neutral atom has no charge",
+            "A group is vertical",
+            "A shell holds electrons"
+          ],
+          "correct": 0,
+          "why": "Different isotope masses correspond to the same proton count and chemical position.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "Why does potassium begin period 4 even though 3d is empty?",
+          "options": [
+            "Only eight electrons can fit shell 3",
+            "Potassium has 18 protons",
+            "3p remains empty",
+            "The next electron enters 4s"
+          ],
+          "correct": 3,
+          "why": "The ground-state configuration of potassium introduces the fourth shell before 3d filling.",
+          "difficulty": "Hard"
+        },
+        {
+          "question": "Element X forms X³⁺ and Y forms Y²⁻. What is the simplest neutral formula?",
+          "options": [
+            "XY",
+            "X₂Y₃",
+            "X₃Y₂",
+            "XY₂"
+          ],
+          "correct": 1,
+          "why": "Two positive ions give +6 and three negative ions give −6.",
+          "difficulty": "Hard"
+        },
+        {
+          "question": "Which evidence best supports a periodic pattern rather than a one-time coincidence?",
+          "options": [
+            "One isolated mass",
+            "One atom’s colour",
+            "Repeated similar properties at recurring outer configurations",
+            "A single melting point"
+          ],
+          "correct": 2,
+          "why": "Recurrence across several rows links similar chemistry to repeated outer arrangements.",
+          "difficulty": "Medium"
+        }
+      ],
+      "objective": "Use electron shells to locate elements and explain trends in size, bonding and metallic character.",
+      "concept": "Imagine arranging cards by proton count. As the number rises, the outer electron pattern repeats. Lithium (2,1) and sodium (2,8,1) start different rows but each has one loosely held outer electron. Both readily form +1 ions. The same idea explains why fluorine and chlorine tend to gain one electron despite their different sizes.",
+      "definition": "Atomic number Z counts protons. For a neutral atom it also equals the electron count. A period is a horizontal row, a group is a vertical column and valence electrons occupy the outer shell in the main-group model. Isotopes differ in neutron count and share a single position.",
+      "rule": "For the first twenty neutral atoms count occupied shells for the period. Outer counts 1 and 2 generally indicate groups 1 and 2. Counts 3 through 8 correspond to groups 13 through 18. Helium is special: its complete first shell places it with the noble gases.",
+      "example": "Z = 16 gives 2,8,6. Three shells mean period 3. Six outer electrons give group 16, and gaining two would complete the octet. A typical ion is S²⁻. Magnesium, 2,8,2, can lose two electrons. Their charges balance one to one in MgS.",
+      "tip": "For a trend question first identify whether you are comparing one row or one column. Across a period the growing nuclear charge usually shrinks the radius. Down a group extra shells and shielding usually enlarge it. Diagonal comparisons may require measurements.",
+      "mistake": "Eight places in period 3 do not mean the third shell can hold only eight electrons. The 3s and 3p subshells fill before 4s starts the next period. The 3d subshell is occupied later.",
+      "recap": "Döbereiner compared groups of three. Newlands noticed repetition at the eighth element. Mendeleev used mass and chemical similarities to predict gaps. Modern ordering by atomic number resolves isotope placement. Position now helps predict valency and typical reactions."
     }
   ],
   "solutions": [
@@ -983,6 +1251,799 @@
         "The remainder is 11 again, so 846153 repeats."
       ],
       "source": "https://books.ebalbharati.in/pdfs/803020004.pdf#page=14"
+    },
+    {
+      "book": "mh-1003000265",
+      "chapter": 1,
+      "exercise": "Exercise",
+      "question": "1",
+      "prompt": "Match mass, weight, local gravitational acceleration and the universal constant with a unit and property each.",
+      "steps": [
+        "Mass quantifies inertia and is measured in kilograms. Weight is a force measured in newtons. Because W = mg it changes with altitude.",
+        "Acceleration g measures the change in velocity per second and vanishes at the centre of a symmetric Earth. Rearranging F = GMm/r² gives the unit of G as N m²/kg²."
+      ],
+      "answer": "Mass → kg → inertia. Weight → N → varies with height. g → m/s² → zero at the centre. G → N m²/kg² → universal constant.",
+      "source": "https://books.ebalbharati.in/pdfs/1003000265.pdf#page=24"
+    },
+    {
+      "book": "mh-1003000265",
+      "chapter": 1,
+      "exercise": "Exercise",
+      "question": "2 (a)",
+      "prompt": "Compare an object’s mass and weight on Earth and Mars.",
+      "steps": [
+        "Mass is a scalar measure of inertia in kilograms. Gravitational weight is a force in newtons directed towards the planet’s centre.",
+        "Moving the same object changes neither its material nor its inertia. Surface gravity on Mars is about 3.7 m/s² compared with 9.8 m/s² on Earth. A 10 kg object therefore weighs about 37 N on Mars and 98 N on Earth."
+      ],
+      "answer": "Mass stays the same. Weight is smaller on Mars because its surface gravity is weaker.",
+      "source": "https://books.ebalbharati.in/pdfs/1003000265.pdf#page=24"
+    },
+    {
+      "book": "mh-1003000265",
+      "chapter": 1,
+      "exercise": "Exercise",
+      "question": "2 (b) (i)",
+      "prompt": "What qualifies as free fall?",
+      "steps": [
+        "Ignore air resistance and ask which forces act. If gravity is the only force, the body is in free fall.",
+        "A ball moving upward after release also qualifies. Gravity acts throughout its flight, including at the highest point."
+      ],
+      "answer": "Free fall is motion under gravity alone.",
+      "source": "https://books.ebalbharati.in/pdfs/1003000265.pdf#page=24"
+    },
+    {
+      "book": "mh-1003000265",
+      "chapter": 1,
+      "exercise": "Exercise",
+      "question": "2 (b) (ii)",
+      "prompt": "Explain the meaning of gravitational acceleration.",
+      "steps": [
+        "The local gravitational force per unit mass is g = F/m.",
+        "Near Earth’s surface a freely moving body gains about 9.8 m/s of downward velocity each second. The value changes with location."
+      ],
+      "answer": "Acceleration due to gravity is the rate at which gravity alone changes velocity. Its SI unit is m/s².",
+      "source": "https://books.ebalbharati.in/pdfs/1003000265.pdf#page=24"
+    },
+    {
+      "book": "mh-1003000265",
+      "chapter": 1,
+      "exercise": "Exercise",
+      "question": "2 (b) (iii)",
+      "prompt": "Explain escape velocity using an outward launch.",
+      "steps": [
+        "Gravity slows an outward-moving object. At the threshold it can get arbitrarily far away with speed tending to zero.",
+        "For a spherical body of mass M and radius R, equate initial kinetic energy mv²/2 to GMm/R. Ignore atmosphere, rotation and later propulsion."
+      ],
+      "answer": "Escape speed is the minimum launch speed needed to escape without further thrust. At the surface it is √(2GM/R).",
+      "source": "https://books.ebalbharati.in/pdfs/1003000265.pdf#page=24"
+    },
+    {
+      "book": "mh-1003000265",
+      "chapter": 1,
+      "exercise": "Exercise",
+      "question": "2 (b) (iv)",
+      "prompt": "What force keeps a body on a circular path?",
+      "steps": [
+        "Even at constant speed, velocity changes direction. The required acceleration points inward and has magnitude v²/r.",
+        "Newton’s second law gives the required inward resultant. Gravity provides it for a satellite in a circular orbit."
+      ],
+      "answer": "Centripetal force is the net inward force, of magnitude mv²/r for circular motion.",
+      "source": "https://books.ebalbharati.in/pdfs/1003000265.pdf#page=24"
+    },
+    {
+      "book": "mh-1003000265",
+      "chapter": 1,
+      "exercise": "Exercise",
+      "question": "2 (c)",
+      "prompt": "State Kepler’s three laws and connect them to the inverse-square relation.",
+      "steps": [
+        "First, a planet follows an ellipse with the Sun at one focus. Second, the Sun–planet line sweeps equal areas in equal times. Third, T² is proportional to a³ for orbits about the same central body, where a is the semi-major axis.",
+        "For a circular orbit, a = r and speed is 2πr/T. The inward force is mv²/r = 4π²mr/T². Substitute T² = kr³ to obtain F = 4π²m/(kr²)."
+      ],
+      "answer": "The required force varies as 1/r². This circular-orbit derivation illustrates how Kepler’s third law leads to Newton’s distance dependence.",
+      "source": "https://books.ebalbharati.in/pdfs/1003000265.pdf#page=24"
+    },
+    {
+      "book": "mh-1003000265",
+      "chapter": 1,
+      "exercise": "Exercise",
+      "question": "2 (d)",
+      "prompt": "Show that the time to rise equals the time to fall back to the launch point.",
+      "steps": [
+        "Ignore drag and take g constant. At the top 0 = u − gt, so ascent takes u/g. Also 0 = u² − 2gh, hence h = u²/(2g).",
+        "On descent the stone starts from rest. Solve h = gt²/2 using the positive time. Substitution gives √(2h/g) = u/g."
+      ],
+      "answer": "Ascent and descent each take u/g for equal start and finish heights.",
+      "source": "https://books.ebalbharati.in/pdfs/1003000265.pdf#page=25"
+    },
+    {
+      "book": "mh-1003000265",
+      "chapter": 1,
+      "exercise": "Exercise",
+      "question": "2 (e)",
+      "prompt": "Why would doubling gravity make a crate harder to pull along a level floor?",
+      "steps": [
+        "For a horizontal pull with no vertical acceleration the normal reaction N equals mg. Friction during sliding is μN, with μ fixed for the surfaces.",
+        "If g doubles, N and the sliding friction both double. The same scaling applies to the maximum static friction just before motion."
+      ],
+      "answer": "Twice the horizontal force is needed to overcome friction under these assumptions. The mass has not doubled.",
+      "source": "https://books.ebalbharati.in/pdfs/1003000265.pdf#page=25"
+    },
+    {
+      "book": "mh-1003000265",
+      "chapter": 1,
+      "exercise": "Exercise",
+      "question": "3",
+      "prompt": "Explain the gravitational field at Earth’s centre.",
+      "steps": [
+        "Model Earth as spherically symmetric. For each small mass element, pair an equal element equally far away on the opposite side.",
+        "The two pulls have equal magnitudes and opposite directions. Summing all such pairs gives no preferred direction. The outside formula GM/r² with the whole mass cannot be used inside Earth."
+      ],
+      "answer": "The net gravitational acceleration at the centre is zero in this model.",
+      "source": "https://books.ebalbharati.in/pdfs/1003000265.pdf#page=25"
+    },
+    {
+      "book": "mh-1003000265",
+      "chapter": 1,
+      "exercise": "Exercise",
+      "question": "4",
+      "prompt": "Compare orbital periods at distances R and 2R around the same star.",
+      "steps": [
+        "For circular orbits Kepler’s law gives T₂²/T² = (2R/R)³ = 8.",
+        "Take the positive square root because a period is a duration. The factor eight applies to the squared period."
+      ],
+      "answer": "T₂ = √8 × T = 2√2 × T, about 2.83 times the original period.",
+      "source": "https://books.ebalbharati.in/pdfs/1003000265.pdf#page=25"
+    },
+    {
+      "book": "mh-1003000265",
+      "chapter": 1,
+      "exercise": "Exercise",
+      "question": "5 (a)",
+      "prompt": "Find a planet’s g from a 5 m drop that lasts 5 s.",
+      "steps": [
+        "For release from rest with negligible drag, h = gt²/2. Rearrange to g = 2h/t².",
+        "Substitute 2 × 5 m divided by (5 s)². The time is squared, so the denominator is 25 s²."
+      ],
+      "answer": "g = 0.4 m/s² downward.",
+      "source": "https://books.ebalbharati.in/pdfs/1003000265.pdf#page=25"
+    },
+    {
+      "book": "mh-1003000265",
+      "chapter": 1,
+      "exercise": "Exercise",
+      "question": "5 (b)",
+      "prompt": "Planet B has twice A’s radius but half its surface gravity. Relate their masses.",
+      "steps": [
+        "Use g = GM/R². In the ratio, G cancels and gB/gA = (MB/MA)(RA/RB)².",
+        "The radius factor is 1/4. Thus 1/2 = (MB/MA)/4. Multiply both sides by four."
+      ],
+      "answer": "The mass of B is twice the mass of A.",
+      "source": "https://books.ebalbharati.in/pdfs/1003000265.pdf#page=25"
+    },
+    {
+      "book": "mh-1003000265",
+      "chapter": 1,
+      "exercise": "Exercise",
+      "question": "5 (c)",
+      "prompt": "An object has mass 5 kg and weighs 49 N on Earth. Find both quantities under one-sixth of Earth’s gravity.",
+      "steps": [
+        "Mass is independent of location. The same object still has mass 5 kg.",
+        "Weight is proportional to g for a fixed mass. Divide 49 N by 6 and round to two decimal places."
+      ],
+      "answer": "On the Moon the mass is 5 kg and the weight is about 8.17 N.",
+      "source": "https://books.ebalbharati.in/pdfs/1003000265.pdf#page=25"
+    },
+    {
+      "book": "mh-1003000265",
+      "chapter": 1,
+      "exercise": "Exercise",
+      "question": "5 (d)",
+      "prompt": "A vertical launch reaches 500 m with g = 10 m/s². Determine launch speed and total flight time.",
+      "steps": [
+        "At maximum height the vertical speed is zero. Use u² = 2gh = 2 × 10 × 500 = 10,000 m²/s².",
+        "The positive launch speed is 100 m/s. It takes 100/10 = 10 s to reach the peak and another 10 s to return without drag."
+      ],
+      "answer": "Launch speed 100 m/s. Return time 20 s.",
+      "source": "https://books.ebalbharati.in/pdfs/1003000265.pdf#page=25"
+    },
+    {
+      "book": "mh-1003000265",
+      "chapter": 1,
+      "exercise": "Exercise",
+      "question": "5 (e)",
+      "prompt": "A ball leaves a tabletop with zero vertical velocity and lands after 1 s. Find drop height and vertical impact speed using g = 10 m/s².",
+      "steps": [
+        "The downward component reaches gt = 10 × 1 = 10 m/s.",
+        "The fall distance is gt²/2 = 5 m. A horizontal launch would keep its horizontal component, so total speed would also depend on that component."
+      ],
+      "answer": "The table is 5 m high. The vertical speed is 10 m/s downward, also the total speed for a drop from rest.",
+      "source": "https://books.ebalbharati.in/pdfs/1003000265.pdf#page=25"
+    },
+    {
+      "book": "mh-1003000265",
+      "chapter": 1,
+      "exercise": "Exercise",
+      "question": "5 (f)",
+      "prompt": "Calculate the Earth–Moon attraction for masses 6 × 10²⁴ kg and 7.4 × 10²² kg, separated by 3.84 × 10⁵ km.",
+      "steps": [
+        "Convert the separation to 3.84 × 10⁸ m. Squaring gives 1.47456 × 10¹⁷ m².",
+        "With G = 6.7 × 10⁻¹¹ N m²/kg², the numerator GMm is 2.9748 × 10³⁷ N m². Divide by the squared separation to get about 2.0174 × 10²⁰ N."
+      ],
+      "answer": "Each body attracts the other with a force of approximately 2 × 10²⁰ N.",
+      "source": "https://books.ebalbharati.in/pdfs/1003000265.pdf#page=25"
+    },
+    {
+      "book": "mh-1003000265",
+      "chapter": 1,
+      "exercise": "Exercise",
+      "question": "5 (g)",
+      "prompt": "Infer the Sun’s mass from an Earth–Sun force of 3.5 × 10²² N, Earth mass 6 × 10²⁴ kg and distance 1.5 × 10¹¹ m.",
+      "steps": [
+        "Isolate the unknown mass in F = GMm/r² to get M = Fr²/(Gm). The squared distance is 2.25 × 10²² m².",
+        "Use G = 6.7 × 10⁻¹¹ N m²/kg². Divide 7.875 × 10⁴⁴ by 4.02 × 10¹⁴. The remaining unit is kg."
+      ],
+      "answer": "The estimated solar mass is 1.96 × 10³⁰ kg.",
+      "source": "https://books.ebalbharati.in/pdfs/1003000265.pdf#page=25"
+    },
+    {
+      "book": "mh-1003000265",
+      "chapter": 2,
+      "exercise": "Exercise",
+      "question": "1 (i)",
+      "prompt": "Which scientist and mass pattern identify a triad?",
+      "steps": [
+        "Döbereiner grouped three elements with similar chemical properties.",
+        "When arranged by increasing atomic mass, the middle mass was approximately the mean of the other two."
+      ],
+      "answer": "i → c → 5. Triads, mean of outer masses, Döbereiner.",
+      "source": "https://books.ebalbharati.in/pdfs/1003000265.pdf#page=38"
+    },
+    {
+      "book": "mh-1003000265",
+      "chapter": 2,
+      "exercise": "Exercise",
+      "question": "1 (ii)",
+      "prompt": "Pair the octave pattern with its proposer.",
+      "steps": [
+        "Newlands arranged elements in order of increasing atomic mass.",
+        "Counting the first element as one, the eighth often resembled the first among the lighter elements."
+      ],
+      "answer": "ii → d → 3. Octaves, repetition at the eighth element, Newlands.",
+      "source": "https://books.ebalbharati.in/pdfs/1003000265.pdf#page=38"
+    },
+    {
+      "book": "mh-1003000265",
+      "chapter": 2,
+      "exercise": "Exercise",
+      "question": "1 (iii)",
+      "prompt": "Match atomic number to its physical meaning and investigator.",
+      "steps": [
+        "The atomic number Z counts the protons in the nucleus. Its charge is +Ze.",
+        "Moseley’s X-ray studies established atomic number as the basis for ordering elements."
+      ],
+      "answer": "iii → e → 6. Atomic number, nuclear charge, Moseley.",
+      "source": "https://books.ebalbharati.in/pdfs/1003000265.pdf#page=38"
+    },
+    {
+      "book": "mh-1003000265",
+      "chapter": 2,
+      "exercise": "Exercise",
+      "question": "1 (iv)",
+      "prompt": "Which match connects a period with a pattern in chemical formulae?",
+      "steps": [
+        "Mendeleev compared formulae of compounds such as oxides and hydrides.",
+        "Across a row the combining ratios change systematically before a similar series begins again."
+      ],
+      "answer": "iv → f → 1. Period, sequence of formulae, Mendeleev.",
+      "source": "https://books.ebalbharati.in/pdfs/1003000265.pdf#page=38"
+    },
+    {
+      "book": "mh-1003000265",
+      "chapter": 2,
+      "exercise": "Exercise",
+      "question": "1 (v)",
+      "prompt": "Identify the entry for the small positive central region of the atom.",
+      "steps": [
+        "Most alpha particles passed through thin foil, but a few underwent large deflections.",
+        "Rutherford inferred that positive charge and most atomic mass are concentrated in a tiny nucleus."
+      ],
+      "answer": "v → b → 4. Nucleus, concentrated mass and positive charge, Rutherford.",
+      "source": "https://books.ebalbharati.in/pdfs/1003000265.pdf#page=38"
+    },
+    {
+      "book": "mh-1003000265",
+      "chapter": 2,
+      "exercise": "Exercise",
+      "question": "1 (vi)",
+      "prompt": "Match the light negative constituent of atoms with its discoverer.",
+      "steps": [
+        "Cathode rays bend in a way consistent with negative charge.",
+        "J. J. Thomson found the same kind of particle regardless of the electrode material. It is much lighter than a proton."
+      ],
+      "answer": "vi → a → 2. Electron, negative particle, Thomson.",
+      "source": "https://books.ebalbharati.in/pdfs/1003000265.pdf#page=38"
+    },
+    {
+      "book": "mh-1003000265",
+      "chapter": 2,
+      "exercise": "Exercise",
+      "question": "2 (a)",
+      "prompt": "How many outer electrons characterise a neutral alkali metal atom?",
+      "steps": [
+        "Lithium has shell arrangement 2,1 and sodium has 2,8,1.",
+        "Both end in a single valence electron, characteristic of the alkali metals."
+      ],
+      "answer": "Option i, one electron.",
+      "source": "https://books.ebalbharati.in/pdfs/1003000265.pdf#page=38"
+    },
+    {
+      "book": "mh-1003000265",
+      "chapter": 2,
+      "exercise": "Exercise",
+      "question": "2 (b)",
+      "prompt": "Which group contains the alkaline earth metals of valency two?",
+      "steps": [
+        "Their neutral atoms have two outer s electrons.",
+        "For example, magnesium has configuration 2,8,2. The two outer electrons place it in the second column."
+      ],
+      "answer": "Option i, group 2.",
+      "source": "https://books.ebalbharati.in/pdfs/1003000265.pdf#page=38"
+    },
+    {
+      "book": "mh-1003000265",
+      "chapter": 2,
+      "exercise": "Exercise",
+      "question": "2 (c)",
+      "prompt": "A high-melting solid chloride has formula XCl. Which listed element resembles X?",
+      "steps": [
+        "The high melting point suggests an ionic solid. A chloride ion has charge −1, so a one-to-one formula requires X⁺.",
+        "Among Na, Mg, Al and Si, sodium commonly forms a singly positive ion. The others do not match this simple pattern."
+      ],
+      "answer": "Option i, sodium (Na).",
+      "source": "https://books.ebalbharati.in/pdfs/1003000265.pdf#page=38"
+    },
+    {
+      "book": "mh-1003000265",
+      "chapter": 2,
+      "exercise": "Exercise",
+      "question": "2 (d)",
+      "prompt": "Which block is the main location of nonmetals in the modern table?",
+      "steps": [
+        "Most nonmetals cluster in the upper right, including carbon, oxygen and chlorine.",
+        "These elements fill p orbitals. Hydrogen and helium are exceptions with only s electrons."
+      ],
+      "answer": "Option ii, the p-block for most nonmetals.",
+      "source": "https://books.ebalbharati.in/pdfs/1003000265.pdf#page=38"
+    },
+    {
+      "book": "mh-1003000265",
+      "chapter": 2,
+      "exercise": "Exercise",
+      "question": "3 (a)",
+      "prompt": "Find the atomic number of a neutral atom arranged 2,8,2.",
+      "steps": [
+        "Add the three shell populations to obtain 12 electrons.",
+        "A neutral atom has the same number of protons as electrons. Atomic number counts protons."
+      ],
+      "answer": "Z = 12, magnesium (Mg).",
+      "source": "https://books.ebalbharati.in/pdfs/1003000265.pdf#page=38"
+    },
+    {
+      "book": "mh-1003000265",
+      "chapter": 2,
+      "exercise": "Exercise",
+      "question": "3 (b)",
+      "prompt": "Which column contains the element with shells 2,8,2?",
+      "steps": [
+        "The two outermost electrons occupy the third shell.",
+        "For this s-block atom the outer pair places it alongside beryllium and calcium."
+      ],
+      "answer": "Group 2, the alkaline earth metals.",
+      "source": "https://books.ebalbharati.in/pdfs/1003000265.pdf#page=38"
+    },
+    {
+      "book": "mh-1003000265",
+      "chapter": 2,
+      "exercise": "Exercise",
+      "question": "3 (c)",
+      "prompt": "Locate the period for the 2,8,2 arrangement.",
+      "steps": [
+        "The K, L and M shells each contain electrons.",
+        "The highest occupied principal shell is the third, which determines the row."
+      ],
+      "answer": "Period 3.",
+      "source": "https://books.ebalbharati.in/pdfs/1003000265.pdf#page=38"
+    },
+    {
+      "book": "mh-1003000265",
+      "chapter": 2,
+      "exercise": "Exercise",
+      "question": "3 (d)",
+      "prompt": "Which of N, Be, Ar and Cl most resembles the atom with 12 electrons?",
+      "steps": [
+        "Magnesium ends with two valence electrons. Beryllium has four electrons arranged 2,2.",
+        "Both have outer s² configurations and commonly show valency two. The others have five, eight or seven outer electrons."
+      ],
+      "answer": "Beryllium (Be).",
+      "source": "https://books.ebalbharati.in/pdfs/1003000265.pdf#page=38"
+    },
+    {
+      "book": "mh-1003000265",
+      "chapter": 2,
+      "exercise": "Exercise",
+      "question": "4 (a)",
+      "prompt": "Compare the shells of Li, Si, He, Na and P to pick the period-three atoms.",
+      "steps": [
+        "Li has 2,1. Si has 2,8,4. He has 2. Na has 2,8,1. P has 2,8,5.",
+        "Count occupied shells, regardless of the size of the last population. Three occupied shells identify period 3."
+      ],
+      "answer": "Si, Na and P.",
+      "source": "https://books.ebalbharati.in/pdfs/1003000265.pdf#page=39"
+    },
+    {
+      "book": "mh-1003000265",
+      "chapter": 2,
+      "exercise": "Exercise",
+      "question": "4 (b)",
+      "prompt": "Identify the group-two members among H, N, Ca, S, Be and Ar.",
+      "steps": [
+        "H has 1. N has 2,5. Ca has 2,8,8,2. S has 2,8,6. Be has 2,2. Ar has 2,8,8.",
+        "Look for two electrons in the outer shell of these s-block atoms. The middle 2 in a configuration alone does not determine the group."
+      ],
+      "answer": "Calcium (Ca) and beryllium (Be).",
+      "source": "https://books.ebalbharati.in/pdfs/1003000265.pdf#page=39"
+    },
+    {
+      "book": "mh-1003000265",
+      "chapter": 2,
+      "exercise": "Exercise",
+      "question": "4 (c)",
+      "prompt": "Which of N, C, O, B and Al attracts a bonding pair most strongly?",
+      "steps": [
+        "The arrangements are N 2,5, C 2,4, O 2,6, B 2,3 and Al 2,8,3.",
+        "Across period 2 attraction for shared electrons generally rises from B through O. Al is below B and has a larger outer shell."
+      ],
+      "answer": "Oxygen (O).",
+      "source": "https://books.ebalbharati.in/pdfs/1003000265.pdf#page=39"
+    },
+    {
+      "book": "mh-1003000265",
+      "chapter": 2,
+      "exercise": "Exercise",
+      "question": "4 (d)",
+      "prompt": "Compare electropositive character among Be, C, O, B and Al.",
+      "steps": [
+        "The shell arrangements are Be 2,2, C 2,4, O 2,6, B 2,3 and Al 2,8,3. Be and Al are the metallic candidates.",
+        "Be and Al lie diagonally, so the two simple trend arrows alone do not decide the comparison. On the inverse Pauling electronegativity comparison Be (1.57) is slightly less electronegative than Al (1.61). First ionisation energy is a different measure and is lower for Al."
+      ],
+      "answer": "Beryllium (Be) by the inverse electronegativity criterion. The comparison depends on the criterion used.",
+      "source": "https://books.ebalbharati.in/pdfs/1003000265.pdf#page=39"
+    },
+    {
+      "book": "mh-1003000265",
+      "chapter": 2,
+      "exercise": "Exercise",
+      "question": "4 (e)",
+      "prompt": "Which of Na, P, Cl, Si and Mg has the largest atomic radius?",
+      "steps": [
+        "Their configurations are 2,8,1 for Na, 2,8,5 for P, 2,8,7 for Cl, 2,8,4 for Si and 2,8,2 for Mg.",
+        "The valence shell is the same. Moving right generally increases the net attraction of the nucleus and decreases radius."
+      ],
+      "answer": "Sodium (Na), the leftmost of the five.",
+      "source": "https://books.ebalbharati.in/pdfs/1003000265.pdf#page=39"
+    },
+    {
+      "book": "mh-1003000265",
+      "chapter": 2,
+      "exercise": "Exercise",
+      "question": "4 (f)",
+      "prompt": "Compare K, Li, Na and Be for the smallest radius.",
+      "steps": [
+        "K has 2,8,8,1. Li has 2,1. Na has 2,8,1. Be has 2,2.",
+        "Li is smallest down the listed alkali series because it has the fewest shells. Be lies immediately to its right and pulls that shell in more strongly."
+      ],
+      "answer": "Beryllium (Be).",
+      "source": "https://books.ebalbharati.in/pdfs/1003000265.pdf#page=39"
+    },
+    {
+      "book": "mh-1003000265",
+      "chapter": 2,
+      "exercise": "Exercise",
+      "question": "4 (g)",
+      "prompt": "Which of Al, Si, Na, Mg and S shows the strongest metallic character?",
+      "steps": [
+        "The outer counts after 2,8 are 3 for Al, 4 for Si, 1 for Na, 2 for Mg and 6 for S.",
+        "All lie in period 3. The leftmost member most readily loses its loosely bound outer electron."
+      ],
+      "answer": "Sodium (Na).",
+      "source": "https://books.ebalbharati.in/pdfs/1003000265.pdf#page=39"
+    },
+    {
+      "book": "mh-1003000265",
+      "chapter": 2,
+      "exercise": "Exercise",
+      "question": "4 (h)",
+      "prompt": "Choose the strongest nonmetallic character among C, Li, F, N and O.",
+      "steps": [
+        "C has 2,4. Li has 2,1. F has 2,7. N has 2,5. O has 2,6.",
+        "Across these period-two elements, attraction for bonding electrons increases towards the right. F needs only one additional electron for an octet."
+      ],
+      "answer": "Fluorine (F).",
+      "source": "https://books.ebalbharati.in/pdfs/1003000265.pdf#page=39"
+    },
+    {
+      "book": "mh-1003000265",
+      "chapter": 2,
+      "exercise": "Exercise",
+      "question": "5 (a)",
+      "prompt": "Which element is usually placed at the smallest end of the school atomic-size trend?",
+      "steps": [
+        "Only the first shell is occupied for H and He. The helium nucleus has an extra proton pulling electrons into this shell.",
+        "The school shell-size model places He at the small end. Measured radii depend on the definition, so avoid mixing bonding and nonbonding radii."
+      ],
+      "answer": "Helium (He) in the simple shell model.",
+      "source": "https://books.ebalbharati.in/pdfs/1003000265.pdf#page=39"
+    },
+    {
+      "book": "mh-1003000265",
+      "chapter": 2,
+      "exercise": "Exercise",
+      "question": "5 (b)",
+      "prompt": "Name the element with the lowest standard atomic weight.",
+      "steps": [
+        "Atomic weight depends mainly on the nucleus. The most common isotope of this element has one proton and no neutron.",
+        "Its standard atomic weight is about 1.008, below helium and the heavier elements."
+      ],
+      "answer": "Hydrogen (H).",
+      "source": "https://books.ebalbharati.in/pdfs/1003000265.pdf#page=39"
+    },
+    {
+      "book": "mh-1003000265",
+      "chapter": 2,
+      "exercise": "Exercise",
+      "question": "5 (c)",
+      "prompt": "Name the element at the top of the Pauling electronegativity scale.",
+      "steps": [
+        "A small valence shell and strong effective nuclear attraction both favour attraction of a shared electron pair.",
+        "The period-two halogen exhibits the strongest such attraction on this scale."
+      ],
+      "answer": "Fluorine (F).",
+      "source": "https://books.ebalbharati.in/pdfs/1003000265.pdf#page=39"
+    },
+    {
+      "book": "mh-1003000265",
+      "chapter": 2,
+      "exercise": "Exercise",
+      "question": "5 (d)",
+      "prompt": "Identify the smallest member of the noble gas family.",
+      "steps": [
+        "Every step down group 18 introduces an additional occupied shell.",
+        "The first member has a complete first shell with just two electrons."
+      ],
+      "answer": "Helium (He).",
+      "source": "https://books.ebalbharati.in/pdfs/1003000265.pdf#page=39"
+    },
+    {
+      "book": "mh-1003000265",
+      "chapter": 2,
+      "exercise": "Exercise",
+      "question": "5 (e)",
+      "prompt": "Which nonmetal is conventionally described as the most reactive in this family comparison?",
+      "steps": [
+        "The halogens tend to gain one electron. The first member strongly attracts electrons.",
+        "Its exceptional oxidising power explains the textbook designation. Reactivity in a particular reaction can also depend on conditions."
+      ],
+      "answer": "Fluorine (F).",
+      "source": "https://books.ebalbharati.in/pdfs/1003000265.pdf#page=39"
+    },
+    {
+      "book": "mh-1003000265",
+      "chapter": 2,
+      "exercise": "Exercise",
+      "question": "6 (a)",
+      "prompt": "Explain the organising idea and predictive value of Mendeleev’s law.",
+      "steps": [
+        "Mendeleev observed that chemical properties recur when elements are arranged broadly by increasing atomic mass. He placed elements with similar compound formulae in the same columns.",
+        "He left gaps where a similar element should occur and predicted properties of missing elements. Later discoveries such as gallium supported the pattern. Mass order alone could not resolve every position."
+      ],
+      "answer": "Mendeleev treated the properties of elements as periodic functions of their atomic masses.",
+      "source": "https://books.ebalbharati.in/pdfs/1003000265.pdf#page=39"
+    },
+    {
+      "book": "mh-1003000265",
+      "chapter": 2,
+      "exercise": "Exercise",
+      "question": "6 (b)",
+      "prompt": "Describe the layout of the modern periodic table.",
+      "steps": [
+        "Successive elements are ordered by increasing atomic number. Seven horizontal periods correspond to the highest occupied principal shells, and eighteen vertical groups organise recurring properties.",
+        "The s, p, d and f blocks describe the subshell being filled. The two rows shown below the main body belong to periods 6 and 7."
+      ],
+      "answer": "Seven periods, eighteen groups and four blocks organised by atomic number.",
+      "source": "https://books.ebalbharati.in/pdfs/1003000265.pdf#page=39"
+    },
+    {
+      "book": "mh-1003000265",
+      "chapter": 2,
+      "exercise": "Exercise",
+      "question": "6 (c)",
+      "prompt": "Why do isotopes fit more naturally into the modern arrangement?",
+      "steps": [
+        "Isotopes have the same proton count but different neutron counts, so their masses differ. A purely mass-based sequence suggests separate positions despite very similar chemistry.",
+        "The modern table uses atomic number. Chlorine-35 and chlorine-37 both have 17 protons and neutral configuration 2,8,7."
+      ],
+      "answer": "Isotopes occupy one modern position because their atomic number is identical.",
+      "source": "https://books.ebalbharati.in/pdfs/1003000265.pdf#page=39"
+    },
+    {
+      "book": "mh-1003000265",
+      "chapter": 2,
+      "exercise": "Exercise",
+      "question": "7 (a)",
+      "prompt": "Explain the usual decrease in atomic radius along a period.",
+      "steps": [
+        "Across a main-group period the nucleus gains protons while additional electrons enter the same principal shell.",
+        "Shielding by electrons in that shell does not fully offset the increased nuclear charge. The stronger effective attraction draws the electrons inward."
+      ],
+      "answer": "Atomic radius generally decreases from left to right.",
+      "source": "https://books.ebalbharati.in/pdfs/1003000265.pdf#page=39"
+    },
+    {
+      "book": "mh-1003000265",
+      "chapter": 2,
+      "exercise": "Exercise",
+      "question": "7 (b)",
+      "prompt": "Explain why metallic behaviour generally weakens along a period.",
+      "steps": [
+        "Metallic atoms readily lose valence electrons. Moving right usually increases the effective nuclear pull on the same outer shell.",
+        "Removing electrons becomes harder. Compare sodium, which readily forms Na⁺, with chlorine, which commonly forms Cl⁻."
+      ],
+      "answer": "The tendency to lose electrons generally falls, so metallic character decreases.",
+      "source": "https://books.ebalbharati.in/pdfs/1003000265.pdf#page=39"
+    },
+    {
+      "book": "mh-1003000265",
+      "chapter": 2,
+      "exercise": "Exercise",
+      "question": "7 (c)",
+      "prompt": "Why does the size of atoms usually increase down a group?",
+      "steps": [
+        "Each succeeding period adds an occupied principal shell.",
+        "The extra distance and shielding by inner electrons generally outweigh the increased nuclear charge for the outermost electrons."
+      ],
+      "answer": "Atomic radius generally grows down a group.",
+      "source": "https://books.ebalbharati.in/pdfs/1003000265.pdf#page=39"
+    },
+    {
+      "book": "mh-1003000265",
+      "chapter": 2,
+      "exercise": "Exercise",
+      "question": "7 (d)",
+      "prompt": "Why do members of a main group often have similar valency?",
+      "steps": [
+        "Members have related valence-shell configurations. For example, Li and Na each have one outer electron.",
+        "Both can reach a stable closed shell by losing one electron. Some elements also show variable valencies, so this is a pattern rather than an absolute rule."
+      ],
+      "answer": "Similar outer configurations lead to similar common valencies.",
+      "source": "https://books.ebalbharati.in/pdfs/1003000265.pdf#page=39"
+    },
+    {
+      "book": "mh-1003000265",
+      "chapter": 2,
+      "exercise": "Exercise",
+      "question": "7 (e)",
+      "prompt": "Why does period 3 end after eight elements when shell M can hold eighteen electrons?",
+      "steps": [
+        "The third shell contains 3s, 3p and 3d subshells. The 3s and 3p subshells hold two and six electrons respectively.",
+        "After argon the next electron enters 4s before 3d in the usual filling order. This starts a new period before the remaining third-shell capacity is used."
+      ],
+      "answer": "Period 3 fills 3s and 3p only, giving 2 + 6 = 8 positions.",
+      "source": "https://books.ebalbharati.in/pdfs/1003000265.pdf#page=39"
+    },
+    {
+      "book": "mh-1003000265",
+      "chapter": 2,
+      "exercise": "Exercise",
+      "question": "8 (a)",
+      "prompt": "Name the period with electrons occupying K, L and M shells only.",
+      "steps": [
+        "These are the first three shells. The outermost occupied one is M.",
+        "M corresponds to principal shell number 3."
+      ],
+      "answer": "The third period.",
+      "source": "https://books.ebalbharati.in/pdfs/1003000265.pdf#page=39"
+    },
+    {
+      "book": "mh-1003000265",
+      "chapter": 2,
+      "exercise": "Exercise",
+      "question": "8 (b)",
+      "prompt": "Which group has the usual school valency of zero?",
+      "steps": [
+        "These atoms have complete outer shells, a duet for helium and an octet for the others in the simple model.",
+        "They have little tendency to gain or lose electrons. Some heavier members form compounds under special conditions."
+      ],
+      "answer": "Group 18, the noble gases.",
+      "source": "https://books.ebalbharati.in/pdfs/1003000265.pdf#page=39"
+    },
+    {
+      "book": "mh-1003000265",
+      "chapter": 2,
+      "exercise": "Exercise",
+      "question": "8 (c)",
+      "prompt": "Identify the nonmetal family with common valency one.",
+      "steps": [
+        "The typical member has seven valence electrons.",
+        "One more electron completes an octet. Examples include fluorine and chlorine."
+      ],
+      "answer": "Group 17, the halogens.",
+      "source": "https://books.ebalbharati.in/pdfs/1003000265.pdf#page=39"
+    },
+    {
+      "book": "mh-1003000265",
+      "chapter": 2,
+      "exercise": "Exercise",
+      "question": "8 (d)",
+      "prompt": "Identify the metallic family with common valency one.",
+      "steps": [
+        "The metals in the first column each have one valence electron.",
+        "Loss of that electron produces a +1 ion. Hydrogen is a nonmetal and is excluded from this family."
+      ],
+      "answer": "The alkali metals of group 1.",
+      "source": "https://books.ebalbharati.in/pdfs/1003000265.pdf#page=39"
+    },
+    {
+      "book": "mh-1003000265",
+      "chapter": 2,
+      "exercise": "Exercise",
+      "question": "8 (e)",
+      "prompt": "Identify the metallic family with the usual valency two.",
+      "steps": [
+        "These metals have two outer s electrons.",
+        "They commonly lose both to form ions such as Mg²⁺ and Ca²⁺."
+      ],
+      "answer": "Group 2, the alkaline earth metals.",
+      "source": "https://books.ebalbharati.in/pdfs/1003000265.pdf#page=39"
+    },
+    {
+      "book": "mh-1003000265",
+      "chapter": 2,
+      "exercise": "Exercise",
+      "question": "8 (f)",
+      "prompt": "Which metalloids occur in periods two and three?",
+      "steps": [
+        "Follow the stepped boundary separating metals and nonmetals.",
+        "The period-two boundary member has configuration 2,3. The period-three one has 2,8,4."
+      ],
+      "answer": "Boron (B) and silicon (Si), respectively.",
+      "source": "https://books.ebalbharati.in/pdfs/1003000265.pdf#page=39"
+    },
+    {
+      "book": "mh-1003000265",
+      "chapter": 2,
+      "exercise": "Exercise",
+      "question": "8 (g)",
+      "prompt": "Name the nonmetals in the third period, including the noble gas.",
+      "steps": [
+        "Start with Na, Mg and Al as metals. Silicon is the metalloid separating them from the nonmetals.",
+        "The remaining four positions include the noble gas argon, which is a nonmetal despite its low reactivity."
+      ],
+      "answer": "Phosphorus, sulphur, chlorine and argon (P, S, Cl, Ar).",
+      "source": "https://books.ebalbharati.in/pdfs/1003000265.pdf#page=39"
+    },
+    {
+      "book": "mh-1003000265",
+      "chapter": 2,
+      "exercise": "Exercise",
+      "question": "8 (h)",
+      "prompt": "Give two examples of elements with common valency four.",
+      "steps": [
+        "Look for main-group elements with four electrons in the outer shell.",
+        "Carbon has 2,4 and silicon has 2,8,4. Each can form four covalent bonds, as in CH₄ and SiH₄."
+      ],
+      "answer": "Carbon (C) and silicon (Si).",
+      "source": "https://books.ebalbharati.in/pdfs/1003000265.pdf#page=39"
     }
   ],
   "papers": [
@@ -1139,6 +2200,78 @@
           "marks": 4,
           "answer": "Each term mr² falls to one quarter, so the inertia ratio is 1/4. Since Iω stays fixed, the angular speed ratio is 4. The energy ratio is (1/4) × 4² = 4. Work done pulling the masses in adds rotational kinetic energy.",
           "rubric": "1 mark for each of three ratios with reasoning and 1 mark for identifying work as the energy source."
+        }
+      ]
+    },
+    {
+      "id": "ssc-science-one-1",
+      "title": "Gravitation and orbits",
+      "book": "mh-1003000265",
+      "chapters": [
+        1
+      ],
+      "minutes": 18,
+      "level": "Medium",
+      "questions": [
+        {
+          "prompt": "A sample weighs 54 N at g = 9 m/s². Find its mass and its weight where g = 4 m/s².",
+          "marks": 2,
+          "answer": "Mass = 54/9 = 6 kg. The second weight is 6 × 4 = 24 N.",
+          "rubric": "1 mark for mass and 1 for the new weight with units."
+        },
+        {
+          "prompt": "Explain why a circular satellite can accelerate while a speedometer shows a steady reading.",
+          "marks": 2,
+          "answer": "Velocity changes direction even at constant speed. Gravity supplies the inward acceleration v²/r.",
+          "rubric": "1 mark for direction change and 1 for gravity as the inward cause."
+        },
+        {
+          "prompt": "A pebble drops 45 m from rest with g = 10 m/s². Find time and impact speed.",
+          "marks": 3,
+          "answer": "45 = 5t² gives t = 3 s. Downward speed is 10 × 3 = 30 m/s.",
+          "rubric": "1 mark for displacement equation, 1 for positive time and 1 for final speed."
+        },
+        {
+          "prompt": "Compare two circular orbits of radii R and 9R around one star. Find the outer-to-inner ratios of acceleration and period.",
+          "marks": 3,
+          "answer": "Acceleration ratio = 1/81. The period ratio squared is 9³, giving a period ratio of 27.",
+          "rubric": "1 mark for inverse square, 1 for the period law and 1 for both final ratios."
+        }
+      ]
+    },
+    {
+      "id": "ssc-science-one-2",
+      "title": "Patterns in the periodic table",
+      "book": "mh-1003000265",
+      "chapters": [
+        2
+      ],
+      "minutes": 18,
+      "level": "Medium",
+      "questions": [
+        {
+          "prompt": "Locate the neutral atom with Z = 13 by group and period. Show its shells.",
+          "marks": 3,
+          "answer": "2,8,3 gives three occupied shells and three valence electrons, hence period 3 and group 13.",
+          "rubric": "1 mark each for shells, period and group."
+        },
+        {
+          "prompt": "Arrange Li, Na and K in increasing radius and justify the order.",
+          "marks": 2,
+          "answer": "Li < Na < K. Each step down the group adds another occupied shell.",
+          "rubric": "1 mark for order and 1 for explanation."
+        },
+        {
+          "prompt": "Compare the positions of two neutral atoms with 8 protons each but 8 and 10 neutrons respectively.",
+          "marks": 2,
+          "answer": "Both are oxygen with Z = 8. Their different masses make them isotopes in the same table position.",
+          "rubric": "1 mark for identity and 1 for explaining shared position."
+        },
+        {
+          "prompt": "Elements X and Y have neutral shell counts 2,8,2 and 2,7. Predict their common ions and formula.",
+          "marks": 3,
+          "answer": "X loses two electrons to form X²⁺. Y gains one to form Y⁻. Two negative ions balance each positive ion, giving XY₂.",
+          "rubric": "1 mark per ion and 1 for the balanced formula."
         }
       ]
     }

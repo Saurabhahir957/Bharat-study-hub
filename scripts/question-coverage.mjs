@@ -75,6 +75,36 @@ const geometry = {
   'Problem Set 7': [8, ...Array(11).fill(0)],
 }
 const inventories = { 'mh-1003000608': parts, 'mh-1003000609': geometry }
+// The science volume repeats the heading "Exercise" in each chapter.
+const letters = (n) => Array.from('abcdefgh').slice(0, n)
+const science = [
+  {
+    chapter: 1,
+    page: 24,
+    shape: [
+      0,
+      ['a', ['b', 'i'], ['b', 'ii'], ['b', 'iii'], ['b', 'iv'], 'c', 'd', 'e'],
+      0,
+      0,
+      letters(7),
+    ],
+  },
+  {
+    chapter: 2,
+    page: 38,
+    shape: [
+      ['i', 'ii', 'iii', 'iv', 'v', 'vi'],
+      letters(4),
+      letters(4),
+      letters(8),
+      letters(5),
+      letters(3),
+      letters(5),
+      letters(8),
+    ],
+  },
+]
+const scienceId = 'mh-1003000265'
 const groups = new Map()
 function group({ book, chapter, exercise, source }) {
   const key = JSON.stringify([book, chapter, exercise])
@@ -82,6 +112,13 @@ function group({ book, chapter, exercise, source }) {
   return groups.get(key)
 }
 for (const s of read('sscSets')) group(s)
+for (const s of science)
+  group({
+    book: scienceId,
+    chapter: s.chapter,
+    exercise: 'Exercise',
+    source: read('resources').find((b) => b.id === scienceId).url + '#page=' + s.page,
+  })
 for (const a of [...old.solutions, ...extra.solutions, ...ssc.solutions]) {
   const g = group(a)
   assert(!g.mapped.includes(a.question), JSON.stringify(a))
@@ -89,13 +126,16 @@ for (const a of [...old.solutions, ...extra.solutions, ...ssc.solutions]) {
 }
 const exercises = [...groups.values()]
 for (const g of exercises) {
-  const shape = inventories[g.book]?.[g.exercise]
+  const shape =
+    g.book === scienceId && g.exercise === 'Exercise'
+      ? science.find((s) => s.chapter === g.chapter)?.shape
+      : inventories[g.book]?.[g.exercise]
   if (!shape) continue
   const expected = shape.flatMap((n, i) =>
     n === 0
       ? [String(i + 1)]
       : (Array.isArray(n) ? n : Array.from({ length: n }, (_, j) => j + 1)).map(
-          (k) => i + 1 + ' (' + k + ')',
+          (k) => i + 1 + ' (' + (Array.isArray(k) ? k.join(') (') : k) + ')',
         ),
   )
   for (const q of g.mapped) assert(expected.includes(q), g.exercise + ' ' + q)
@@ -104,7 +144,7 @@ for (const g of exercises) {
 }
 assert.equal(
   exercises.filter((g) => g.missing !== null).length,
-  Object.keys(parts).length + Object.keys(geometry).length,
+  Object.keys(parts).length + Object.keys(geometry).length + science.length,
 )
 fs.writeFileSync(
   'QUESTION_COVERAGE.json',

@@ -1,5 +1,9 @@
 # Handover
 
+## Science I · 28 December 2026
+
+Continue on codex/maharashtra-content-expansion. Start mh-1003000265 chapter 3, publisher PDF page 55. Inspect every continuation page, add a chapter-specific shape in scripts/question-coverage.mjs and import independent material via node scripts/import-expansion.mjs batch.json, then --apply before the filename. Keep the publisher PDF outside tracked paths. Run node tests/science.mjs, node tests/ssc-inventory.mjs, npm run coverage, sh scripts/build-preview.sh and node tests/expansion.mjs. The latter expects a matching paper for each new note.
+
 ## SSC Mathematics Part II · seven chapters
 
 Continue mh-1003000265 chapter 1 from PDF pages 24–25. Use the cross-grade expansion format. Retain both maths inventories and run node tests/ssc-inventory.mjs and node tests/expansion.mjs.

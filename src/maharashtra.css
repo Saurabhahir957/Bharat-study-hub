@@ -517,3 +517,6 @@ body:has(.mhfocus) :is(header, footer, .bottom, .crumb, .mhhead, .print-hide, .i
 .answer-geometry figcaption {
   font-size: 0.9em;
 }
+.mhread .answer-chart svg text {
+  fill: white;
+}
