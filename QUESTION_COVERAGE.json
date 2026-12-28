@@ -772,41 +772,98 @@
       "mapped": [
         "1",
         "2",
-        "3"
+        "3",
+        "4",
+        "5 (i)",
+        "5 (ii)",
+        "5 (iii)",
+        "5 (iv)"
       ],
-      "missing": null
+      "missing": []
     },
     {
       "book": "mh-1003000609",
       "chapter": 1,
       "exercise": "Practice Set 1.2",
       "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=23",
-      "mapped": [],
-      "missing": null
+      "mapped": [
+        "1 (1)",
+        "1 (2)",
+        "1 (3)",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11"
+      ],
+      "missing": []
     },
     {
       "book": "mh-1003000609",
       "chapter": 1,
       "exercise": "Practice Set 1.3",
       "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=31",
-      "mapped": [],
-      "missing": null
+      "mapped": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "missing": []
     },
     {
       "book": "mh-1003000609",
       "chapter": 1,
       "exercise": "Practice Set 1.4",
       "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=35",
-      "mapped": [],
-      "missing": null
+      "mapped": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "missing": []
     },
     {
       "book": "mh-1003000609",
       "chapter": 1,
       "exercise": "Problem Set 1",
       "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=36",
-      "mapped": [],
-      "missing": null
+      "mapped": [
+        "1 (1)",
+        "1 (2)",
+        "1 (3)",
+        "1 (4)",
+        "1 (5)",
+        "2 (1)",
+        "2 (2)",
+        "2 (3)",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13"
+      ],
+      "missing": []
     },
     {
       "book": "mh-1003000609",
@@ -815,25 +872,73 @@
       "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=48",
       "mapped": [
         "1",
-        "2"
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7 (1)",
+        "7 (2)",
+        "7 (3)",
+        "8",
+        "9",
+        "10"
       ],
-      "missing": null
+      "missing": []
     },
     {
       "book": "mh-1003000609",
       "chapter": 2,
       "exercise": "Practice Set 2.2",
       "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=53",
-      "mapped": [],
-      "missing": null
+      "mapped": [
+        "1",
+        "2",
+        "3 (1)",
+        "3 (ii)",
+        "4",
+        "5"
+      ],
+      "missing": []
     },
     {
       "book": "mh-1003000609",
       "chapter": 2,
       "exercise": "Problem Set 2",
       "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=53",
-      "mapped": [],
-      "missing": null
+      "mapped": [
+        "1 (1)",
+        "1 (2)",
+        "1 (3)",
+        "1 (4)",
+        "1 (5)",
+        "1 (6)",
+        "1 (7)",
+        "1 (8)",
+        "2 (1)",
+        "2 (2)",
+        "2 (3)",
+        "2 (4)",
+        "2 (5)",
+        "2 (6)",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18"
+      ],
+      "missing": []
     },
     {
       "book": "mh-1003000609",
@@ -844,49 +949,145 @@
         "1 (1)",
         "1 (2)",
         "1 (3)",
-        "1 (4)"
+        "1 (4)",
+        "2 (1)",
+        "2 (2)",
+        "2 (3)",
+        "3",
+        "4"
       ],
-      "missing": null
+      "missing": []
     },
     {
       "book": "mh-1003000609",
       "chapter": 3,
       "exercise": "Practice Set 3.2",
       "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=68",
-      "mapped": [],
-      "missing": null
+      "mapped": [
+        "1",
+        "2",
+        "3 (i)",
+        "3 (ii)",
+        "4 (1)",
+        "4 (2)",
+        "4 (3)",
+        "5"
+      ],
+      "missing": []
     },
     {
       "book": "mh-1003000609",
       "chapter": 3,
       "exercise": "Practice Set 3.3",
       "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=73",
-      "mapped": [],
-      "missing": null
+      "mapped": [
+        "1",
+        "2 (1)",
+        "2 (2)",
+        "3"
+      ],
+      "missing": []
     },
     {
       "book": "mh-1003000609",
       "chapter": 3,
       "exercise": "Practice Set 3.4",
       "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=83",
-      "mapped": [],
-      "missing": null
+      "mapped": [
+        "1 (1)",
+        "1 (2)",
+        "1 (3)",
+        "1 (4)",
+        "2 (1)",
+        "2 (2)",
+        "2 (3)",
+        "2 (4)",
+        "3",
+        "4",
+        "5",
+        "6 (1)",
+        "6 (2)",
+        "7",
+        "8"
+      ],
+      "missing": []
     },
     {
       "book": "mh-1003000609",
       "chapter": 3,
       "exercise": "Practice Set 3.5",
       "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=92",
-      "mapped": [],
-      "missing": null
+      "mapped": [
+        "1",
+        "2 (1)",
+        "2 (2)",
+        "3 (1)",
+        "3 (2)",
+        "3 (3)",
+        "4",
+        "5"
+      ],
+      "missing": []
     },
     {
       "book": "mh-1003000609",
       "chapter": 3,
       "exercise": "Problem Set 3",
       "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=93",
-      "mapped": [],
-      "missing": null
+      "mapped": [
+        "1 (1)",
+        "1 (2)",
+        "1 (3)",
+        "1 (4)",
+        "1 (5)",
+        "1 (6)",
+        "1 (7)",
+        "1 (8)",
+        "1 (9)",
+        "1 (10)",
+        "2 (1)",
+        "2 (2)",
+        "2 (3)",
+        "3 (1)",
+        "3 (2)",
+        "4",
+        "5",
+        "6 (1)",
+        "6 (2)",
+        "6 (3)",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13 (1)",
+        "13 (2)",
+        "13 (3)",
+        "13 (4)",
+        "13 (5)",
+        "14 (1)",
+        "14 (2)",
+        "14 (3)",
+        "15 (1)",
+        "15 (2)",
+        "15 (3)",
+        "16 (1)",
+        "16 (2)",
+        "16 (3)",
+        "17",
+        "18 (1)",
+        "18 (2)",
+        "18 (3)",
+        "19",
+        "20",
+        "21",
+        "22",
+        "23",
+        "24",
+        "25"
+      ],
+      "missing": []
     },
     {
       "book": "mh-1003000609",
@@ -895,25 +1096,46 @@
       "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=106",
       "mapped": [
         "1",
+        "2",
+        "3",
         "4"
       ],
-      "missing": null
+      "missing": []
     },
     {
       "book": "mh-1003000609",
       "chapter": 4,
       "exercise": "Practice Set 4.2",
       "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=108",
-      "mapped": [],
-      "missing": null
+      "mapped": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "missing": []
     },
     {
       "book": "mh-1003000609",
       "chapter": 4,
       "exercise": "Problem Set 4",
       "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=109",
-      "mapped": [],
-      "missing": null
+      "mapped": [
+        "1 (1)",
+        "1 (2)",
+        "1 (3)",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "missing": []
     },
     {
       "book": "mh-1003000609",
@@ -922,33 +1144,117 @@
       "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=117",
       "mapped": [
         "1 (1)",
-        "1 (4)"
+        "1 (2)",
+        "1 (3)",
+        "1 (4)",
+        "1 (5)",
+        "1 (6)",
+        "2 (1)",
+        "2 (2)",
+        "2 (3)",
+        "2 (4)",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
       ],
-      "missing": null
+      "missing": []
     },
     {
       "book": "mh-1003000609",
       "chapter": 5,
       "exercise": "Practice Set 5.2",
       "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=125",
-      "mapped": [],
-      "missing": null
+      "mapped": [
+        "1",
+        "2 (1)",
+        "2 (2)",
+        "2 (3)",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7 (1)",
+        "7 (2)",
+        "7 (3)",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "missing": []
     },
     {
       "book": "mh-1003000609",
       "chapter": 5,
       "exercise": "Practice Set 5.3",
       "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=131",
-      "mapped": [],
-      "missing": null
+      "mapped": [
+        "1 (1)",
+        "1 (2)",
+        "1 (3)",
+        "2 (1)",
+        "2 (2)",
+        "2 (3)",
+        "2 (4)",
+        "2 (5)",
+        "2 (6)",
+        "3 (1)",
+        "3 (2)",
+        "3 (3)",
+        "3 (4)",
+        "3 (5)",
+        "3 (6)",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "missing": []
     },
     {
       "book": "mh-1003000609",
       "chapter": 5,
       "exercise": "Problem Set 5",
       "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=132",
-      "mapped": [],
-      "missing": null
+      "mapped": [
+        "1 (1)",
+        "1 (2)",
+        "1 (3)",
+        "1 (4)",
+        "2 (1)",
+        "2 (2)",
+        "2 (3)",
+        "3",
+        "4",
+        "5",
+        "6 (i)",
+        "6 (ii)",
+        "6 (iii)",
+        "7",
+        "8 (1)",
+        "8 (2)",
+        "8 (3)",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "20",
+        "21",
+        "22"
+      ],
+      "missing": []
     },
     {
       "book": "mh-1003000609",
@@ -957,25 +1263,70 @@
       "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=141",
       "mapped": [
         "1",
-        "2"
+        "2",
+        "3",
+        "4",
+        "5",
+        "6 (1)",
+        "6 (2)",
+        "6 (3)",
+        "6 (4)",
+        "6 (5)",
+        "6 (6)",
+        "6 (7)",
+        "6 (8)",
+        "6 (9)",
+        "6 (10)",
+        "6 (11)",
+        "6 (12)"
       ],
-      "missing": null
+      "missing": []
     },
     {
       "book": "mh-1003000609",
       "chapter": 6,
       "exercise": "Practice Set 6.2",
       "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=147",
-      "mapped": [],
-      "missing": null
+      "mapped": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "missing": []
     },
     {
       "book": "mh-1003000609",
       "chapter": 6,
       "exercise": "Problem Set 6",
       "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=148",
-      "mapped": [],
-      "missing": null
+      "mapped": [
+        "1 (1)",
+        "1 (2)",
+        "1 (3)",
+        "1 (4)",
+        "2",
+        "3",
+        "4",
+        "5 (1)",
+        "5 (2)",
+        "5 (3)",
+        "5 (4)",
+        "5 (5)",
+        "5 (6)",
+        "5 (7)",
+        "5 (8)",
+        "5 (9)",
+        "5 (10)",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "missing": []
     },
     {
       "book": "mh-1003000609",
@@ -984,41 +1335,105 @@
       "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=155",
       "mapped": [
         "1",
-        "2"
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12"
       ],
-      "missing": null
+      "missing": []
     },
     {
       "book": "mh-1003000609",
       "chapter": 7,
       "exercise": "Practice Set 7.2",
       "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=158",
-      "mapped": [],
-      "missing": null
+      "mapped": [
+        "1",
+        "2 (i)",
+        "2 (ii)",
+        "2 (iii)",
+        "3"
+      ],
+      "missing": []
     },
     {
       "book": "mh-1003000609",
       "chapter": 7,
       "exercise": "Practice Set 7.3",
       "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=164",
-      "mapped": [],
-      "missing": null
+      "mapped": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6 (1)",
+        "6 (2)",
+        "6 (3)",
+        "7",
+        "8",
+        "9 (1)",
+        "9 (2)",
+        "10 (1)",
+        "10 (2)",
+        "10 (3)",
+        "11",
+        "12",
+        "13 (1)",
+        "13 (2)",
+        "13 (3)",
+        "13 (4)"
+      ],
+      "missing": []
     },
     {
       "book": "mh-1003000609",
       "chapter": 7,
       "exercise": "Practice Set 7.4",
       "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=169",
-      "mapped": [],
-      "missing": null
+      "mapped": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "missing": []
     },
     {
       "book": "mh-1003000609",
       "chapter": 7,
       "exercise": "Problem Set 7",
       "source": "https://books.ebalbharati.in/pdfs/1003000609.pdf#page=170",
-      "mapped": [],
-      "missing": null
+      "mapped": [
+        "1 (1)",
+        "1 (2)",
+        "1 (3)",
+        "1 (4)",
+        "1 (5)",
+        "1 (6)",
+        "1 (7)",
+        "1 (8)",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "missing": []
     },
     {
       "book": "mh8-math",

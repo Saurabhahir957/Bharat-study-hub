@@ -1,5 +1,9 @@
 # Handover
 
+## SSC Mathematics Part II · seven chapters
+
+Continue mh-1003000265 chapter 1 from PDF pages 24–25. Use the cross-grade expansion format. Retain both maths inventories and run node tests/ssc-inventory.mjs and node tests/expansion.mjs.
+
 ## Mathematics Part I · numbered exercises
 
 Continue book mh-1003000609 from Practice Set 1.1 on PDF page 15. Key the new inventory by book as well as exercise name. Preserve the 439 existing mappings in Part I. Run node tests/expansion.mjs after a staged build.

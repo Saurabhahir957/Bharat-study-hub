@@ -1,5 +1,9 @@
 # Project status
 
+## SSC Mathematics Part II · seven chapters
+
+Added 393 geometry answers and 13 original figures. The two English maths volumes have 849 answer records across 65 indexed exercise sets. Maharashtra total 1,061. Numbered coverage does not imply all activities, diagrams or educator approval.
+
 ## Mathematics Part I · numbered exercises
 
 Added 173 answers. Part I has 439 mapped answer records across 36 exercise sets. Combined SSC maths has 456 answers and Maharashtra has 668. In-text activities, individual diagram drawings, edition currency and teacher review are separate gaps.

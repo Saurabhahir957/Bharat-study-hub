@@ -157,7 +157,7 @@ const progress = {
     withoutSolutions: uncovered.length,
   },
   books: manifest,
-  next: 'SSC Mathematics Part II Practice Set 1.1, PDF page 15. Validate current prescription separately.',
+  next: 'Review SSC diagram assumptions and in-text activities. Next inventory Class 10 Science and Technology Part I.',
 }
 const readPyqs = new Set(
   read('data/verifiedPyqs.json')

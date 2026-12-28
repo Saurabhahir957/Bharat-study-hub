@@ -1,5 +1,9 @@
 # Maharashtra SSC Mathematics · 27 December 2026
 
+## SSC Mathematics Part II · seven chapters
+
+Part II answers explain possible printing or interpretation issues in Problem Set 1 Q12, Problem Set 3 Q1(5) and Q2(3), Problem Set 5 Q4 and Q21, Problem Set 6 Q8, Practice Set 7.3 Q2 and Q6, and Practice Set 7.4 Q1. Check these with an educator. Example: PDF page 149 gives a 30 degree elevation, so the rise across 15 m is 15 tan 30° = 5√3 m. The printed key uses 15√3 m. Counts represent mapped answers and some combine several parts.
+
 ## Mathematics Part I · numbered exercises
 
 PDF pages 174, 177 and 178 visually confirm all four interpreted pie charts. Graph answers give construction steps and coordinates. Problem Set 5 Q5(1) uses two red balloons among nine. The printed key gives 4/9 which would make the probabilities sum to 11/9. Statistics 6.1 Q4 retains precision through currency conversion. 6.2 Q3 identifies ambiguous class boundaries. Several multi-part activities share one record. Counts are inventory records, not independent academic approval.

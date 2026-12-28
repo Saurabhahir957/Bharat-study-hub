@@ -1,5 +1,9 @@
 # Maharashtra release · 26 December 2026
 
+## SSC Mathematics Part II · seven chapters
+
+Passed isolated imports, inventory, staged build with typecheck, lint, test:data, test:study, mh-content, test:seo, npm test, mh-ui, expansion and diff checks. The Class 8 chapter sweep now returns from Solutions to Notes before Next and includes the extended bank. All 84 English guides passed. Chromium verified all 849 SSC maths prompts, answers and source hrefs. Seven pie charts sum to 360 degrees each. The publisher files were consulted locally only.
+
 ## Mathematics Part I · numbered exercises
 
 Passed isolated dry run, coverage, curriculum checks, TypeScript, lint, test:data, test:study, mh-content, staged production build and git diff --check. Chromium tests/expansion.mjs checked all 456 SSC question and answer pairs plus cross-grade records, quiz, filtering and PDF printing.

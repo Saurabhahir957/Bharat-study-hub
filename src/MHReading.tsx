@@ -1,3 +1,4 @@
+import SolutionChart from './SolutionChart'
 import Ovule from './Ovule'
 import { useState, useEffect } from 'react'
 import { Copy, Printer } from 'lucide-react'
@@ -290,6 +291,7 @@ export function Reading({
                 <li key={j}>{s}</li>
               ))}
             </ol>
+            <SolutionChart item={x} />
             <Box kind="good" title={mr ? 'उत्तर' : 'Answer'} text={x.answer} />
             <div className="mhbar">
               <CopyText mr={mr} value={[x.prompt, ...x.steps, x.answer].join('\n')} />

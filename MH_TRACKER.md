@@ -17,7 +17,7 @@ Testing distinguishes structured study room records from the earlier reader and 
 | 7 | 1 | 0 | 0 | 0 | 0 |
 | 8 | 20 | 207 | 92 | 0 | 176 |
 | 9 | 6 | 76 | 1 | 2 | 0 |
-| 10 | 13 | 141 | 13 | 5 | 456 |
+| 10 | 13 | 141 | 13 | 5 | 849 |
 | 11 | 16 | 185 | 0 | 4 | 0 |
 | 12 | 21 | 211 | 3 | 4 | 28 |
 
@@ -769,13 +769,13 @@ Contents pending. No chapter coverage confirmed.
 
 | Entry | Title | Solutions | Notes | Concepts | Written prompts | MCQs | Other quiz tasks | Papers | Test scope |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | Similarity | 3 | Draft | Draft | 2 | 4 | — | 1 | Data checks |
-| 2 | Pythagoras Theorem | 2 | Draft | Draft | 2 | 4 | — | 1 | Data checks |
-| 3 | Circle | 4 | Draft | Draft | 2 | 4 | — | 1 | Data checks |
-| 4 | Geometric Constructions | 2 | Draft | Draft | 2 | 4 | — | 1 | Data checks |
-| 5 | Co-ordinate Geometry | 2 | Draft | Draft | 2 | 4 | — | 1 | Data checks |
-| 6 | Trigonometry | 2 | Draft | Draft | 2 | 4 | — | 1 | Data checks |
-| 7 | Mensuration | 2 | Draft | Draft | 2 | 4 | — | 1 | Data checks |
+| 1 | Similarity | 56 | Draft | Draft | 2 | 4 | — | 1 | Data checks |
+| 2 | Pythagoras Theorem | 48 | Draft | Draft | 2 | 4 | — | 1 | Data checks |
+| 3 | Circle | 95 | Draft | Draft | 2 | 4 | — | 1 | Data checks |
+| 4 | Geometric Constructions | 21 | Draft | Draft | 2 | 4 | — | 1 | Data checks |
+| 5 | Co-ordinate Geometry | 83 | Draft | Draft | 2 | 4 | — | 1 | Data checks |
+| 6 | Trigonometry | 45 | Draft | Draft | 2 | 4 | — | 1 | Data checks |
+| 7 | Mensuration | 62 | Draft | Draft | 2 | 4 | — | 1 | Data checks |
 
 ## Class 10 · History and Political Science · English · English
 

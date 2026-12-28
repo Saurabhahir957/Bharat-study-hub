@@ -1,5 +1,10 @@
 # Maharashtra-only queue · 26 December 2026
 
+## SSC Mathematics Part II · seven chapters
+
+- [x] Map the remaining 29 Part II exercise sets, run the inventory and check the reader.
+- [ ] Review discrepancies and in-text activities. Next add Gravitation from Science and Technology Part I.
+
 ## Mathematics Part I · numbered exercises
 
 - [x] Map numbered exercises for the remaining Financial Planning, Probability and Statistics sets. Check pie-chart labels against the PDF.

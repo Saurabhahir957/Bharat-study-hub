@@ -17,12 +17,12 @@
   "batch": {
     "notes": 13,
     "mcqs": 72,
-    "solutions": 456,
+    "solutions": 849,
     "papers": 13,
     "written": 26,
     "verifiedPYQs": 0,
     "exerciseSets": 65,
-    "withoutSolutions": 22
+    "withoutSolutions": 0
   },
   "books": {
     "mh-1003000608": {
@@ -81,5 +81,5 @@
       ]
     }
   },
-  "next": "SSC Mathematics Part II Practice Set 1.1, PDF page 15. Validate current prescription separately."
+  "next": "Review SSC diagram assumptions and in-text activities. Next inventory Class 10 Science and Technology Part I."
 }

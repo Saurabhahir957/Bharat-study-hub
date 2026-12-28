@@ -1,28 +1,5 @@
 {
-  "uncovered": [
-    "mh-1003000609:1:Practice Set 1.2",
-    "mh-1003000609:1:Practice Set 1.3",
-    "mh-1003000609:1:Practice Set 1.4",
-    "mh-1003000609:1:Problem Set 1",
-    "mh-1003000609:2:Practice Set 2.2",
-    "mh-1003000609:2:Problem Set 2",
-    "mh-1003000609:3:Practice Set 3.2",
-    "mh-1003000609:3:Practice Set 3.3",
-    "mh-1003000609:3:Practice Set 3.4",
-    "mh-1003000609:3:Practice Set 3.5",
-    "mh-1003000609:3:Problem Set 3",
-    "mh-1003000609:4:Practice Set 4.2",
-    "mh-1003000609:4:Problem Set 4",
-    "mh-1003000609:5:Practice Set 5.2",
-    "mh-1003000609:5:Practice Set 5.3",
-    "mh-1003000609:5:Problem Set 5",
-    "mh-1003000609:6:Practice Set 6.2",
-    "mh-1003000609:6:Problem Set 6",
-    "mh-1003000609:7:Practice Set 7.2",
-    "mh-1003000609:7:Practice Set 7.3",
-    "mh-1003000609:7:Practice Set 7.4",
-    "mh-1003000609:7:Problem Set 7"
-  ],
+  "uncovered": [],
   "scope": "Catalogued Maharashtra study room only. First value is chapter position followed by absent categories. All entries require full exercise, PYQ, session and educator verification. Earlier reader lessons tracked separately.",
   "missing": [
     {

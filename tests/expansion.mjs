@@ -96,9 +96,37 @@ try {
   for (const unit of new Map(ssc.map((r) => [r.book + ':' + r.chapter, r])).values()) {
     await go(unit, 'Solutions')
     await click('Expand all')
+    if (unit.book === 'mh-1003000608' && unit.chapter === 6) {
+      const charts = p.locator('.answer-chart')
+      assert.equal(await charts.count(), 7)
+      for (const chart of await charts.all()) {
+        const labels = await chart.locator('li').allTextContents()
+        const degrees = labels.map((s) => parseFloat(s.split('→')[1]))
+        assert(Math.abs(degrees.reduce((a, b) => a + b, 0) - 360) < 0.001)
+        assert.equal(await chart.locator('svg path').count(), labels.length)
+      }
+      await charts.first().screenshot({ path: out + '/pie.png' })
+    }
+    if (unit.book === 'mh-1003000609' && [4, 6].includes(unit.chapter)) {
+      const figures = p.locator('.answer-geometry')
+      assert.equal(await figures.count(), unit.chapter === 4 ? 4 : 2)
+      await figures.last().screenshot({ path: out + '/geometry-' + unit.chapter + '.png' })
+    }
     const actual = await rows.evaluateAll((els) => els.map((el) => el.innerText))
+    const actualLinks = await rows.evaluateAll((els) =>
+      els.map((el) => [
+        el.querySelector('summary span')?.textContent,
+        el.querySelector('a')?.href,
+        el.open,
+      ]),
+    )
     const expected = ssc.filter((a) => a.book === unit.book && a.chapter === unit.chapter)
     assert.equal(actual.length, expected.length)
+    for (const a of expected)
+      assert(
+        actualLinks.some(([prompt, url, opened]) => prompt === a.prompt && url === a.source && opened),
+        a.source,
+      )
     for (const a of expected)
       assert(
         actual.some((text) => text.includes(a.prompt) && text.includes(a.answer)),

@@ -43,6 +43,38 @@ const parts = {
   'Practice Set 6.6': [0, 0, 0, 0, 3, 4],
   'Miscellaneous Problems - 6': [6, ...Array(12).fill(0), 2, 0, 3, 0, 0],
 }
+const geometry = {
+  'Practice Set 1.1': [0, 0, 0, 0, ['i', 'ii', 'iii', 'iv']],
+  'Practice Set 1.2': [3, ...Array(10).fill(0)],
+  'Practice Set 1.3': Array(9).fill(0),
+  'Practice Set 1.4': Array(7).fill(0),
+  'Problem Set 1': [5, 3, ...Array(11).fill(0)],
+  'Practice Set 2.1': [0, 0, 0, 0, 0, 0, 3, 0, 0, 0],
+  'Practice Set 2.2': [0, 0, ['1', 'ii'], 0, 0],
+  'Problem Set 2': [8, 6, ...Array(16).fill(0)],
+  'Practice Set 3.1': [4, 3, 0, 0],
+  'Practice Set 3.2': [0, 0, ['i', 'ii'], 3, 0],
+  'Practice Set 3.3': [0, 2, 0],
+  'Practice Set 3.4': [4, 4, 0, 0, 0, 2, 0, 0],
+  'Practice Set 3.5': [0, 2, 3, 0, 0],
+  'Problem Set 3': [10, 3, 2, 0, 0, 3, ...Array(6).fill(0), 5, 3, 3, 3, 0, 3, ...Array(7).fill(0)],
+  'Practice Set 4.1': Array(4).fill(0),
+  'Practice Set 4.2': Array(7).fill(0),
+  'Problem Set 4': [3, ...Array(7).fill(0)],
+  'Practice Set 5.1': [6, 4, 0, 0, 0, 0, 0, 0],
+  'Practice Set 5.2': [0, 3, 0, 0, 0, 0, 3, 0, 0, 0, 0, 0],
+  'Practice Set 5.3': [3, 6, 6, 0, 0, 0, 0, 0],
+  'Problem Set 5': [4, 3, 0, 0, 0, ['i', 'ii', 'iii'], 0, 3, ...Array(14).fill(0)],
+  'Practice Set 6.1': [0, 0, 0, 0, 0, 12],
+  'Practice Set 6.2': Array(6).fill(0),
+  'Problem Set 6': [4, 0, 0, 0, 10, ...Array(5).fill(0)],
+  'Practice Set 7.1': Array(12).fill(0),
+  'Practice Set 7.2': [0, ['i', 'ii', 'iii'], 0],
+  'Practice Set 7.3': [0, 0, 0, 0, 0, 3, 0, 0, 2, 3, 0, 0, 4],
+  'Practice Set 7.4': Array(5).fill(0),
+  'Problem Set 7': [8, ...Array(11).fill(0)],
+}
+const inventories = { 'mh-1003000608': parts, 'mh-1003000609': geometry }
 const groups = new Map()
 function group({ book, chapter, exercise, source }) {
   const key = JSON.stringify([book, chapter, exercise])
@@ -57,7 +89,7 @@ for (const a of [...old.solutions, ...extra.solutions, ...ssc.solutions]) {
 }
 const exercises = [...groups.values()]
 for (const g of exercises) {
-  const shape = g.book === 'mh-1003000608' && parts[g.exercise]
+  const shape = inventories[g.book]?.[g.exercise]
   if (!shape) continue
   const expected = shape.flatMap((n, i) =>
     n === 0
@@ -70,7 +102,10 @@ for (const g of exercises) {
   g.missing = expected.filter((q) => !g.mapped.includes(q))
   g.mapped = expected.filter((q) => g.mapped.includes(q))
 }
-assert.equal(exercises.filter((g) => g.missing !== null).length, Object.keys(parts).length)
+assert.equal(
+  exercises.filter((g) => g.missing !== null).length,
+  Object.keys(parts).length + Object.keys(geometry).length,
+)
 fs.writeFileSync(
   'QUESTION_COVERAGE.json',
   JSON.stringify(
