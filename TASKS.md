@@ -1,5 +1,12 @@
 # Maharashtra-only queue · 26 December 2026
 
+## Science and measurement · 2027-01-01
+
+- [x] Register four EVS and two General Science editions, add class-specific material and preserve existing answers.
+- [ ] Verify grade 1–2 integrated curriculum and district-specific EVS variants. Check grade 5 EVS II and the five unindexed mathematics volumes.
+- [ ] Map grade 9 chapter 3, then EVS and General Science chapter 2 for grades 3–7. Check the next HSC exercises separately for each subject.
+- [ ] Check the numerical caveats, activity coverage, language editions and official examination evidence before sign-off.
+
 ## Class 10 Science and Technology II · English
 
 - [x] Check the ten English Science II chapter-end exercise lists and map the printed IDs. Add study notes, quizzes, papers and answer illustrations.

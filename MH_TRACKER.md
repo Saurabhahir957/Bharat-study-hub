@@ -1,6 +1,6 @@
 # Maharashtra coverage by class and edition
 
-92 Class 8 guides, 157 selected textbook solutions, 184 MCQs, 276 other interactive prompts and 184 written questions in 129 arrangements in the original Class 8 collection. See the table for combined totals. Class 10 counts in PROGRESS.json.
+92 Class 8 guides, 176 selected textbook solutions, 192 MCQs, 276 other interactive prompts and 184 written questions in 129 arrangements in the original Class 8 collection. See the table for combined totals. Class 10 counts in PROGRESS.json.
 
 Each row records a published edition or one contents heading. A dash means no recorded material. Source status refers to the PDF response at the recorded date. Neither a publication date nor an HTTP check establishes a prescribed academic session. Session, translation, official assessment pattern and educator review remain pending throughout.
 
@@ -8,18 +8,18 @@ Testing distinguishes structured study room records from the earlier reader and 
 
 | Class | Books | Contents | Study guides | Earlier lessons | Exercise answers |
 |---|---:|---:|---:|---:|---:|
-| 1 | 1 | 48 | 0 | 0 | 0 |
-| 2 | 1 | 38 | 2 | 0 | 8 |
-| 3 | 1 | 0 | 0 | 0 | 0 |
-| 4 | 1 | 0 | 0 | 0 | 0 |
-| 5 | 1 | 0 | 0 | 0 | 0 |
-| 6 | 1 | 0 | 0 | 0 | 0 |
-| 7 | 1 | 0 | 0 | 0 | 0 |
-| 8 | 20 | 207 | 92 | 0 | 176 |
-| 9 | 6 | 76 | 1 | 2 | 0 |
+| 1 | 1 | 48 | 1 | 0 | 4 |
+| 2 | 1 | 38 | 3 | 0 | 14 |
+| 3 | 2 | 26 | 1 | 0 | 17 |
+| 4 | 2 | 24 | 1 | 0 | 13 |
+| 5 | 3 | 35 | 1 | 0 | 12 |
+| 6 | 2 | 16 | 1 | 0 | 26 |
+| 7 | 2 | 20 | 1 | 0 | 20 |
+| 8 | 20 | 207 | 92 | 0 | 195 |
+| 9 | 6 | 76 | 3 | 2 | 45 |
 | 10 | 13 | 141 | 33 | 5 | 1365 |
-| 11 | 16 | 185 | 0 | 4 | 0 |
-| 12 | 21 | 211 | 3 | 4 | 28 |
+| 11 | 16 | 185 | 3 | 4 | 96 |
+| 12 | 21 | 211 | 4 | 4 | 99 |
 
 ## Class 1 · Mathematics · English
 
@@ -69,7 +69,7 @@ Testing distinguishes structured study room records from the earlier reader and 
 | 40 | Longest - Shortest | — | — | — | — | — | — | — | Index only |
 | 41 | Tall - Short | — | — | — | — | — | — | — | Index only |
 | 42 | Tollest - Shortest | — | — | — | — | — | — | — | Index only |
-| 43 | Heavy - Light | — | — | — | — | — | — | — | Index only |
+| 43 | Heavy - Light | 4 | Draft | Draft | 4 | 10 | — | 1 | Data checks |
 | 44 | Near - Far | — | — | — | — | — | — | — | Index only |
 | 45 | Left - Right | — | — | — | — | — | — | — | Index only |
 | 46 | Less time - More time | — | — | — | — | — | — | — | Index only |
@@ -114,7 +114,7 @@ Testing distinguishes structured study room records from the earlier reader and 
 | 30 | Do you know Notes and Coins ? | — | — | — | — | — | — | — | Index only |
 | 31 | Let’s measure Length | — | — | — | — | — | — | — | Index only |
 | 32 | Let’s weigh | — | — | — | — | — | — | — | Index only |
-| 33 | Let’s measure Capacity | — | — | — | — | — | — | — | Index only |
+| 33 | Let’s measure Capacity | 6 | Draft | Draft | 4 | 10 | — | 1 | Data checks |
 | 34 | Managing Information | — | — | — | — | — | — | — | Index only |
 | 35 | Patterns | — | — | — | — | — | — | — | Index only |
 | 36 | Multiplication Preparation | — | — | — | — | — | — | — | Index only |
@@ -127,11 +127,75 @@ Testing distinguishes structured study room records from the earlier reader and 
 
 Contents pending. No chapter coverage confirmed.
 
+## Class 3 · Environmental Studies · Ahmadnagar District · English
+
+[Balbharati textbook](https://books.ebalbharati.in/pdfs/303000555.pdf) · mh-303000555 · Stream unspecified · Reachable 2026-12-28
+
+| Entry | Title | Solutions | Notes | Concepts | Written prompts | MCQs | Other quiz tasks | Papers | Test scope |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | Our Environment | 17 | Draft | Draft | 4 | 10 | — | 1 | Data checks |
+| 2 | So many kinds of animals ! | — | — | — | — | — | — | — | Index only |
+| 3 | Animal Shelters | — | — | — | — | — | — | — | Index only |
+| 4 | Directions and Maps | — | — | — | — | — | — | — | Index only |
+| 5 | Understanding Time | — | — | — | — | — | — | — | Index only |
+| 6 | Getting to Know the Place we Live in | — | — | — | — | — | — | — | Index only |
+| 7 | Our Village, Our City | — | — | — | — | — | — | — | Index only |
+| 8 | Our Need for Water | — | — | — | — | — | — | — | Index only |
+| 9 | Where does water come from ? | — | — | — | — | — | — | — | Index only |
+| 10 | More about Water | — | — | — | — | — | — | — | Index only |
+| 11 | Our Need for Air | — | — | — | — | — | — | — | Index only |
+| 12 | Our Need for Food | — | — | — | — | — | — | — | Index only |
+| 13 | Our Diet | — | — | — | — | — | — | — | Index only |
+| 14 | Inside the Kitchen ! | — | — | — | — | — | — | — | Index only |
+| 15 | Our Body | — | — | — | — | — | — | — | Index only |
+| 16 | Sensory Organs | — | — | — | — | — | — | — | Index only |
+| 17 | Pearly Teeth, Healthy Body | — | — | — | — | — | — | — | Index only |
+| 18 | My Family and Home | — | — | — | — | — | — | — | Index only |
+| 19 | My School | — | — | — | — | — | — | — | Index only |
+| 20 | Our Community Life | — | — | — | — | — | — | — | Index only |
+| 21 | Public Services for Community Life | — | — | — | — | — | — | — | Index only |
+| 22 | Who fulfils our needs ? | — | — | — | — | — | — | — | Index only |
+| 23 | Growing Up and Growing Old | — | — | — | — | — | — | — | Index only |
+| 24 | Our Clothes | — | — | — | — | — | — | — | Index only |
+| 25 | Changes in our Surroundings | — | — | — | — | — | — | — | Index only |
+| 26 | As we Go from the Third to the Fourth Standard | — | — | — | — | — | — | — | Index only |
+
 ## Class 4 · Mathematics · English
 
 [Balbharati textbook](https://books.ebalbharati.in/pdfs/403020004.pdf) · mh-403020004 · Stream unspecified · Reachable 2026-12-26
 
 Contents pending. No chapter coverage confirmed.
+
+## Class 4 · Environmental Studies · Part One · English
+
+[Balbharati textbook](https://books.ebalbharati.in/pdfs/403000541.pdf) · mh-403000541 · Stream unspecified · Reachable 2026-12-28
+
+| Entry | Title | Solutions | Notes | Concepts | Written prompts | MCQs | Other quiz tasks | Papers | Test scope |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | The Life Cycle of Animals | 13 | Draft | Draft | 4 | 10 | — | 1 | Data checks |
+| 2 | The Inter-relationships between Living Things | — | — | — | — | — | — | — | Index only |
+| 3 | Storage of Water | — | — | — | — | — | — | — | Index only |
+| 4 | Water Safe for Drinking | — | — | — | — | — | — | — | Index only |
+| 5 | Water for Every Household | — | — | — | — | — | — | — | Index only |
+| 6 | Variety in Food | — | — | — | — | — | — | — | Index only |
+| 7 | Food and Nutrition | — | — | — | — | — | — | — | Index only |
+| 8 | The Value of Food | — | — | — | — | — | — | — | Index only |
+| 9 | Air | — | — | — | — | — | — | — | Index only |
+| 10 | Clothes | — | — | — | — | — | — | — | Index only |
+| 11 | A Look inside the Body | — | — | — | — | — | — | — | Index only |
+| 12 | Home Remedies for Simple Illnesses | — | — | — | — | — | — | — | Index only |
+| 13 | Directions and Maps | — | — | — | — | — | — | — | Index only |
+| 14 | Maps and Symbols | — | — | — | — | — | — | — | Index only |
+| 15 | My District, My State | — | — | — | — | — | — | — | Index only |
+| 16 | Day and Night | — | — | — | — | — | — | — | Index only |
+| 17 | My Upbringing | — | — | — | — | — | — | — | Index only |
+| 18 | Changes in the Family and Neighbourhood | — | — | — | — | — | — | — | Index only |
+| 19 | My Delightful School | — | — | — | — | — | — | — | Index only |
+| 20 | I’ll be responsible and sensitive. | — | — | — | — | — | — | — | Index only |
+| 21 | Management of Community Life | — | — | — | — | — | — | — | Index only |
+| 22 | Transport and Communication | — | — | — | — | — | — | — | Index only |
+| 23 | Natural Disasters | — | — | — | — | — | — | — | Index only |
+| 24 | Are we endangering our environment ? | — | — | — | — | — | — | — | Index only |
 
 ## Class 5 · Mathematics · English
 
@@ -139,17 +203,116 @@ Contents pending. No chapter coverage confirmed.
 
 Contents pending. No chapter coverage confirmed.
 
+## Class 5 · Environmental Studies · Part One · English
+
+[Balbharati textbook](https://books.ebalbharati.in/pdfs/503000541.pdf) · mh-503000541 · Stream unspecified · Reachable 2026-12-28
+
+| Entry | Title | Solutions | Notes | Concepts | Written prompts | MCQs | Other quiz tasks | Papers | Test scope |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | Our Earth and Our Solar System | 12 | Draft | Draft | 4 | 10 | — | 1 | Data checks |
+| 2 | Motions of the Earth | — | — | — | — | — | — | — | Index only |
+| 3 | The Earth and its Living World | — | — | — | — | — | — | — | Index only |
+| 4 | Environmental Balance | — | — | — | — | — | — | — | Index only |
+| 5 | Family Values | — | — | — | — | — | — | — | Index only |
+| 6 | Rules Are for Everyone. | — | — | — | — | — | — | — | Index only |
+| 7 | Let us Solve our own Problems | — | — | — | — | — | — | — | Index only |
+| 8 | Public Facilities and My School | — | — | — | — | — | — | — | Index only |
+| 9 | Maps - our Companions | — | — | — | — | — | — | — | Index only |
+| 10 | Getting to Know India | — | — | — | — | — | — | — | Index only |
+| 11 | Our Home and Environment | — | — | — | — | — | — | — | Index only |
+| 12 | Food for All | — | — | — | — | — | — | — | Index only |
+| 13 | Methods of Preserving Food | — | — | — | — | — | — | — | Index only |
+| 14 | Transport | — | — | — | — | — | — | — | Index only |
+| 15 | Communication and Mass Media | — | — | — | — | — | — | — | Index only |
+| 16 | Water | — | — | — | — | — | — | — | Index only |
+| 17 | Clothes - our Necessity | — | — | — | — | — | — | — | Index only |
+| 18 | The Environment and Us | — | — | — | — | — | — | — | Index only |
+| 19 | Constituents of Food | — | — | — | — | — | — | — | Index only |
+| 20 | Our Emotional World | — | — | — | — | — | — | — | Index only |
+| 21 | Busy at Work - our Internal Organs | — | — | — | — | — | — | — | Index only |
+| 22 | Growth and Personality Development | — | — | — | — | — | — | — | Index only |
+| 23 | Infectious Diseases and how to Prevent them | — | — | — | — | — | — | — | Index only |
+| 24 | Substances, Objects and Energy | — | — | — | — | — | — | — | Index only |
+| 25 | Community Health and Hygiene | — | — | — | — | — | — | — | Index only |
+
+## Class 5 · Environmental Studies · Part Two · English
+
+[Balbharati textbook](https://books.ebalbharati.in/pdfs/503000542.pdf) · mh-503000542 · Stream unspecified · Reachable 2026-12-28
+
+| Entry | Title | Solutions | Notes | Concepts | Written prompts | MCQs | Other quiz tasks | Papers | Test scope |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | What is History? | — | — | — | — | — | — | — | Index only |
+| 2 | History and the Concept of ‘Time’ | — | — | — | — | — | — | — | Index only |
+| 3 | Life on Earth | — | — | — | — | — | — | — | Index only |
+| 4 | Evolution | — | — | — | — | — | — | — | Index only |
+| 5 | Evolution of Mankind | — | — | — | — | — | — | — | Index only |
+| 6 | Stone Age : Stone Tools | — | — | — | — | — | — | — | Index only |
+| 7 | From Shelters to Village-settlements | — | — | — | — | — | — | — | Index only |
+| 8 | Beginning of Settled Life | — | — | — | — | — | — | — | Index only |
+| 9 | Settled Life and Urban Civilization | — | — | — | — | — | — | — | Index only |
+| 10 | Historic Period | — | — | — | — | — | — | — | Index only |
+
 ## Class 6 · Mathematics · English
 
 [Balbharati textbook](https://books.ebalbharati.in/pdfs/603020004.pdf) · mh-603020004 · Stream unspecified · Reachable 2026-12-26
 
 Contents pending. No chapter coverage confirmed.
 
+## Class 6 · General Science · English
+
+[Balbharati textbook](https://books.ebalbharati.in/pdfs/603020012.pdf) · mh-603020012 · Stream unspecified · Reachable 2026-12-28
+
+| Entry | Title | Solutions | Notes | Concepts | Written prompts | MCQs | Other quiz tasks | Papers | Test scope |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | Natural Resources – Air, Water and Land | 26 | Draft | Draft | 4 | 10 | — | 1 | Data checks |
+| 2 | The Living World | — | — | — | — | — | — | — | Index only |
+| 3 | Diversity in Living Things and their Classification | — | — | — | — | — | — | — | Index only |
+| 4 | Disaster Management | — | — | — | — | — | — | — | Index only |
+| 5 | Substances in the Surroundings – Their States and Properties | — | — | — | — | — | — | — | Index only |
+| 6 | Substances in Daily Use | — | — | — | — | — | — | — | Index only |
+| 7 | Nutrition and Diet | — | — | — | — | — | — | — | Index only |
+| 8 | Our Skeletal System and the Skin | — | — | — | — | — | — | — | Index only |
+| 9 | Motion and Types of Motion | — | — | — | — | — | — | — | Index only |
+| 10 | Force and Types of Force | — | — | — | — | — | — | — | Index only |
+| 11 | Work and Energy | — | — | — | — | — | — | — | Index only |
+| 12 | Simple Machines | — | — | — | — | — | — | — | Index only |
+| 13 | Sound | — | — | — | — | — | — | — | Index only |
+| 14 | Light and the Formation of Shadows | — | — | — | — | — | — | — | Index only |
+| 15 | Fun with Magnets | — | — | — | — | — | — | — | Index only |
+| 16 | The Universe | — | — | — | — | — | — | — | Index only |
+
 ## Class 7 · Mathematics · English
 
 [Balbharati textbook](https://books.ebalbharati.in/pdfs/703020004.pdf) · mh-703020004 · Stream unspecified · Reachable 2026-12-26
 
 Contents pending. No chapter coverage confirmed.
+
+## Class 7 · General Science · English
+
+[Balbharati textbook](https://books.ebalbharati.in/pdfs/703020012.pdf) · mh-703020012 · Stream unspecified · Reachable 2026-12-28
+
+| Entry | Title | Solutions | Notes | Concepts | Written prompts | MCQs | Other quiz tasks | Papers | Test scope |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | The Living World : Adaptations and Classification | 20 | Draft | Draft | 4 | 10 | — | 1 | Data checks |
+| 2 | Plants : Structure and Function | — | — | — | — | — | — | — | Index only |
+| 3 | Properties of Natural Resources | — | — | — | — | — | — | — | Index only |
+| 4 | Nutrition in Living Organisms | — | — | — | — | — | — | — | Index only |
+| 5 | Food Safety | — | — | — | — | — | — | — | Index only |
+| 6 | Measurement of Physical Quantities | — | — | — | — | — | — | — | Index only |
+| 7 | Motion, Force and Work | — | — | — | — | — | — | — | Index only |
+| 8 | Static Electricity | — | — | — | — | — | — | — | Index only |
+| 9 | Heat | — | — | — | — | — | — | — | Index only |
+| 10 | Disaster Management | — | — | — | — | — | — | — | Index only |
+| 11 | Cell Structure and Micro-organisms | — | — | — | — | — | — | — | Index only |
+| 12 | The Muscular System and Digestive System in Human Beings | — | — | — | — | — | — | — | Index only |
+| 13 | Changes – Physical and Chemical | — | — | — | — | — | — | — | Index only |
+| 14 | Elements, Compounds and Mixtures | — | — | — | — | — | — | — | Index only |
+| 15 | Materials we Use | — | — | — | — | — | — | — | Index only |
+| 16 | Natural Resources | — | — | — | — | — | — | — | Index only |
+| 17 | Effects of Light | — | — | — | — | — | — | — | Index only |
+| 18 | Sound : Production of Sound | — | — | — | — | — | — | — | Index only |
+| 19 | Properties of a Magnetic Field | — | — | — | — | — | — | — | Index only |
+| 20 | In the World of Stars | — | — | — | — | — | — | — | Index only |
 
 ## Class 8 · Mathematics · Standard Eight · English
 
@@ -181,7 +344,7 @@ Contents pending. No chapter coverage confirmed.
 
 | Entry | Title | Solutions | Notes | Concepts | Written prompts | MCQs | Other quiz tasks | Papers | Test scope |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | Living World and Classification of Microbes | 2 | Draft | Draft | 2 | 2 | 3 | 4 | Data checks |
+| 1 | Living World and Classification of Microbes | 21 | Draft | Draft | 2 | 10 | 3 | 4 | Data checks |
 | 2 | Health and Diseases | 2 | Draft | Draft | 2 | 2 | 3 | 4 | Data checks |
 | 3 | Force and Pressure | 3 | Draft | Draft | 2 | 2 | 3 | 4 | Data checks |
 | 4 | Current Electricity and Magnetism | 2 | Draft | Draft | 2 | 2 | 3 | 4 | Data checks |
@@ -562,8 +725,8 @@ Contents pending. No chapter coverage confirmed.
 
 | Entry | Title | Solutions | Notes | Concepts | Written prompts | MCQs | Other quiz tasks | Papers | Test scope |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | Laws of Motion | — | Draft | Draft | 1 | 2 | — | — | Reader inventory |
-| 2 | Work and Energy | — | — | — | — | — | — | — | Index only |
+| 1 | Laws of Motion | 20 | Draft | Draft | 5 | 10 | — | 1 | Data checks |
+| 2 | Work and Energy | 25 | Draft | Draft | 4 | 10 | — | 1 | Data checks |
 | 3 | Current Electricity | — | — | — | — | — | — | — | Index only |
 | 4 | Measurement of Matter | — | — | — | — | — | — | — | Index only |
 | 5 | Acids, Bases and Salts | — | — | — | — | — | — | — | Index only |
@@ -908,7 +1071,7 @@ Contents pending. No chapter coverage confirmed.
 
 | Entry | Title | Solutions | Notes | Concepts | Written prompts | MCQs | Other quiz tasks | Papers | Test scope |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | Units and Measurements | — | Draft | Draft | 1 | 2 | — | — | Reader inventory |
+| 1 | Units and Measurements | 27 | Draft | Draft | 5 | 10 | — | 1 | Data checks |
 | 2 | Mathematical Methods | — | — | — | — | — | — | — | Index only |
 | 3 | Motion in a Plane | — | — | — | — | — | — | — | Index only |
 | 4 | Laws of Motion | — | — | — | — | — | — | — | Index only |
@@ -1014,7 +1177,7 @@ Contents pending. No chapter coverage confirmed.
 
 | Entry | Title | Solutions | Notes | Concepts | Written prompts | MCQs | Other quiz tasks | Papers | Test scope |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | Some Basic Concepts of Chemistry | — | Draft | Draft | 1 | 2 | — | — | Reader inventory |
+| 1 | Some Basic Concepts of Chemistry | 57 | Draft | Draft | 5 | 10 | — | 1 | Data checks |
 | 2 | Introduction to Analytical Chemistry | — | — | — | — | — | — | — | Index only |
 | 3 | Some Analytical Techniques | — | — | — | — | — | — | — | Index only |
 | 4 | Structure of Atom | — | — | — | — | — | — | — | Index only |
@@ -1069,7 +1232,7 @@ Contents pending. No chapter coverage confirmed.
 
 | Entry | Title | Solutions | Notes | Concepts | Written prompts | MCQs | Other quiz tasks | Papers | Test scope |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | Living World | — | — | — | — | — | — | — | Index only |
+| 1 | Living World | 12 | Draft | Draft | 4 | 10 | — | 1 | Data checks |
 | 2 | Systematics of Living Organisms | — | — | — | — | — | — | — | Index only |
 | 3 | Kingdom Plantae | — | — | — | — | — | — | — | Index only |
 | 4 | Kingdom Animalia | — | — | — | — | — | — | — | Index only |
@@ -1357,7 +1520,7 @@ Contents pending. No chapter coverage confirmed.
 
 | Entry | Title | Solutions | Notes | Concepts | Written prompts | MCQs | Other quiz tasks | Papers | Test scope |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | Solid State | — | — | — | — | — | — | — | Index only |
+| 1 | Solid State | 39 | Draft | Draft | 4 | 10 | — | 1 | Data checks |
 | 2 | Solutions | — | — | — | — | — | — | — | Index only |
 | 3 | Ionic Equilibria | — | — | — | — | — | — | — | Index only |
 | 4 | Chemical Thermodynamics | — | — | — | — | — | — | — | Index only |
@@ -1465,7 +1628,7 @@ Contents pending. No chapter coverage confirmed.
 
 | Entry | Title | Solutions | Notes | Concepts | Written prompts | MCQs | Other quiz tasks | Papers | Test scope |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | Rotational Dynamics | — | Draft | Draft | 4 | 12 | — | 1 | Data checks |
+| 1 | Rotational Dynamics | 32 | Draft | Draft | 4 | 12 | — | 1 | Data checks |
 | 2 | Mechanical Properties of Fluids | — | — | — | — | — | — | — | Index only |
 | 3 | Kinetic Theory of Gases and Radiation | — | — | — | — | — | — | — | Index only |
 | 4 | Thermodynamics | — | — | — | — | — | — | — | Index only |

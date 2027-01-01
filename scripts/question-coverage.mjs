@@ -217,9 +217,23 @@ for (const [scienceId, units] of sciences)
       exercise: 'Exercise',
       source: read('resources').find((b) => b.id === scienceId).url + '#page=' + s.page,
     })
+const crossGrade = read('mhExerciseIndex')
+const refs = new Map()
+for (const row of crossGrade) {
+  const url = read('resources').find((r) => r.id === row.book).url
+  const pages = Object.entries(row.pages).flatMap(([p, count]) => Array(count).fill(url + '#page=' + p))
+  assert.equal(pages.length, row.questions.length)
+  const g = group({ ...row, source: pages[0] })
+  assert(!refs.has(g))
+  const targets = new Map(row.questions.map((id, i) => [id, pages[i]]))
+  assert.equal(targets.size, row.questions.length)
+  refs.set(g, targets)
+}
 for (const a of [...old.solutions, ...extra.solutions, ...ssc.solutions]) {
   const g = group(a)
   assert(!g.mapped.includes(a.question), JSON.stringify(a))
+  if (refs.has(g))
+    assert.equal(a.source, refs.get(g).get(a.question), JSON.stringify([a.book, a.chapter, a.question]))
   g.mapped.push(a.question)
 }
 const exercises = [...groups.values()]
@@ -228,28 +242,34 @@ for (const g of exercises) {
     sciences.has(g.book) && g.exercise === 'Exercise'
       ? sciences.get(g.book).find((s) => s.chapter === g.chapter)?.shape
       : inventories[g.book]?.[g.exercise]
-  if (!shape) continue
-  const expected = shape.flatMap((n, i) =>
-    n === 0
-      ? [String(i + 1)]
-      : (Array.isArray(n) ? n : Array.from({ length: n }, (_, j) => j + 1)).map(
-          (k) => i + 1 + ' (' + (Array.isArray(k) ? k.join(') (') : k) + ')',
-        ),
-  )
+  if (!shape && !refs.has(g)) continue
+  const expected = refs.has(g)
+    ? [...refs.get(g).keys()]
+    : shape.flatMap((n, i) =>
+        n === 0
+          ? [String(i + 1)]
+          : (Array.isArray(n) ? n : Array.from({ length: n }, (_, j) => j + 1)).map(
+              (k) => i + 1 + ' (' + (Array.isArray(k) ? k.join(') (') : k) + ')',
+            ),
+      )
   for (const q of g.mapped) assert(expected.includes(q), g.exercise + ' ' + q)
   g.missing = expected.filter((q) => !g.mapped.includes(q))
   g.mapped = expected.filter((q) => g.mapped.includes(q))
 }
 assert.equal(
   exercises.filter((g) => g.missing !== null).length,
-  Object.keys(parts).length + Object.keys(geometry).length + science.length + scienceII.length,
+  Object.keys(parts).length +
+    Object.keys(geometry).length +
+    science.length +
+    scienceII.length +
+    refs.size,
 )
 fs.writeFileSync(
   'QUESTION_COVERAGE.json',
   JSON.stringify(
     {
       scope:
-        'Indexed SSC sets and exercises with answers. null means full question inventory unknown. An empty missing list covers numbered items only. In-text activities, session applicability and educator review pending.',
+        'Indexed Maharashtra sets and exercises with answers. null means full question inventory unknown. An empty missing list covers numbered items only. In-text activities, session applicability and educator review pending.',
       exercises,
     },
     null,

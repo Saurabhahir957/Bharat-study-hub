@@ -1,4 +1,4 @@
-# Content coverage · 2026-12-28
+# Content coverage · 2027-01-01
 
 The catalogue counts links. It does not count every document a destination may contain. Reachable means the live check returned a nonempty HTTP 200 response. The other statuses need manual confirmation. No record implies comprehensive syllabus coverage, recognition today, or independent teacher approval.
 
@@ -6,7 +6,7 @@ The catalogue counts links. It does not count every document a destination may c
 
 - 50 board directory entries. Portal checks include 28 Reachable, 2 Redirect, 18 Robots check inconclusive, 1 Restricted, 1 Pending.
 
-- 1485 publisher resource listings across 44 specific boards plus general and competitive resources. Checks include 62 Robots check inconclusive, 423 Reachable, 1 Redirect, 997 Not checked, 2 Pending.
+- 1491 publisher resource listings across 44 specific boards plus general and competitive resources. Checks include 62 Robots check inconclusive, 429 Reachable, 1 Redirect, 997 Not checked, 2 Pending.
 
 - 57 standard reader lessons with one worked example, a written exercise and a formula or equation each. 128 original chapter MCQs also power the flashcards. 7 exam guides include 84 additional MCQs. Timed practice reuses these banks.
 
@@ -14,17 +14,17 @@ The catalogue counts links. It does not count every document a destination may c
 
 - 1272 references transcribed from official CBSE indexes include 137 curriculum references, 570 sample papers and 565 marking schemes. Individual availability is tracked separately.
 
-- 961 indexed contents entries across 75 books including 70 Balbharati editions, 4 NCERT indexes and a Tamil Nadu textbook. Entries include literary units and parallel media. Session applicability is unconfirmed.
+- 1082 indexed contents entries across 81 books including 76 Balbharati editions, 4 NCERT indexes and a Tamil Nadu textbook. Entries include literary units and parallel media. Session applicability is unconfirmed.
 
-- 2 additional broken references suppressed. 160 distinct tagged subject labels including spelling and course variants. 57 printable mini papers reuse the chapter exercises.
+- 2 additional broken references suppressed. 163 distinct tagged subject labels including spelling and course variants. 57 printable mini papers reuse the chapter exercises.
 
 ## Maharashtra study room
 
-83 textbook editions · 906 indexed headings · 140 headings with a guide or reader lesson · 140 with quizzes · 542 four-option questions · 1577 worked answers · 131 with practice papers · 0 authenticated previous year questions. See [per-edition matrix](SUBJECT_MATRIX.json). Totals include reader materials and overlap the breakdown below.
+89 textbook editions · 1027 indexed headings · 150 headings with a guide or reader lesson · 150 with quizzes · 680 four-option questions · 1906 worked answers · 144 with practice papers · 0 authenticated previous year questions. See [per-edition matrix](SUBJECT_MATRIX.json). Totals include reader materials and overlap the breakdown below.
 
 Class 10 English mathematics · 13 guides, 72 MCQs. See PROGRESS.json for selected answers and papers. Educator review pending.
 
-92 Class 8 guides, 157 selected textbook solutions, 184 MCQs, 276 other interactive prompts and 184 written questions in 129 arrangements in the original Class 8 collection. See MH_TRACKER.md for combined totals. These are separate from the standard reader and exam counts below.
+92 Class 8 guides, 176 selected textbook solutions, 192 MCQs, 276 other interactive prompts and 184 written questions in 129 arrangements in the original Class 8 collection. See MH_TRACKER.md for combined totals. These are separate from the standard reader and exam counts below.
 
 ## Board coverage
 
@@ -35,7 +35,7 @@ Grade shortcuts are provisional. The grade, stream and language of an individual
 | CBSE | National | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12 | 1305 | 280 | 19 | English, Hindi |
 | CISCE | National | 10, 12 | 3 | 2 | 0 | English |
 | NIOS | National | 10, 12 | 4 | 3 | 0 | English, Hindi |
-| MSBSHSE | Maharashtra | 9, 10, 11, 12 | 86 | 86 | 15 | Marathi, Hindi, English, Urdu, Gujarati, Kannada, Telugu, Tamil, Bengali, Sindhi |
+| MSBSHSE | Maharashtra | 9, 10, 11, 12 | 92 | 92 | 15 | Marathi, Hindi, English, Urdu, Gujarati, Kannada, Telugu, Tamil, Bengali, Sindhi |
 | UPMSP | Uttar Pradesh | 9, 10, 11, 12 | 5 | 5 | 0 | Hindi |
 | BSEB | Bihar | 10, 12 | 4 | 4 | 0 | Hindi, English |
 | RBSE | Rajasthan | 10, 12 | 4 | 0 | 0 | Hindi |
@@ -91,7 +91,7 @@ Grade shortcuts are provisional. The grade, stream and language of an individual
 | mh-903000608 · Mathematics · I · English | 9 | English | 7 | 2 |
 | mh-903010491 · History and Political Science · English | 9 | English | 10 | 0 |
 | mh-903020011 · Geography · English | 9 | English | 12 | 0 |
-| mh-903020456 · Science and Technology · English | 9 | English | 18 | 1 |
+| mh-903020456 · Science and Technology · English | 9 | English | 18 | 3 |
 | mh-903030024 · English · Kumarbharati · English | 9 | English | 20 | 0 |
 | mh-1001000608 · Mathematics · I · Marathi | 10 | Marathi | 6 | 1 |
 | mh-1001000609 · Mathematics · II · Marathi | 10 | Marathi | 6 | 0 |
@@ -110,16 +110,16 @@ Grade shortcuts are provisional. The grade, stream and language of an individual
 | mh-1103010011 · Geography · English | 11 | English | 9 | 0 |
 | mh-1103010503 · Political Science · English | 11 | English | 10 | 0 |
 | mh-1103020029 · Economics · English | 11 | English | 10 | 0 |
-| mh-1103020415 · Physics · English | 11 | English | 14 | 1 |
+| mh-1103020415 · Physics · English | 11 | English | 14 | 2 |
 | mh-1103020417 · Secretarial Practice · English | 11 | English | 12 | 0 |
 | mh-1103020422 · Co-operation · English | 11 | English | 10 | 0 |
 | mh-1103020423 · Mathematics and Statistics · I · English | 11 | English | 9 | 0 |
 | mh-1103020424 · Mathematics and Statistics · II · English | 11 | English | 9 | 0 |
 | mh-1103020425 · Accountancy · Book-keeping & Accountancy · English | 11 | English | 10 | 1 |
-| mh-1103030414 · Chemistry · English | 11 | English | 16 | 1 |
+| mh-1103030414 · Chemistry · English | 11 | English | 16 | 2 |
 | mh-1103030418 · Mathematics and Statistics · I · English | 11 | English | 9 | 0 |
 | mh-1103030419 · Mathematics and Statistics · II · English | 11 | English | 9 | 0 |
-| mh-1103030421 · Biology · English | 11 | English | 16 | 0 |
+| mh-1103030421 · Biology · English | 11 | English | 16 | 1 |
 | mh-1103040026 · English · Yuvakbharati · English | 11 | English | 21 | 0 |
 | mh-1201010503 · Political Science · Marathi | 12 | Marathi | 6 | 0 |
 | mh-1201020416 · Organisation of Commerce and Management · Marathi | 12 | Marathi | 8 | 0 |
@@ -135,7 +135,7 @@ Grade shortcuts are provisional. The grade, stream and language of an individual
 | mh-1203020423 · Mathematics and Statistics · I · English | 12 | English | 7 | 1 |
 | mh-1203020424 · Mathematics and Statistics · II · English | 12 | English | 8 | 0 |
 | mh-1203020425 · Accountancy · Book-keeping & Accountancy · English | 12 | English | 10 | 0 |
-| mh-1203030414 · Chemistry · English | 12 | English | 16 | 0 |
+| mh-1203030414 · Chemistry · English | 12 | English | 16 | 1 |
 | mh-1203030418 · Mathematics and Statistics · I · English | 12 | English | 8 | 0 |
 | mh-1203030419 · Mathematics and Statistics · II · English | 12 | English | 8 | 0 |
 | mh-1203030421 · Biology · English | 12 | English | 15 | 1 |
@@ -158,10 +158,16 @@ Grade shortcuts are provisional. The grade, stream and language of an individual
 | mh-801020012 · सामान्य विज्ञान | 8 | Marathi | 19 | 0 |
 | mh-802020012 · सामान्य विज्ञान | 8 | Hindi | 19 | 0 |
 | mh-801020001 · मराठी बालभारती | 8 | Marathi | 21 | 0 |
-| mh-103030004 · Mathematics | 1 | English | 48 | 0 |
-| mh-203030004 · Mathematics | 2 | English | 38 | 2 |
+| mh-103030004 · Mathematics | 1 | English | 48 | 1 |
+| mh-203030004 · Mathematics | 2 | English | 38 | 3 |
 | mh-801020011 · भूगोल | 8 | Marathi | 10 | 0 |
 | mh-801000584 · इतिहास व नागरिकशास्त्र | 8 | Marathi | 20 | 0 |
+| mh-303000555 · Environmental Studies · Ahmadnagar District | 3 | English | 26 | 1 |
+| mh-403000541 · Environmental Studies · Part One | 4 | English | 24 | 1 |
+| mh-503000541 · Environmental Studies · Part One | 5 | English | 25 | 1 |
+| mh-503000542 · Environmental Studies · Part Two | 5 | English | 10 | 0 |
+| mh-603020012 · General Science | 6 | English | 16 | 1 |
+| mh-703020012 · General Science | 7 | English | 20 | 1 |
 
 ## Class and subject coverage
 
@@ -231,7 +237,7 @@ Publisher filters indicate possible media in a collection, not availability of e
 
 | Medium | Publisher listings | Original lessons |
 | --- | --- | --- |
-| English | 131 | 55 |
+| English | 137 | 55 |
 | Hindi | 79 | 1 |
 | Marathi | 12 | 1 |
 | Gujarati | 2 | 0 |
@@ -1749,3 +1755,9 @@ An absent cell means unknown or collection-wide. References are link-only. The s
 | mh-503020004 | MSBSHSE | 5 | — | Mathematics | English | — | textbooks | Reachable |
 | mh-603020004 | MSBSHSE | 6 | — | Mathematics | English | — | textbooks | Reachable |
 | mh-703020004 | MSBSHSE | 7 | — | Mathematics | English | — | textbooks | Reachable |
+| mh-303000555 | MSBSHSE | 3 | — | Environmental Studies · Ahmadnagar District | English | — | textbooks | Reachable |
+| mh-403000541 | MSBSHSE | 4 | — | Environmental Studies · Part One | English | — | textbooks | Reachable |
+| mh-503000541 | MSBSHSE | 5 | — | Environmental Studies · Part One | English | — | textbooks | Reachable |
+| mh-503000542 | MSBSHSE | 5 | — | Environmental Studies · Part Two | English | — | textbooks | Reachable |
+| mh-603020012 | MSBSHSE | 6 | — | General Science | English | — | textbooks | Reachable |
+| mh-703020012 | MSBSHSE | 7 | — | General Science | English | — | textbooks | Reachable |

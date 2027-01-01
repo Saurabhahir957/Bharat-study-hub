@@ -1,5 +1,11 @@
 # Maharashtra release · 26 December 2026
 
+## Science and measurement · 2027-01-01
+
+Two isolated dry runs passed before applying each backed-up import. Existing expansion records and prior grade 8 answers were compared with 3149f93 and retained. TypeScript and staged production build passed. See tests/grade-science.mjs for exercise order, numeric regression, diagram and print checks. Passed npm run lint, npm run test:data (local database fixtures), npm run test:study, node tests/science.mjs, node tests/ssc-inventory.mjs, node tests/mh-content.mjs, node tests/inventory.mjs, npm run test:seo and node tests/grade-science.mjs. Chromium opened 16 selected lessons across grades 1–12 and checked mobile width, mapped answer counts and nine diagram placements. The 172-page combined print export contained the beginning of every new answer and no blank pages.
+
+Passed npm test (167 routes and 6,310 internal link checks) and node tests/mh-ui.mjs (12 grades at four widths). A visual inspection exposed collapsed SVG coordinates with reduced motion enabled. Scoped transform suppression to hover effects, rebuilt and reran the grade export with distinct-label position checks. The first expansion run timed out on navigation during the rebuild. Rerun with a 45-second navigation limit.
+
 ## Class 10 Science and Technology II · English
 
 Both isolated content imports succeeded before application. node tests/science.mjs checked the exact PDF page for every Science II answer, ordered chapter mappings, MCQ prompt uniqueness, marks totals and solar panel calculation. Compared all earlier expansion records with 9ede571 and confirmed preservation. Build via sh scripts/build-preview.sh passed typecheck and rendered 167 routes plus the error page. Local Chromium generated a 134-page export, with every Part II answer prefix present and no blank pages.

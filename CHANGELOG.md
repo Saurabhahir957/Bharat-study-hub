@@ -1,5 +1,9 @@
 # Changelog
 
+## Science and measurement · 2027-01-01
+
+Added 329 worked responses, 13 guides, 138 four-option questions, 13 practice papers and nine original illustrations. Introduced exercise page checks across grades. Existing grade 10 material retained.
+
 ## Class 10 Science and Technology II · English
 
 Added SSC Science II exercise inventory, 253 original responses, 100 MCQs, ten notes, 40 written questions in ten marked practice papers, and 16 diagram placements. Separated identically named exercises by volume and chapter.

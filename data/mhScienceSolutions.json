@@ -3,6 +3,71 @@
     "book": "mh8-science",
     "chapter": 1,
     "exercise": "Exercises",
+    "question": "1",
+    "prompt": "How are microbes grouped in Whittaker’s system?",
+    "answer": "Bacteria belong to Monera. Protozoa and many single-celled algae belong to Protista. Yeasts and moulds belong to Fungi.",
+    "steps": [
+      "First distinguish prokaryotic cells from cells with a membrane-bound nucleus. The former belong to Monera in this model.",
+      "For eukaryotes consider organisation and nutrition. Many larger multicellular algae are placed with plants in this school scheme. Algae do not all form a single natural lineage."
+    ],
+    "source": "https://ebooks.ebalbharati.in/pdfs/803020012.pdf#page=15"
+  },
+  {
+    "book": "mh8-science",
+    "chapter": 1,
+    "exercise": "Exercises",
+    "question": "2",
+    "prompt": "How should the branches of the five-kingdom chart be completed?",
+    "answer": "Living organisms → prokaryotes (Monera) or eukaryotes (Protista, Fungi, Plantae and Animalia).",
+    "steps": [
+      "Place unicellular prokaryotes on one branch and mainly unicellular protists on the eukaryotic side.",
+      "In the simplified multicellular branch add plants, animals and fungi. Note the exception of unicellular yeast. Nutrition helps separate the groups."
+    ],
+    "source": "https://ebooks.ebalbharati.in/pdfs/803020012.pdf#page=15"
+  },
+  {
+    "book": "mh8-science",
+    "chapter": 1,
+    "exercise": "Exercises",
+    "question": "3",
+    "prompt": "Pair each group with the organism or cell feature in the matching list.",
+    "answer": "Fungi — Candida. Protozoa — Amoeba. Virus — bacteriophage. Algae — Chlorella. Bacteria — prokaryotic.",
+    "steps": [
+      "Candida is a yeast. Amoeba is a single-celled protist and Chlorella is a green alga.",
+      "A bacteriophage is a virus associated with bacteria. Bacterial cells lack a membrane-bound nucleus."
+    ],
+    "source": "https://ebooks.ebalbharati.in/pdfs/803020012.pdf#page=15"
+  },
+  {
+    "book": "mh8-science",
+    "chapter": 1,
+    "exercise": "Exercises",
+    "question": "4 (a)",
+    "prompt": "Is it fair to describe all lactobacilli as harmful?",
+    "answer": "False. Many are useful.",
+    "steps": [
+      "Lactobacilli are bacteria. Members of a microbial group can have different roles.",
+      "For example, lactic acid bacteria contribute to the sour taste of curd."
+    ],
+    "source": "https://ebooks.ebalbharati.in/pdfs/803020012.pdf#page=15"
+  },
+  {
+    "book": "mh8-science",
+    "chapter": 1,
+    "exercise": "Exercises",
+    "question": "4 (b)",
+    "prompt": "Is chitin a component of the fungal cell wall?",
+    "answer": "True. Many fungal walls contain chitin.",
+    "steps": [
+      "The cell wall supports the cell outside the membrane.",
+      "Chitin is a structural carbohydrate. It is one wall component alongside others such as glucans."
+    ],
+    "source": "https://ebooks.ebalbharati.in/pdfs/803020012.pdf#page=15"
+  },
+  {
+    "book": "mh8-science",
+    "chapter": 1,
+    "exercise": "Exercises",
     "question": "4 (c)",
     "prompt": "How does an amoeba move?",
     "answer": "An amoeba can move using pseudopodia.",
@@ -16,12 +81,194 @@
     "book": "mh8-science",
     "chapter": 1,
     "exercise": "Exercises",
+    "question": "4 (e)",
+    "prompt": "Does the chapter associate a tomato wilt disease with a virus?",
+    "answer": "True for a viral example such as tomato spotted wilt. Wilting alone does not identify a cause.",
+    "steps": [
+      "The text refers to viral disease of tomato.",
+      "Fungal or bacterial disease and water shortage can also cause wilt. Avoid generalising from the symptom."
+    ],
+    "source": "https://ebooks.ebalbharati.in/pdfs/803020012.pdf#page=15"
+  },
+  {
+    "book": "mh8-science",
+    "chapter": 1,
+    "exercise": "Exercises",
+    "question": "5 (a)",
+    "prompt": "Why is the five-kingdom system useful compared with just plants and animals?",
+    "answer": "It distinguishes cell types, levels of organisation and ways of obtaining food.",
+    "steps": [
+      "A bacterium without a membrane-bound nucleus is separated from a nucleated protist.",
+      "Fungi absorb food rather than making it like green plants. Giving them a separate kingdom recognises that difference."
+    ],
+    "source": "https://ebooks.ebalbharati.in/pdfs/803020012.pdf#page=15"
+  },
+  {
+    "book": "mh8-science",
+    "chapter": 1,
+    "exercise": "Exercises",
+    "question": "5 (b)",
+    "prompt": "Summarise the features of viruses.",
+    "answer": "Viruses are non-cellular particles with genetic material inside a protein coat. They rely on host cells to reproduce.",
+    "steps": [
+      "A virus has DNA or RNA as its genome. Some also have an outer envelope.",
+      "It has no independent cellular metabolism. This is why it lies outside the five kingdoms of cells."
+    ],
+    "source": "https://ebooks.ebalbharati.in/pdfs/803020012.pdf#page=15"
+  },
+  {
+    "book": "mh8-science",
+    "chapter": 1,
+    "exercise": "Exercises",
     "question": "5 (c)",
     "prompt": "How do fungi feed?",
     "answer": "Fungi absorb dissolved nutrients from their surroundings.",
     "steps": [
       "Fungi cannot make sugars by photosynthesis. Many release enzymes that digest food outside their cells.",
       "They absorb smaller molecules. Some obtain them from dead matter and act as decomposers, while others live with or on other organisms."
+    ],
+    "source": "https://ebooks.ebalbharati.in/pdfs/803020012.pdf#page=15"
+  },
+  {
+    "book": "mh8-science",
+    "chapter": 1,
+    "exercise": "Exercises",
+    "question": "5 (d)",
+    "prompt": "What belongs to Monera in the school classification?",
+    "answer": "Prokaryotes such as bacteria, including cyanobacteria, and archaea in this historical scheme.",
+    "steps": [
+      "Their cells lack a nucleus surrounded by a membrane.",
+      "Modern classification separates Bacteria and Archaea, so the answer depends on the named system."
+    ],
+    "source": "https://ebooks.ebalbharati.in/pdfs/803020012.pdf#page=15"
+  },
+  {
+    "book": "mh8-science",
+    "chapter": 1,
+    "exercise": "Exercises",
+    "question": "6 (a)",
+    "prompt": "Which entity lacks a cellular membrane, nucleus and organelles?",
+    "answer": "A virus.",
+    "steps": [
+      "A bacterium lacks a true nucleus but has a cell membrane.",
+      "A viral envelope, where present, is not the plasma membrane of a functioning cell."
+    ],
+    "source": "https://ebooks.ebalbharati.in/pdfs/803020012.pdf#page=15"
+  },
+  {
+    "book": "mh8-science",
+    "chapter": 1,
+    "exercise": "Exercises",
+    "question": "6 (b)",
+    "prompt": "What term applies to cells with a true nucleus and membrane-bound organelles?",
+    "answer": "Eukaryotic cells.",
+    "steps": [
+      "A membrane encloses the nucleus.",
+      "This feature is shared by protists, plants, animals and fungi."
+    ],
+    "source": "https://ebooks.ebalbharati.in/pdfs/803020012.pdf#page=15"
+  },
+  {
+    "book": "mh8-science",
+    "chapter": 1,
+    "exercise": "Exercises",
+    "question": "6 (c)",
+    "prompt": "What feeds on decaying material by absorption?",
+    "answer": "A saprotroph, for example a mould.",
+    "steps": [
+      "The clue describes a way of obtaining food.",
+      "Many fungi break down dead matter and absorb simpler substances."
+    ],
+    "source": "https://ebooks.ebalbharati.in/pdfs/803020012.pdf#page=15"
+  },
+  {
+    "book": "mh8-science",
+    "chapter": 1,
+    "exercise": "Exercises",
+    "question": "6 (d)",
+    "prompt": "Which group is commonly described as reproducing by simple cell division?",
+    "answer": "Bacteria are the expected example.",
+    "steps": [
+      "One cell divides into two in binary fission.",
+      "This clue is not unique. Some unicellular protists also divide."
+    ],
+    "source": "https://ebooks.ebalbharati.in/pdfs/803020012.pdf#page=15"
+  },
+  {
+    "book": "mh8-science",
+    "chapter": 1,
+    "exercise": "Exercises",
+    "question": "6 (e)",
+    "prompt": "Which agent makes copies of itself only with a host cell?",
+    "answer": "A virus is the likely intended answer.",
+    "steps": [
+      "The word replica points to viral replication.",
+      "Copying alone is not a unique clue. Dependence on a host cell distinguishes the example."
+    ],
+    "source": "https://ebooks.ebalbharati.in/pdfs/803020012.pdf#page=15"
+  },
+  {
+    "book": "mh8-science",
+    "chapter": 1,
+    "exercise": "Exercises",
+    "question": "6 (f)",
+    "prompt": "What green organism lacks distinct roots, stems and leaves in this example?",
+    "answer": "A green alga such as Chlorella.",
+    "steps": [
+      "Chlorophyll gives the green colour.",
+      "A single cell performs the functions of the whole organism without separate organs."
+    ],
+    "source": "https://ebooks.ebalbharati.in/pdfs/803020012.pdf#page=15"
+  },
+  {
+    "book": "mh8-science",
+    "chapter": 1,
+    "exercise": "Exercises",
+    "question": "7 (a)",
+    "prompt": "How can you illustrate common bacterial shapes?",
+    "answer": "Label a sphere coccus, a rod bacillus, a comma vibrio and a spiral spirillum.",
+    "steps": [
+      "Draw four outlines at a similar scale and leave room for labels.",
+      "Check the distinction between one curved rod and a shape with several turns."
+    ],
+    "source": "https://ebooks.ebalbharati.in/pdfs/803020012.pdf#page=15"
+  },
+  {
+    "book": "mh8-science",
+    "chapter": 1,
+    "exercise": "Exercises",
+    "question": "7 (b)",
+    "prompt": "What should a labelled sketch of Paramecium show?",
+    "answer": "Show cilia, oral groove, nucleus, food vacuoles and contractile vacuoles.",
+    "steps": [
+      "Draw a slipper-like outline with many short hair-like cilia and an indentation along one side.",
+      "Place the nucleus inside and distinguish the water-regulating contractile vacuoles from food vacuoles."
+    ],
+    "source": "https://ebooks.ebalbharati.in/pdfs/803020012.pdf#page=15"
+  },
+  {
+    "book": "mh8-science",
+    "chapter": 1,
+    "exercise": "Exercises",
+    "question": "7 (c)",
+    "prompt": "Which parts belong on a typical tailed bacteriophage sketch?",
+    "answer": "Label the head, genetic material, tail, base plate and tail fibres.",
+    "steps": [
+      "Outline a polygonal protein head around the genetic material.",
+      "Below it show the tail ending in a plate with projecting fibres. This is one phage shape, not the form of every virus."
+    ],
+    "source": "https://ebooks.ebalbharati.in/pdfs/803020012.pdf#page=15"
+  },
+  {
+    "book": "mh8-science",
+    "chapter": 1,
+    "exercise": "Exercises",
+    "question": "8",
+    "prompt": "How can the examples be ordered by increasing size?",
+    "answer": "A possible order is a small virus, a typical bacterium, a yeast cell and a large multicellular alga.",
+    "steps": [
+      "Compare named examples using one unit. A typical virus is smaller than most bacterial cells.",
+      "Fungi and algae each vary enormously in size. There is no universal size order for all members of the four groups."
     ],
     "source": "https://ebooks.ebalbharati.in/pdfs/803020012.pdf#page=15"
   },

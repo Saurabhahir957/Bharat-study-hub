@@ -6,7 +6,7 @@ const resources = read('resources'),
 const books = [...read('mh8books').map((b) => ({ ...b, grade: 8 })), ...read('mhOtherBooks')]
 const ids = new Set(),
   links = new Set()
-for (const { id, title, subject, grade, medium, url, units, evidence } of books) {
+for (const { id, title, subject, grade, medium, url, units, evidence, verified } of books) {
   assert(!ids.has(id) && !links.has(url), id)
   ids.add(id)
   links.add(url)
@@ -30,7 +30,7 @@ for (const { id, title, subject, grade, medium, url, units, evidence } of books)
     exam: '',
     chapter: '',
     license: 'Link only',
-    verified: '2026-12-26',
+    verified: verified ?? '2026-12-26',
     review: evidence,
     availability: 'See link audit',
   }

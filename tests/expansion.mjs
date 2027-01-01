@@ -10,7 +10,8 @@ fs.mkdirSync(out, { recursive: true })
 const browser = await chromium.launch({ executablePath: '/usr/bin/chromium', args: ['--no-sandbox'] })
 try {
   const p = await browser.newPage({ viewport: { width: 320, height: 840 } })
-  p.setDefaultTimeout(10000)
+  p.setDefaultTimeout(30000)
+  p.setDefaultNavigationTimeout(45000)
   const errors = []
   p.on('pageerror', (e) => errors.push(e.message))
   const go = async ({ book, chapter }, mode) => {

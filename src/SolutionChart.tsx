@@ -1,3 +1,4 @@
+import SchoolFigures from './SchoolFigures'
 import ScienceTwoFigures from './ScienceTwoFigures'
 import ScienceFigures from './ScienceFigures'
 import type { Exercise } from './mhTypes'
@@ -39,7 +40,7 @@ export default function SolutionChart({ item }: { item: Exercise }) {
   if (item.book === 'mh-1003000270') return <ScienceTwoFigures item={item} />
   if (item.book === 'mh-1003000265') return <ScienceFigures item={item} />
   if (item.book === 'mh-1003000609') return <Geometry item={item} />
-  if (item.book !== 'mh-1003000608' || item.chapter !== 6) return null
+  if (item.book !== 'mh-1003000608' || item.chapter !== 6) return <SchoolFigures item={item} />
   const dataset =
     item.exercise === 'Practice Set 6.6'
       ? practice[item.question]

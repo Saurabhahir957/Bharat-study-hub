@@ -6,7 +6,7 @@
   },
   "mh-903020456": {
     "key": "mh-903020456",
-    "chapters": 1,
+    "chapters": 2,
     "volumes": 1
   },
   "mh-1001000608": {
@@ -59,6 +59,11 @@
     "chapters": 1,
     "volumes": 1
   },
+  "mh-1103030421": {
+    "key": "mh-1103030421",
+    "chapters": 1,
+    "volumes": 1
+  },
   "mh-1203010011": {
     "key": "mh-1203010011",
     "chapters": 1,
@@ -76,6 +81,11 @@
   },
   "mh-1203020424": {
     "key": "mh-1203020423",
+    "chapters": 1,
+    "volumes": 1
+  },
+  "mh-1203030414": {
+    "key": "mh-1203030414",
     "chapters": 1,
     "volumes": 1
   },
@@ -119,9 +129,39 @@
     "chapters": 8,
     "volumes": 1
   },
+  "mh-103030004": {
+    "key": "mh-103030004",
+    "chapters": 1,
+    "volumes": 1
+  },
   "mh-203030004": {
     "key": "mh-203030004",
-    "chapters": 2,
+    "chapters": 3,
+    "volumes": 1
+  },
+  "mh-303000555": {
+    "key": "mh-303000555",
+    "chapters": 1,
+    "volumes": 1
+  },
+  "mh-403000541": {
+    "key": "mh-403000541",
+    "chapters": 1,
+    "volumes": 1
+  },
+  "mh-503000541": {
+    "key": "mh-503000541",
+    "chapters": 1,
+    "volumes": 1
+  },
+  "mh-603020012": {
+    "key": "mh-603020012",
+    "chapters": 1,
+    "volumes": 1
+  },
+  "mh-703020012": {
+    "key": "mh-703020012",
+    "chapters": 1,
     "volumes": 1
   }
 }

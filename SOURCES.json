@@ -201,7 +201,8 @@
           "English"
         ],
         "rights": "Publisher link only",
-        "scope": "Chapters 1–2. Selected activities, PDF pages 12–15"
+        "scope": "Chapters 1–2. Selected activities, PDF pages 12–15 Chapter 33, PDF pages 72, 73. Independent responses. Teacher review pending.",
+        "reviewed": "2027-01-01"
       },
       {
         "id": "mh-903000608",
@@ -227,7 +228,8 @@
           "English"
         ],
         "rights": "Publisher link only",
-        "scope": "Chapter 1 catalogue match for original practice. No exercise alignment claimed."
+        "scope": "Chapter 1 catalogue match for original practice. No exercise alignment claimed. Chapter 1, PDF pages 33, 34, 35. Independent responses. Teacher review pending.",
+        "reviewed": "2027-01-01"
       },
       {
         "id": "mh8-math",
@@ -269,6 +271,174 @@
         "rights": "Publisher link only. Original diagrams, prompts, answers and practice material.",
         "reviewed": "2026-12-28",
         "scope": "Balbharati Science and Technology Part II, Standard Ten, English. PDF page 3 records approval from 2018–19. Current session applicability and educator review pending. Chapter-end exercise pages in order (PDF numbering) 20–21, 31, 44–45, 56, 69–70, 85–86, 96–97, 109–110, 118 and 129–130."
+      },
+      {
+        "id": "mh-103030004",
+        "title": "Mathematics",
+        "url": "https://books.ebalbharati.in/pdfs/103030004.pdf",
+        "grades": [
+          1
+        ],
+        "languages": [
+          "English"
+        ],
+        "rights": "Publisher link only. Original explanations and paraphrases.",
+        "scope": "Chapter 43, PDF pages 79. Independent responses. Teacher review pending.",
+        "reviewed": "2027-01-01"
+      },
+      {
+        "id": "mh-303000555",
+        "title": "Environmental Studies · Ahmadnagar District",
+        "url": "https://books.ebalbharati.in/pdfs/303000555.pdf",
+        "grades": [
+          3
+        ],
+        "languages": [
+          "English"
+        ],
+        "rights": "Publisher link only. Original explanations and paraphrases.",
+        "scope": "Chapter 1, PDF pages 16. Independent responses. Teacher review pending.",
+        "reviewed": "2027-01-01"
+      },
+      {
+        "id": "mh-403000541",
+        "title": "Environmental Studies · Part One",
+        "url": "https://books.ebalbharati.in/pdfs/403000541.pdf",
+        "grades": [
+          4
+        ],
+        "languages": [
+          "English"
+        ],
+        "rights": "Publisher link only. Original explanations and paraphrases.",
+        "scope": "Chapter 1, PDF pages 16. Independent responses. Teacher review pending.",
+        "reviewed": "2027-01-01"
+      },
+      {
+        "id": "mh-503000541",
+        "title": "Environmental Studies · Part One",
+        "url": "https://books.ebalbharati.in/pdfs/503000541.pdf",
+        "grades": [
+          5
+        ],
+        "languages": [
+          "English"
+        ],
+        "rights": "Publisher link only. Original explanations and paraphrases.",
+        "scope": "Chapter 1, PDF pages 15. Independent responses. Teacher review pending.",
+        "reviewed": "2027-01-01"
+      },
+      {
+        "id": "mh-603020012",
+        "title": "General Science",
+        "url": "https://books.ebalbharati.in/pdfs/603020012.pdf",
+        "grades": [
+          6
+        ],
+        "languages": [
+          "English"
+        ],
+        "rights": "Publisher link only. Original explanations and paraphrases.",
+        "scope": "Chapter 1, PDF pages 18. Independent responses. Teacher review pending.",
+        "reviewed": "2027-01-01"
+      },
+      {
+        "id": "mh-703020012",
+        "title": "General Science",
+        "url": "https://books.ebalbharati.in/pdfs/703020012.pdf",
+        "grades": [
+          7
+        ],
+        "languages": [
+          "English"
+        ],
+        "rights": "Publisher link only. Original explanations and paraphrases.",
+        "scope": "Chapter 1, PDF pages 19. Independent responses. Teacher review pending.",
+        "reviewed": "2027-01-01"
+      },
+      {
+        "id": "mh8-science",
+        "title": "General Science · Standard Eight",
+        "url": "https://ebooks.ebalbharati.in/pdfs/803020012.pdf",
+        "grades": [
+          8
+        ],
+        "languages": [
+          "English"
+        ],
+        "rights": "Publisher link only. Original explanations and paraphrases.",
+        "scope": "Chapter 1, PDF pages 15. Independent responses. Teacher review pending.",
+        "reviewed": "2027-01-01"
+      },
+      {
+        "id": "mh-903020456",
+        "title": "Science and Technology · English",
+        "url": "https://books.ebalbharati.in/pdfs/903020456.pdf",
+        "grades": [
+          9
+        ],
+        "languages": [
+          "English"
+        ],
+        "rights": "Publisher link only. Original explanations and paraphrases.",
+        "scope": "Chapter 1, PDF pages 26, 27. Independent responses. Teacher review pending. Chapter 2, PDF pages 38, 39. Independent responses. Teacher review pending.",
+        "reviewed": "2027-01-01"
+      },
+      {
+        "id": "mh-1103020415",
+        "title": "Physics · English",
+        "url": "https://books.ebalbharati.in/pdfs/1103020415.pdf",
+        "grades": [
+          11
+        ],
+        "languages": [
+          "English"
+        ],
+        "rights": "Publisher link only. Original explanations and paraphrases.",
+        "scope": "Chapter 1, PDF pages 24, 25. Independent responses. Teacher review pending.",
+        "reviewed": "2027-01-01"
+      },
+      {
+        "id": "mh-1103030421",
+        "title": "Biology · English",
+        "url": "https://books.ebalbharati.in/pdfs/1103030421.pdf",
+        "grades": [
+          11
+        ],
+        "languages": [
+          "English"
+        ],
+        "rights": "Publisher link only. Original explanations and paraphrases.",
+        "scope": "Chapter 1, PDF pages 15. Independent responses. Teacher review pending.",
+        "reviewed": "2027-01-01"
+      },
+      {
+        "id": "mh-1103030414",
+        "title": "Chemistry · English",
+        "url": "https://books.ebalbharati.in/pdfs/1103030414.pdf",
+        "grades": [
+          11
+        ],
+        "languages": [
+          "English"
+        ],
+        "rights": "Publisher link only. Original explanations and paraphrases.",
+        "scope": "Chapter 1, PDF pages 21, 22. Independent responses. Teacher review pending.",
+        "reviewed": "2027-01-01"
+      },
+      {
+        "id": "mh-1203030414",
+        "title": "Chemistry · English",
+        "url": "https://books.ebalbharati.in/pdfs/1203030414.pdf",
+        "grades": [
+          12
+        ],
+        "languages": [
+          "English"
+        ],
+        "rights": "Publisher link only. Original explanations and paraphrases.",
+        "scope": "Chapter 1, PDF pages 35, 36, 37. Independent responses. Teacher review pending.",
+        "reviewed": "2027-01-01"
       }
     ]
   }

@@ -30,6 +30,102 @@
         ],
         "correct": 0,
         "why": "The five kingdoms describe cellular life. A virus has no cellular structure."
+      },
+      {
+        "question": "Which kingdom includes cyanobacteria in Whittaker’s system?",
+        "options": [
+          "Fungi",
+          "Monera",
+          "Animalia",
+          "Plantae"
+        ],
+        "correct": 1,
+        "why": "Cyanobacteria are photosynthetic prokaryotes.",
+        "difficulty": "Easy"
+      },
+      {
+        "question": "Which term describes a spiral bacterial shape?",
+        "options": [
+          "Coccus",
+          "Bacillus",
+          "Vibrio",
+          "Spirillum"
+        ],
+        "correct": 3,
+        "why": "Spirillum refers to the spiral form.",
+        "difficulty": "Easy"
+      },
+      {
+        "question": "Which structure helps a Paramecium swim?",
+        "options": [
+          "Cilia",
+          "A shell",
+          "Roots",
+          "A leaf"
+        ],
+        "correct": 0,
+        "why": "Many short cilia beat together.",
+        "difficulty": "Easy"
+      },
+      {
+        "question": "What term describes a fungus feeding on fallen leaves?",
+        "options": [
+          "Producer",
+          "Herbivore",
+          "Saprotroph",
+          "Pollinator"
+        ],
+        "correct": 2,
+        "why": "It absorbs nutrients from dead material.",
+        "difficulty": "Medium"
+      },
+      {
+        "question": "Which statement applies to Amoeba and Chlorella?",
+        "options": [
+          "Both lack a nucleus",
+          "Both are animals",
+          "Both have roots",
+          "Both are eukaryotic"
+        ],
+        "correct": 3,
+        "why": "Both have cells with a membrane-bound nucleus.",
+        "difficulty": "Medium"
+      },
+      {
+        "question": "Which observation alone cannot distinguish bacteria from protists?",
+        "options": [
+          "Having a membrane-bound nucleus",
+          "Being single-celled",
+          "Having mitochondria",
+          "Having a nucleus surrounded by an envelope"
+        ],
+        "correct": 1,
+        "why": "Both groups include single-celled organisms.",
+        "difficulty": "Medium"
+      },
+      {
+        "question": "What distinguishes a typical fungal wall from a plant wall?",
+        "options": [
+          "Chitin",
+          "A central vacuole",
+          "Chlorophyll",
+          "Starch grains"
+        ],
+        "correct": 0,
+        "why": "Chitin is characteristic of fungal walls while cellulose is typical of plants.",
+        "difficulty": "Hard"
+      },
+      {
+        "question": "Why might a large mushroom and a tiny yeast share a kingdom?",
+        "options": [
+          "Both are green",
+          "Both make seeds",
+          "Both absorb organic nutrients and have fungal cell walls",
+          "Both lack cells"
+        ],
+        "correct": 2,
+        "why": "Organisation and nutrition can be more informative than body size.",
+        "difficulty": "Hard"
       }
     ]
   },

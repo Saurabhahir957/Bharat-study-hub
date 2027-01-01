@@ -1,5 +1,9 @@
 # Maharashtra SSC Mathematics · 27 December 2026
 
+## Science and measurement · 2027-01-01
+
+New sources are publisher textbook references, not certified answers. Primary picture tasks use descriptive labels. Grade 8 Q4(e) distinguishes tomato spotted wilt from other causes of wilting. Check grade 9 Laws of Motion Q3 table heading and Q7(c,d) printed results. Grade 11 Physics Q3(xi) needs unit conversion and Chemistry Q4(G) gives 10.836716 u with the printed data. Grade 12 Chemistry Q1 repeats vii, Q1(vi) has ambiguous choices and Q10 lacks data. Grade 12 Physics Q1 uses the printed X and Q17 gives 0.045 J using the exercise constants. Teacher confirmation and academic session review pending.
+
 ## Class 10 Science and Technology II · English
 
 Science II numbered answers sometimes consolidate tables and lists. Projects and separate classroom activities are excluded. Chapter 1 Q2(d) interprets the misprint as embryology. Chapter 2 Q1(a) distinguishes older ATP accounting from current estimates. Retain the second printed Q5 as 5 (diagram) and chapter 4 repeated f as 6 (f continued). Check chapter 3 Q2(c) gland wording, chapter 6 Q11 lower-left identification (tentative), chapter 8 Q2(c) and Q8(c) growth hormone versus somatostatin, and chapter 9 Q3 crossword alternatives. Chapter 10 Q5 gives model situations. Diagrams are study aids and do not exhaust required drawings. No official answer key or educator approval is implied.

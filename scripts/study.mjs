@@ -157,7 +157,7 @@ const progress = {
     withoutSolutions: uncovered.length,
   },
   books: manifest,
-  next: 'Review SSC Science activities, illustrations and exercise caveats for both volumes. Check English Kumarbharati against the official index next.',
+  next: 'Verify primary integrated textbooks. Expand SSC Science grade 9 chapter 3 and grades 3–7 chapter 2. Review HSC numerical discrepancies and SSC activities.',
 }
 const readPyqs = new Set(
   read('data/verifiedPyqs.json')

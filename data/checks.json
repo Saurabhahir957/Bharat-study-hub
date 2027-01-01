@@ -2632,5 +2632,35 @@
   "https://www.upsc.gov.in/uploads/2026/05/QP-NDA-NA-I-26-MATHEMATICS-130426.pdf": {
     "status": "Robots check inconclusive",
     "time": "2026-12-24T03:56:17+00:00"
+  },
+  "https://books.ebalbharati.in/pdfs/303000555.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-28T07:26:10+00:00"
+  },
+  "https://books.ebalbharati.in/pdfs/403000541.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-28T07:27:20+00:00"
+  },
+  "https://books.ebalbharati.in/pdfs/503000541.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-28T07:26:50+00:00"
+  },
+  "https://books.ebalbharati.in/pdfs/503000542.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-28T07:27:17+00:00"
+  },
+  "https://books.ebalbharati.in/pdfs/603020012.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-28T07:26:10+00:00"
+  },
+  "https://books.ebalbharati.in/pdfs/703020012.pdf": {
+    "http": 200,
+    "status": "Reachable",
+    "time": "2026-12-28T07:26:27+00:00"
   }
 }

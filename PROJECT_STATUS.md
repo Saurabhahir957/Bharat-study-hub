@@ -1,5 +1,9 @@
 # Project status
 
+## Science and measurement · 2027-01-01
+
+Added six English Balbharati editions and 121 indexed headings. Totals for Maharashtra are 89 editions, 1,027 headings, 1,906 answer records and 680 MCQs. 150 headings have a guide or reader. None has all required categories independently signed off. See docs/science-grades.md.
+
 ## Class 10 Science and Technology II · English
 
 Science II now has 253 answer records in ten chapter-end exercises, ten guides, 100 MCQs and ten original papers. Maharashtra catalogue totals are 1,577 answer records, 542 MCQs, 140 chapter entries with notes and 0 verified PYQs. Teacher sign-off and current session verification remain open.

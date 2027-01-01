@@ -8,11 +8,19 @@
     "pyqs": 0
   },
   "mh-903020456:1": {
-    "notes": false,
+    "notes": true,
     "reader": true,
-    "solutions": 0,
-    "mcqs": 2,
-    "papers": 0,
+    "solutions": 20,
+    "mcqs": 12,
+    "papers": 1,
+    "pyqs": 0
+  },
+  "mh-903020456:2": {
+    "notes": true,
+    "reader": false,
+    "solutions": 25,
+    "mcqs": 10,
+    "papers": 1,
     "pyqs": 0
   },
   "mh-1001000608:3": {
@@ -296,11 +304,11 @@
     "pyqs": 0
   },
   "mh-1103020415:1": {
-    "notes": false,
+    "notes": true,
     "reader": true,
-    "solutions": 0,
-    "mcqs": 2,
-    "papers": 0,
+    "solutions": 27,
+    "mcqs": 12,
+    "papers": 1,
     "pyqs": 0
   },
   "mh-1103020425:3": {
@@ -312,11 +320,19 @@
     "pyqs": 0
   },
   "mh-1103030414:1": {
-    "notes": false,
+    "notes": true,
     "reader": true,
-    "solutions": 0,
-    "mcqs": 2,
-    "papers": 0,
+    "solutions": 57,
+    "mcqs": 12,
+    "papers": 1,
+    "pyqs": 0
+  },
+  "mh-1103030421:1": {
+    "notes": true,
+    "reader": false,
+    "solutions": 12,
+    "mcqs": 10,
+    "papers": 1,
     "pyqs": 0
   },
   "mh-1203010011:1": {
@@ -351,6 +367,14 @@
     "papers": 0,
     "pyqs": 0
   },
+  "mh-1203030414:1": {
+    "notes": true,
+    "reader": false,
+    "solutions": 39,
+    "mcqs": 10,
+    "papers": 1,
+    "pyqs": 0
+  },
   "mh-1203030421:1": {
     "notes": true,
     "reader": false,
@@ -362,7 +386,7 @@
   "mh-1203020415:1": {
     "notes": true,
     "reader": true,
-    "solutions": 0,
+    "solutions": 32,
     "mcqs": 14,
     "papers": 1,
     "pyqs": 0
@@ -506,8 +530,8 @@
   "mh8-science:1": {
     "notes": true,
     "reader": false,
-    "solutions": 2,
-    "mcqs": 2,
+    "solutions": 21,
+    "mcqs": 10,
     "papers": 4,
     "pyqs": 0
   },
@@ -1103,6 +1127,14 @@
     "papers": 1,
     "pyqs": 0
   },
+  "mh-103030004:43": {
+    "notes": true,
+    "reader": false,
+    "solutions": 4,
+    "mcqs": 10,
+    "papers": 1,
+    "pyqs": 0
+  },
   "mh-203030004:1": {
     "notes": true,
     "reader": false,
@@ -1116,6 +1148,54 @@
     "reader": false,
     "solutions": 8,
     "mcqs": 6,
+    "papers": 1,
+    "pyqs": 0
+  },
+  "mh-203030004:33": {
+    "notes": true,
+    "reader": false,
+    "solutions": 6,
+    "mcqs": 10,
+    "papers": 1,
+    "pyqs": 0
+  },
+  "mh-303000555:1": {
+    "notes": true,
+    "reader": false,
+    "solutions": 17,
+    "mcqs": 10,
+    "papers": 1,
+    "pyqs": 0
+  },
+  "mh-403000541:1": {
+    "notes": true,
+    "reader": false,
+    "solutions": 13,
+    "mcqs": 10,
+    "papers": 1,
+    "pyqs": 0
+  },
+  "mh-503000541:1": {
+    "notes": true,
+    "reader": false,
+    "solutions": 12,
+    "mcqs": 10,
+    "papers": 1,
+    "pyqs": 0
+  },
+  "mh-603020012:1": {
+    "notes": true,
+    "reader": false,
+    "solutions": 26,
+    "mcqs": 10,
+    "papers": 1,
+    "pyqs": 0
+  },
+  "mh-703020012:1": {
+    "notes": true,
+    "reader": false,
+    "solutions": 20,
+    "mcqs": 10,
     "papers": 1,
     "pyqs": 0
   }

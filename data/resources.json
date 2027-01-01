@@ -31820,5 +31820,143 @@
     "verified": "2026-12-26",
     "review": "26 Dec 2026 · Balbharati PDF responded (HTTP 200 and PDF signature). Book code and medium matched to National Digital Library of India catalogue (2022). Current prescription unconfirmed.",
     "availability": "See link audit"
+  },
+  {
+    "id": "mh-303000555",
+    "title": "Environmental Studies · Ahmadnagar District",
+    "kind": "textbooks",
+    "board": "MSBSHSE",
+    "grades": [
+      3
+    ],
+    "publisher": "Balbharati",
+    "url": "https://books.ebalbharati.in/pdfs/303000555.pdf",
+    "year": "",
+    "languages": [
+      "English"
+    ],
+    "subject": "Environmental Studies · Ahmadnagar District",
+    "stream": "",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-28",
+    "review": "English edition and contents checked in the linked Balbharati PDF. Current prescribed session pending.",
+    "availability": "See link audit"
+  },
+  {
+    "id": "mh-403000541",
+    "title": "Environmental Studies · Part One",
+    "kind": "textbooks",
+    "board": "MSBSHSE",
+    "grades": [
+      4
+    ],
+    "publisher": "Balbharati",
+    "url": "https://books.ebalbharati.in/pdfs/403000541.pdf",
+    "year": "",
+    "languages": [
+      "English"
+    ],
+    "subject": "Environmental Studies · Part One",
+    "stream": "",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-28",
+    "review": "English edition and contents checked in the linked Balbharati PDF. Current prescribed session pending.",
+    "availability": "See link audit"
+  },
+  {
+    "id": "mh-503000541",
+    "title": "Environmental Studies · Part One",
+    "kind": "textbooks",
+    "board": "MSBSHSE",
+    "grades": [
+      5
+    ],
+    "publisher": "Balbharati",
+    "url": "https://books.ebalbharati.in/pdfs/503000541.pdf",
+    "year": "",
+    "languages": [
+      "English"
+    ],
+    "subject": "Environmental Studies · Part One",
+    "stream": "",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-28",
+    "review": "English edition and contents checked in the linked Balbharati PDF. Current prescribed session pending.",
+    "availability": "See link audit"
+  },
+  {
+    "id": "mh-503000542",
+    "title": "Environmental Studies · Part Two",
+    "kind": "textbooks",
+    "board": "MSBSHSE",
+    "grades": [
+      5
+    ],
+    "publisher": "Balbharati",
+    "url": "https://books.ebalbharati.in/pdfs/503000542.pdf",
+    "year": "",
+    "languages": [
+      "English"
+    ],
+    "subject": "Environmental Studies · Part Two",
+    "stream": "",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-28",
+    "review": "English edition and contents checked in the linked Balbharati PDF. Current prescribed session pending.",
+    "availability": "See link audit"
+  },
+  {
+    "id": "mh-603020012",
+    "title": "General Science",
+    "kind": "textbooks",
+    "board": "MSBSHSE",
+    "grades": [
+      6
+    ],
+    "publisher": "Balbharati",
+    "url": "https://books.ebalbharati.in/pdfs/603020012.pdf",
+    "year": "",
+    "languages": [
+      "English"
+    ],
+    "subject": "General Science",
+    "stream": "",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-28",
+    "review": "English edition and contents checked in the linked Balbharati PDF. Current prescribed session pending.",
+    "availability": "See link audit"
+  },
+  {
+    "id": "mh-703020012",
+    "title": "General Science",
+    "kind": "textbooks",
+    "board": "MSBSHSE",
+    "grades": [
+      7
+    ],
+    "publisher": "Balbharati",
+    "url": "https://books.ebalbharati.in/pdfs/703020012.pdf",
+    "year": "",
+    "languages": [
+      "English"
+    ],
+    "subject": "General Science",
+    "stream": "",
+    "exam": "",
+    "chapter": "",
+    "license": "Link only",
+    "verified": "2026-12-28",
+    "review": "English edition and contents checked in the linked Balbharati PDF. Current prescribed session pending.",
+    "availability": "See link audit"
   }
 ]

@@ -1,5 +1,9 @@
 # Handover
 
+## Science and measurement · 2027-01-01
+
+Fetch origin and retain work on codex/maharashtra-content-expansion. Next inspect grade 9 Science mh-903020456 chapter 3 in the publisher PDF. Confirm printed IDs before extending data/mhExerciseIndex.json. Page counts are in printed order. Run node scripts/import-expansion.mjs batch.json and then node scripts/import-expansion.mjs --apply batch.json. Keep textbook files outside Git. Check generated coverage, run sh scripts/build-preview.sh and run node tests/grade-science.mjs with localhost:3000 serving dist. Review docs/science-grades.md and QUALITY_REPORT.md before reusing any draft.
+
 ## Class 10 Science and Technology II · English
 
 Fetch origin, preserve local changes and stay on codex/maharashtra-content-expansion. The Science II edition mh-1003000270 now has chapter-end counts 23, 26, 31, 17, 29, 24, 27, 24, 25 and 27. Start by resolving Q11 on PDF page 86 with a confirmed source. Check classroom activities separately. The next English-medium book to inventory is SSC English Kumarbharati. Use a separate book key, never reuse Science question IDs. Keep the source PDF outside Git. Dry-run node scripts/import-expansion.mjs batch.json before adding --apply. Use node tests/science.mjs, sh scripts/build-preview.sh and node tests/expansion.mjs against the matching build.

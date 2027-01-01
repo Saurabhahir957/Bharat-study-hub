@@ -1,5 +1,9 @@
 # SSC study room release
 
+## Science and measurement · 2027-01-01
+
+Staged the production build on port 3000 with preview indexing disabled. Example /class/5?board=MSBSHSE&book=mh-503000541&chapter=1&mode=Solutions. The GitHub development branch does not update main or establish public hosting.
+
 ## Class 10 Science and Technology II · English
 
 Private preview path /class/10?board=MSBSHSE&book=mh-1003000270&chapter=1&mode=Solutions on port 3000. Keep preview indexing disabled. No merge into main or public release. Build staged successfully. Chromium opened the solutions for all ten chapters against this local endpoint.

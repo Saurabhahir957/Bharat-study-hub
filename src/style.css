@@ -1372,6 +1372,12 @@ summary {
   *::after {
     animation: none !important;
     transition: none !important;
+  }
+  /* Keep positioning transforms such as SVG diagram coordinates intact. */
+  .stage:hover,
+  .tile:hover,
+  .boardgrid > a:hover,
+  .mhcard:hover {
     transform: none !important;
   }
   ::view-transition-group(*) {
