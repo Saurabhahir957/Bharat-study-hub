@@ -14,6 +14,7 @@ English medium. Chapters with worked material in this batch are listed individua
 | 8 | General Science · Standard Eight · 1. Living World and Classification of Microbes | [15](https://ebooks.ebalbharati.in/pdfs/803020012.pdf#page=15) | 19 | Existing | 10 |
 | 9 | Science and Technology · English · 1. Laws of Motion | [26](https://books.ebalbharati.in/pdfs/903020456.pdf#page=26), [27](https://books.ebalbharati.in/pdfs/903020456.pdf#page=27) | 20 | New | 12 |
 | 9 | Science and Technology · English · 2. Work and Energy | [38](https://books.ebalbharati.in/pdfs/903020456.pdf#page=38), [39](https://books.ebalbharati.in/pdfs/903020456.pdf#page=39) | 25 | New | 10 |
+| 9 | Science and Technology · 3. Current Electricity | [54](https://books.ebalbharati.in/pdfs/903020456.pdf#page=54), [55](https://books.ebalbharati.in/pdfs/903020456.pdf#page=55) | 29 | New | 10 |
 | 11 | Physics · English · 1. Units and Measurements | [24](https://books.ebalbharati.in/pdfs/1103020415.pdf#page=24), [25](https://books.ebalbharati.in/pdfs/1103020415.pdf#page=25) | 27 | New | 12 |
 | 11 | Biology · English · 1. Living World | [15](https://books.ebalbharati.in/pdfs/1103030421.pdf#page=15) | 12 | New | 10 |
 | 11 | Chemistry · English · 1. Some Basic Concepts of Chemistry | [21](https://books.ebalbharati.in/pdfs/1103030414.pdf#page=21), [22](https://books.ebalbharati.in/pdfs/1103030414.pdf#page=22) | 57 | New | 12 |
@@ -26,6 +27,6 @@ English medium. Chapters with worked material in this batch are listed individua
 - Grade 3 uses the Ahmadnagar district edition. Do not assume all districts use this exact edition.
 - Grade 5 EVS Part Two is indexed only. Grades 3–7 need material beyond chapter 1.
 - Grade 8 chapter 1 retains the original two responses. The printed list skips Q4(d). Other chapters have partial answer coverage.
-- Grade 9 chapters 1 and 2 have numbered mappings. Start chapter 3 next. Grade 10 Science I and II were covered in prior batches, with teacher review and activities outstanding.
+- Grade 9 chapters 1–3 have numbered mappings. Start chapter 4 next. Grade 10 Science I and II were covered in prior batches, with teacher review and activities outstanding.
 - Grade 11 Physics, Chemistry and Biology and grade 12 Physics and Chemistry are chapter 1 only in this batch. Class 12 Biology already had selected content.
 - See QUESTION_COVERAGE.json for numbered groups. Unknown inventories retain null. No verified PYQs were added.

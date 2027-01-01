@@ -1,5 +1,9 @@
 # SSC study room release
 
+## Current Electricity · Class 9
+
+Staged the private build for /class/9?board=MSBSHSE&book=mh-903020456&chapter=3&mode=Solutions on port 3000. Public hosting and main remain unchanged.
+
 ## Science and measurement · 2027-01-01
 
 Staged the production build on port 3000 with preview indexing disabled. Example /class/5?board=MSBSHSE&book=mh-503000541&chapter=1&mode=Solutions. The GitHub development branch does not update main or establish public hosting.

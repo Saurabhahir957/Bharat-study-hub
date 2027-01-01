@@ -1,5 +1,9 @@
 # Maharashtra SSC Mathematics · 27 December 2026
 
+## Current Electricity · Class 9
+
+The interactive switch exercise uses an illustrative 12 V source with ideal switches, meter and resistors of 6, 3, 2 and 4 ohms. These are independent examples. The text responses use the symbolic values in the chapter. Chapter 3 Q1(b) uses the approximate 220 V value in the book. Q3 is a model, not an appliance safety calculation.
+
 ## Science and measurement · 2027-01-01
 
 New sources are publisher textbook references, not certified answers. Primary picture tasks use descriptive labels. Grade 8 Q4(e) distinguishes tomato spotted wilt from other causes of wilting. Check grade 9 Laws of Motion Q3 table heading and Q7(c,d) printed results. Grade 11 Physics Q3(xi) needs unit conversion and Chemistry Q4(G) gives 10.836716 u with the printed data. Grade 12 Chemistry Q1 repeats vii, Q1(vi) has ambiguous choices and Q10 lacks data. Grade 12 Physics Q1 uses the printed X and Q17 gives 0.045 J using the exercise constants. Teacher confirmation and academic session review pending.

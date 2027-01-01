@@ -1,3 +1,4 @@
+import CurrentCircuit from './CurrentCircuit'
 import SchoolFigures from './SchoolFigures'
 import ScienceTwoFigures from './ScienceTwoFigures'
 import ScienceFigures from './ScienceFigures'
@@ -37,6 +38,12 @@ function point(degrees: number, radius: number) {
   return [100 + radius * Math.sin(angle), 100 - radius * Math.cos(angle)]
 }
 export default function SolutionChart({ item }: { item: Exercise }) {
+  if (
+    item.book === 'mh-903020456' &&
+    item.chapter === 3 &&
+    ['7 (a)', '7 (b)', '7 (c)'].includes(item.question)
+  )
+    return <CurrentCircuit question={item.question} />
   if (item.book === 'mh-1003000270') return <ScienceTwoFigures item={item} />
   if (item.book === 'mh-1003000265') return <ScienceFigures item={item} />
   if (item.book === 'mh-1003000609') return <Geometry item={item} />

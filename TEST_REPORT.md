@@ -1,5 +1,9 @@
 # Maharashtra release · 26 December 2026
 
+## Current Electricity · Class 9
+
+Passed the isolated import, production build, typecheck, lint, test:study, mh-content, test:data and test:seo. node tests/current-electricity.mjs verified all 29 displayed answers and links, the three initial diagrams, all four switch states, reset, quiz explanations, marking key and widths 320, 768 and 1366 in Chromium. node tests/grade-science.mjs rechecked 17 selections across 12 grades and printed them. The earlier full-site sweep predates this chapter.
+
 ## Science and measurement · 2027-01-01
 
 Two isolated dry runs passed before applying each backed-up import. Existing expansion records and prior grade 8 answers were compared with 3149f93 and retained. TypeScript and staged production build passed. See tests/grade-science.mjs for exercise order, numeric regression, diagram and print checks. Passed npm run lint, npm run test:data (local database fixtures), npm run test:study, node tests/science.mjs, node tests/ssc-inventory.mjs, node tests/mh-content.mjs, node tests/inventory.mjs, npm run test:seo and node tests/grade-science.mjs. Chromium opened 16 selected lessons across grades 1–12 and checked mobile width, mapped answer counts and nine diagram placements. The 172-page combined print export contained the beginning of every new answer and no blank pages.

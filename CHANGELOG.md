@@ -1,5 +1,9 @@
 # Changelog
 
+## Current Electricity · Class 9
+
+Added Class 9 Current Electricity and an interactive switch diagram showing total resistance, supply current and the branch ammeter reading.
+
 ## Science and measurement · 2027-01-01
 
 Added 329 worked responses, 13 guides, 138 four-option questions, 13 practice papers and nine original illustrations. Introduced exercise page checks across grades. Existing grade 10 material retained.

@@ -1,10 +1,15 @@
 # Maharashtra-only queue · 26 December 2026
 
+## Current Electricity · Class 9
+
+- [x] Map Current Electricity end exercises and add a two-switch model.
+- [ ] Continue Class 9 Measurement of Matter. Verify Chapter 4 exercise IDs and page breaks. Expand EVS and General Science Chapter 2 for Classes 3–7.
+
 ## Science and measurement · 2027-01-01
 
 - [x] Register four EVS and two General Science editions, add class-specific material and preserve existing answers.
 - [ ] Verify grade 1–2 integrated curriculum and district-specific EVS variants. Check grade 5 EVS II and the five unindexed mathematics volumes.
-- [ ] Map grade 9 chapter 3, then EVS and General Science chapter 2 for grades 3–7. Check the next HSC exercises separately for each subject.
+- [ ] Map grade 9 chapter 4, then EVS and General Science chapter 2 for grades 3–7. Check the next HSC exercises separately for each subject.
 - [ ] Check the numerical caveats, activity coverage, language editions and official examination evidence before sign-off.
 
 ## Class 10 Science and Technology II · English

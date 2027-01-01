@@ -5043,6 +5043,140 @@
           "difficulty": "Hard"
         }
       ]
+    },
+    {
+      "book": "mh-903020456",
+      "chapter": 3,
+      "objective": "Relate charge, current, voltage and resistance. Trace complete paths before combining resistors.",
+      "concept": "Current measures how much charge crosses a section of a conductor each second. A potential difference tells us the energy transferred per unit charge. In a metal the moving electrons drift opposite to conventional current. As they interact with the material, electrical energy can become heat. In a single path the same charge per second passes every component. At a junction charge is conserved, so the outgoing branch currents add up to the incoming current.",
+      "definition": "One ampere is one coulomb per second. One volt is one joule per coulomb. Resistance describes opposition to current. Resistivity describes the material at a given temperature.",
+      "rule": "I = Q/t. For a uniform wire R = ρL/A. For an ohmic conductor at fixed temperature V = IR with constant R. In series add resistances. In parallel add reciprocals and invert the sum.",
+      "example": "A 6 Ω and a 3 Ω resistor share 6 V in parallel. Their currents are 1 A and 2 A. The total is 3 A, so the equivalent resistance is 6/3 = 2 Ω. In series the same resistors give 9 Ω and draw only 6/9 A from an ideal 6 V supply.",
+      "tip": "Trace the nodes. Two components are in parallel only if both pairs of ends join the same two nodes. A voltmeter measures between nodes, whereas an ammeter measures flow in one path.",
+      "mistake": "Do not add parallel resistances directly. A parallel combination of positive resistances is smaller than its smallest branch. Use circuit diagrams for study and leave household wiring to qualified adults.",
+      "recap": "Convert minutes to seconds, identify shared currents or voltages and verify units. A graph with V vertically and I horizontally has slope R for an ohmic conductor.",
+      "quiz": [
+        {
+          "question": "Which unit is a coulomb divided by a second?",
+          "options": [
+            "Volt",
+            "Ohm",
+            "Ampere",
+            "Joule"
+          ],
+          "correct": 2,
+          "why": "Current measures the rate of charge flow.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "A charge of 18 C crosses a wire in 6 s. Find the current.",
+          "options": [
+            "3 A",
+            "108 A",
+            "12 A",
+            "0.33 A"
+          ],
+          "correct": 0,
+          "why": "Divide charge by time to obtain 18/6 A.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "Which instrument reads potential difference?",
+          "options": [
+            "Ammeter",
+            "Balance",
+            "Thermometer",
+            "Voltmeter"
+          ],
+          "correct": 3,
+          "why": "A voltmeter compares the potentials of two points.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "A resistor draws 2 A at 10 V. Find its resistance.",
+          "options": [
+            "20 Ω",
+            "5 Ω",
+            "8 Ω",
+            "0.2 Ω"
+          ],
+          "correct": 1,
+          "why": "Resistance is voltage divided by current.",
+          "difficulty": "Easy"
+        },
+        {
+          "question": "A wire is replaced by one of the same metal and length but double the area at the same temperature. How does R change?",
+          "options": [
+            "It doubles",
+            "It quadruples",
+            "It stays fixed",
+            "It halves"
+          ],
+          "correct": 3,
+          "why": "R is inversely proportional to cross-sectional area.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "Two 8 Ω resistors are in parallel. Find the combined resistance.",
+          "options": [
+            "16 Ω",
+            "8 Ω",
+            "4 Ω",
+            "64 Ω"
+          ],
+          "correct": 2,
+          "why": "The reciprocal sum is 2/8 so the resistance is 4 Ω.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "A 7 A current splits at a junction. One branch takes 2.5 A. What flows in the other branch?",
+          "options": [
+            "4.5 A",
+            "9.5 A",
+            "2.8 A",
+            "17.5 A"
+          ],
+          "correct": 0,
+          "why": "Conservation of charge gives 7 − 2.5 = 4.5 A.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "A graph plots current vertically against voltage horizontally. What is its slope for a fixed resistor?",
+          "options": [
+            "R",
+            "1/R",
+            "R²",
+            "VI"
+          ],
+          "correct": 1,
+          "why": "The slope is change in current divided by change in voltage.",
+          "difficulty": "Medium"
+        },
+        {
+          "question": "A wire has twice the length and half the cross-sectional area of another made of the same material. Compare resistances at equal temperatures.",
+          "options": [
+            "Four times",
+            "Half",
+            "Twice",
+            "Unchanged"
+          ],
+          "correct": 0,
+          "why": "Both the longer path and smaller area multiply resistance by two.",
+          "difficulty": "Hard"
+        },
+        {
+          "question": "A 4 Ω resistor is in series with two parallel 6 Ω resistors. What current would an ideal 14 V supply deliver?",
+          "options": [
+            "1 A",
+            "3.5 A",
+            "2 A",
+            "7 A"
+          ],
+          "correct": 2,
+          "why": "The parallel pair gives 3 Ω. The total is 7 Ω so I = 14/7 A.",
+          "difficulty": "Hard"
+        }
+      ]
     }
   ],
   "solutions": [
@@ -15915,6 +16049,364 @@
         "Substitute 2 × 10 × 1/10 = 2. Thus I = MR², characteristic of mass at the rolling radius."
       ],
       "source": "https://books.ebalbharati.in/pdfs/1203020415.pdf#page=35"
+    },
+    {
+      "book": "mh-903020456",
+      "chapter": 3,
+      "exercise": "Exercises",
+      "question": "1 (A)",
+      "prompt": "How are the appliances arranged in the house picture?",
+      "steps": [
+        "Each appliance is on a separate branch across the same pair of supply lines."
+      ],
+      "answer": "They are in parallel.",
+      "source": "https://books.ebalbharati.in/pdfs/903020456.pdf#page=54"
+    },
+    {
+      "book": "mh-903020456",
+      "chapter": 3,
+      "exercise": "Exercises",
+      "question": "1 (B)",
+      "prompt": "What voltage does each appliance receive in the textbook example?",
+      "steps": [
+        "Both ends of every branch join the same two supply nodes. The voltage is not divided by the number of appliances."
+      ],
+      "answer": "Each branch receives the full supply voltage, about 220 V in the chapter’s example.",
+      "source": "https://books.ebalbharati.in/pdfs/903020456.pdf#page=54"
+    },
+    {
+      "book": "mh-903020456",
+      "chapter": 3,
+      "exercise": "Exercises",
+      "question": "1 (C)",
+      "prompt": "Do all the appliances necessarily draw equal currents?",
+      "steps": [
+        "For resistive loads I = V/R. At a fixed voltage the branch with lower resistance draws more current."
+      ],
+      "answer": "No. Their current ratings can differ.",
+      "source": "https://books.ebalbharati.in/pdfs/903020456.pdf#page=54"
+    },
+    {
+      "book": "mh-903020456",
+      "chapter": 3,
+      "exercise": "Exercises",
+      "question": "1 (D)",
+      "prompt": "Why is this arrangement useful at home?",
+      "steps": [
+        "Opening one branch leaves the other paths intact. Series connections would share the voltage and depend on a single path."
+      ],
+      "answer": "Each appliance can work independently at the supply voltage.",
+      "source": "https://books.ebalbharati.in/pdfs/903020456.pdf#page=54"
+    },
+    {
+      "book": "mh-903020456",
+      "chapter": 3,
+      "exercise": "Exercises",
+      "question": "1 (E)",
+      "prompt": "If the television branch opens, what happens to the lamps?",
+      "steps": [
+        "The lamps have their own paths. A fault that trips the common protection would be a different situation."
+      ],
+      "answer": "They can stay on provided the supply is intact.",
+      "source": "https://books.ebalbharati.in/pdfs/903020456.pdf#page=54"
+    },
+    {
+      "book": "mh-903020456",
+      "chapter": 3,
+      "exercise": "Exercises",
+      "question": "2",
+      "prompt": "How should the meter and component symbols be arranged to test a circuit law?",
+      "steps": [
+        "On paper draw one loop containing a cell, key, variable resistance, ammeter and test resistor. Mark positive meter terminals towards the higher potential.",
+        "Compare V and I for the test resistor at a constant temperature. A constant ratio V/I supports Ohm’s law."
+      ],
+      "answer": "Put the ammeter in series and draw the voltmeter across the fixed resistor. This illustrates a test of Ohm’s law.",
+      "source": "https://books.ebalbharati.in/pdfs/903020456.pdf#page=54"
+    },
+    {
+      "book": "mh-903020456",
+      "chapter": 3,
+      "exercise": "Exercises",
+      "question": "3 (A)",
+      "prompt": "In the ideal bulb problem, which connection would reduce current compared with using either bulb alone?",
+      "steps": [
+        "Adding the resistances raises the total resistance at fixed voltage. That reduces current and divides the voltage.",
+        "This model does not establish that either bulb is safe at a particular supply voltage. Actual ratings matter."
+      ],
+      "answer": "Series is the intended choice.",
+      "source": "https://books.ebalbharati.in/pdfs/903020456.pdf#page=54"
+    },
+    {
+      "book": "mh-903020456",
+      "chapter": 3,
+      "exercise": "Exercises",
+      "question": "3 (B)",
+      "prompt": "What features does the proposed two-bulb connection have?",
+      "steps": [
+        "The ideal resistances are 15 Ω and 30 Ω. At equal current V = IR gives voltage drops in the ratio 1:2."
+      ],
+      "answer": "One current passes through both. Voltage drops add and a break stops both bulbs.",
+      "source": "https://books.ebalbharati.in/pdfs/903020456.pdf#page=54"
+    },
+    {
+      "book": "mh-903020456",
+      "chapter": 3,
+      "exercise": "Exercises",
+      "question": "3 (C)",
+      "prompt": "Calculate the resistance of the proposed bulb pair.",
+      "steps": [
+        "For a series path add 15 Ω and 30 Ω. The sum is greater than either component."
+      ],
+      "answer": "45 Ω.",
+      "source": "https://books.ebalbharati.in/pdfs/903020456.pdf#page=54"
+    },
+    {
+      "book": "mh-903020456",
+      "chapter": 3,
+      "exercise": "Exercises",
+      "question": "4 (a)",
+      "prompt": "Use all three meter readings to calculate the mean resistance.",
+      "steps": [
+        "Compute 4/9, 5/11.25 and 6/13.5 in volts per ampere. Each is 4/9.",
+        "Add the three equal values and divide by three."
+      ],
+      "answer": "4/9 Ω, approximately 0.444 Ω.",
+      "source": "https://books.ebalbharati.in/pdfs/903020456.pdf#page=54"
+    },
+    {
+      "book": "mh-903020456",
+      "chapter": 3,
+      "exercise": "Exercises",
+      "question": "4 (b)",
+      "prompt": "What shape would a graph of the readings have?",
+      "steps": [
+        "The current increases in direct proportion to voltage. The readings are consistent with zero current at zero voltage."
+      ],
+      "answer": "A straight line whose extension passes through the origin.",
+      "source": "https://books.ebalbharati.in/pdfs/903020456.pdf#page=54"
+    },
+    {
+      "book": "mh-903020456",
+      "chapter": 3,
+      "exercise": "Exercises",
+      "question": "4 (c)",
+      "prompt": "Which relationship do these readings support?",
+      "steps": [
+        "The ratio V/I remains constant. This constant is the resistance R, so V = IR."
+      ],
+      "answer": "Ohm’s law. At constant temperature the current through an ohmic conductor is directly proportional to the potential difference.",
+      "source": "https://books.ebalbharati.in/pdfs/903020456.pdf#page=54"
+    },
+    {
+      "book": "mh-903020456",
+      "chapter": 3,
+      "exercise": "Exercises",
+      "question": "5 (1)",
+      "prompt": "Match the description of free electrons in a metal.",
+      "steps": [
+        "These electrons are not tightly bound to any one atom and can move through the metal."
+      ],
+      "answer": "1 → c, weakly attached.",
+      "source": "https://books.ebalbharati.in/pdfs/903020456.pdf#page=54"
+    },
+    {
+      "book": "mh-903020456",
+      "chapter": 3,
+      "exercise": "Exercises",
+      "question": "5 (2)",
+      "prompt": "Match current to its expression in the options.",
+      "steps": [
+        "Rearrange V = IR by dividing by R."
+      ],
+      "answer": "2 → a, V/R.",
+      "source": "https://books.ebalbharati.in/pdfs/903020456.pdf#page=54"
+    },
+    {
+      "book": "mh-903020456",
+      "chapter": 3,
+      "exercise": "Exercises",
+      "question": "5 (3)",
+      "prompt": "Match resistivity to the formula involving length and area.",
+      "steps": [
+        "Rearrange R = ρL/A to obtain ρ = RA/L. Substitute R = V/I."
+      ],
+      "answer": "3 → d, VA/(LI).",
+      "source": "https://books.ebalbharati.in/pdfs/903020456.pdf#page=54"
+    },
+    {
+      "book": "mh-903020456",
+      "chapter": 3,
+      "exercise": "Exercises",
+      "question": "5 (4)",
+      "prompt": "Match the effect of adding a positive resistance in series.",
+      "steps": [
+        "The added resistor contributes its entire resistance to the sum."
+      ],
+      "answer": "4 → b, the total resistance increases.",
+      "source": "https://books.ebalbharati.in/pdfs/903020456.pdf#page=54"
+    },
+    {
+      "book": "mh-903020456",
+      "chapter": 3,
+      "exercise": "Exercises",
+      "question": "6",
+      "prompt": "A uniform conductor has length x, cross-section a and resistance r. Find resistivity and its SI unit.",
+      "steps": [
+        "Start with r = ρx/a. Multiply by a and divide by x.",
+        "The units reduce to Ω m²/m = Ω m."
+      ],
+      "answer": "ρ = ra/x, measured in Ω m.",
+      "source": "https://books.ebalbharati.in/pdfs/903020456.pdf#page=55"
+    },
+    {
+      "book": "mh-903020456",
+      "chapter": 3,
+      "exercise": "Exercises",
+      "question": "7 (a)",
+      "prompt": "Trace the two-switch diagram when both switches are closed.",
+      "steps": [
+        "S₁ joins the far end of R₂ to the R₁ branch. Current splits between the two paths. The ammeter reads only the R₁ current.",
+        "S₂ places both ends of R₄ at equal potential. Total resistance is R₃ + R₁R₂/(R₁ + R₂)."
+      ],
+      "answer": "R₁ and R₂ are parallel, in series with R₃. The ideal closed S₂ bypasses R₄.",
+      "source": "https://books.ebalbharati.in/pdfs/903020456.pdf#page=55"
+    },
+    {
+      "book": "mh-903020456",
+      "chapter": 3,
+      "exercise": "Exercises",
+      "question": "7 (b)",
+      "prompt": "Which paths remain with both switches open?",
+      "steps": [
+        "Opening S₁ disconnects one end of R₂. Opening S₂ removes the shortcut across R₄.",
+        "The complete path has resistance R₁ + R₄ + R₃. The ammeter reads the total current."
+      ],
+      "answer": "R₁, R₄ and R₃ carry the same current in series. R₂ carries none.",
+      "source": "https://books.ebalbharati.in/pdfs/903020456.pdf#page=55"
+    },
+    {
+      "book": "mh-903020456",
+      "chapter": 3,
+      "exercise": "Exercises",
+      "question": "7 (c)",
+      "prompt": "What changes if only the first switch is closed?",
+      "steps": [
+        "Closing S₁ enables the second branch. S₂ is open, so the combined current has to pass through R₄.",
+        "The equivalent resistance is R₃ + R₄ + R₁R₂/(R₁ + R₂)."
+      ],
+      "answer": "R₁ and R₂ share the current. R₃ and R₄ each carry the total current.",
+      "source": "https://books.ebalbharati.in/pdfs/903020456.pdf#page=55"
+    },
+    {
+      "book": "mh-903020456",
+      "chapter": 3,
+      "exercise": "Exercises",
+      "question": "8 (a)",
+      "prompt": "Which standard arrangement has the same path current in all three resistors?",
+      "steps": [
+        "A single path has no junction for current to divide. Equal parallel currents are possible for special values but are not guaranteed."
+      ],
+      "answer": "Series.",
+      "source": "https://books.ebalbharati.in/pdfs/903020456.pdf#page=55"
+    },
+    {
+      "book": "mh-903020456",
+      "chapter": 3,
+      "exercise": "Exercises",
+      "question": "8 (b)",
+      "prompt": "Which combination necessarily exceeds each positive component resistance?",
+      "steps": [
+        "Adding three positive quantities makes the total larger than each."
+      ],
+      "answer": "Series.",
+      "source": "https://books.ebalbharati.in/pdfs/903020456.pdf#page=55"
+    },
+    {
+      "book": "mh-903020456",
+      "chapter": 3,
+      "exercise": "Exercises",
+      "question": "8 (c)",
+      "prompt": "Which combination has resistance below even the smallest positive component?",
+      "steps": [
+        "Each extra branch increases the sum of reciprocals, reducing its reciprocal."
+      ],
+      "answer": "Parallel.",
+      "source": "https://books.ebalbharati.in/pdfs/903020456.pdf#page=55"
+    },
+    {
+      "book": "mh-903020456",
+      "chapter": 3,
+      "exercise": "Exercises",
+      "question": "8 (d)",
+      "prompt": "Which arrangement guarantees equal voltage across all three?",
+      "steps": [
+        "Every branch joins the same two nodes."
+      ],
+      "answer": "Parallel.",
+      "source": "https://books.ebalbharati.in/pdfs/903020456.pdf#page=55"
+    },
+    {
+      "book": "mh-903020456",
+      "chapter": 3,
+      "exercise": "Exercises",
+      "question": "8 (e)",
+      "prompt": "Identify the arrangement described by x = x₁ + x₂ + x₃.",
+      "steps": [
+        "Voltage drops add at the common current. Dividing the voltage sum by current gives the resistance sum."
+      ],
+      "answer": "Series.",
+      "source": "https://books.ebalbharati.in/pdfs/903020456.pdf#page=55"
+    },
+    {
+      "book": "mh-903020456",
+      "chapter": 3,
+      "exercise": "Exercises",
+      "question": "8 (f)",
+      "prompt": "Identify the arrangement whose equivalent resistance is the reciprocal of the sum of reciprocals.",
+      "steps": [
+        "Branch currents add at common voltage. Dividing by voltage gives 1/x = 1/x₁ + 1/x₂ + 1/x₃."
+      ],
+      "answer": "Parallel.",
+      "source": "https://books.ebalbharati.in/pdfs/903020456.pdf#page=55"
+    },
+    {
+      "book": "mh-903020456",
+      "chapter": 3,
+      "exercise": "Exercises",
+      "question": "9 (A)",
+      "prompt": "A metre of nichrome has resistance 6 Ω. What is the resistance of 70 cm of the same wire?",
+      "steps": [
+        "Convert 70 cm to 0.70 m. With unchanged area, material and temperature R is proportional to length.",
+        "Multiply 6 Ω by 0.70/1.00."
+      ],
+      "answer": "4.2 Ω.",
+      "source": "https://books.ebalbharati.in/pdfs/903020456.pdf#page=55"
+    },
+    {
+      "book": "mh-903020456",
+      "chapter": 3,
+      "exercise": "Exercises",
+      "question": "9 (B)",
+      "prompt": "Two resistors give 80 Ω in series and 20 Ω in parallel. Find both.",
+      "steps": [
+        "Let the numerical values be a and b. Then a + b = 80 and ab/(a + b) = 20, so ab = 1600.",
+        "Substitute b = 80 − a. This gives a² − 80a + 1600 = (a − 40)² = 0. Thus a = b = 40."
+      ],
+      "answer": "40 Ω and 40 Ω.",
+      "source": "https://books.ebalbharati.in/pdfs/903020456.pdf#page=55"
+    },
+    {
+      "book": "mh-903020456",
+      "chapter": 3,
+      "exercise": "Exercises",
+      "question": "9 (C)",
+      "prompt": "Find the current if 420 C passes in five minutes.",
+      "steps": [
+        "Convert 5 min to 5 × 60 = 300 s.",
+        "Use I = Q/t = 420/300 A."
+      ],
+      "answer": "1.4 A.",
+      "source": "https://books.ebalbharati.in/pdfs/903020456.pdf#page=55"
     }
   ],
   "papers": [
@@ -17259,6 +17751,42 @@
           "answer": "This is a Frenkel defect. The vacant site and interstitial ion compensate each other electrically. The mass in nearly the same volume stays unchanged, so density is essentially the same.",
           "marks": 3,
           "rubric": "One mark each for the defect name, charge argument and density explanation."
+        }
+      ]
+    },
+    {
+      "book": "mh-903020456",
+      "id": "measure-903020456-3",
+      "title": "Current electricity · circuits and calculations",
+      "chapters": [
+        3
+      ],
+      "level": "Easy",
+      "minutes": 15,
+      "questions": [
+        {
+          "marks": 2,
+          "prompt": "A charge of 360 C passes a point in two minutes. Calculate the current.",
+          "answer": "120 s gives 360/120 = 3 A.",
+          "rubric": "One mark for seconds and one for the current."
+        },
+        {
+          "marks": 2,
+          "prompt": "A wire is three times as long as another identical in material and thickness. Compare their resistances.",
+          "answer": "At the same temperature R is proportional to length, so the longer wire has triple the resistance.",
+          "rubric": "One for the relationship and one for the factor."
+        },
+        {
+          "marks": 3,
+          "prompt": "Predict current through each parallel branch of 12 Ω and 6 Ω across 6 V and find the total.",
+          "answer": "6/12 = 0.5 A and 6/6 = 1 A. The supply delivers 1.5 A.",
+          "rubric": "One mark per branch and one for the sum."
+        },
+        {
+          "marks": 3,
+          "prompt": "A 3 Ω resistor is in series with a 9 Ω resistor across an ideal 12 V source. Find the voltage drops.",
+          "answer": "The total is 12 Ω and I = 1 A. The drops are 3 V and 9 V.",
+          "rubric": "One mark for total resistance, one for current and one for both voltages."
         }
       ]
     }

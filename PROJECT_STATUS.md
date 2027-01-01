@@ -1,5 +1,9 @@
 # Project status
 
+## Current Electricity · Class 9
+
+Class 9 Science Chapter 3 adds 29 original responses, a revision guide, ten MCQs and a ten-mark test. The Maharashtra matrix now has 1,935 answers and 690 MCQs. Current session and academic review pending.
+
 ## Science and measurement · 2027-01-01
 
 Added six English Balbharati editions and 121 indexed headings. Totals for Maharashtra are 89 editions, 1,027 headings, 1,906 answer records and 680 MCQs. 150 headings have a guide or reader. None has all required categories independently signed off. See docs/science-grades.md.

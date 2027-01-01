@@ -3,11 +3,11 @@
   "total": {
     "books": 89,
     "chapters": 1027,
-    "notes": 150,
-    "quizChapters": 150,
-    "mcqs": 680,
-    "solutions": 1906,
-    "paperChapters": 144,
+    "notes": 151,
+    "quizChapters": 151,
+    "mcqs": 690,
+    "solutions": 1935,
+    "paperChapters": 145,
     "verifiedPYQs": 0
   },
   "matrix": {
@@ -672,15 +672,15 @@
         "mh-903020456:3": {
           "title": "Current Electricity",
           "no": "3",
-          "notes": false,
+          "notes": true,
           "reader": false,
-          "solutions": 0,
-          "mcqs": 0,
-          "papers": 0,
+          "solutions": 29,
+          "mcqs": 10,
+          "papers": 1,
           "pyqs": 0,
           "textbook": true,
-          "importantQuestions": false,
-          "revision": false,
+          "importantQuestions": true,
+          "revision": true,
           "insight": false,
           "review": "pending"
         },

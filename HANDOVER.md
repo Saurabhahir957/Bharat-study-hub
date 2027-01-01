@@ -1,8 +1,12 @@
 # Handover
 
+## Current Electricity · Class 9
+
+Continue on codex/maharashtra-content-expansion after fetching origin. Inspect mh-903020456 chapter 4 starting at PDF page 56. Follow the import steps below with a fresh batch. Run node tests/current-electricity.mjs and node tests/grade-science.mjs after rebuilding.
+
 ## Science and measurement · 2027-01-01
 
-Fetch origin and retain work on codex/maharashtra-content-expansion. Next inspect grade 9 Science mh-903020456 chapter 3 in the publisher PDF. Confirm printed IDs before extending data/mhExerciseIndex.json. Page counts are in printed order. Run node scripts/import-expansion.mjs batch.json and then node scripts/import-expansion.mjs --apply batch.json. Keep textbook files outside Git. Check generated coverage, run sh scripts/build-preview.sh and run node tests/grade-science.mjs with localhost:3000 serving dist. Review docs/science-grades.md and QUALITY_REPORT.md before reusing any draft.
+Fetch origin and retain work on codex/maharashtra-content-expansion. Next inspect grade 9 Science mh-903020456 chapter 4 in the publisher PDF. Confirm printed IDs before extending data/mhExerciseIndex.json. Page counts are in printed order. Run node scripts/import-expansion.mjs batch.json and then node scripts/import-expansion.mjs --apply batch.json. Keep textbook files outside Git. Check generated coverage, run sh scripts/build-preview.sh and run node tests/grade-science.mjs with localhost:3000 serving dist. Review docs/science-grades.md and QUALITY_REPORT.md before reusing any draft.
 
 ## Class 10 Science and Technology II · English
 

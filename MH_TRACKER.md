@@ -16,7 +16,7 @@ Testing distinguishes structured study room records from the earlier reader and 
 | 6 | 2 | 16 | 1 | 0 | 26 |
 | 7 | 2 | 20 | 1 | 0 | 20 |
 | 8 | 20 | 207 | 92 | 0 | 195 |
-| 9 | 6 | 76 | 3 | 2 | 45 |
+| 9 | 6 | 76 | 4 | 2 | 74 |
 | 10 | 13 | 141 | 33 | 5 | 1365 |
 | 11 | 16 | 185 | 3 | 4 | 96 |
 | 12 | 21 | 211 | 4 | 4 | 99 |
@@ -727,7 +727,7 @@ Contents pending. No chapter coverage confirmed.
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | Laws of Motion | 20 | Draft | Draft | 5 | 10 | — | 1 | Data checks |
 | 2 | Work and Energy | 25 | Draft | Draft | 4 | 10 | — | 1 | Data checks |
-| 3 | Current Electricity | — | — | — | — | — | — | — | Index only |
+| 3 | Current Electricity | 29 | Draft | Draft | 4 | 10 | — | 1 | Data checks |
 | 4 | Measurement of Matter | — | — | — | — | — | — | — | Index only |
 | 5 | Acids, Bases and Salts | — | — | — | — | — | — | — | Index only |
 | 6 | Classification of Plants | — | — | — | — | — | — | — | Index only |
